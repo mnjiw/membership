@@ -3,20 +3,20 @@
  "channel_id": "UCv3EicDtxObcZZmnFcHvNnw",
  "handle": "@onigayaten0512",
  "subscribers": 88400,
- "fetched_at": "2026-11-28 06:35",
- "generated_at": "2026-11-28 06:35",
+ "fetched_at": "2026-11-29 06:45",
+ "generated_at": "2026-11-29 06:45",
  "period": {
-  "from": "2026-10-29 06:35",
-  "to": "2026-11-28 06:35",
+  "from": "2026-10-30 06:45",
+  "to": "2026-11-29 06:45",
   "days": 30
  },
- "streams_analyzed": 45,
- "streams_missed": 3,
- "unique_chatters": 804,
- "members_confirmed": 214,
+ "streams_analyzed": 44,
+ "streams_missed": 4,
+ "unique_chatters": 792,
+ "members_confirmed": 211,
  "member_classes": {
   "known": 22,
-  "unknown": 132,
+  "unknown": 129,
   "gift": 60
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 23
+   "members": 22
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 66
+   "members": 65
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 13
+   "members": 12
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 22,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 132.0,
-   "estimated_members": 154.0,
+   "allocated_unknown": 129.0,
+   "estimated_members": 151.0,
    "monthly_net_confirmed": 6860,
-   "monthly_net_estimated": 48020
+   "monthly_net_estimated": 47085
   }
  ],
  "revenue": {
-  "monthly_low": 48020,
-  "monthly_est": 48020,
+  "monthly_low": 47085,
+  "monthly_est": 47085,
   "gift_once": 18709,
-  "total_low": 66729,
-  "total_est": 66729,
-  "paying_members": 154,
+  "total_low": 65794,
+  "total_est": 65794,
+  "paying_members": 151,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Tmb0ejXzHfg",
-   "start": "2026-10-29 20:01",
-   "title": "【スト6】めっちゃカジュアル~な対戦会？？的な？？ w/ ????【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 68,
-   "member_chatters": 42,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "2hMsv2Xx71k",
    "start": "2026-10-30 13:02",
@@ -575,6 +565,18 @@
    "members_level": "",
    "like_count": 27,
    "view_count": null
+  },
+  {
+   "video_id": "O7u78ySPIt4",
+   "start": "2026-11-28 21:17",
+   "title": "【メン限 】てぃる～なメン限【鬼ヶ谷テン/ネオポルテ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 30,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -605,7 +607,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "",
-   "like_count": 64,
+   "like_count": 65,
    "view_count": null
   },
   {
@@ -625,7 +627,17 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "",
-   "like_count": 57,
+   "like_count": 58,
+   "view_count": null
+  },
+  {
+   "video_id": "O7u78ySPIt4",
+   "start": "2026-11-28 21:17",
+   "title": "【メン限 】てぃる～なメン限【鬼ヶ谷テン/ネオポルテ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 30,
    "view_count": null
   }
  ],
@@ -755,10 +767,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 41,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 765,
    "members_confirmed": 187,
    "member_classes": {

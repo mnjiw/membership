@@ -3,41 +3,41 @@
  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
  "handle": "@AchichiMela",
  "subscribers": 429000,
- "fetched_at": "2026-11-28 12:59",
- "generated_at": "2026-11-28 12:59",
+ "fetched_at": "2026-11-29 06:30",
+ "generated_at": "2026-11-29 06:32",
  "period": {
-  "from": "2026-10-29 12:59",
-  "to": "2026-11-28 12:59",
+  "from": "2026-10-30 06:30",
+  "to": "2026-11-29 06:30",
   "days": 30
  },
  "streams_analyzed": 27,
  "streams_missed": 2,
- "unique_chatters": 27253,
- "members_confirmed": 5816,
+ "unique_chatters": 25267,
+ "members_confirmed": 5694,
  "member_classes": {
-  "unknown": 3838,
-  "known": 1748,
-  "gift": 230
+  "unknown": 3763,
+  "known": 1722,
+  "gift": 209
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 3926
+   "members": 3532
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1890
+   "members": 2162
   }
  ],
  "events": {
-  "new_members": 401,
+  "new_members": 378,
   "rejoins": 0,
-  "milestones": 73,
-  "gift_purchases": 48,
-  "gifted_total": 335,
-  "gift_redemptions": 230
+  "milestones": 83,
+  "gift_purchases": 41,
+  "gifted_total": 279,
+  "gift_redemptions": 209
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,21 +45,21 @@
    "tier": "安全地帯",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1748,
+   "confirmed_members": 1722,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3838.0,
-   "estimated_members": 5586.0,
-   "monthly_net_confirmed": 545058,
-   "monthly_net_estimated": 1741816
+   "allocated_unknown": 3763.0,
+   "estimated_members": 5485.0,
+   "monthly_net_confirmed": 536951,
+   "monthly_net_estimated": 1710323
   }
  ],
  "revenue": {
-  "monthly_low": 1741816,
-  "monthly_est": 1741816,
-  "gift_once": 104459,
-  "total_low": 1846275,
-  "total_est": 1846275,
-  "paying_members": 5586,
+  "monthly_low": 1710323,
+  "monthly_est": 1710323,
+  "gift_once": 86997,
+  "total_low": 1797320,
+  "total_est": 1797320,
+  "paying_members": 5485,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "4LQhvVZ2zWo",
-   "start": "2026-10-29 19:59",
-   "title": "初対面なのに二人とも様子が…好きな電柱ありますか？【ホロライブ/AZKi/熱千めら】",
-   "kind": "配信",
-   "chatters": 6562,
-   "member_chatters": 1746,
-   "new_members": 32,
-   "gifted_total": 56
-  },
   {
    "video_id": "67vqn8Hyw3I",
    "start": "2026-10-30 16:57",
@@ -337,6 +327,16 @@
    "member_chatters": 474,
    "new_members": 9,
    "gifted_total": 0
+  },
+  {
+   "video_id": "nsEBVWpQOWU",
+   "start": "2026-11-28 18:58",
+   "title": "ルールを破ると即終了「絶対遵守」クリア耐久で半泣きのじゃ…【ホロライブ/熱千めら】",
+   "kind": "配信",
+   "chatters": 2436,
+   "member_chatters": 1245,
+   "new_members": 9,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -349,7 +349,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 3590,
+   "like_count": 3592,
    "view_count": null
   },
   {
@@ -361,7 +361,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2555,
+   "like_count": 2563,
    "view_count": null
   }
  ],
@@ -373,7 +373,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 3590,
+   "like_count": 3592,
    "view_count": null
   },
   {
@@ -383,7 +383,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2555,
+   "like_count": 2563,
    "view_count": null
   }
  ],
@@ -464,48 +464,48 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 2,
-   "unique_chatters": 23005,
-   "members_confirmed": 5216,
+   "unique_chatters": 23309,
+   "members_confirmed": 5269,
    "member_classes": {
-    "known": 1568,
-    "unknown": 3507,
+    "known": 1596,
+    "unknown": 3532,
     "gift": 141
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 3326
+     "members": 3107
     },
     {
      "months": 1,
-     "members": 1890
+     "members": 2162
     }
    ],
    "events": {
-    "new_members": 266,
+    "new_members": 275,
     "rejoins": 0,
-    "milestones": 73,
+    "milestones": 83,
     "gifted_total": 161
    },
    "tiers": [
     {
      "tier": "安全地帯",
      "price": 490,
-     "confirmed_members": 1568,
-     "estimated_members": 5075.0
+     "confirmed_members": 1596,
+     "estimated_members": 5128.0
     }
    ],
    "revenue": {
-    "monthly_low": 1582477,
-    "monthly_est": 1582477,
+    "monthly_low": 1599004,
+    "monthly_est": 1599004,
     "gift_once": 50203
    },
-   "avg_member_chatters": 1245.8,
+   "avg_member_chatters": 1245.7,
    "partial": true,
    "finalized": false
   }

@@ -3,27 +3,27 @@
  "channel_id": "UC8vKBjGY2HVfbW9GAmgikWw",
  "handle": "@Moka_Amayui",
  "subscribers": 300000,
- "fetched_at": "2026-11-28 06:30",
- "generated_at": "2026-11-28 06:30",
+ "fetched_at": "2026-11-29 06:40",
+ "generated_at": "2026-11-29 06:40",
  "period": {
-  "from": "2026-10-29 06:30",
-  "to": "2026-11-28 06:30",
+  "from": "2026-10-30 06:40",
+  "to": "2026-11-29 06:40",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 1,
- "unique_chatters": 5869,
- "members_confirmed": 1537,
+ "streams_analyzed": 19,
+ "streams_missed": 0,
+ "unique_chatters": 5756,
+ "members_confirmed": 1518,
  "member_classes": {
-  "unknown": 1041,
-  "known": 418,
-  "gift": 78
+  "unknown": 1031,
+  "known": 415,
+  "gift": 72
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 348
+   "members": 340
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 168
+   "members": 166
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 505
+   "members": 496
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 270,
-  "rejoins": 137,
+  "new_members": 263,
+  "rejoins": 136,
   "milestones": 0,
-  "gift_purchases": 12,
-  "gifted_total": 78,
-  "gift_redemptions": 78
+  "gift_purchases": 10,
+  "gifted_total": 72,
+  "gift_redemptions": 72
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "もかサンド",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 418,
+   "confirmed_members": 415,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1041.0,
-   "estimated_members": 1459.0,
-   "monthly_net_confirmed": 130340,
-   "monthly_net_estimated": 454943
+   "allocated_unknown": 1031.0,
+   "estimated_members": 1446.0,
+   "monthly_net_confirmed": 129405,
+   "monthly_net_estimated": 450889
   }
  ],
  "revenue": {
-  "monthly_low": 454943,
-  "monthly_est": 454943,
-  "gift_once": 24322,
-  "total_low": 479265,
-  "total_est": 479265,
-  "paying_members": 1459,
+  "monthly_low": 450889,
+  "monthly_est": 450889,
+  "gift_once": 22451,
+  "total_low": 473340,
+  "total_est": 473340,
+  "paying_members": 1446,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "FssV_7vb5Uk",
-   "start": "2026-10-29 22:19",
-   "title": "【スト６】なにか【 ぶいすぽっ！甘結もか 】",
-   "kind": "配信",
-   "chatters": 518,
-   "member_chatters": 230,
-   "new_members": 7,
-   "gifted_total": 6
-  },
   {
    "video_id": "9LWBx2kTc90",
    "start": "2026-10-31 14:28",
@@ -289,32 +279,8 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [
-  {
-   "video_id": "5AuYEWCdCqs",
-   "start": "2026-10-29 15:44",
-   "title": "【メン限】一瞬　　歯医者記念　　【 ぶいすぽっ！甘結もか 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 259,
-   "view_count": null
-  }
- ],
- "members_only_content": [
-  {
-   "video_id": "5AuYEWCdCqs",
-   "start": "2026-10-29 15:44",
-   "title": "【メン限】一瞬　　歯医者記念　　【 ぶいすぽっ！甘結もか 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 259,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -433,7 +399,7 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 17,
    "streams_missed": 0,

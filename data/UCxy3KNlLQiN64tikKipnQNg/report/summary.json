@@ -3,15 +3,15 @@
  "channel_id": "UCxy3KNlLQiN64tikKipnQNg",
  "handle": "@ibuki0831",
  "subscribers": 121000,
- "fetched_at": "2026-11-28 06:31",
- "generated_at": "2026-11-28 06:31",
+ "fetched_at": "2026-11-29 06:41",
+ "generated_at": "2026-11-29 06:41",
  "period": {
-  "from": "2026-10-29 06:31",
-  "to": "2026-11-28 06:31",
+  "from": "2026-10-30 06:41",
+  "to": "2026-11-29 06:41",
   "days": 30
  },
  "streams_analyzed": 2,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 305,
  "members_confirmed": 0,
  "member_classes": {},
@@ -49,7 +49,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "_4cPmfOcYtk",
+   "start": "2026-11-28 00:00",
+   "title": "[Compilation] Cycling 100km Around Lake Kasumigaura?! The \"Kasuichi\" Challenge🚴✨️",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 754,
+   "view_count": 22231
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -108,10 +121,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 305,
    "members_confirmed": 0,
    "member_classes": {},

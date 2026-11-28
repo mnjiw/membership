@@ -3,16 +3,16 @@
  "channel_id": "UCW8WKciBixmaqaGqrlTITRQ",
  "handle": "@Izumi_Yunohara",
  "subscribers": 132000,
- "fetched_at": "2026-11-28 06:27",
- "generated_at": "2026-11-28 06:27",
+ "fetched_at": "2026-11-29 06:36",
+ "generated_at": "2026-11-29 06:36",
  "period": {
-  "from": "2026-10-29 06:27",
-  "to": "2026-11-28 06:27",
+  "from": "2026-10-30 06:36",
+  "to": "2026-11-29 06:36",
   "days": 30
  },
- "streams_analyzed": 28,
- "streams_missed": 2,
- "unique_chatters": 396,
+ "streams_analyzed": 27,
+ "streams_missed": 3,
+ "unique_chatters": 390,
  "members_confirmed": 87,
  "member_classes": {
   "unknown": 74,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "xnH3EyC_dEg",
-   "start": "2026-10-29 19:01",
-   "title": "【#ストグラ】#ストグラSeason2 柚乃いずみの日常～176日目～【柚原いづみ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 52,
-   "member_chatters": 21,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "CVqvftwwRaQ",
    "start": "2026-10-30 17:30",
@@ -386,8 +376,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "柚原温泉街♨🐾",
-   "like_count": 62,
+   "like_count": 63,
    "view_count": null
+  },
+  {
+   "video_id": "F6YBrAzp16w",
+   "start": "2026-11-28 00:00",
+   "title": "【#ストグラ】#ストグラSeason2 柚乃いずみの日常～196日目～【柚原いづみ / ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 288,
+   "view_count": 16329
   }
  ],
  "members_only_content": [
@@ -408,7 +410,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "柚原温泉街♨🐾",
-   "like_count": 62,
+   "like_count": 63,
    "view_count": null
   }
  ],
@@ -529,10 +531,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 24,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 364,
    "members_confirmed": 83,
    "member_classes": {

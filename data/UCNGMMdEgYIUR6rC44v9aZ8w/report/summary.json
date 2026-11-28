@@ -3,16 +3,16 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31500,
- "fetched_at": "2026-11-28 06:34",
- "generated_at": "2026-11-28 06:34",
+ "fetched_at": "2026-11-29 06:44",
+ "generated_at": "2026-11-29 06:44",
  "period": {
-  "from": "2026-10-29 06:34",
-  "to": "2026-11-28 06:34",
+  "from": "2026-10-30 06:44",
+  "to": "2026-11-29 06:44",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 76,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 72,
  "members_confirmed": 41,
  "member_classes": {
   "unknown": 39,
@@ -82,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "aUOTPVftYhg",
-   "start": "2026-10-29 21:05",
-   "title": "ハイパー雑談たいむ インフル男【ネオポルテ／瀬尾カザリ】",
-   "kind": "配信",
-   "chatters": 29,
-   "member_chatters": 20,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "yDWNGUGckDQ",
    "start": "2026-10-30 22:10",
@@ -285,6 +275,18 @@
    "members_level": "せおかざメンバーシップ",
    "like_count": 13,
    "view_count": null
+  },
+  {
+   "video_id": "C2M3APM30iI",
+   "start": "2026-11-28 21:13",
+   "title": "【メンバーシップ限定】２２：００まで",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "せおかざメンバーシップ",
+   "like_count": 19,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -296,6 +298,16 @@
    "status": "members_only",
    "members_level": "せおかざメンバーシップ",
    "like_count": 13,
+   "view_count": null
+  },
+  {
+   "video_id": "C2M3APM30iI",
+   "start": "2026-11-28 21:13",
+   "title": "【メンバーシップ限定】２２：００まで",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "せおかざメンバーシップ",
+   "like_count": 19,
    "view_count": null
   }
  ],
@@ -410,10 +422,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 16,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 69,
    "members_confirmed": 38,
    "member_classes": {

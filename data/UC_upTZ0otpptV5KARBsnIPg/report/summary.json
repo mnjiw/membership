@@ -3,56 +3,55 @@
  "channel_id": "UC_upTZ0otpptV5KARBsnIPg",
  "handle": "@komawarikoma",
  "subscribers": 444000,
- "fetched_at": "2026-11-28 06:35",
- "generated_at": "2026-11-28 06:35",
+ "fetched_at": "2026-11-29 06:45",
+ "generated_at": "2026-11-29 06:45",
  "period": {
-  "from": "2026-10-29 06:35",
-  "to": "2026-11-28 06:35",
+  "from": "2026-10-30 06:45",
+  "to": "2026-11-29 06:45",
   "days": 30
  },
- "streams_analyzed": 7,
+ "streams_analyzed": 6,
  "streams_missed": 2,
- "unique_chatters": 906,
- "members_confirmed": 199,
+ "unique_chatters": 635,
+ "members_confirmed": 164,
  "member_classes": {
-  "unknown": 125,
-  "known": 69,
-  "gift": 5
+  "unknown": 106,
+  "known": 58
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 15
+   "members": 9
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 7
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 40
+   "members": 35
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 55
+   "members": 43
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 79
+   "members": 70
   }
  ],
  "events": {
-  "new_members": 3,
-  "rejoins": 2,
-  "milestones": 33,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "new_members": 2,
+  "rejoins": 1,
+  "milestones": 19,
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +59,21 @@
    "tier": "小廻一座",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 69,
+   "confirmed_members": 58,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 125.0,
-   "estimated_members": 194.0,
-   "monthly_net_confirmed": 21515,
-   "monthly_net_estimated": 60493
+   "allocated_unknown": 106.0,
+   "estimated_members": 164.0,
+   "monthly_net_confirmed": 18085,
+   "monthly_net_estimated": 51138
   }
  ],
  "revenue": {
-  "monthly_low": 60493,
-  "monthly_est": 60493,
-  "gift_once": 1559,
-  "total_low": 62052,
-  "total_est": 62052,
-  "paying_members": 194,
+  "monthly_low": 51138,
+  "monthly_est": 51138,
+  "gift_once": 0,
+  "total_low": 51138,
+  "total_est": 51138,
+  "paying_members": 164,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "m_ciByRfBWg",
-   "start": "2026-10-29 20:00",
-   "title": "【 歌枠 】うたわせてもらうのだ【小廻こま/ミリプロ】",
-   "kind": "配信",
-   "chatters": 450,
-   "member_chatters": 133,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "LvTS8eYAm5A",
    "start": "2026-11-02 20:01",
@@ -310,7 +299,7 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 6,
    "streams_missed": 2,

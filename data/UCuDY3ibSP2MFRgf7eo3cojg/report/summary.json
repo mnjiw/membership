@@ -3,27 +3,27 @@
  "channel_id": "UCuDY3ibSP2MFRgf7eo3cojg",
  "handle": "@SendoYuuhi",
  "subscribers": 392000,
- "fetched_at": "2026-11-28 06:30",
- "generated_at": "2026-11-28 06:30",
+ "fetched_at": "2026-11-29 06:39",
+ "generated_at": "2026-11-29 06:40",
  "period": {
-  "from": "2026-10-29 06:30",
-  "to": "2026-11-28 06:30",
+  "from": "2026-10-30 06:39",
+  "to": "2026-11-29 06:39",
   "days": 30
  },
- "streams_analyzed": 32,
+ "streams_analyzed": 30,
  "streams_missed": 5,
- "unique_chatters": 7002,
- "members_confirmed": 1074,
+ "unique_chatters": 6789,
+ "members_confirmed": 1057,
  "member_classes": {
-  "unknown": 868,
-  "known": 114,
-  "gift": 92
+  "unknown": 855,
+  "known": 111,
+  "gift": 91
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 133
+   "members": 130
   },
   {
    "months": 1,
@@ -33,31 +33,31 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 112
+   "members": 110
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 152
+   "members": 147
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 298
+   "members": 296
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 355
+   "members": 350
   }
  ],
  "events": {
-  "new_members": 24,
+  "new_members": 23,
   "rejoins": 12,
   "milestones": 25,
-  "gift_purchases": 14,
-  "gifted_total": 92,
-  "gift_redemptions": 92
+  "gift_purchases": 13,
+  "gifted_total": 91,
+  "gift_redemptions": 91
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "てんとうむし🐞",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 114,
+   "confirmed_members": 111,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 868.0,
-   "estimated_members": 982.0,
-   "monthly_net_confirmed": 35547,
-   "monthly_net_estimated": 306205
+   "allocated_unknown": 855.0,
+   "estimated_members": 966.0,
+   "monthly_net_confirmed": 34612,
+   "monthly_net_estimated": 301216
   }
  ],
  "revenue": {
-  "monthly_low": 306205,
-  "monthly_est": 306205,
-  "gift_once": 28687,
-  "total_low": 334893,
-  "total_est": 334893,
-  "paying_members": 982,
+  "monthly_low": 301216,
+  "monthly_est": 301216,
+  "gift_once": 28375,
+  "total_low": 329592,
+  "total_est": 329592,
+  "paying_members": 966,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,36 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "t9BCLBwz1ZE",
-   "start": "2026-10-29 20:55",
-   "title": "【#LTK】らんくM128LP～　前回とLP変わってねえじゃねえか！duo【 ぶいすぽっ！ / 千燈ゆうひ 】",
-   "kind": "配信",
-   "chatters": 236,
-   "member_chatters": 143,
-   "new_members": 0,
-   "gifted_total": 1
-  },
-  {
-   "video_id": "zBSkIw75QOc",
-   "start": "2026-10-30 00:34",
-   "title": "【Probably Stolen】Steam新作圧倒好（すご）アルストツカに亡命しそうなUI質屋ゲームきちゃーーーーーーーー！！！！！！【 ぶいすぽっ！ / 千燈ゆうひ 】",
-   "kind": "配信",
-   "chatters": 382,
-   "member_chatters": 157,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "b75P5IthqsM",
-   "start": "2026-10-30 05:00",
-   "title": "CFO vs KC - BLG vs TES | Worlds 2026 | Swiss Stage Day 6 公式ウォッチパーティー！【ぶいすぽっ！/千燈ゆうひ】",
-   "kind": "配信",
-   "chatters": 850,
-   "member_chatters": 208,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "mskj59yyDD0",
    "start": "2026-10-30 10:49",
@@ -407,6 +377,16 @@
    "member_chatters": 125,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "lPj4DczlnXQ",
+   "start": "2026-11-28 14:00",
+   "title": "【League of Legends】ふるぱゴーゴー！不思議面子【 ぶいすぽっ！ / 千燈ゆうひ 】",
+   "kind": "配信",
+   "chatters": 367,
+   "member_chatters": 205,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -419,7 +399,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 184,
+   "like_count": 185,
    "view_count": null
   },
   {
@@ -431,7 +411,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 139,
+   "like_count": 140,
    "view_count": null
   },
   {
@@ -443,7 +423,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 120,
+   "like_count": 121,
    "view_count": null
   },
   {
@@ -455,7 +435,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 263,
+   "like_count": 265,
    "view_count": null
   },
   {
@@ -467,7 +447,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 204,
+   "like_count": 207,
    "view_count": null
   }
  ],
@@ -479,7 +459,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 184,
+   "like_count": 185,
    "view_count": null
   },
   {
@@ -489,7 +469,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 139,
+   "like_count": 140,
    "view_count": null
   },
   {
@@ -499,7 +479,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 120,
+   "like_count": 121,
    "view_count": null
   },
   {
@@ -509,7 +489,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 263,
+   "like_count": 265,
    "view_count": null
   },
   {
@@ -519,7 +499,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 204,
+   "like_count": 207,
    "view_count": null
   }
  ],
@@ -649,18 +629,18 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 27,
+   "streams_analyzed": 28,
    "streams_missed": 5,
-   "unique_chatters": 6551,
-   "members_confirmed": 1038,
+   "unique_chatters": 6583,
+   "members_confirmed": 1041,
    "member_classes": {
     "known": 108,
-    "unknown": 839,
+    "unknown": 842,
     "gift": 91
    },
-   "long_term_members": 633,
+   "long_term_members": 638,
    "badges": [
     {
      "months": 0,
@@ -676,15 +656,15 @@
     },
     {
      "months": 6,
-     "members": 147
+     "members": 145
     },
     {
      "months": 12,
-     "members": 291
+     "members": 292
     },
     {
      "months": 24,
-     "members": 342
+     "members": 346
     }
    ],
    "events": {
@@ -698,15 +678,15 @@
      "tier": "てんとうむし🐞",
      "price": 490,
      "confirmed_members": 108,
-     "estimated_members": 947.0
+     "estimated_members": 950.0
     }
    ],
    "revenue": {
-    "monthly_low": 295292,
-    "monthly_est": 295292,
+    "monthly_low": 296227,
+    "monthly_est": 296227,
     "gift_once": 28375
    },
-   "avg_member_chatters": 220.2,
+   "avg_member_chatters": 219.7,
    "partial": true,
    "finalized": false
   }

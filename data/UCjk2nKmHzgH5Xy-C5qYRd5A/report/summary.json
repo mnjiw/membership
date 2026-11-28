@@ -2,57 +2,57 @@
  "channel": "Su Ch. 水宮枢 - FLOW GLOW",
  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
  "handle": "@MizumiyaSu",
- "subscribers": 762000,
- "fetched_at": "2026-11-28 06:22",
- "generated_at": "2026-11-28 06:24",
+ "subscribers": 763000,
+ "fetched_at": "2026-11-29 06:29",
+ "generated_at": "2026-11-29 06:30",
  "period": {
-  "from": "2026-10-29 06:22",
-  "to": "2026-11-28 06:22",
+  "from": "2026-10-30 06:29",
+  "to": "2026-11-29 06:29",
   "days": 30
  },
  "streams_analyzed": 32,
- "streams_missed": 1,
- "unique_chatters": 17166,
- "members_confirmed": 3336,
+ "streams_missed": 2,
+ "unique_chatters": 16096,
+ "members_confirmed": 3607,
  "member_classes": {
-  "unknown": 2038,
-  "known": 652,
-  "gift": 646
+  "unknown": 2015,
+  "known": 709,
+  "gift": 883
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 871
+   "members": 1128
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 123
+   "members": 129
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 416
+   "members": 441
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 679
+   "members": 672
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1247
+   "members": 1237
   }
  ],
  "events": {
-  "new_members": 137,
-  "rejoins": 43,
-  "milestones": 380,
-  "gift_purchases": 136,
-  "gifted_total": 695,
-  "gift_redemptions": 648
+  "new_members": 170,
+  "rejoins": 66,
+  "milestones": 374,
+  "gift_purchases": 150,
+  "gifted_total": 929,
+  "gift_redemptions": 886
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "しゅぴ通信",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 652,
+   "confirmed_members": 709,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2038.0,
-   "estimated_members": 2690.0,
-   "monthly_net_confirmed": 203305,
-   "monthly_net_estimated": 838791
+   "allocated_unknown": 2015.0,
+   "estimated_members": 2724.0,
+   "monthly_net_confirmed": 221079,
+   "monthly_net_estimated": 849393
   }
  ],
  "revenue": {
-  "monthly_low": 838791,
-  "monthly_est": 838791,
-  "gift_once": 216714,
-  "total_low": 1055505,
-  "total_est": 1055505,
-  "paying_members": 2690,
+  "monthly_low": 849393,
+  "monthly_est": 849393,
+  "gift_once": 289679,
+  "total_low": 1139072,
+  "total_est": 1139072,
+  "paying_members": 2724,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "_u-noAqX_Xk",
-   "start": "2026-10-29 19:02",
-   "title": "【 #ホロドリ 】ガチャ🌟はじたんなら天井行かない✋【水宮枢／ホロライブ】",
-   "kind": "配信",
-   "chatters": 3268,
-   "member_chatters": 692,
-   "new_members": 3,
-   "gifted_total": 12
-  },
   {
    "video_id": "FI1HuollS5U",
    "start": "2026-10-30 17:00",
@@ -402,6 +392,16 @@
    "member_chatters": 502,
    "new_members": 1,
    "gifted_total": 15
+  },
+  {
+   "video_id": "c_ByBrdNn5c",
+   "start": "2026-11-28 23:03",
+   "title": "[ASMR] Member-only trial version - A little sweet? [Mizumiya Suzu / Hololive DEV_IS]",
+   "kind": "配信",
+   "chatters": 959,
+   "member_chatters": 815,
+   "new_members": 36,
+   "gifted_total": 246
   }
  ],
  "missed_streams": [
@@ -416,6 +416,18 @@
    "members_level": "",
    "like_count": 929,
    "view_count": null
+  },
+  {
+   "video_id": "MvHLYKX7bOA",
+   "start": "2026-11-28 23:23",
+   "title": "【ASMR】メン限甘々睡眠導入🩵甘く振り回されて？【水宮枢／ホロライブDEV_IS】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1114,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -427,6 +439,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 929,
+   "view_count": null
+  },
+  {
+   "video_id": "MvHLYKX7bOA",
+   "start": "2026-11-28 23:23",
+   "title": "【ASMR】メン限甘々睡眠導入🩵甘く振り回されて？【水宮枢／ホロライブDEV_IS】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1114,
    "view_count": null
   }
  ],
@@ -559,60 +581,60 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 28,
-   "streams_missed": 1,
-   "unique_chatters": 14783,
-   "members_confirmed": 3150,
+   "streams_analyzed": 29,
+   "streams_missed": 2,
+   "unique_chatters": 15022,
+   "members_confirmed": 3498,
    "member_classes": {
-    "unknown": 1904,
-    "known": 638,
-    "gift": 608
+    "unknown": 1946,
+    "known": 700,
+    "gift": 852
    },
-   "long_term_members": 1186,
+   "long_term_members": 1207,
    "badges": [
     {
      "months": 0,
-     "members": 812
+     "members": 1088
     },
     {
      "months": 1,
-     "members": 115
+     "members": 125
     },
     {
      "months": 2,
-     "members": 393
+     "members": 425
     },
     {
      "months": 6,
-     "members": 644
+     "members": 653
     },
     {
      "months": 12,
-     "members": 1186
+     "members": 1207
     }
    ],
    "events": {
-    "new_members": 126,
-    "rejoins": 40,
-    "milestones": 364,
-    "gifted_total": 652
+    "new_members": 162,
+    "rejoins": 64,
+    "milestones": 370,
+    "gifted_total": 898
    },
    "tiers": [
     {
      "tier": "しゅぴ通信",
      "price": 490,
-     "confirmed_members": 638,
-     "estimated_members": 2542.0
+     "confirmed_members": 700,
+     "estimated_members": 2646.0
     }
    ],
    "revenue": {
-    "monthly_low": 792642,
-    "monthly_est": 792642,
-    "gift_once": 203305
+    "monthly_low": 825071,
+    "monthly_est": 825071,
+    "gift_once": 280013
    },
-   "avg_member_chatters": 557.1,
+   "avg_member_chatters": 566.0,
    "partial": true,
    "finalized": false
   }
