@@ -3,26 +3,26 @@
  "channel_id": "UCpRXCTyNNa-MnjhK6gisnRw",
  "handle": "@Gaon",
  "subscribers": 60000,
- "fetched_at": "2026-11-28 05:25",
- "generated_at": "2026-11-28 05:25",
+ "fetched_at": "2026-11-29 05:28",
+ "generated_at": "2026-11-29 05:28",
  "period": {
-  "from": "2026-10-29 05:25",
-  "to": "2026-11-28 05:25",
+  "from": "2026-10-30 05:28",
+  "to": "2026-11-29 05:28",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 0,
- "unique_chatters": 131,
- "members_confirmed": 61,
+ "streams_analyzed": 12,
+ "streams_missed": 1,
+ "unique_chatters": 122,
+ "members_confirmed": 59,
  "member_classes": {
-  "known": 14,
-  "unknown": 47
+  "unknown": 45,
+  "known": 14
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 8
+   "members": 6
   },
   {
    "months": 1,
@@ -66,10 +66,10 @@
    "net_per_member": 184.5,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 21.4,
-   "allocated_unknown": 10.1,
-   "estimated_members": 13.1,
+   "allocated_unknown": 9.6,
+   "estimated_members": 12.6,
    "monthly_net_confirmed": 554,
-   "monthly_net_estimated": 2412
+   "monthly_net_estimated": 2333
   },
   {
    "tier": "Gaide🚩취업센터 就業センター",
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 78.6,
-   "allocated_unknown": 36.9,
-   "estimated_members": 47.9,
+   "allocated_unknown": 35.4,
+   "estimated_members": 46.4,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 14945
+   "monthly_net_estimated": 14455
   },
   {
    "tier": "Gaide🚩인턴쉽 インターンシップ",
@@ -95,12 +95,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 12657,
-  "monthly_est": 17357,
+  "monthly_low": 12288,
+  "monthly_est": 16788,
   "gift_once": 0,
-  "total_low": 12657,
-  "total_est": 17357,
-  "paying_members": 61,
+  "total_low": 12288,
+  "total_est": 16788,
+  "paying_members": 59,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -109,16 +109,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "XJO-H-Ivc88",
-   "start": "2026-10-29 21:33",
-   "title": "[#NijiIkaFestival2026] [Splatoon3] We're participating this year! [NIJISANJI | Gaon]",
-   "kind": "配信",
-   "chatters": 30,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "j8kpfMIq9lM",
    "start": "2026-10-30 20:59",
@@ -240,7 +230,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Sh9CoarkNWI",
+   "start": "2026-11-28 00:00",
+   "title": "【Splatoon3】あーそーぼーう！【にじさんじ | ガオン】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 127,
+   "view_count": 1956
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -403,10 +406,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 104,
    "members_confirmed": 52,
    "member_classes": {

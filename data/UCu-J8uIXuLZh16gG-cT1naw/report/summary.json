@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-11-28 12:56",
- "generated_at": "2026-11-28 12:56",
+ "fetched_at": "2026-11-29 05:35",
+ "generated_at": "2026-11-29 05:36",
  "period": {
-  "from": "2026-10-29 12:56",
-  "to": "2026-11-28 12:56",
+  "from": "2026-10-30 05:35",
+  "to": "2026-11-29 05:35",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 3,
- "unique_chatters": 734,
- "members_confirmed": 158,
+ "streams_missed": 2,
+ "unique_chatters": 730,
+ "members_confirmed": 155,
  "member_classes": {
-  "unknown": 72,
+  "unknown": 73,
   "known": 25,
-  "gift": 61
+  "gift": 57
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 66
+   "members": 62
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 60
+   "members": 61
   }
  ],
  "events": {
   "new_members": 3,
   "rejoins": 3,
-  "milestones": 14,
-  "gift_purchases": 33,
-  "gifted_total": 61,
-  "gift_redemptions": 61
+  "milestones": 13,
+  "gift_purchases": 29,
+  "gifted_total": 57,
+  "gift_redemptions": 57
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 25,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 72.0,
-   "estimated_members": 97.0,
+   "allocated_unknown": 73.0,
+   "estimated_members": 98.0,
    "monthly_net_confirmed": 10977,
-   "monthly_net_estimated": 42592
+   "monthly_net_estimated": 43031
   }
  ],
  "revenue": {
-  "monthly_low": 42592,
-  "monthly_est": 42592,
-  "gift_once": 26785,
-  "total_low": 69376,
-  "total_est": 69376,
-  "paying_members": 97,
+  "monthly_low": 43031,
+  "monthly_est": 43031,
+  "gift_once": 25028,
+  "total_low": 68059,
+  "total_est": 68059,
+  "paying_members": 98,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "NhWNIE72OIc",
-   "start": "2026-10-30 05:02",
-   "title": "MID-TERM EXAMS UGHHHH 📖 (にじさんじ勉強クラブ NIJI Study Club ASMR)",
-   "kind": "配信",
-   "chatters": 57,
-   "member_chatters": 31,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "uee3EjvpE5s",
    "start": "2026-10-30 10:08",
@@ -317,6 +307,16 @@
    "member_chatters": 37,
    "new_members": 0,
    "gifted_total": 2
+  },
+  {
+   "video_id": "PJgC8xt1Cf8",
+   "start": "2026-11-28 06:21",
+   "title": "【Silver Pines】 The mountain peak [END]",
+   "kind": "配信",
+   "chatters": 53,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -343,18 +343,6 @@
    "members_level": "",
    "like_count": 28,
    "view_count": null
-  },
-  {
-   "video_id": "PJgC8xt1Cf8",
-   "start": "2026-11-27 00:00",
-   "title": "【Silver Pines】 The mountain peak [END]",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 288,
-   "view_count": 4197
   }
  ],
  "members_only_content": [
@@ -516,22 +504,22 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 20,
-   "streams_missed": 3,
-   "unique_chatters": 711,
-   "members_confirmed": 152,
+   "streams_analyzed": 21,
+   "streams_missed": 2,
+   "unique_chatters": 717,
+   "members_confirmed": 154,
    "member_classes": {
-    "unknown": 72,
+    "unknown": 73,
     "known": 25,
-    "gift": 55
+    "gift": 56
    },
-   "long_term_members": 76,
+   "long_term_members": 77,
    "badges": [
     {
      "months": 0,
-     "members": 60
+     "members": 61
     },
     {
      "months": 1,
@@ -551,29 +539,29 @@
     },
     {
      "months": 24,
-     "members": 60
+     "members": 61
     }
    ],
    "events": {
     "new_members": 3,
     "rejoins": 3,
     "milestones": 13,
-    "gifted_total": 55
+    "gifted_total": 56
    },
    "tiers": [
     {
      "tier": "Ryuguard",
      "price": 690,
      "confirmed_members": 25,
-     "estimated_members": 97.0
+     "estimated_members": 98.0
     }
    ],
    "revenue": {
-    "monthly_low": 42592,
-    "monthly_est": 42592,
-    "gift_once": 24150
+    "monthly_low": 43031,
+    "monthly_est": 43031,
+    "gift_once": 24589
    },
-   "avg_member_chatters": 36.2,
+   "avg_member_chatters": 35.9,
    "partial": true,
    "finalized": false
   }

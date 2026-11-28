@@ -3,19 +3,19 @@
  "channel_id": "UCXW4MqCQn-jCaxlX-nn-BYg",
  "handle": "@NagaoKei",
  "subscribers": 564000,
- "fetched_at": "2026-11-28 05:23",
- "generated_at": "2026-11-28 05:24",
+ "fetched_at": "2026-11-29 05:24",
+ "generated_at": "2026-11-29 05:25",
  "period": {
-  "from": "2026-10-29 05:23",
-  "to": "2026-11-28 05:23",
+  "from": "2026-10-30 05:24",
+  "to": "2026-11-29 05:24",
   "days": 30
  },
  "streams_analyzed": 29,
- "streams_missed": 2,
- "unique_chatters": 8332,
- "members_confirmed": 1335,
+ "streams_missed": 1,
+ "unique_chatters": 4512,
+ "members_confirmed": 1308,
  "member_classes": {
-  "unknown": 828,
+  "unknown": 801,
   "known": 493,
   "gift": 14
  },
@@ -23,32 +23,32 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 44
+   "members": 42
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 19
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 88
+   "members": 86
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 121
+   "members": 119
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 209
+   "members": 201
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 855
+   "members": 841
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 89.1,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 7.3,
-   "allocated_unknown": 60.5,
-   "estimated_members": 96.5,
+   "allocated_unknown": 58.5,
+   "estimated_members": 94.5,
    "monthly_net_confirmed": 3207,
-   "monthly_net_estimated": 8594
+   "monthly_net_estimated": 8418
   },
   {
    "tier": "ゆうしきしゃ16GB",
@@ -78,10 +78,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 198,
    "share_of_confirmed_pct": 40.2,
-   "allocated_unknown": 332.5,
-   "estimated_members": 530.5,
+   "allocated_unknown": 321.7,
+   "estimated_members": 519.7,
    "monthly_net_confirmed": 61740,
-   "monthly_net_estimated": 165433
+   "monthly_net_estimated": 162052
   },
   {
    "tier": "ゆうしきしゃ32GB",
@@ -89,19 +89,19 @@
    "net_per_member": 1266.4,
    "confirmed_members": 259,
    "share_of_confirmed_pct": 52.5,
-   "allocated_unknown": 435.0,
-   "estimated_members": 694.0,
+   "allocated_unknown": 420.8,
+   "estimated_members": 679.8,
    "monthly_net_confirmed": 327988,
-   "monthly_net_estimated": 878849
+   "monthly_net_estimated": 860886
   }
  ],
  "revenue": {
-  "monthly_low": 466703,
-  "monthly_est": 1052876,
+  "monthly_low": 464297,
+  "monthly_est": 1031356,
   "gift_once": 1336,
-  "total_low": 468039,
-  "total_est": 1054212,
-  "paying_members": 1321,
+  "total_low": 465634,
+  "total_est": 1032692,
+  "paying_members": 1294,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "OrStYLFzbZ8",
-   "start": "2026-10-29 17:59",
-   "title": "【#にじイカ祭り2026】説明会＆抽選会【長尾景/倉持めると/にじさんじ】",
-   "kind": "配信",
-   "chatters": 5187,
-   "member_chatters": 437,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "AM6EZLNLka8",
    "start": "2026-10-30 22:13",
@@ -399,21 +389,19 @@
    "member_chatters": 223,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "RqhaWjdPRmE",
+   "start": "2026-11-28 21:02",
+   "title": "【スト6】第二回 #格付けスト6【長尾景/にじさんじ】",
+   "kind": "配信",
+   "chatters": 409,
+   "member_chatters": 276,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "Vcoc2pD1EW0",
-   "start": "2026-10-29 22:41",
-   "title": "作戦会議32メン限",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ゆうしきしゃ32GB",
-   "like_count": 244,
-   "view_count": null
-  },
   {
    "video_id": "MGp2dOugGQE",
    "start": "2026-11-24 22:05",
@@ -423,29 +411,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ゆうしきしゃ16GB",
-   "like_count": 363,
+   "like_count": 364,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Vcoc2pD1EW0",
-   "start": "2026-10-29 22:41",
-   "title": "作戦会議32メン限",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ゆうしきしゃ32GB",
-   "like_count": 244,
-   "view_count": null
-  },
-  {
    "video_id": "MGp2dOugGQE",
    "start": "2026-11-24 22:05",
    "title": "定期16メン限",
    "kind": "live",
    "status": "members_only",
    "members_level": "ゆうしきしゃ16GB",
-   "like_count": 363,
+   "like_count": 364,
    "view_count": null
   }
  ],
@@ -609,11 +587,11 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 25,
+   "streams_analyzed": 26,
    "streams_missed": 1,
-   "unique_chatters": 3816,
+   "unique_chatters": 3871,
    "members_confirmed": 1290,
    "member_classes": {
     "unknown": 783,
@@ -624,11 +602,11 @@
    "badges": [
     {
      "months": 0,
-     "members": 42
+     "members": 41
     },
     {
      "months": 1,
-     "members": 18
+     "members": 19
     },
     {
      "months": 2,
@@ -678,7 +656,7 @@
     "monthly_est": 1017009,
     "gift_once": 1336
    },
-   "avg_member_chatters": 382.2,
+   "avg_member_chatters": 378.2,
    "partial": true,
    "finalized": false
   }

@@ -3,27 +3,27 @@
  "channel_id": "UCQYwIUCLqFoin7lHKmePjJw",
  "handle": "@KlaraCharmwood",
  "subscribers": 111000,
- "fetched_at": "2026-11-28 05:30",
- "generated_at": "2026-11-28 05:30",
+ "fetched_at": "2026-11-29 05:37",
+ "generated_at": "2026-11-29 05:37",
  "period": {
-  "from": "2026-10-29 05:30",
-  "to": "2026-11-28 05:30",
+  "from": "2026-10-30 05:37",
+  "to": "2026-11-29 05:37",
   "days": 30
  },
  "streams_analyzed": 9,
  "streams_missed": 2,
- "unique_chatters": 441,
- "members_confirmed": 185,
+ "unique_chatters": 442,
+ "members_confirmed": 184,
  "member_classes": {
   "unknown": 73,
-  "known": 73,
+  "known": 72,
   "gift": 39
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 49
+   "members": 48
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 13
+   "members": 14
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 35
+   "members": 34
   },
   {
    "months": 24,
@@ -65,21 +65,21 @@
    "tier": "Cuppanions",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 73,
+   "confirmed_members": 72,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 73.0,
-   "estimated_members": 146.0,
-   "monthly_net_confirmed": 22763,
-   "monthly_net_estimated": 45525
+   "estimated_members": 145.0,
+   "monthly_net_confirmed": 22451,
+   "monthly_net_estimated": 45214
   }
  ],
  "revenue": {
-  "monthly_low": 45525,
-  "monthly_est": 45525,
+  "monthly_low": 45214,
+  "monthly_est": 45214,
   "gift_once": 12161,
-  "total_low": 57686,
-  "total_est": 57686,
-  "paying_members": 146,
+  "total_low": 57375,
+  "total_est": 57375,
+  "paying_members": 145,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "M-OzHo6lVwQ",
-   "start": "2026-10-29 19:54",
-   "title": "【Little Goody Two Shoes】Very Witchy Witching Hours #3【NIJISANJI EN | Klara Charmwood】",
-   "kind": "配信",
-   "chatters": 72,
-   "member_chatters": 45,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "3O4rUKE78Lc",
    "start": "2026-10-30 06:54",
@@ -177,6 +167,16 @@
    "member_chatters": 92,
    "new_members": 1,
    "gifted_total": 11
+  },
+  {
+   "video_id": "4IbDMe2iWlU",
+   "start": "2026-11-28 20:59",
+   "title": "【深夜徘徊 - Midnight Prowl】Maid at Midnight!!!【NIJISANJI EN | Klara Charmwood】",
+   "kind": "配信",
+   "chatters": 68,
+   "member_chatters": 42,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -364,22 +364,22 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 1,
-   "unique_chatters": 330,
-   "members_confirmed": 155,
+   "unique_chatters": 346,
+   "members_confirmed": 158,
    "member_classes": {
     "known": 67,
-    "unknown": 54,
-    "gift": 34
+    "unknown": 56,
+    "gift": 35
    },
-   "long_term_members": 76,
+   "long_term_members": 77,
    "badges": [
     {
      "months": 0,
-     "members": 38
+     "members": 39
     },
     {
      "months": 1,
@@ -387,7 +387,7 @@
     },
     {
      "months": 2,
-     "members": 11
+     "members": 12
     },
     {
      "months": 6,
@@ -395,33 +395,33 @@
     },
     {
      "months": 12,
-     "members": 34
+     "members": 33
     },
     {
      "months": 24,
-     "members": 42
+     "members": 44
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 3,
     "milestones": 29,
-    "gifted_total": 34
+    "gifted_total": 35
    },
    "tiers": [
     {
      "tier": "Cuppanions",
      "price": 490,
      "confirmed_members": 67,
-     "estimated_members": 121.0
+     "estimated_members": 123.0
     }
    ],
    "revenue": {
-    "monthly_low": 37730,
-    "monthly_est": 37730,
-    "gift_once": 10602
+    "monthly_low": 38354,
+    "monthly_est": 38354,
+    "gift_once": 10914
    },
-   "avg_member_chatters": 65,
+   "avg_member_chatters": 61.2,
    "partial": true,
    "finalized": false
   }

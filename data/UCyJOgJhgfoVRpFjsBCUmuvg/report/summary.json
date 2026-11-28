@@ -3,42 +3,42 @@
  "channel_id": "UCyJOgJhgfoVRpFjsBCUmuvg",
  "handle": "@KozueMone",
  "subscribers": 161000,
- "fetched_at": "2026-11-28 12:55",
- "generated_at": "2026-11-28 12:55",
+ "fetched_at": "2026-11-29 05:32",
+ "generated_at": "2026-11-29 05:33",
  "period": {
-  "from": "2026-10-29 12:55",
-  "to": "2026-11-28 12:55",
+  "from": "2026-10-30 05:32",
+  "to": "2026-11-29 05:32",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 4,
- "unique_chatters": 2899,
+ "unique_chatters": 2870,
  "members_confirmed": 461,
  "member_classes": {
-  "known": 128,
   "unknown": 297,
+  "known": 128,
   "gift": 36
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 49
+   "members": 47
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 13
+   "members": 14
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 42
+   "members": 41
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 81
+   "members": 82
   },
   {
    "months": 12,
@@ -48,13 +48,13 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 127
+   "members": 128
   }
  ],
  "events": {
   "new_members": 8,
   "rejoins": 5,
-  "milestones": 79,
+  "milestones": 78,
   "gift_purchases": 5,
   "gifted_total": 36,
   "gift_redemptions": 36
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Rq5MoIbnNz0",
-   "start": "2026-10-29 22:28",
-   "title": "【同時視聴】完全初見🔰Fate/Zero 16話から20話まで👀【にじさんじ/梢桃音】",
-   "kind": "配信",
-   "chatters": 333,
-   "member_chatters": 109,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "eWqamEXJ5Y8",
    "start": "2026-10-30 12:00",
@@ -327,6 +317,16 @@
    "member_chatters": 159,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "yEW7ORDUvOE",
+   "start": "2026-11-28 12:01",
+   "title": "【ダンガンロンパ希望の学園と絶望の高校生】#11 完全初見🏫第六章日常編から！【にじさんじ/梢桃音】",
+   "kind": "配信",
+   "chatters": 250,
+   "member_chatters": 117,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -375,7 +375,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 120,
+   "like_count": 126,
    "view_count": null
   }
  ],
@@ -417,7 +417,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 120,
+   "like_count": 126,
    "view_count": null
   }
  ],
@@ -558,34 +558,34 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 21,
+   "streams_analyzed": 22,
    "streams_missed": 4,
-   "unique_chatters": 2762,
-   "members_confirmed": 433,
+   "unique_chatters": 2777,
+   "members_confirmed": 434,
    "member_classes": {
-    "unknown": 283,
+    "unknown": 284,
     "known": 125,
     "gift": 25
    },
-   "long_term_members": 268,
+   "long_term_members": 269,
    "badges": [
     {
      "months": 0,
-     "members": 36
+     "members": 35
     },
     {
      "months": 1,
-     "members": 12
+     "members": 13
     },
     {
      "months": 2,
-     "members": 39
+     "members": 38
     },
     {
      "months": 6,
-     "members": 78
+     "members": 79
     },
     {
      "months": 12,
@@ -593,7 +593,7 @@
     },
     {
      "months": 24,
-     "members": 126
+     "members": 127
     }
    ],
    "events": {
@@ -607,15 +607,15 @@
      "tier": "もねゴンの集い",
      "price": 490,
      "confirmed_members": 125,
-     "estimated_members": 408.0
+     "estimated_members": 409.0
     }
    ],
    "revenue": {
-    "monthly_low": 127222,
-    "monthly_est": 127222,
+    "monthly_low": 127534,
+    "monthly_est": 127534,
     "gift_once": 7795
    },
-   "avg_member_chatters": 131.7,
+   "avg_member_chatters": 131.0,
    "partial": true,
    "finalized": false
   }

@@ -3,27 +3,27 @@
  "channel_id": "UC2OacIzd2UxGHRGhdHl1Rhw",
  "handle": "@HayaseSou",
  "subscribers": 301000,
- "fetched_at": "2026-11-28 12:54",
- "generated_at": "2026-11-28 12:54",
+ "fetched_at": "2026-11-29 05:23",
+ "generated_at": "2026-11-29 05:23",
  "period": {
-  "from": "2026-10-29 12:54",
-  "to": "2026-11-28 12:54",
+  "from": "2026-10-30 05:23",
+  "to": "2026-11-29 05:23",
   "days": 30
  },
- "streams_analyzed": 30,
+ "streams_analyzed": 31,
  "streams_missed": 0,
- "unique_chatters": 12429,
- "members_confirmed": 65,
+ "unique_chatters": 12526,
+ "members_confirmed": 66,
  "member_classes": {
   "unknown": 55,
-  "known": 5,
+  "known": 6,
   "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 11
+   "members": 12
   },
   {
    "months": 1,
@@ -52,7 +52,7 @@
   }
  ],
  "events": {
-  "new_members": 3,
+  "new_members": 4,
   "rejoins": 1,
   "milestones": 1,
   "gift_purchases": 1,
@@ -65,12 +65,12 @@
    "tier": "早瀬荘",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 5,
+   "confirmed_members": 6,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 55.0,
-   "estimated_members": 60.0,
-   "monthly_net_confirmed": 1559,
-   "monthly_net_estimated": 18709
+   "estimated_members": 61.0,
+   "monthly_net_confirmed": 1871,
+   "monthly_net_estimated": 19021
   },
   {
    "tier": "早瀬ハイツ",
@@ -96,12 +96,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 18709,
-  "monthly_est": 18709,
+  "monthly_low": 19021,
+  "monthly_est": 19021,
   "gift_once": 1559,
-  "total_low": 20268,
-  "total_est": 20268,
-  "paying_members": 60,
+  "total_low": 20580,
+  "total_est": 20580,
+  "paying_members": 61,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -409,6 +409,16 @@
    "member_chatters": 16,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "WKAMfqyZaSg",
+   "start": "2026-11-28 22:03",
+   "title": "【#早瀬とサシ飲み再演】早瀬走×シスター・クレア　part.28",
+   "kind": "配信",
+   "chatters": 253,
+   "member_chatters": 12,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -569,22 +579,22 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-28"
+    "to": "2026-11-29"
    },
-   "streams_analyzed": 30,
+   "streams_analyzed": 31,
    "streams_missed": 0,
-   "unique_chatters": 12429,
-   "members_confirmed": 65,
+   "unique_chatters": 12526,
+   "members_confirmed": 66,
    "member_classes": {
     "unknown": 55,
-    "known": 5,
+    "known": 6,
     "gift": 5
    },
    "long_term_members": 45,
    "badges": [
     {
      "months": 0,
-     "members": 11
+     "members": 12
     },
     {
      "months": 1,
@@ -608,7 +618,7 @@
     }
    ],
    "events": {
-    "new_members": 3,
+    "new_members": 4,
     "rejoins": 1,
     "milestones": 1,
     "gifted_total": 5
@@ -617,8 +627,8 @@
     {
      "tier": "早瀬荘",
      "price": 490,
-     "confirmed_members": 5,
-     "estimated_members": 60.0
+     "confirmed_members": 6,
+     "estimated_members": 61.0
     },
     {
      "tier": "早瀬ハイツ",
@@ -634,11 +644,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 18709,
-    "monthly_est": 18709,
+    "monthly_low": 19021,
+    "monthly_est": 19021,
     "gift_once": 1559
    },
-   "avg_member_chatters": 13.9,
+   "avg_member_chatters": 13.8,
    "partial": true,
    "finalized": false
   }

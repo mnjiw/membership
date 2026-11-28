@@ -2,21 +2,22 @@
  "month": "2026-11",
  "coverage": {
   "from": "2026-11-01",
-  "to": "2026-11-28"
+  "to": "2026-11-29"
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 26,
  "streams_missed": 0,
- "unique_chatters": 2784,
- "members_confirmed": 263,
+ "unique_chatters": 3261,
+ "members_confirmed": 277,
  "member_classes": {
-  "unknown": 223,
-  "known": 40
+  "unknown": 226,
+  "known": 41,
+  "gift": 10
  },
- "long_term_members": 228,
+ "long_term_members": 232,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 14
   },
   {
    "months": 1,
@@ -24,11 +25,11 @@
   },
   {
    "months": 2,
-   "members": 7
+   "members": 9
   },
   {
    "months": 6,
-   "members": 17
+   "members": 16
   },
   {
    "months": 12,
@@ -36,7 +37,7 @@
   },
   {
    "months": 24,
-   "members": 36
+   "members": 38
   },
   {
    "months": 36,
@@ -44,29 +45,29 @@
   },
   {
    "months": 48,
-   "members": 89
+   "members": 91
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 2,
   "milestones": 16,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "エルフの森",
    "price": 490,
-   "confirmed_members": 40,
-   "estimated_members": 263.0
+   "confirmed_members": 41,
+   "estimated_members": 267.0
   }
  ],
  "revenue": {
-  "monthly_low": 82008,
-  "monthly_est": 82008,
-  "gift_once": 0
+  "monthly_low": 83255,
+  "monthly_est": 83255,
+  "gift_once": 3118
  },
- "avg_member_chatters": 64.9,
+ "avg_member_chatters": 65.5,
  "partial": true,
  "finalized": false
 }
