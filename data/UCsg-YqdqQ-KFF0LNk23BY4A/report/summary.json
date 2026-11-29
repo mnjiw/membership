@@ -3,27 +3,27 @@
  "channel_id": "UCsg-YqdqQ-KFF0LNk23BY4A",
  "handle": "@HiguchiKaede",
  "subscribers": 1040000,
- "fetched_at": "2026-11-29 05:18",
- "generated_at": "2026-11-29 05:18",
+ "fetched_at": "2026-11-30 05:18",
+ "generated_at": "2026-11-30 05:18",
  "period": {
-  "from": "2026-10-30 05:18",
-  "to": "2026-11-29 05:18",
+  "from": "2026-10-31 05:18",
+  "to": "2026-11-30 05:18",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 1,
- "unique_chatters": 1476,
- "members_confirmed": 263,
+ "streams_analyzed": 13,
+ "streams_missed": 2,
+ "unique_chatters": 1448,
+ "members_confirmed": 260,
  "member_classes": {
-  "unknown": 251,
-  "known": 9,
+  "unknown": 249,
+  "known": 8,
   "gift": 3
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 11
+   "members": 10
   },
   {
    "months": 1,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 37
+   "members": 36
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 32
+   "members": 31
   },
   {
    "months": 36,
@@ -68,7 +68,7 @@
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 1,
+  "rejoins": 0,
   "milestones": 2,
   "gift_purchases": 3,
   "gifted_total": 3,
@@ -80,21 +80,21 @@
    "tier": "楓組メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 9,
+   "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 251.0,
-   "estimated_members": 260.0,
-   "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 81073
+   "allocated_unknown": 249.0,
+   "estimated_members": 257.0,
+   "monthly_net_confirmed": 2495,
+   "monthly_net_estimated": 80137
   }
  ],
  "revenue": {
-  "monthly_low": 81073,
-  "monthly_est": 81073,
+  "monthly_low": 80137,
+  "monthly_est": 80137,
   "gift_once": 935,
-  "total_low": 82008,
-  "total_est": 82008,
-  "paying_members": 260,
+  "total_low": 81073,
+  "total_est": 81073,
+  "paying_members": 257,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "AWsYB9iv3wo",
-   "start": "2026-10-30 19:31",
-   "title": "[Mabinogi Mobile] Forming the Ultimate Party🔥 Challenging Deep-Level Dungeons! [NIJISANJI / Kaede...",
-   "kind": "配信",
-   "chatters": 153,
-   "member_chatters": 79,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "mwQFUoL3rPo",
    "start": "2026-10-31 13:00",
@@ -256,9 +246,32 @@
    "members_level": "",
    "like_count": 446,
    "view_count": 24522
+  },
+  {
+   "video_id": "EZiYg7qZPMc",
+   "start": "2026-11-29 22:00",
+   "title": "mengen20261129【にじさんじ / 樋口楓】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 108,
+   "view_count": null
   }
  ],
- "members_only_content": [],
+ "members_only_content": [
+  {
+   "video_id": "EZiYg7qZPMc",
+   "start": "2026-11-29 22:00",
+   "title": "mengen20261129【にじさんじ / 樋口楓】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 108,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -419,10 +432,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 12,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1285,
    "members_confirmed": 255,
    "member_classes": {

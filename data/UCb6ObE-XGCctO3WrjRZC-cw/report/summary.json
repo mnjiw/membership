@@ -3,20 +3,20 @@
  "channel_id": "UCb6ObE-XGCctO3WrjRZC-cw",
  "handle": "@LuisCammy",
  "subscribers": 258000,
- "fetched_at": "2026-11-29 05:23",
- "generated_at": "2026-11-29 05:23",
+ "fetched_at": "2026-11-30 05:25",
+ "generated_at": "2026-11-30 05:25",
  "period": {
-  "from": "2026-10-30 05:23",
-  "to": "2026-11-29 05:23",
+  "from": "2026-10-31 05:25",
+  "to": "2026-11-30 05:25",
   "days": 30
  },
- "streams_analyzed": 16,
- "streams_missed": 1,
- "unique_chatters": 2110,
- "members_confirmed": 126,
+ "streams_analyzed": 15,
+ "streams_missed": 2,
+ "unique_chatters": 2096,
+ "members_confirmed": 125,
  "member_classes": {
-  "unknown": 102,
   "known": 9,
+  "unknown": 101,
   "gift": 15
  },
  "badges": [
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 87
+   "members": 86
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 439.1,
    "confirmed_members": 4,
    "share_of_confirmed_pct": 44.4,
-   "allocated_unknown": 45.3,
-   "estimated_members": 49.3,
+   "allocated_unknown": 44.9,
+   "estimated_members": 48.9,
    "monthly_net_confirmed": 1756,
-   "monthly_net_estimated": 21662
+   "monthly_net_estimated": 21467
   },
   {
    "tier": "ルイスの相棒",
@@ -78,19 +78,19 @@
    "net_per_member": 1266.4,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 55.6,
-   "allocated_unknown": 56.7,
-   "estimated_members": 61.7,
+   "allocated_unknown": 56.1,
+   "estimated_members": 61.1,
    "monthly_net_confirmed": 6332,
-   "monthly_net_estimated": 78092
+   "monthly_net_estimated": 77389
   }
  ],
  "revenue": {
-  "monthly_low": 52875,
-  "monthly_est": 99754,
+  "monthly_low": 52436,
+  "monthly_est": 98856,
   "gift_once": 6586,
-  "total_low": 59462,
-  "total_est": 106341,
-  "paying_members": 111,
+  "total_low": 59023,
+  "total_est": 105442,
+  "paying_members": 110,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "0Vbwt95GfYE",
-   "start": "2026-10-30 22:01",
-   "title": "ルイス視点くコ:彡！顔合わせだ～！【#にじイカ祭り2026/ルイス・キャミー/にじさんじ】",
-   "kind": "配信",
-   "chatters": 74,
-   "member_chatters": 32,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "VnYqzxx_I8o",
    "start": "2026-10-31 18:59",
@@ -272,6 +262,18 @@
    "members_level": "怪盗団",
    "like_count": 49,
    "view_count": null
+  },
+  {
+   "video_id": "90NuE8tc_KU",
+   "start": "2026-11-29 17:01",
+   "title": "【メン限】ばいばい11月【ルイス・キャミー/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "ルイスの相棒",
+   "like_count": 18,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -283,6 +285,16 @@
    "status": "members_only",
    "members_level": "怪盗団",
    "like_count": 49,
+   "view_count": null
+  },
+  {
+   "video_id": "90NuE8tc_KU",
+   "start": "2026-11-29 17:01",
+   "title": "【メン限】ばいばい11月【ルイス・キャミー/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "ルイスの相棒",
+   "like_count": 18,
    "view_count": null
   }
  ],
@@ -434,10 +446,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 14,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1825,
    "members_confirmed": 107,
    "member_classes": {

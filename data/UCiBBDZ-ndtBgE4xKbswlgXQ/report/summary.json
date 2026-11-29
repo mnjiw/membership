@@ -2,20 +2,20 @@
  "channel": "五木左京 / Itsuki Sakyo【にじさんじ】",
  "channel_id": "UCiBBDZ-ndtBgE4xKbswlgXQ",
  "handle": "@ItsukiSakyo",
- "subscribers": 166000,
- "fetched_at": "2026-11-29 05:33",
- "generated_at": "2026-11-29 05:33",
+ "subscribers": 167000,
+ "fetched_at": "2026-11-30 05:36",
+ "generated_at": "2026-11-30 05:36",
  "period": {
-  "from": "2026-10-30 05:33",
-  "to": "2026-11-29 05:33",
+  "from": "2026-10-31 05:36",
+  "to": "2026-11-30 05:36",
   "days": 30
  },
- "streams_analyzed": 22,
- "streams_missed": 0,
- "unique_chatters": 2506,
- "members_confirmed": 378,
+ "streams_analyzed": 21,
+ "streams_missed": 1,
+ "unique_chatters": 2435,
+ "members_confirmed": 362,
  "member_classes": {
-  "unknown": 321,
+  "unknown": 305,
   "known": 57
  },
  "badges": [
@@ -32,17 +32,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 41
+   "members": 40
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 66
+   "members": 65
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 240
+   "members": 226
   }
  ],
  "events": {
@@ -61,19 +61,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 57,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 321.0,
-   "estimated_members": 378.0,
+   "allocated_unknown": 305.0,
+   "estimated_members": 362.0,
    "monthly_net_confirmed": 17774,
-   "monthly_net_estimated": 117867
+   "monthly_net_estimated": 112878
   }
  ],
  "revenue": {
-  "monthly_low": 117867,
-  "monthly_est": 117867,
+  "monthly_low": 112878,
+  "monthly_est": 112878,
   "gift_once": 3118,
-  "total_low": 120985,
-  "total_est": 120985,
-  "paying_members": 378,
+  "total_low": 115996,
+  "total_est": 115996,
+  "paying_members": 362,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -82,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "cayfezSk_qE",
-   "start": "2026-10-30 20:02",
-   "title": "プロポーズ / 内緒のピアス 歌ってみた【 五木左京 / にじさんじ 】",
-   "kind": "プレミア",
-   "chatters": 267,
-   "member_chatters": 159,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Gv8WcHvJCzU",
    "start": "2026-10-31 21:00",
@@ -303,8 +293,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "XwFHnT71k9U",
+   "start": "2026-11-29 21:03",
+   "title": "【メン限】メン限ならなんでもできると聞いて【にじさんじ / 五木左京】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 173,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "XwFHnT71k9U",
+   "start": "2026-11-29 21:03",
+   "title": "【メン限】メン限ならなんでもできると聞いて【にじさんじ / 五木左京】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 173,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -434,10 +448,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2397,
    "members_confirmed": 353,
    "member_classes": {

@@ -3,26 +3,26 @@
  "channel_id": "UC8C1LLhBhf_E2IBPLSDJXlQ",
  "handle": "@SukoyaKana",
  "subscribers": 666000,
- "fetched_at": "2026-11-29 05:23",
- "generated_at": "2026-11-29 05:23",
+ "fetched_at": "2026-11-30 05:24",
+ "generated_at": "2026-11-30 05:25",
  "period": {
-  "from": "2026-10-30 05:23",
-  "to": "2026-11-29 05:23",
+  "from": "2026-10-31 05:24",
+  "to": "2026-11-30 05:24",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 20,
  "streams_missed": 4,
- "unique_chatters": 1072,
+ "unique_chatters": 1047,
  "members_confirmed": 193,
  "member_classes": {
-  "known": 23,
-  "unknown": 170
+  "unknown": 170,
+  "known": 23
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 25
+   "members": 23
   },
   {
    "months": 1,
@@ -32,7 +32,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 6
+   "members": 7
   },
   {
    "months": 6,
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 27
+   "members": 26
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 94
+   "members": 96
   }
  ],
  "events": {
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "uYzEug9eTZ0",
-   "start": "2026-10-31 00:01",
-   "title": "【ASMR】魔女の健屋さんに惚れ薬を飲まされたASMR - 黒3Dio【健屋花那/にじさんじ】",
-   "kind": "配信",
-   "chatters": 111,
-   "member_chatters": 34,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "iye86tAmwmw",
    "start": "2026-10-31 21:07",
@@ -285,6 +275,26 @@
    "kind": "配信",
    "chatters": 96,
    "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "bGdovhp9Jrc",
+   "start": "2026-11-29 20:00",
+   "title": "【にじさんじスミナガ祭り】スプラトゥーンなのにスミナガシートしかねえじゃん！【健屋花那/にじさんじ】",
+   "kind": "配信",
+   "chatters": 39,
+   "member_chatters": 26,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "DBG5DXOpLGs",
+   "start": "2026-11-30 00:08",
+   "title": "【ASMR】好感度が健屋さんにバレちゃってる！？ASMR - 黒3Dio【健屋花那/にじさんじ】",
+   "kind": "配信",
+   "chatters": 62,
+   "member_chatters": 28,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -528,21 +538,21 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 17,
+   "streams_analyzed": 19,
    "streams_missed": 4,
-   "unique_chatters": 1002,
-   "members_confirmed": 186,
+   "unique_chatters": 1034,
+   "members_confirmed": 191,
    "member_classes": {
-    "unknown": 165,
-    "known": 21
+    "unknown": 169,
+    "known": 22
    },
-   "long_term_members": 118,
+   "long_term_members": 121,
    "badges": [
     {
      "months": 0,
-     "members": 22
+     "members": 23
     },
     {
      "months": 1,
@@ -550,7 +560,7 @@
     },
     {
      "months": 2,
-     "members": 6
+     "members": 7
     },
     {
      "months": 6,
@@ -562,11 +572,11 @@
     },
     {
      "months": 24,
-     "members": 92
+     "members": 95
     }
    ],
    "events": {
-    "new_members": 13,
+    "new_members": 14,
     "rejoins": 4,
     "milestones": 0,
     "gifted_total": 0
@@ -575,22 +585,22 @@
     {
      "tier": "健屋の家の壁",
      "price": 490,
-     "confirmed_members": 15,
-     "estimated_members": 132.9
+     "confirmed_members": 16,
+     "estimated_members": 138.9
     },
     {
      "tier": "健屋の家の床",
      "price": 990,
      "confirmed_members": 6,
-     "estimated_members": 53.1
+     "estimated_members": 52.1
     }
    ],
    "revenue": {
-    "monthly_low": 59907,
-    "monthly_est": 74907,
+    "monthly_low": 61466,
+    "monthly_est": 76132,
     "gift_once": 0
    },
-   "avg_member_chatters": 36.7,
+   "avg_member_chatters": 35.7,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 121000,
- "fetched_at": "2026-11-29 12:04",
- "generated_at": "2026-11-29 12:04",
+ "fetched_at": "2026-11-30 05:29",
+ "generated_at": "2026-11-30 05:29",
  "period": {
-  "from": "2026-10-30 12:04",
-  "to": "2026-11-29 12:04",
+  "from": "2026-10-31 05:29",
+  "to": "2026-11-30 05:29",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 3389,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 3377,
  "members_confirmed": 120,
  "member_classes": {
   "unknown": 58,
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 11,
   "rejoins": 2,
-  "milestones": 10,
+  "milestones": 9,
   "gift_purchases": 6,
   "gifted_total": 37,
   "gift_redemptions": 37
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "MUzXsiVHk_4",
-   "start": "2026-10-30 22:02",
-   "title": "【#にじイカ祭り2026】🦑ミリしら🦑長尾、五十嵐先生に スプラトゥーンを学ぶ会　[にじさんじ/イロハ]",
-   "kind": "配信",
-   "chatters": 79,
-   "member_chatters": 17,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "csrPu2YYZxQ",
    "start": "2026-10-31 23:03",
@@ -300,8 +290,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 499,
-   "view_count": 7397
+   "like_count": 513,
+   "view_count": 7738
+  },
+  {
+   "video_id": "h2HFaFJRXjU",
+   "start": "2026-11-29 00:00",
+   "title": "⧛ 空気読み ⧚  宇宙は空気がないのに、みんなは空気と会話するらしい　〖 にじさんじ / イロハ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 441,
+   "view_count": 9770
   }
  ],
  "members_only_content": [],
@@ -454,10 +456,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 17,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 3349,
    "members_confirmed": 120,
    "member_classes": {

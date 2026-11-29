@@ -2,26 +2,26 @@
  "month": "2026-11",
  "coverage": {
   "from": "2026-11-01",
-  "to": "2026-11-29"
+  "to": "2026-11-30"
  },
- "streams_analyzed": 13,
- "streams_missed": 1,
- "unique_chatters": 1298,
- "members_confirmed": 548,
+ "streams_analyzed": 15,
+ "streams_missed": 0,
+ "unique_chatters": 1329,
+ "members_confirmed": 562,
  "member_classes": {
-  "known": 248,
+  "known": 252,
   "unknown": 221,
-  "gift": 79
+  "gift": 89
  },
- "long_term_members": 306,
+ "long_term_members": 310,
  "badges": [
   {
    "months": 0,
-   "members": 98
+   "members": 105
   },
   {
    "months": 1,
-   "members": 75
+   "members": 78
   },
   {
    "months": 6,
@@ -29,33 +29,37 @@
   },
   {
    "months": 12,
-   "members": 150
+   "members": 152
   },
   {
    "months": 24,
-   "members": 156
+   "members": 146
+  },
+  {
+   "months": 36,
+   "members": 12
   }
  ],
  "events": {
-  "new_members": 3,
-  "rejoins": 4,
-  "milestones": 77,
-  "gifted_total": 83
+  "new_members": 4,
+  "rejoins": 5,
+  "milestones": 86,
+  "gifted_total": 93
  },
  "tiers": [
   {
    "tier": "Outclaws",
    "price": 690,
-   "confirmed_members": 248,
-   "estimated_members": 469.0
+   "confirmed_members": 252,
+   "estimated_members": 473.0
   }
  ],
  "revenue": {
-  "monthly_low": 205934,
-  "monthly_est": 205934,
-  "gift_once": 36445
+  "monthly_low": 207690,
+  "monthly_est": 207690,
+  "gift_once": 40835
  },
- "avg_member_chatters": 125.2,
+ "avg_member_chatters": 118,
  "partial": true,
  "finalized": false
 }

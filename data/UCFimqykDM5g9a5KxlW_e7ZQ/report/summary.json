@@ -3,19 +3,19 @@
  "channel_id": "UCFimqykDM5g9a5KxlW_e7ZQ",
  "handle": "@Onotora_Y4T4",
  "subscribers": 131000,
- "fetched_at": "2026-11-29 05:34",
- "generated_at": "2026-11-29 05:34",
+ "fetched_at": "2026-11-30 05:37",
+ "generated_at": "2026-11-30 05:38",
  "period": {
-  "from": "2026-10-30 05:34",
-  "to": "2026-11-29 05:34",
+  "from": "2026-10-31 05:37",
+  "to": "2026-11-30 05:37",
   "days": 30
  },
  "streams_analyzed": 27,
  "streams_missed": 3,
- "unique_chatters": 2677,
- "members_confirmed": 390,
+ "unique_chatters": 2734,
+ "members_confirmed": 389,
  "member_classes": {
-  "unknown": 339,
+  "unknown": 338,
   "known": 50,
   "gift": 1
  },
@@ -23,21 +23,21 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 74
+   "members": 72
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 25
+   "members": 27
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 291
+   "members": 290
   }
  ],
  "events": {
-  "new_members": 34,
+  "new_members": 31,
   "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 1,
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 50,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 339.0,
-   "estimated_members": 389.0,
+   "allocated_unknown": 338.0,
+   "estimated_members": 388.0,
    "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 121297
+   "monthly_net_estimated": 120985
   }
  ],
  "revenue": {
-  "monthly_low": 121297,
-  "monthly_est": 121297,
+  "monthly_low": 120985,
+  "monthly_est": 120985,
   "gift_once": 312,
-  "total_low": 121609,
-  "total_est": 121609,
-  "paying_members": 389,
+  "total_low": 121297,
+  "total_est": 121297,
+  "paying_members": 388,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "5mnxhPCCF-4",
-   "start": "2026-10-30 22:59",
-   "title": "【雑談】男虎復ッ活！！大会が終わると大会がはじまる【にじさんじ】",
-   "kind": "配信",
-   "chatters": 300,
-   "member_chatters": 135,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "WoYuYdvpegI",
    "start": "2026-10-31 19:29",
@@ -342,6 +332,16 @@
    "member_chatters": 101,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "xcMR_iVlXF0",
+   "start": "2026-11-29 18:43",
+   "title": "[Chat] Sharing the skincare products that actually worked for a guy in his 30s [ Otora / NIJISANJI ]",
+   "kind": "配信",
+   "chatters": 342,
+   "member_chatters": 109,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -378,7 +378,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "オノヘッズ",
-   "like_count": 99,
+   "like_count": 101,
    "view_count": null
   }
  ],
@@ -410,7 +410,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "オノヘッズ",
-   "like_count": 99,
+   "like_count": 101,
    "view_count": null
   }
  ],
@@ -527,14 +527,14 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 25,
+   "streams_analyzed": 26,
    "streams_missed": 2,
-   "unique_chatters": 2548,
-   "members_confirmed": 382,
+   "unique_chatters": 2669,
+   "members_confirmed": 386,
    "member_classes": {
-    "unknown": 332,
+    "unknown": 336,
     "known": 49,
     "gift": 1
    },
@@ -542,15 +542,15 @@
    "badges": [
     {
      "months": 0,
-     "members": 72
+     "members": 71
     },
     {
      "months": 1,
-     "members": 25
+     "members": 27
     },
     {
      "months": 2,
-     "members": 285
+     "members": 288
     }
    ],
    "events": {
@@ -564,15 +564,15 @@
      "tier": "オノヘッズ",
      "price": 490,
      "confirmed_members": 49,
-     "estimated_members": 381.0
+     "estimated_members": 385.0
     }
    ],
    "revenue": {
-    "monthly_low": 118803,
-    "monthly_est": 118803,
+    "monthly_low": 120050,
+    "monthly_est": 120050,
     "gift_once": 312
    },
-   "avg_member_chatters": 107.5,
+   "avg_member_chatters": 107.6,
    "partial": true,
    "finalized": false
   }
