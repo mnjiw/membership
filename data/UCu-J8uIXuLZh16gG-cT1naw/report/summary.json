@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-11-29 05:35",
- "generated_at": "2026-11-29 05:36",
+ "fetched_at": "2026-11-29 12:05",
+ "generated_at": "2026-11-29 12:05",
  "period": {
-  "from": "2026-10-30 05:35",
-  "to": "2026-11-29 05:35",
+  "from": "2026-10-30 12:05",
+  "to": "2026-11-29 12:05",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 2,
+ "streams_analyzed": 22,
+ "streams_missed": 3,
  "unique_chatters": 730,
- "members_confirmed": 155,
+ "members_confirmed": 154,
  "member_classes": {
   "unknown": 73,
   "known": 25,
-  "gift": 57
+  "gift": 56
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 62
+   "members": 61
   },
   {
    "months": 1,
@@ -55,9 +55,9 @@
   "new_members": 3,
   "rejoins": 3,
   "milestones": 13,
-  "gift_purchases": 29,
-  "gifted_total": 57,
-  "gift_redemptions": 57
+  "gift_purchases": 28,
+  "gifted_total": 56,
+  "gift_redemptions": 56
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 43031,
   "monthly_est": 43031,
-  "gift_once": 25028,
-  "total_low": 68059,
-  "total_est": 68059,
+  "gift_once": 24589,
+  "total_low": 67620,
+  "total_est": 67620,
   "paying_members": 98,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "uee3EjvpE5s",
-   "start": "2026-10-30 10:08",
-   "title": "【Happy's Humble Burger Cult】 cookin borgors [Collab] ft. Elira, Alban & Sonny",
-   "kind": "配信",
-   "chatters": 35,
-   "member_chatters": 21,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "_zcil3IYKAY",
    "start": "2026-10-31 05:03",
@@ -343,6 +333,18 @@
    "members_level": "",
    "like_count": 28,
    "view_count": null
+  },
+  {
+   "video_id": "7Xr4aDrdkPU",
+   "start": "2026-11-29 08:01",
+   "title": "【Cloverfield Movie Watchalong】 IT'S ME",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 21,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -364,6 +366,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 28,
+   "view_count": null
+  },
+  {
+   "video_id": "7Xr4aDrdkPU",
+   "start": "2026-11-29 08:01",
+   "title": "【Cloverfield Movie Watchalong】 IT'S ME",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 21,
    "view_count": null
   }
  ],
@@ -507,7 +519,7 @@
     "to": "2026-11-29"
    },
    "streams_analyzed": 21,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 717,
    "members_confirmed": 154,
    "member_classes": {
