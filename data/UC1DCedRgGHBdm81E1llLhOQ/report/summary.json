@@ -3,56 +3,56 @@
  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
  "handle": "@usadapekora",
  "subscribers": 2800000,
- "fetched_at": "2026-11-29 06:21",
- "generated_at": "2026-11-29 06:27",
+ "fetched_at": "2026-11-30 06:24",
+ "generated_at": "2026-11-30 06:29",
  "period": {
-  "from": "2026-10-30 06:21",
-  "to": "2026-11-29 06:21",
+  "from": "2026-10-31 06:24",
+  "to": "2026-11-30 06:24",
   "days": 30
  },
- "streams_analyzed": 37,
+ "streams_analyzed": 38,
  "streams_missed": 2,
- "unique_chatters": 31432,
- "members_confirmed": 7084,
+ "unique_chatters": 32274,
+ "members_confirmed": 7154,
  "member_classes": {
-  "unknown": 6128,
-  "known": 226,
-  "gift": 730
+  "unknown": 6168,
+  "known": 243,
+  "gift": 743
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 858
+   "members": 881
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 88
+   "members": 86
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 365
+   "members": 366
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 603
+   "members": 613
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 5170
+   "members": 5208
   }
  ],
  "events": {
-  "new_members": 72,
-  "rejoins": 77,
+  "new_members": 84,
+  "rejoins": 83,
   "milestones": 0,
-  "gift_purchases": 115,
-  "gifted_total": 885,
-  "gift_redemptions": 730
+  "gift_purchases": 116,
+  "gifted_total": 898,
+  "gift_redemptions": 743
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "兎田ふぁみりあ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 226,
+   "confirmed_members": 243,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 6128.0,
-   "estimated_members": 6354.0,
-   "monthly_net_confirmed": 70471,
-   "monthly_net_estimated": 1981293
+   "allocated_unknown": 6168.0,
+   "estimated_members": 6411.0,
+   "monthly_net_confirmed": 75772,
+   "monthly_net_estimated": 1999066
   }
  ],
  "revenue": {
-  "monthly_low": 1981293,
-  "monthly_est": 1981293,
-  "gift_once": 275959,
-  "total_low": 2257252,
-  "total_est": 2257252,
-  "paying_members": 6354,
+  "monthly_low": 1999066,
+  "monthly_est": 1999066,
+  "gift_once": 280013,
+  "total_low": 2279079,
+  "total_est": 2279079,
+  "paying_members": 6411,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "J_0fi6QvUfE",
-   "start": "2026-10-30 20:00",
-   "title": "【#ホロ鯖ARK】DAY20🦖きｔらああああああああああああああああああああ！！！【ホロライブ/兎田ぺこら】",
-   "kind": "配信",
-   "chatters": 3841,
-   "member_chatters": 1670,
-   "new_members": 1,
-   "gifted_total": 3
-  },
   {
    "video_id": "1E7eYQJB_58",
    "start": "2026-10-31 21:01",
@@ -452,6 +442,26 @@
    "member_chatters": 1458,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "aUiB01m7q2g",
+   "start": "2026-11-29 14:30",
+   "title": "[JAPAN CUP 2026] I'm going to win big at the Japan Cup!!!!!!!!!!! Peko! [Hololive/Usada Pekora]",
+   "kind": "配信",
+   "chatters": 3005,
+   "member_chatters": 1227,
+   "new_members": 1,
+   "gifted_total": 5
+  },
+  {
+   "video_id": "UcfZUp2dNPw",
+   "start": "2026-11-29 22:01",
+   "title": "【コラボ】マリカ8DXみんなで深夜練習！！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】#ホロ年末CUP2026",
+   "kind": "配信",
+   "chatters": 3979,
+   "member_chatters": 1698,
+   "new_members": 12,
+   "gifted_total": 11
   }
  ],
  "missed_streams": [
@@ -464,7 +474,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 4302,
+   "like_count": 4303,
    "view_count": null
   },
   {
@@ -488,7 +498,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 4302,
+   "like_count": 4303,
    "view_count": null
   }
  ],
@@ -610,22 +620,22 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 35,
+   "streams_analyzed": 37,
    "streams_missed": 1,
-   "unique_chatters": 31067,
-   "members_confirmed": 7018,
+   "unique_chatters": 32169,
+   "members_confirmed": 7131,
    "member_classes": {
-    "unknown": 6076,
-    "known": 215,
-    "gift": 727
+    "unknown": 6153,
+    "known": 235,
+    "gift": 743
    },
-   "long_term_members": 5127,
+   "long_term_members": 5194,
    "badges": [
     {
      "months": 0,
-     "members": 848
+     "members": 877
     },
     {
      "months": 1,
@@ -633,37 +643,37 @@
     },
     {
      "months": 2,
-     "members": 359
+     "members": 363
     },
     {
      "months": 6,
-     "members": 599
+     "members": 612
     },
     {
      "months": 12,
-     "members": 5127
+     "members": 5194
     }
    ],
    "events": {
-    "new_members": 68,
-    "rejoins": 71,
+    "new_members": 81,
+    "rejoins": 78,
     "milestones": 0,
-    "gifted_total": 882
+    "gifted_total": 898
    },
    "tiers": [
     {
      "tier": "兎田ふぁみりあ",
      "price": 490,
-     "confirmed_members": 215,
-     "estimated_members": 6291.0
+     "confirmed_members": 235,
+     "estimated_members": 6388.0
     }
    ],
    "revenue": {
-    "monthly_low": 1961648,
-    "monthly_est": 1961648,
-    "gift_once": 275024
+    "monthly_low": 1991895,
+    "monthly_est": 1991895,
+    "gift_once": 280013
    },
-   "avg_member_chatters": 1639.2,
+   "avg_member_chatters": 1629.6,
    "partial": true,
    "finalized": false
   }

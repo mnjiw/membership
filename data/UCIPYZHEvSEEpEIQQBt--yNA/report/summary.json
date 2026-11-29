@@ -2,20 +2,20 @@
  "channel": "あいうらら / Urara Ai",
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
- "subscribers": 20300,
- "fetched_at": "2026-11-29 12:08",
- "generated_at": "2026-11-29 12:09",
+ "subscribers": 20400,
+ "fetched_at": "2026-11-30 06:44",
+ "generated_at": "2026-11-30 06:45",
  "period": {
-  "from": "2026-10-30 12:08",
-  "to": "2026-11-29 12:08",
+  "from": "2026-10-31 06:44",
+  "to": "2026-11-30 06:44",
   "days": 30
  },
- "streams_analyzed": 30,
+ "streams_analyzed": 29,
  "streams_missed": 4,
- "unique_chatters": 1211,
- "members_confirmed": 334,
+ "unique_chatters": 1190,
+ "members_confirmed": 332,
  "member_classes": {
-  "unknown": 173,
+  "unknown": 171,
   "known": 53,
   "gift": 108
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 123
+   "members": 121
   },
   {
    "months": 1,
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 53,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 173.0,
-   "estimated_members": 226.0,
+   "allocated_unknown": 171.0,
+   "estimated_members": 224.0,
    "monthly_net_confirmed": 16526,
-   "monthly_net_estimated": 70471
+   "monthly_net_estimated": 69847
   }
  ],
  "revenue": {
-  "monthly_low": 70471,
-  "monthly_est": 70471,
+  "monthly_low": 69847,
+  "monthly_est": 69847,
   "gift_once": 33676,
-  "total_low": 104147,
-  "total_est": 104147,
-  "paying_members": 226,
+  "total_low": 103524,
+  "total_est": 103524,
+  "paying_members": 224,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "xCw5EQcbuPQ",
-   "start": "2026-10-30 19:10",
-   "title": "【 ポケモンチャンピオンズ 】はじめてのヒスイダイケンキ！ガチ初心者🔰【 あいうらら / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 132,
-   "member_chatters": 61,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "XULjVkwXjC4",
-   "start": "2026-10-30 22:08",
-   "title": "【 Japanese Ramen Simulator 】凄腕アルバイターあいうらら出勤！！【 あいうらら 小鳥谷なの 終末むくろ 紙束ねるこ / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 95,
-   "member_chatters": 65,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "V7po4JlnJ5k",
    "start": "2026-10-31 16:59",
@@ -382,6 +362,16 @@
    "member_chatters": 77,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "bFeyTYtBStQ",
+   "start": "2026-11-29 22:05",
+   "title": "【 ポケモンチャンピオンズ 】先生！！！ダブルバトルでドパりたいです！！！【 あいうらら 夏河ひのり / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 95,
+   "member_chatters": 59,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -425,13 +415,13 @@
    "video_id": "JOUm5nCGkzY",
    "start": "2026-11-25 00:00",
    "title": "【 ARK: Survival Ascended 】ARKゆらら鯖いくぞ～！＃８【 あいうらら / すぺしゃりて 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
+   "kind": "live",
+   "status": "no_chat",
+   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
    "members_only": false,
    "members_level": "",
-   "like_count": 456,
-   "view_count": 13903
+   "like_count": 457,
+   "view_count": 14010
   }
  ],
  "members_only_content": [
@@ -584,11 +574,11 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 27,
+   "streams_analyzed": 28,
    "streams_missed": 3,
-   "unique_chatters": 1050,
+   "unique_chatters": 1056,
    "members_confirmed": 262,
    "member_classes": {
     "unknown": 194,
@@ -637,7 +627,7 @@
     "monthly_est": 77019,
     "gift_once": 4677
    },
-   "avg_member_chatters": 72.7,
+   "avg_member_chatters": 72.2,
    "partial": true,
    "finalized": false
   }

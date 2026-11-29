@@ -3,21 +3,21 @@
  "channel_id": "UCuDfldiO-ujdFC-36eYMl2g",
  "handle": "@Coco_Jester",
  "subscribers": 16800,
- "fetched_at": "2026-11-29 06:37",
- "generated_at": "2026-11-29 06:38",
+ "fetched_at": "2026-11-30 06:39",
+ "generated_at": "2026-11-30 06:40",
  "period": {
-  "from": "2026-10-30 06:37",
-  "to": "2026-11-29 06:37",
+  "from": "2026-10-31 06:39",
+  "to": "2026-11-30 06:39",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 598,
- "members_confirmed": 161,
+ "unique_chatters": 593,
+ "members_confirmed": 163,
  "member_classes": {
-  "unknown": 108,
   "known": 32,
-  "gift": 21
+  "unknown": 109,
+  "gift": 22
  },
  "badges": [
   {
@@ -28,21 +28,21 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 30
+   "members": 31
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 109
+   "members": 110
   }
  ],
  "events": {
   "new_members": 5,
-  "rejoins": 2,
-  "milestones": 19,
-  "gift_purchases": 9,
-  "gifted_total": 21,
-  "gift_redemptions": 21
+  "rejoins": 1,
+  "milestones": 20,
+  "gift_purchases": 10,
+  "gifted_total": 22,
+  "gift_redemptions": 22
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 32,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 108.0,
-   "estimated_members": 140.0,
+   "allocated_unknown": 109.0,
+   "estimated_members": 141.0,
    "monthly_net_confirmed": 9978,
-   "monthly_net_estimated": 43655
+   "monthly_net_estimated": 43966
   }
  ],
  "revenue": {
-  "monthly_low": 43655,
-  "monthly_est": 43655,
-  "gift_once": 6548,
-  "total_low": 50203,
-  "total_est": 50203,
-  "paying_members": 140,
+  "monthly_low": 43966,
+  "monthly_est": 43966,
+  "gift_once": 6860,
+  "total_low": 50826,
+  "total_est": 50826,
+  "paying_members": 141,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "WjiZ24nOu3w",
-   "start": "2026-10-30 19:00",
-   "title": "【手元カメラ有り】72時間の過酷な禁酒生活を乗り越えました。 #居酒屋じぇ酒汰 【ここ・じぇす汰 / ななしいんく】",
-   "kind": "配信",
-   "chatters": 104,
-   "member_chatters": 56,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "OwNcAy7-4io",
    "start": "2026-10-31 13:59",
@@ -262,6 +252,16 @@
    "member_chatters": 48,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Ylgdf2AUCwQ",
+   "start": "2026-11-29 16:03",
+   "title": "祝オリ曲公開‼️どう見たって儚いだろ‼️【ここ・じぇす汰 / ななしいんく】",
+   "kind": "配信",
+   "chatters": 81,
+   "member_chatters": 52,
+   "new_members": 0,
+   "gifted_total": 2
   }
  ],
  "missed_streams": [
@@ -414,16 +414,16 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 17,
+   "streams_analyzed": 18,
    "streams_missed": 2,
-   "unique_chatters": 576,
-   "members_confirmed": 154,
+   "unique_chatters": 581,
+   "members_confirmed": 156,
    "member_classes": {
     "unknown": 104,
     "known": 32,
-    "gift": 18
+    "gift": 20
    },
    "long_term_members": 0,
    "badges": [
@@ -433,18 +433,18 @@
     },
     {
      "months": 1,
-     "members": 24
+     "members": 25
     },
     {
      "months": 2,
-     "members": 109
+     "members": 110
     }
    ],
    "events": {
     "new_members": 4,
     "rejoins": 1,
-    "milestones": 19,
-    "gifted_total": 18
+    "milestones": 20,
+    "gifted_total": 20
    },
    "tiers": [
     {
@@ -457,9 +457,9 @@
    "revenue": {
     "monthly_low": 42407,
     "monthly_est": 42407,
-    "gift_once": 5613
+    "gift_once": 6236
    },
-   "avg_member_chatters": 50.5,
+   "avg_member_chatters": 50.6,
    "partial": true,
    "finalized": false
   }

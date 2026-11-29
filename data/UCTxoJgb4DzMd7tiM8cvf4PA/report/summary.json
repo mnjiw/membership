@@ -2,12 +2,12 @@
  "channel": "麻倉シノ",
  "channel_id": "UCTxoJgb4DzMd7tiM8cvf4PA",
  "handle": "@Shino_Asakura",
- "subscribers": 80100,
- "fetched_at": "2026-11-29 06:45",
- "generated_at": "2026-11-29 06:45",
+ "subscribers": 80200,
+ "fetched_at": "2026-11-30 06:47",
+ "generated_at": "2026-11-30 06:47",
  "period": {
-  "from": "2026-10-30 06:45",
-  "to": "2026-11-29 06:45",
+  "from": "2026-10-31 06:47",
+  "to": "2026-11-30 06:47",
   "days": 30
  },
  "streams_analyzed": 26,
@@ -351,30 +351,19 @@
  ],
  "missed_streams": [
   {
-   "video_id": "8QNrsHDSnIA",
-   "start": "2026-10-30 21:27",
-   "title": "おでん",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "シノノ愛",
-   "like_count": 39,
-   "view_count": null
+   "video_id": "nlOt-3KNqcA",
+   "start": "2026-11-29 00:00",
+   "title": "【Valorant】ソロ～～り【麻倉シノ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 331,
+   "view_count": 50688
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "8QNrsHDSnIA",
-   "start": "2026-10-30 21:27",
-   "title": "おでん",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "シノノ愛",
-   "like_count": 39,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -500,10 +489,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 25,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1090,
    "members_confirmed": 110,
    "member_classes": {

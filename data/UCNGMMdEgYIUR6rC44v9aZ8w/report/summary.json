@@ -3,19 +3,19 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31500,
- "fetched_at": "2026-11-29 06:44",
- "generated_at": "2026-11-29 06:44",
+ "fetched_at": "2026-11-30 06:46",
+ "generated_at": "2026-11-30 06:46",
  "period": {
-  "from": "2026-10-30 06:44",
-  "to": "2026-11-29 06:44",
+  "from": "2026-10-31 06:46",
+  "to": "2026-11-30 06:46",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 2,
- "unique_chatters": 72,
- "members_confirmed": 41,
+ "streams_analyzed": 17,
+ "streams_missed": 3,
+ "unique_chatters": 70,
+ "members_confirmed": 39,
  "member_classes": {
-  "unknown": 39,
+  "unknown": 37,
   "known": 2
  },
  "badges": [
@@ -37,12 +37,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 4
+   "members": 3
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 19
+   "members": 18
   }
  ],
  "events": {
@@ -61,19 +61,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 39.0,
-   "estimated_members": 41.0,
+   "allocated_unknown": 37.0,
+   "estimated_members": 39.0,
    "monthly_net_confirmed": 624,
-   "monthly_net_estimated": 12785
+   "monthly_net_estimated": 12161
   }
  ],
  "revenue": {
-  "monthly_low": 12785,
-  "monthly_est": 12785,
+  "monthly_low": 12161,
+  "monthly_est": 12161,
   "gift_once": 0,
-  "total_low": 12785,
-  "total_est": 12785,
-  "paying_members": 41,
+  "total_low": 12161,
+  "total_est": 12161,
+  "paying_members": 39,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -82,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "yDWNGUGckDQ",
-   "start": "2026-10-30 22:10",
-   "title": "【don't drop the cake】インフルの震え vs 震えたら終わるホラゲ【瀬尾カザリ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 16,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "dxPO7HVW0Ss",
    "start": "2026-10-31 21:05",
@@ -285,8 +275,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "せおかざメンバーシップ",
-   "like_count": 19,
+   "like_count": 20,
    "view_count": null
+  },
+  {
+   "video_id": "P-To97igTro",
+   "start": "2026-11-29 00:00",
+   "title": "【深夜ドライブイン】過去二回車で事故ってます。【瀬尾カザリ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 39,
+   "view_count": 907
   }
  ],
  "members_only_content": [
@@ -307,7 +309,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "せおかざメンバーシップ",
-   "like_count": 19,
+   "like_count": 20,
    "view_count": null
   }
  ],
@@ -422,10 +424,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 16,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 69,
    "members_confirmed": 38,
    "member_classes": {

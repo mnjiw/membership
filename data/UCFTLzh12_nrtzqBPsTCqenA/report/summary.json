@@ -3,15 +3,15 @@
  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
  "handle": "@AkiRosenthal",
  "subscribers": 1040000,
- "fetched_at": "2026-11-29 12:06",
- "generated_at": "2026-11-29 12:06",
+ "fetched_at": "2026-11-30 06:18",
+ "generated_at": "2026-11-30 06:18",
  "period": {
-  "from": "2026-10-30 12:06",
-  "to": "2026-11-29 12:06",
+  "from": "2026-10-31 06:18",
+  "to": "2026-11-30 06:18",
   "days": 30
  },
  "streams_analyzed": 7,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 1843,
  "members_confirmed": 724,
  "member_classes": {
@@ -164,7 +164,32 @@
    "gifted_total": 13
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "67uIk1nlpZA",
+   "start": "2026-11-29 00:00",
+   "title": "【 ASA│Center 】１２時間で文明開化RTA🦕アキちょこのARK挑戦企画！【ホロライブ/アキロゼ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 11207,
+   "view_count": 495830
+  },
+  {
+   "video_id": "-GJvp2_jIQM",
+   "start": "2026-11-29 00:00",
+   "title": "【 ASA│Center 】枠ちぎれ部分！１２時間で文明開化RTA🦕アキちょこのARK挑戦企画！【ホロライブ/アキロゼ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 837,
+   "view_count": 14485
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -311,10 +336,10 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 1843,
    "members_confirmed": 724,
    "member_classes": {

@@ -2,88 +2,88 @@
  "month": "2026-11",
  "coverage": {
   "from": "2026-11-01",
-  "to": "2026-11-29"
+  "to": "2026-11-30"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 2443,
- "members_confirmed": 567,
+ "unique_chatters": 5136,
+ "members_confirmed": 1330,
  "member_classes": {
-  "known": 194,
-  "unknown": 372,
-  "gift": 1
+  "known": 493,
+  "unknown": 779,
+  "gift": 58
  },
- "long_term_members": 433,
+ "long_term_members": 984,
  "badges": [
   {
    "months": 0,
-   "members": 11
+   "members": 79
   },
   {
    "months": 1,
-   "members": 7
+   "members": 19
   },
   {
    "months": 2,
-   "members": 44
+   "members": 94
   },
   {
    "months": 6,
-   "members": 72
+   "members": 154
   },
   {
    "months": 12,
-   "members": 112
+   "members": 256
   },
   {
    "months": 24,
-   "members": 70
+   "members": 183
   },
   {
    "months": 36,
-   "members": 56
+   "members": 118
   },
   {
    "months": 48,
-   "members": 77
+   "members": 163
   },
   {
    "months": 60,
-   "members": 118
+   "members": 264
   }
  ],
  "events": {
-  "new_members": 1,
-  "rejoins": 1,
-  "milestones": 38,
-  "gifted_total": 6
+  "new_members": 6,
+  "rejoins": 12,
+  "milestones": 292,
+  "gifted_total": 88
  },
  "tiers": [
   {
    "tier": "Second",
    "price": 690,
-   "confirmed_members": 177,
-   "estimated_members": 516.4
+   "confirmed_members": 462,
+   "estimated_members": 1192.0
   },
   {
    "tier": "Minute",
    "price": 1290,
-   "confirmed_members": 8,
-   "estimated_members": 23.3
+   "confirmed_members": 19,
+   "estimated_members": 49.0
   },
   {
    "tier": "Hour",
    "price": 3490,
-   "confirmed_members": 9,
-   "estimated_members": 26.3
+   "confirmed_members": 12,
+   "estimated_members": 31.0
   }
  ],
  "revenue": {
-  "monthly_low": 267616,
-  "monthly_est": 304224,
-  "gift_once": 2635
+  "monthly_low": 587160,
+  "monthly_est": 632409,
+  "gift_once": 38640
  },
- "avg_member_chatters": 567,
+ "avg_member_chatters": 840,
  "partial": true,
  "finalized": false
 }

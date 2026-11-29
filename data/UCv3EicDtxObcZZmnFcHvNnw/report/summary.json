@@ -3,27 +3,27 @@
  "channel_id": "UCv3EicDtxObcZZmnFcHvNnw",
  "handle": "@onigayaten0512",
  "subscribers": 88400,
- "fetched_at": "2026-11-29 12:09",
- "generated_at": "2026-11-29 12:09",
+ "fetched_at": "2026-11-30 06:47",
+ "generated_at": "2026-11-30 06:47",
  "period": {
-  "from": "2026-10-30 12:09",
-  "to": "2026-11-29 12:09",
+  "from": "2026-10-31 06:47",
+  "to": "2026-11-30 06:47",
   "days": 30
  },
  "streams_analyzed": 44,
- "streams_missed": 4,
- "unique_chatters": 792,
- "members_confirmed": 211,
+ "streams_missed": 3,
+ "unique_chatters": 782,
+ "members_confirmed": 190,
  "member_classes": {
   "known": 22,
-  "unknown": 129,
-  "gift": 60
+  "unknown": 128,
+  "gift": 40
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 71
+   "members": 52
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 32
+   "members": 30
   },
   {
    "months": 12,
@@ -54,10 +54,10 @@
  "events": {
   "new_members": 7,
   "rejoins": 2,
-  "milestones": 8,
-  "gift_purchases": 6,
-  "gifted_total": 60,
-  "gift_redemptions": 60
+  "milestones": 7,
+  "gift_purchases": 4,
+  "gifted_total": 40,
+  "gift_redemptions": 40
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 22,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 129.0,
-   "estimated_members": 151.0,
+   "allocated_unknown": 128.0,
+   "estimated_members": 150.0,
    "monthly_net_confirmed": 6860,
-   "monthly_net_estimated": 47085
+   "monthly_net_estimated": 46773
   }
  ],
  "revenue": {
-  "monthly_low": 47085,
-  "monthly_est": 47085,
-  "gift_once": 18709,
-  "total_low": 65794,
-  "total_est": 65794,
-  "paying_members": 151,
+  "monthly_low": 46773,
+  "monthly_est": 46773,
+  "gift_once": 12473,
+  "total_low": 59245,
+  "total_est": 59245,
+  "paying_members": 150,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "2hMsv2Xx71k",
-   "start": "2026-10-30 13:02",
-   "title": "【歌枠 】お昼まったりな歌枠【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 61,
-   "member_chatters": 56,
-   "new_members": 0,
-   "gifted_total": 20
-  },
   {
    "video_id": "oHLoAAM4gO8",
    "start": "2026-10-31 13:59",
@@ -527,21 +517,19 @@
    "member_chatters": 19,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "6BSZBhwQmiY",
+   "start": "2026-11-29 10:38",
+   "title": "【APEX】ｷﾞﾘ朝活でしょうﾌﾙﾊﾟ/w 小柳氏・鴉紋氏【鬼ヶ谷テン/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 26,
+   "member_chatters": 23,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "gXN8X8JxRWo",
-   "start": "2026-10-31 01:01",
-   "title": "【メン限 】かる～く飲むメン限【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 31,
-   "view_count": null
-  },
   {
    "video_id": "n15-PxjP37c",
    "start": "2026-11-07 23:00",
@@ -575,21 +563,11 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 30,
+   "like_count": 36,
    "view_count": null
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "gXN8X8JxRWo",
-   "start": "2026-10-31 01:01",
-   "title": "【メン限 】かる～く飲むメン限【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 31,
-   "view_count": null
-  },
   {
    "video_id": "n15-PxjP37c",
    "start": "2026-11-07 23:00",
@@ -627,7 +605,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "",
-   "like_count": 58,
+   "like_count": 59,
    "view_count": null
   },
   {
@@ -637,7 +615,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 30,
+   "like_count": 36,
    "view_count": null
   }
  ],
@@ -767,18 +745,18 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 41,
+   "streams_analyzed": 42,
    "streams_missed": 3,
-   "unique_chatters": 765,
+   "unique_chatters": 766,
    "members_confirmed": 187,
    "member_classes": {
     "unknown": 125,
     "known": 22,
     "gift": 40
    },
-   "long_term_members": 74,
+   "long_term_members": 75,
    "badges": [
     {
      "months": 0,
@@ -794,11 +772,11 @@
     },
     {
      "months": 6,
-     "members": 30
+     "members": 29
     },
     {
      "months": 12,
-     "members": 63
+     "members": 64
     },
     {
      "months": 24,
@@ -824,7 +802,7 @@
     "monthly_est": 45837,
     "gift_once": 12473
    },
-   "avg_member_chatters": 29,
+   "avg_member_chatters": 28.9,
    "partial": true,
    "finalized": false
   }

@@ -3,20 +3,20 @@
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-11-29 06:44",
- "generated_at": "2026-11-29 06:45",
+ "fetched_at": "2026-11-30 06:46",
+ "generated_at": "2026-11-30 06:46",
  "period": {
-  "from": "2026-10-30 06:44",
-  "to": "2026-11-29 06:44",
+  "from": "2026-10-31 06:46",
+  "to": "2026-11-30 06:46",
   "days": 30
  },
  "streams_analyzed": 33,
  "streams_missed": 6,
- "unique_chatters": 1190,
- "members_confirmed": 303,
+ "unique_chatters": 1154,
+ "members_confirmed": 301,
  "member_classes": {
-  "unknown": 106,
-  "known": 74,
+  "unknown": 105,
+  "known": 73,
   "gift": 123
  },
  "badges": [
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 5
+   "members": 4
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 27
+   "members": 26
   },
   {
    "months": 6,
@@ -57,8 +57,8 @@
   }
  ],
  "events": {
-  "new_members": 8,
-  "rejoins": 4,
+  "new_members": 7,
+  "rejoins": 3,
   "milestones": 49,
   "gift_purchases": 18,
   "gifted_total": 123,
@@ -70,21 +70,21 @@
    "tier": "心白糖 Member",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 74,
+   "confirmed_members": 73,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 106.0,
-   "estimated_members": 180.0,
-   "monthly_net_confirmed": 23075,
-   "monthly_net_estimated": 56127
+   "allocated_unknown": 105.0,
+   "estimated_members": 178.0,
+   "monthly_net_confirmed": 22763,
+   "monthly_net_estimated": 55504
   }
  ],
  "revenue": {
-  "monthly_low": 56127,
-  "monthly_est": 56127,
+  "monthly_low": 55504,
+  "monthly_est": 55504,
   "gift_once": 38354,
-  "total_low": 94481,
-  "total_est": 94481,
-  "paying_members": 180,
+  "total_low": 93857,
+  "total_est": 93857,
+  "paying_members": 178,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,26 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "wzVCa8-DT74",
-   "start": "2026-10-30 10:46",
-   "title": "〖 ALGS Year 6 Split 2╎B vs Dウォチパ 〗 世界大会.ᐟ.ᐟ⭐︎Group Stage Day 1全力応援会場です📢🌟〖 心白てと / ネオポルテ 〗",
-   "kind": "配信",
-   "chatters": 127,
-   "member_chatters": 29,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "PCD1BMzYXpk",
-   "start": "2026-10-31 02:01",
-   "title": "〖 ALGS Year 6 Split 2╎A vs C , B vs Cウォチパ 〗 世界大会.ᐟ.ᐟ⭐︎Group Stage Day 2全力応援会場です📢🌟〖 心白てと / ネオポルテ 〗",
-   "kind": "配信",
-   "chatters": 220,
-   "member_chatters": 47,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "7feluTTKmIs",
    "start": "2026-10-31 11:01",
@@ -422,6 +402,26 @@
    "member_chatters": 57,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "YuZzTXqxf_U",
+   "start": "2026-11-29 00:00",
+   "title": "〖 APEX 〗 ジブジブジブジブ〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 99,
+   "member_chatters": 48,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "pDaKcPojZyo",
+   "start": "2026-11-29 22:02",
+   "title": "〖 気のせいすぎるRPG 〗 このシリーズ大好きなんだけど、気のせい…なのか？〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 65,
+   "member_chatters": 44,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -494,7 +494,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "心白糖 Member",
-   "like_count": 33,
+   "like_count": 34,
    "view_count": null
   }
  ],
@@ -546,7 +546,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "心白糖 Member",
-   "like_count": 33,
+   "like_count": 34,
    "view_count": null
   }
  ],
@@ -684,11 +684,11 @@
    "month": "2026-11",
    "coverage": {
     "from": "2026-11-01",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
    },
-   "streams_analyzed": 30,
+   "streams_analyzed": 32,
    "streams_missed": 5,
-   "unique_chatters": 1108,
+   "unique_chatters": 1131,
    "members_confirmed": 301,
    "member_classes": {
     "unknown": 105,
@@ -745,7 +745,7 @@
     "monthly_est": 55504,
     "gift_once": 38354
    },
-   "avg_member_chatters": 51.1,
+   "avg_member_chatters": 50.8,
    "partial": true,
    "finalized": false
   }
