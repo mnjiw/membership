@@ -3,20 +3,20 @@
  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
  "handle": "@KoyanagiRou",
  "subscribers": 509000,
- "fetched_at": "2026-11-30 05:31",
- "generated_at": "2026-11-30 05:32",
+ "fetched_at": "2026-12-01 05:27",
+ "generated_at": "2026-12-01 05:28",
  "period": {
-  "from": "2026-10-31 05:31",
-  "to": "2026-11-30 05:31",
+  "from": "2026-11-01 05:27",
+  "to": "2026-12-01 05:27",
   "days": 30
  },
  "streams_analyzed": 37,
  "streams_missed": 0,
- "unique_chatters": 7985,
- "members_confirmed": 2855,
+ "unique_chatters": 7894,
+ "members_confirmed": 2849,
  "member_classes": {
-  "unknown": 1989,
-  "known": 809,
+  "known": 810,
+  "unknown": 1982,
   "gift": 57
  },
  "badges": [
@@ -28,33 +28,33 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 66
+   "members": 62
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 192
+   "members": 195
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 513
+   "members": 515
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 718
+   "members": 717
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1125
+   "members": 1119
   }
  ],
  "events": {
-  "new_members": 103,
-  "rejoins": 51,
-  "milestones": 527,
+  "new_members": 98,
+  "rejoins": 53,
+  "milestones": 522,
   "gift_purchases": 9,
   "gifted_total": 58,
   "gift_redemptions": 57
@@ -65,21 +65,21 @@
    "tier": "ロウルフ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 809,
+   "confirmed_members": 810,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1989.0,
-   "estimated_members": 2798.0,
-   "monthly_net_confirmed": 252261,
-   "monthly_net_estimated": 872467
+   "allocated_unknown": 1982.0,
+   "estimated_members": 2792.0,
+   "monthly_net_confirmed": 252573,
+   "monthly_net_estimated": 870596
   }
  ],
  "revenue": {
-  "monthly_low": 872467,
-  "monthly_est": 872467,
+  "monthly_low": 870596,
+  "monthly_est": 870596,
   "gift_once": 18085,
-  "total_low": 890553,
-  "total_est": 890553,
-  "paying_members": 2798,
+  "total_low": 888682,
+  "total_est": 888682,
+  "paying_members": 2792,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "ubdHDFlwBVI",
-   "start": "2026-10-31 20:56",
-   "title": "【APEX】ベリーさんゴールド企画【小柳ロウ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1206,
-   "member_chatters": 768,
-   "new_members": 5,
-   "gifted_total": 0
-  },
   {
    "video_id": "4uPhHn3oU14",
    "start": "2026-11-01 20:07",
@@ -457,6 +447,16 @@
    "member_chatters": 525,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "pboLJVCkPzk",
+   "start": "2026-11-30 14:03",
+   "title": "【APEX】ランク【小柳ロウ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 842,
+   "member_chatters": 618,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -600,63 +600,63 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 36,
+   "streams_analyzed": 37,
    "streams_missed": 0,
-   "unique_chatters": 7855,
-   "members_confirmed": 2837,
+   "unique_chatters": 7894,
+   "members_confirmed": 2849,
    "member_classes": {
-    "known": 807,
-    "unknown": 1973,
+    "known": 810,
+    "unknown": 1982,
     "gift": 57
    },
-   "long_term_members": 1831,
+   "long_term_members": 1836,
    "badges": [
     {
      "months": 0,
-     "members": 238
+     "members": 241
     },
     {
      "months": 1,
-     "members": 66
+     "members": 62
     },
     {
      "months": 2,
-     "members": 190
+     "members": 195
     },
     {
      "months": 6,
-     "members": 512
+     "members": 515
     },
     {
      "months": 12,
-     "members": 714
+     "members": 717
     },
     {
      "months": 24,
-     "members": 1117
+     "members": 1119
     }
    ],
    "events": {
     "new_members": 98,
-    "rejoins": 50,
-    "milestones": 521,
+    "rejoins": 53,
+    "milestones": 522,
     "gifted_total": 58
    },
    "tiers": [
     {
      "tier": "ロウルフ",
      "price": 490,
-     "confirmed_members": 807,
-     "estimated_members": 2780.0
+     "confirmed_members": 810,
+     "estimated_members": 2792.0
     }
    ],
    "revenue": {
-    "monthly_low": 866855,
-    "monthly_est": 866855,
+    "monthly_low": 870596,
+    "monthly_est": 870596,
     "gift_once": 18085
    },
-   "avg_member_chatters": 701.2,
-   "partial": true,
+   "avg_member_chatters": 698.9,
+   "partial": false,
    "finalized": false
   }
  ],

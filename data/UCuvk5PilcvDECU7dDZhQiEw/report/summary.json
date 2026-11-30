@@ -2,16 +2,16 @@
  "channel": "白雪 巴/Shirayuki Tomoe",
  "channel_id": "UCuvk5PilcvDECU7dDZhQiEw",
  "handle": "@ShirayukiTomoe",
- "subscribers": 460000,
- "fetched_at": "2026-11-30 05:25",
- "generated_at": "2026-11-30 05:25",
+ "subscribers": 461000,
+ "fetched_at": "2026-12-01 05:23",
+ "generated_at": "2026-12-01 05:23",
  "period": {
-  "from": "2026-10-31 05:25",
-  "to": "2026-11-30 05:25",
+  "from": "2026-11-01 05:23",
+  "to": "2026-12-01 05:23",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2120,
  "members_confirmed": 205,
  "member_classes": {
@@ -249,8 +249,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "LdMAoNf-0YU",
+   "start": "2026-11-30 22:02",
+   "title": "【メン限】周年記念を膝上メン限で打ち上げ🍺【白雪巴/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "女王のお膝上",
+   "like_count": 114,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "LdMAoNf-0YU",
+   "start": "2026-11-30 22:02",
+   "title": "【メン限】周年記念を膝上メン限で打ち上げ🍺【白雪巴/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "女王のお膝上",
+   "like_count": 114,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -401,7 +425,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2120,
    "members_confirmed": 205,
    "member_classes": {
@@ -461,7 +485,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 72.4,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

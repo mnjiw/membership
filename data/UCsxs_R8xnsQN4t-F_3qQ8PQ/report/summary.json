@@ -3,19 +3,19 @@
  "channel_id": "UCsxs_R8xnsQN4t-F_3qQ8PQ",
  "handle": "@Rayon_Y4T4",
  "subscribers": 107000,
- "fetched_at": "2026-11-30 05:38",
- "generated_at": "2026-11-30 05:38",
+ "fetched_at": "2026-12-01 05:30",
+ "generated_at": "2026-12-01 05:30",
  "period": {
-  "from": "2026-10-31 05:38",
-  "to": "2026-11-30 05:38",
+  "from": "2026-11-01 05:30",
+  "to": "2026-12-01 05:30",
   "days": 30
  },
- "streams_analyzed": 36,
+ "streams_analyzed": 37,
  "streams_missed": 0,
- "unique_chatters": 2173,
- "members_confirmed": 144,
+ "unique_chatters": 2249,
+ "members_confirmed": 146,
  "member_classes": {
-  "unknown": 117,
+  "unknown": 119,
   "known": 26,
   "gift": 1
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 98
+   "members": 100
   }
  ],
  "events": {
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 26,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 117.0,
-   "estimated_members": 143.0,
+   "allocated_unknown": 119.0,
+   "estimated_members": 145.0,
    "monthly_net_confirmed": 8107,
-   "monthly_net_estimated": 44590
+   "monthly_net_estimated": 45214
   }
  ],
  "revenue": {
-  "monthly_low": 44590,
-  "monthly_est": 44590,
+  "monthly_low": 45214,
+  "monthly_est": 45214,
   "gift_once": 312,
-  "total_low": 44902,
-  "total_est": 44902,
-  "paying_members": 143,
+  "total_low": 45525,
+  "total_est": 45525,
+  "paying_members": 145,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -432,6 +432,16 @@
    "member_chatters": 27,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "C4F41KD1Pk8",
+   "start": "2026-11-30 22:21",
+   "title": "[Chat] Ask Me Anything!",
+   "kind": "配信",
+   "chatters": 228,
+   "member_chatters": 54,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -550,12 +560,12 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 36,
+   "streams_analyzed": 37,
    "streams_missed": 0,
-   "unique_chatters": 2173,
-   "members_confirmed": 144,
+   "unique_chatters": 2249,
+   "members_confirmed": 146,
    "member_classes": {
-    "unknown": 117,
+    "unknown": 119,
     "known": 26,
     "gift": 1
    },
@@ -571,7 +581,7 @@
     },
     {
      "months": 2,
-     "members": 98
+     "members": 100
     }
    ],
    "events": {
@@ -585,16 +595,16 @@
      "tier": "らりるれよん組",
      "price": 490,
      "confirmed_members": 26,
-     "estimated_members": 143.0
+     "estimated_members": 145.0
     }
    ],
    "revenue": {
-    "monthly_low": 44590,
-    "monthly_est": 44590,
+    "monthly_low": 45214,
+    "monthly_est": 45214,
     "gift_once": 312
    },
-   "avg_member_chatters": 28.6,
-   "partial": true,
+   "avg_member_chatters": 29.2,
+   "partial": false,
    "finalized": false
   }
  ],

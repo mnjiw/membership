@@ -2,16 +2,16 @@
  "channel": "矢車りね / Rine Yaguruma【にじさんじ】",
  "channel_id": "UCvzVB-EYuHFXHZrObB8a_Og",
  "handle": "@YagurumaRine",
- "subscribers": 209000,
- "fetched_at": "2026-11-30 05:21",
- "generated_at": "2026-11-30 05:22",
+ "subscribers": 210000,
+ "fetched_at": "2026-12-01 05:20",
+ "generated_at": "2026-12-01 05:21",
  "period": {
-  "from": "2026-10-31 05:21",
-  "to": "2026-11-30 05:21",
+  "from": "2026-11-01 05:20",
+  "to": "2026-12-01 05:20",
   "days": 30
  },
  "streams_analyzed": 4,
- "streams_missed": 3,
+ "streams_missed": 4,
  "unique_chatters": 908,
  "members_confirmed": 125,
  "member_classes": {
@@ -189,6 +189,18 @@
    "members_level": "",
    "like_count": null,
    "view_count": null
+  },
+  {
+   "video_id": "GT-M1e27PUk",
+   "start": "2026-11-30 21:01",
+   "title": "【メン限】さつまいもの季節ってまだギリいけるか【にじさんじ/矢車りね】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -216,6 +228,16 @@
    "video_id": "ATqKe9EIWu8",
    "start": "2026-11-29 21:31",
    "title": "【メン限】久々に声を出すんだな【にじさんじ/矢車りね】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "GT-M1e27PUk",
+   "start": "2026-11-30 21:01",
+   "title": "【メン限】さつまいもの季節ってまだギリいけるか【にじさんじ/矢車りね】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
@@ -317,7 +339,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 4,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 908,
    "members_confirmed": 125,
    "member_classes": {
@@ -391,7 +413,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 67.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

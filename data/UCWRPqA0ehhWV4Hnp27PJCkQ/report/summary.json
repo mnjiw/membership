@@ -3,27 +3,27 @@
  "channel_id": "UCWRPqA0ehhWV4Hnp27PJCkQ",
  "handle": "@ShishidoAkari",
  "subscribers": 353000,
- "fetched_at": "2026-11-30 05:29",
- "generated_at": "2026-11-30 05:29",
+ "fetched_at": "2026-12-01 05:26",
+ "generated_at": "2026-12-01 05:26",
  "period": {
-  "from": "2026-10-31 05:29",
-  "to": "2026-11-30 05:29",
+  "from": "2026-11-01 05:26",
+  "to": "2026-12-01 05:26",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 1425,
- "members_confirmed": 311,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 1417,
+ "members_confirmed": 307,
  "member_classes": {
-  "unknown": 248,
-  "known": 33,
+  "unknown": 247,
+  "known": 30,
   "gift": 30
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 44
+   "members": 43
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 22
+   "members": 21
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 79
+   "members": 77
   },
   {
    "months": 24,
@@ -57,8 +57,8 @@
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 7,
+  "new_members": 10,
+  "rejoins": 5,
   "milestones": 5,
   "gift_purchases": 2,
   "gifted_total": 30,
@@ -70,21 +70,21 @@
    "tier": "ブリーダー(仮)",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 33,
+   "confirmed_members": 30,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 248.0,
-   "estimated_members": 281.0,
-   "monthly_net_confirmed": 10290,
-   "monthly_net_estimated": 87621
+   "allocated_unknown": 247.0,
+   "estimated_members": 277.0,
+   "monthly_net_confirmed": 9355,
+   "monthly_net_estimated": 86374
   }
  ],
  "revenue": {
-  "monthly_low": 87621,
-  "monthly_est": 87621,
+  "monthly_low": 86374,
+  "monthly_est": 86374,
   "gift_once": 9355,
-  "total_low": 96975,
-  "total_est": 96975,
-  "paying_members": 281,
+  "total_low": 95728,
+  "total_est": 95728,
+  "paying_members": 277,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "z1dCJZtXxX4",
-   "start": "2026-10-31 19:09",
-   "title": "【 #LTK 】CCnextスクリム！今日もがんばるぞ～！【にじさんじ/獅子堂あかり】",
-   "kind": "配信",
-   "chatters": 149,
-   "member_chatters": 73,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "UbmbwZC-maQ",
    "start": "2026-11-01 19:20",
@@ -296,6 +286,18 @@
    "members_level": "",
    "like_count": 142,
    "view_count": null
+  },
+  {
+   "video_id": "1_Rp0dADjFo",
+   "start": "2026-11-30 22:33",
+   "title": "【 メン限 】ざつだん　【にじさんじ/獅子堂あかり】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 152,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -307,6 +309,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 142,
+   "view_count": null
+  },
+  {
+   "video_id": "1_Rp0dADjFo",
+   "start": "2026-11-30 22:33",
+   "title": "【 メン限 】ざつだん　【にじさんじ/獅子堂あかり】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 152,
    "view_count": null
   }
  ],
@@ -457,7 +469,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 18,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1417,
    "members_confirmed": 307,
    "member_classes": {
@@ -516,7 +528,7 @@
     "gift_once": 9355
    },
    "avg_member_chatters": 94.4,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

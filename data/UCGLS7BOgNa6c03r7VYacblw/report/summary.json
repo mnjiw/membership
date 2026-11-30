@@ -3,15 +3,15 @@
  "channel_id": "UCGLS7BOgNa6c03r7VYacblw",
  "handle": "@MinamoMadoka",
  "subscribers": 148000,
- "fetched_at": "2026-11-30 12:27",
- "generated_at": "2026-11-30 12:27",
+ "fetched_at": "2026-12-01 05:30",
+ "generated_at": "2026-12-01 05:30",
  "period": {
-  "from": "2026-10-31 12:27",
-  "to": "2026-11-30 12:27",
+  "from": "2026-11-01 05:30",
+  "to": "2026-12-01 05:30",
   "days": 30
  },
  "streams_analyzed": 22,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 2220,
  "members_confirmed": 212,
  "member_classes": {
@@ -305,6 +305,18 @@
    "members_level": "",
    "like_count": 69,
    "view_count": null
+  },
+  {
+   "video_id": "35fGMgC4QdI",
+   "start": "2026-11-30 00:00",
+   "title": "【 メン限 】11月のボイス同時視聴！来月の予定もはなそ～！！【水面まどか / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 49,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -316,6 +328,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 69,
+   "view_count": null
+  },
+  {
+   "video_id": "35fGMgC4QdI",
+   "start": "2026-11-30 00:00",
+   "title": "【 メン限 】11月のボイス同時視聴！来月の予定もはなそ～！！【水面まどか / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 49,
    "view_count": null
   }
  ],
@@ -435,7 +457,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 22,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 2220,
    "members_confirmed": 212,
    "member_classes": {
@@ -477,7 +499,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 55.4,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

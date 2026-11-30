@@ -3,11 +3,11 @@
  "channel_id": "UCebT4Aq-3XWb5je1S1FvR_A",
  "handle": "@TodoKohaku",
  "subscribers": 209000,
- "fetched_at": "2026-11-30 12:25",
- "generated_at": "2026-11-30 12:25",
+ "fetched_at": "2026-12-01 05:24",
+ "generated_at": "2026-12-01 05:24",
  "period": {
-  "from": "2026-10-31 12:25",
-  "to": "2026-11-30 12:25",
+  "from": "2026-11-01 05:24",
+  "to": "2026-12-01 05:24",
   "days": 30
  },
  "streams_analyzed": 5,
@@ -161,18 +161,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "HiumDBfo6Cg",
-   "start": "2026-10-31 23:11",
-   "title": "【メン限】Halloween🎃【にじさんじ/東堂コハク】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "激あま♡コハク党🍯",
-   "like_count": 55,
-   "view_count": null
-  },
-  {
    "video_id": "8_jbJ3bW20A",
    "start": "2026-11-29 00:00",
    "title": "【Splatoon3】でっかくなったスミナガシートで遊びつくそうの回！？【にじさんじ/東堂コハク】",
@@ -181,19 +169,31 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 529,
-   "view_count": 15178
+   "like_count": 545,
+   "view_count": 16217
+  },
+  {
+   "video_id": "wf4YaBooIY0",
+   "start": "2026-11-30 21:02",
+   "title": "【メン限】１１がつ【にじさんじ/東堂コハク】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "激あま♡コハク党🍯",
+   "like_count": 45,
+   "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "HiumDBfo6Cg",
-   "start": "2026-10-31 23:11",
-   "title": "【メン限】Halloween🎃【にじさんじ/東堂コハク】",
+   "video_id": "wf4YaBooIY0",
+   "start": "2026-11-30 21:02",
+   "title": "【メン限】１１がつ【にじさんじ/東堂コハク】",
    "kind": "live",
    "status": "members_only",
    "members_level": "激あま♡コハク党🍯",
-   "like_count": 55,
+   "like_count": 45,
    "view_count": null
   }
  ],
@@ -364,7 +364,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 5,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 290,
    "members_confirmed": 96,
    "member_classes": {
@@ -432,7 +432,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 51.2,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

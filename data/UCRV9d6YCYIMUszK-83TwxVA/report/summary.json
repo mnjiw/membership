@@ -3,19 +3,19 @@
  "channel_id": "UCRV9d6YCYIMUszK-83TwxVA",
  "handle": "@TodorokiKyoko",
  "subscribers": 148000,
- "fetched_at": "2026-11-30 05:19",
- "generated_at": "2026-11-30 05:19",
+ "fetched_at": "2026-12-01 05:19",
+ "generated_at": "2026-12-01 05:19",
  "period": {
-  "from": "2026-10-31 05:19",
-  "to": "2026-11-30 05:19",
+  "from": "2026-11-01 05:19",
+  "to": "2026-12-01 05:19",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 266,
- "members_confirmed": 31,
+ "unique_chatters": 273,
+ "members_confirmed": 32,
  "member_classes": {
-  "unknown": 31
+  "unknown": 32
  },
  "badges": [
   {
@@ -29,14 +29,9 @@
    "members": 1
   },
   {
-   "months": 6,
-   "label": "6ヶ月",
-   "members": 1
-  },
-  {
    "months": 12,
    "label": "1年",
-   "members": 28
+   "members": 30
   }
  ],
  "events": {
@@ -55,19 +50,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 0,
    "share_of_confirmed_pct": "",
-   "allocated_unknown": 31.0,
-   "estimated_members": 31.0,
+   "allocated_unknown": 32.0,
+   "estimated_members": 32.0,
    "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 9666
+   "monthly_net_estimated": 9978
   }
  ],
  "revenue": {
-  "monthly_low": 9666,
-  "monthly_est": 9666,
+  "monthly_low": 9978,
+  "monthly_est": 9978,
   "gift_once": 0,
-  "total_low": 9666,
-  "total_est": 9666,
-  "paying_members": 31,
+  "total_low": 9978,
+  "total_est": 9978,
+  "paying_members": 32,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -76,16 +71,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "9mIgUyk8YIU",
-   "start": "2026-10-31 22:03",
-   "title": "【 🎃お絵かき雑談 】ハロウィンだからクリーチャーを生み出していい日♪【にじさんじ/轟京子】",
-   "kind": "配信",
-   "chatters": 48,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "W58yyU6gf_o",
    "start": "2026-11-10 00:00",
@@ -225,6 +210,16 @@
    "member_chatters": 13,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "0bSY7bgdiCY",
+   "start": "2026-11-30 23:01",
+   "title": "【 🗣️雑談】寒！に耐えながら話そうぜ【にじさんじ/轟京子】",
+   "kind": "配信",
+   "chatters": 59,
+   "member_chatters": 16,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -350,14 +345,14 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 246,
-   "members_confirmed": 30,
+   "unique_chatters": 273,
+   "members_confirmed": 32,
    "member_classes": {
-    "unknown": 30
+    "unknown": 32
    },
-   "long_term_members": 28,
+   "long_term_members": 30,
    "badges": [
     {
      "months": 1,
@@ -369,7 +364,7 @@
     },
     {
      "months": 12,
-     "members": 28
+     "members": 30
     }
    ],
    "events": {
@@ -383,16 +378,16 @@
      "tier": "ろきぺ",
      "price": 490,
      "confirmed_members": 0,
-     "estimated_members": 30.0
+     "estimated_members": 32.0
     }
    ],
    "revenue": {
-    "monthly_low": 9355,
-    "monthly_est": 9355,
+    "monthly_low": 9978,
+    "monthly_est": 9978,
     "gift_once": 0
    },
-   "avg_member_chatters": 11.6,
-   "partial": true,
+   "avg_member_chatters": 11.9,
+   "partial": false,
    "finalized": false
   }
  ],

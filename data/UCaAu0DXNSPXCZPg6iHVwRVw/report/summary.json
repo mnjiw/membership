@@ -2,21 +2,21 @@
  "channel": "猫屋敷美紅 / Nekoyashiki Miku【にじさんじ】",
  "channel_id": "UCaAu0DXNSPXCZPg6iHVwRVw",
  "handle": "@NekoyashikiMiku",
- "subscribers": 157000,
- "fetched_at": "2026-11-30 05:37",
- "generated_at": "2026-11-30 05:37",
+ "subscribers": 158000,
+ "fetched_at": "2026-12-01 05:29",
+ "generated_at": "2026-12-01 05:29",
  "period": {
-  "from": "2026-10-31 05:37",
-  "to": "2026-11-30 05:37",
+  "from": "2026-11-01 05:29",
+  "to": "2026-12-01 05:29",
   "days": 30
  },
- "streams_analyzed": 47,
+ "streams_analyzed": 44,
  "streams_missed": 1,
- "unique_chatters": 3498,
- "members_confirmed": 577,
+ "unique_chatters": 3415,
+ "members_confirmed": 568,
  "member_classes": {
-  "unknown": 506,
-  "known": 57,
+  "unknown": 499,
+  "known": 55,
   "gift": 14
  },
  "badges": [
@@ -28,17 +28,17 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 30
+   "members": 28
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 124
+   "members": 123
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 193
+   "members": 187
   },
   {
    "months": 12,
@@ -60,21 +60,21 @@
    "tier": "ねこみくランド",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 57,
+   "confirmed_members": 55,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 506.0,
-   "estimated_members": 563.0,
-   "monthly_net_confirmed": 17774,
-   "monthly_net_estimated": 175554
+   "allocated_unknown": 499.0,
+   "estimated_members": 554.0,
+   "monthly_net_confirmed": 17150,
+   "monthly_net_estimated": 172747
   }
  ],
  "revenue": {
-  "monthly_low": 175554,
-  "monthly_est": 175554,
+  "monthly_low": 172747,
+  "monthly_est": 172747,
   "gift_once": 4365,
-  "total_low": 179919,
-  "total_est": 179919,
-  "paying_members": 563,
+  "total_low": 177113,
+  "total_est": 177113,
+  "paying_members": 554,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,36 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "dD_XOdnHyIE",
-   "start": "2026-10-31 08:32",
-   "title": "✧︎* スプラトゥーン3┊朝活でフェスを楽しむハロウィンの朝🎃〖猫屋敷美紅 / にじさんじ〗",
-   "kind": "配信",
-   "chatters": 208,
-   "member_chatters": 87,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "YFrGk_WP3Xc",
-   "start": "2026-10-31 19:02",
-   "title": "[Cover] Romeo and Cinderella / doriko [Miku Nekoyashiki / NIJISANJI]",
-   "kind": "プレミア",
-   "chatters": 99,
-   "member_chatters": 64,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "sDY5EqEESRY",
-   "start": "2026-11-01 00:04",
-   "title": "✧︎* 深夜ラジオ┊2026年11月1日(日)のにゃるらじ🌙〖猫屋敷美紅 / にじさんじ〗",
-   "kind": "配信",
-   "chatters": 292,
-   "member_chatters": 145,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "tn1Dsu4TiN0",
    "start": "2026-11-01 20:02",
@@ -556,30 +526,19 @@
  ],
  "missed_streams": [
   {
-   "video_id": "DdXou_FdhPg",
-   "start": "2026-10-31 21:32",
-   "title": "✧︎* めんばーしっぷ┊Happy Halloween〖猫屋敷美紅 / にじさんじ〗",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
+   "video_id": "HsCeZLVhhs4",
+   "start": "2026-11-30 00:00",
+   "title": "✧︎* Minecraft ┊ The town I built during my VTA days ~ 〖Nekoyashiki Miku / NIJISANJI〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
    "members_level": "",
-   "like_count": 246,
-   "view_count": null
+   "like_count": 475,
+   "view_count": 11398
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "DdXou_FdhPg",
-   "start": "2026-10-31 21:32",
-   "title": "✧︎* めんばーしっぷ┊Happy Halloween〖猫屋敷美紅 / にじさんじ〗",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 246,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -704,7 +663,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 45,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3443,
    "members_confirmed": 571,
    "member_classes": {
@@ -755,7 +714,7 @@
     "gift_once": 4365
    },
    "avg_member_chatters": 125.3,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

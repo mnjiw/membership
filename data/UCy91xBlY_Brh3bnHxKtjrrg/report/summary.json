@@ -3,15 +3,15 @@
  "channel_id": "UCy91xBlY_Brh3bnHxKtjrrg",
  "handle": "@DoppioDropscythe",
  "subscribers": 266000,
- "fetched_at": "2026-11-30 05:39",
- "generated_at": "2026-11-30 05:40",
+ "fetched_at": "2026-12-01 05:31",
+ "generated_at": "2026-12-01 05:31",
  "period": {
-  "from": "2026-10-31 05:39",
-  "to": "2026-11-30 05:39",
+  "from": "2026-11-01 05:31",
+  "to": "2026-12-01 05:31",
   "days": 30
  },
  "streams_analyzed": 22,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1180,
  "members_confirmed": 438,
  "member_classes": {
@@ -314,8 +314,32 @@
    "gifted_total": 5
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "kaD_pqn0lRg",
+   "start": "2026-11-30 00:00",
+   "title": "(Members) Last Work of November!【NIJISANJI  EN | Doppio Dropscythe】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 53,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "kaD_pqn0lRg",
+   "start": "2026-11-30 00:00",
+   "title": "(Members) Last Work of November!【NIJISANJI  EN | Doppio Dropscythe】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 53,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -464,7 +488,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 22,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1180,
    "members_confirmed": 438,
    "member_classes": {
@@ -523,7 +547,7 @@
     "gift_once": 44787
    },
    "avg_member_chatters": 86.0,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,56 +3,56 @@
  "channel_id": "UCambvP8yxNDot4FzQc9cgiw",
  "handle": "@UsamiRito",
  "subscribers": 396000,
- "fetched_at": "2026-11-30 05:30",
- "generated_at": "2026-11-30 05:34",
+ "fetched_at": "2026-12-01 05:26",
+ "generated_at": "2026-12-01 05:28",
  "period": {
-  "from": "2026-10-31 05:30",
-  "to": "2026-11-30 05:30",
+  "from": "2026-11-01 05:26",
+  "to": "2026-12-01 05:26",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 4589,
- "members_confirmed": 2001,
+ "unique_chatters": 4439,
+ "members_confirmed": 1916,
  "member_classes": {
-  "unknown": 1881,
-  "known": 98,
-  "gift": 22
+  "unknown": 1798,
+  "known": 101,
+  "gift": 17
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 88
+   "members": 81
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 43
+   "members": 47
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 402
+   "members": 368
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 324
+   "members": 317
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1144
+   "members": 1103
   }
  ],
  "events": {
-  "new_members": 38,
-  "rejoins": 23,
+  "new_members": 37,
+  "rejoins": 25,
   "milestones": 0,
-  "gift_purchases": 12,
-  "gifted_total": 43,
-  "gift_redemptions": 22
+  "gift_purchases": 11,
+  "gifted_total": 38,
+  "gift_redemptions": 17
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "うさみのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 98,
+   "confirmed_members": 101,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1881.0,
-   "estimated_members": 1979.0,
-   "monthly_net_confirmed": 30558,
-   "monthly_net_estimated": 617088
+   "allocated_unknown": 1798.0,
+   "estimated_members": 1899.0,
+   "monthly_net_confirmed": 31494,
+   "monthly_net_estimated": 592143
   }
  ],
  "revenue": {
-  "monthly_low": 617088,
-  "monthly_est": 617088,
-  "gift_once": 13408,
-  "total_low": 630496,
-  "total_est": 630496,
-  "paying_members": 1979,
+  "monthly_low": 592143,
+  "monthly_est": 592143,
+  "gift_once": 11849,
+  "total_low": 603992,
+  "total_est": 603992,
+  "paying_members": 1899,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "oLxh7CSXSWo",
-   "start": "2026-10-31 18:32",
-   "title": "IRIS OUT / 宇佐美リト cover",
-   "kind": "プレミア",
-   "chatters": 553,
-   "member_chatters": 348,
-   "new_members": 0,
-   "gifted_total": 5
-  },
-  {
-   "video_id": "0uEiR9NXvPw",
-   "start": "2026-10-31 21:30",
-   "title": "【雑談】歌ってみた動画を投稿しますたしハッピーハロウィン【宇佐美リト/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1136,
-   "member_chatters": 821,
-   "new_members": 6,
-   "gifted_total": 0
-  },
   {
    "video_id": "gkWczf_4u2o",
    "start": "2026-11-01 23:00",
@@ -322,6 +302,16 @@
    "member_chatters": 950,
    "new_members": 4,
    "gifted_total": 5
+  },
+  {
+   "video_id": "Hyj5cY7SyfM",
+   "start": "2026-11-30 22:01",
+   "title": "【絶対遵守】規律は絶対【宇佐美リト/にじさんじ】",
+   "kind": "配信",
+   "chatters": 993,
+   "member_chatters": 660,
+   "new_members": 5,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -334,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "うさみのメンバーシップ",
-   "like_count": 810,
+   "like_count": 811,
    "view_count": null
   }
  ],
@@ -346,7 +336,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "うさみのメンバーシップ",
-   "like_count": 810,
+   "like_count": 811,
    "view_count": null
   }
  ],
@@ -481,41 +471,41 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 1,
-   "unique_chatters": 4245,
-   "members_confirmed": 1865,
+   "unique_chatters": 4439,
+   "members_confirmed": 1916,
    "member_classes": {
-    "unknown": 1754,
-    "known": 94,
+    "unknown": 1798,
+    "known": 101,
     "gift": 17
    },
-   "long_term_members": 1073,
+   "long_term_members": 1103,
    "badges": [
     {
      "months": 0,
-     "members": 77
+     "members": 81
     },
     {
      "months": 1,
-     "members": 42
+     "members": 47
     },
     {
      "months": 2,
-     "members": 365
+     "members": 368
     },
     {
      "months": 6,
-     "members": 308
+     "members": 317
     },
     {
      "months": 12,
-     "members": 1073
+     "members": 1103
     }
    ],
    "events": {
-    "new_members": 32,
-    "rejoins": 23,
+    "new_members": 37,
+    "rejoins": 25,
     "milestones": 0,
     "gifted_total": 38
    },
@@ -523,17 +513,17 @@
     {
      "tier": "うさみのメンバーシップ",
      "price": 490,
-     "confirmed_members": 94,
-     "estimated_members": 1848.0
+     "confirmed_members": 101,
+     "estimated_members": 1899.0
     }
    ],
    "revenue": {
-    "monthly_low": 576240,
-    "monthly_est": 576240,
+    "monthly_low": 592143,
+    "monthly_est": 592143,
     "gift_once": 11849
    },
-   "avg_member_chatters": 452.4,
-   "partial": true,
+   "avg_member_chatters": 461.4,
+   "partial": false,
    "finalized": false
   }
  ],

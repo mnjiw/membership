@@ -3,27 +3,27 @@
  "channel_id": "UCIzZDiilcPv0wim_MbuizFA",
  "handle": "@RyomaBarrenwort",
  "subscribers": 81200,
- "fetched_at": "2026-11-30 12:27",
- "generated_at": "2026-11-30 12:27",
+ "fetched_at": "2026-12-01 05:32",
+ "generated_at": "2026-12-01 05:32",
  "period": {
-  "from": "2026-10-31 12:27",
-  "to": "2026-11-30 12:27",
+  "from": "2026-11-01 05:32",
+  "to": "2026-12-01 05:32",
   "days": 30
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 176,
- "members_confirmed": 49,
+ "unique_chatters": 191,
+ "members_confirmed": 55,
  "member_classes": {
-  "known": 15,
-  "unknown": 19,
-  "gift": 15
+  "known": 16,
+  "unknown": 23,
+  "gift": 16
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 14
+   "members": 15
   },
   {
    "months": 1,
@@ -38,26 +38,26 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 2
+   "members": 3
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 17
+   "members": 20
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 13
+   "members": 14
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 10,
-  "gift_purchases": 7,
-  "gifted_total": 15,
-  "gift_redemptions": 15
+  "milestones": 13,
+  "gift_purchases": 8,
+  "gifted_total": 16,
+  "gift_redemptions": 16
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Ryonins",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 15,
+   "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 19.0,
-   "estimated_members": 34.0,
-   "monthly_net_confirmed": 6586,
-   "monthly_net_estimated": 14929
+   "allocated_unknown": 23.0,
+   "estimated_members": 39.0,
+   "monthly_net_confirmed": 7025,
+   "monthly_net_estimated": 17125
   }
  ],
  "revenue": {
-  "monthly_low": 14929,
-  "monthly_est": 14929,
-  "gift_once": 6586,
-  "total_low": 21515,
-  "total_est": 21515,
-  "paying_members": 34,
+  "monthly_low": 17125,
+  "monthly_est": 17125,
+  "gift_once": 7025,
+  "total_low": 24150,
+  "total_est": 24150,
+  "paying_members": 39,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -135,6 +135,16 @@
    "kind": "配信",
    "chatters": 39,
    "member_chatters": 17,
+   "new_members": 0,
+   "gifted_total": 1
+  },
+  {
+   "video_id": "Q9tcpxNH498",
+   "start": "2026-11-30 12:17",
+   "title": "owa owa [ 日本語字幕 ] | APEX Legends",
+   "kind": "配信",
+   "chatters": 41,
+   "member_chatters": 21,
    "new_members": 0,
    "gifted_total": 1
   }
@@ -280,20 +290,20 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 176,
-   "members_confirmed": 49,
+   "unique_chatters": 191,
+   "members_confirmed": 55,
    "member_classes": {
-    "known": 15,
-    "unknown": 19,
-    "gift": 15
+    "known": 16,
+    "unknown": 23,
+    "gift": 16
    },
-   "long_term_members": 30,
+   "long_term_members": 34,
    "badges": [
     {
      "months": 0,
-     "members": 14
+     "members": 15
     },
     {
      "months": 1,
@@ -305,38 +315,38 @@
     },
     {
      "months": 6,
-     "members": 2
+     "members": 3
     },
     {
      "months": 12,
-     "members": 17
+     "members": 20
     },
     {
      "months": 24,
-     "members": 13
+     "members": 14
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 0,
-    "milestones": 10,
-    "gifted_total": 15
+    "milestones": 13,
+    "gifted_total": 16
    },
    "tiers": [
     {
      "tier": "Ryonins",
      "price": 690,
-     "confirmed_members": 15,
-     "estimated_members": 34.0
+     "confirmed_members": 16,
+     "estimated_members": 39.0
     }
    ],
    "revenue": {
-    "monthly_low": 14929,
-    "monthly_est": 14929,
-    "gift_once": 6586
+    "monthly_low": 17125,
+    "monthly_est": 17125,
+    "gift_once": 7025
    },
-   "avg_member_chatters": 18.8,
-   "partial": true,
+   "avg_member_chatters": 19.2,
+   "partial": false,
    "finalized": false
   }
  ],

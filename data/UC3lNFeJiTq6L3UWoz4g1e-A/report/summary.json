@@ -3,20 +3,20 @@
  "channel_id": "UC3lNFeJiTq6L3UWoz4g1e-A",
  "handle": "@UzukiKou",
  "subscribers": 462000,
- "fetched_at": "2026-11-30 05:20",
- "generated_at": "2026-11-30 05:20",
+ "fetched_at": "2026-12-01 05:20",
+ "generated_at": "2026-12-01 05:20",
  "period": {
-  "from": "2026-10-31 05:20",
-  "to": "2026-11-30 05:20",
+  "from": "2026-11-01 05:20",
+  "to": "2026-12-01 05:20",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 3783,
- "members_confirmed": 923,
+ "unique_chatters": 3748,
+ "members_confirmed": 915,
  "member_classes": {
-  "known": 139,
-  "unknown": 678,
+  "unknown": 671,
+  "known": 138,
   "gift": 106
  },
  "badges": [
@@ -38,33 +38,33 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 54
+   "members": 53
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 133
+   "members": 132
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 106
+   "members": 103
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 131
+   "members": 130
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 341
+   "members": 339
   }
  ],
  "events": {
-  "new_members": 9,
+  "new_members": 8,
   "rejoins": 3,
-  "milestones": 85,
+  "milestones": 83,
   "gift_purchases": 8,
   "gifted_total": 106,
   "gift_redemptions": 106
@@ -75,21 +75,21 @@
    "tier": "卯月コウのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 139,
+   "confirmed_members": 138,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 678.0,
-   "estimated_members": 817.0,
-   "monthly_net_confirmed": 43343,
-   "monthly_net_estimated": 254755
+   "allocated_unknown": 671.0,
+   "estimated_members": 809.0,
+   "monthly_net_confirmed": 43031,
+   "monthly_net_estimated": 252261
   }
  ],
  "revenue": {
-  "monthly_low": 254755,
-  "monthly_est": 254755,
+  "monthly_low": 252261,
+  "monthly_est": 252261,
   "gift_once": 33053,
-  "total_low": 287808,
-  "total_est": 287808,
-  "paying_members": 817,
+  "total_low": 285314,
+  "total_est": 285314,
+  "paying_members": 809,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "D4nZwwE4_24",
-   "start": "2026-10-31 19:02",
-   "title": "【ポケチャン】世界王者にポケモンを教えてもらう【卯月コウ/ビエラ】",
-   "kind": "配信",
-   "chatters": 298,
-   "member_chatters": 166,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "K2LvES5fUPc",
    "start": "2026-11-04 18:35",
@@ -219,7 +209,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 186,
+   "like_count": 198,
    "view_count": null
   }
  ],
@@ -231,7 +221,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 186,
+   "like_count": 198,
    "view_count": null
   }
  ],
@@ -454,7 +444,7 @@
     "gift_once": 33053
    },
    "avg_member_chatters": 265.3,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

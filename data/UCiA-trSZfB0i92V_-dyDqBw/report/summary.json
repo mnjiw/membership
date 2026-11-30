@@ -3,20 +3,20 @@
  "channel_id": "UCiA-trSZfB0i92V_-dyDqBw",
  "handle": "@KuramochiMeruto",
  "subscribers": 313000,
- "fetched_at": "2026-11-30 05:30",
- "generated_at": "2026-11-30 05:30",
+ "fetched_at": "2026-12-01 05:26",
+ "generated_at": "2026-12-01 05:26",
  "period": {
-  "from": "2026-10-31 05:30",
-  "to": "2026-11-30 05:30",
+  "from": "2026-11-01 05:26",
+  "to": "2026-12-01 05:26",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 3398,
- "members_confirmed": 813,
+ "unique_chatters": 3348,
+ "members_confirmed": 805,
  "member_classes": {
-  "unknown": 783,
-  "known": 30
+  "unknown": 776,
+  "known": 29
  },
  "badges": [
   {
@@ -32,22 +32,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 78
+   "members": 75
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 112
+   "members": 110
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 209
+   "members": 208
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 200
+   "members": 198
   },
   {
    "months": 36,
@@ -69,21 +69,21 @@
    "tier": "めるねいとの拳たち",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 30,
+   "confirmed_members": 29,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 783.0,
-   "estimated_members": 813.0,
-   "monthly_net_confirmed": 9355,
-   "monthly_net_estimated": 253508
+   "allocated_unknown": 776.0,
+   "estimated_members": 805.0,
+   "monthly_net_confirmed": 9043,
+   "monthly_net_estimated": 251014
   }
  ],
  "revenue": {
-  "monthly_low": 253508,
-  "monthly_est": 253508,
+  "monthly_low": 251014,
+  "monthly_est": 251014,
   "gift_once": 0,
-  "total_low": 253508,
-  "total_est": 253508,
-  "paying_members": 813,
+  "total_low": 251014,
+  "total_est": 251014,
+  "paying_members": 805,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "hiRmXGlm8cM",
-   "start": "2026-10-31 16:01",
-   "title": "#サンリオ楽曲歌枠リレー 🩷⌇ちょーー大好きなクロミﾁｬﾝのお誕生日を全力お祝いお歌枠!!【倉持めると/にじさんじ】",
-   "kind": "配信",
-   "chatters": 227,
-   "member_chatters": 151,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "TcKLMpS-fhk",
    "start": "2026-11-01 20:06",
@@ -295,27 +285,27 @@
  ],
  "missed_streams": [
   {
-   "video_id": "aZqknMGh5ws",
-   "start": "2026-10-31 21:04",
-   "title": "【メン限】26.10月お疲れ様＆ありがとう雑談!!【倉持めると/にじさんじ】",
+   "video_id": "E6rwdE7DjEw",
+   "start": "2026-11-30 23:01",
+   "title": "【メン限】26.11月お疲れ様＆ありがとう雑談!!【倉持めると/にじさんじ】",
    "kind": "live",
    "status": "members_only",
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "めるねいとの拳たち",
-   "like_count": 369,
+   "like_count": 340,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "aZqknMGh5ws",
-   "start": "2026-10-31 21:04",
-   "title": "【メン限】26.10月お疲れ様＆ありがとう雑談!!【倉持めると/にじさんじ】",
+   "video_id": "E6rwdE7DjEw",
+   "start": "2026-11-30 23:01",
+   "title": "【メン限】26.11月お疲れ様＆ありがとう雑談!!【倉持めると/にじさんじ】",
    "kind": "live",
    "status": "members_only",
    "members_level": "めるねいとの拳たち",
-   "like_count": 369,
+   "like_count": 340,
    "view_count": null
   }
  ],
@@ -467,7 +457,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 19,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3348,
    "members_confirmed": 805,
    "member_classes": {
@@ -525,7 +515,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 261.9,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

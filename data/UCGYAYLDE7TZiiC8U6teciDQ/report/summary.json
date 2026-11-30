@@ -3,20 +3,20 @@
  "channel_id": "UCGYAYLDE7TZiiC8U6teciDQ",
  "handle": "@HakaseFuyuki",
  "subscribers": 479000,
- "fetched_at": "2026-11-30 05:23",
- "generated_at": "2026-11-30 05:23",
+ "fetched_at": "2026-12-01 05:21",
+ "generated_at": "2026-12-01 05:22",
  "period": {
-  "from": "2026-10-31 05:23",
-  "to": "2026-11-30 05:23",
+  "from": "2026-11-01 05:21",
+  "to": "2026-12-01 05:21",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 14,
  "streams_missed": 2,
- "unique_chatters": 1580,
- "members_confirmed": 363,
+ "unique_chatters": 1544,
+ "members_confirmed": 353,
  "member_classes": {
-  "unknown": 325,
-  "known": 38
+  "unknown": 316,
+  "known": 37
  },
  "badges": [
   {
@@ -32,27 +32,27 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 24
+   "members": 23
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 32
+   "members": 31
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 37
+   "members": 36
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 250
+   "members": 243
   }
  ],
  "events": {
   "new_members": 14,
-  "rejoins": 12,
+  "rejoins": 11,
   "milestones": 8,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -64,21 +64,21 @@
    "tier": "葉加瀬のラボメン",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 38,
+   "confirmed_members": 37,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 325.0,
-   "estimated_members": 363.0,
-   "monthly_net_confirmed": 11849,
-   "monthly_net_estimated": 113190
+   "allocated_unknown": 316.0,
+   "estimated_members": 353.0,
+   "monthly_net_confirmed": 11537,
+   "monthly_net_estimated": 110072
   }
  ],
  "revenue": {
-  "monthly_low": 113190,
-  "monthly_est": 113190,
+  "monthly_low": 110072,
+  "monthly_est": 110072,
   "gift_once": 0,
-  "total_low": 113190,
-  "total_est": 113190,
-  "paying_members": 363,
+  "total_low": 110072,
+  "total_est": 110072,
+  "paying_members": 353,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -87,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "y1Ag_6-cXOI",
-   "start": "2026-10-31 21:08",
-   "title": "【 #にじイカ祭り2026 】顔合わせと対抗戦！！！【にじさんじ / 葉加瀬冬雪】",
-   "kind": "配信",
-   "chatters": 169,
-   "member_chatters": 110,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "v5PaxZl1PEk",
    "start": "2026-11-04 00:05",
@@ -260,7 +250,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "葉加瀬のラボメン",
-   "like_count": 204,
+   "like_count": 213,
    "view_count": null
   }
  ],
@@ -282,7 +272,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "葉加瀬のラボメン",
-   "like_count": 204,
+   "like_count": 213,
    "view_count": null
   }
  ],
@@ -478,7 +468,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 106.1,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

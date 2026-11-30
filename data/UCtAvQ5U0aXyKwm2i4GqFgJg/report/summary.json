@@ -3,15 +3,15 @@
  "channel_id": "UCtAvQ5U0aXyKwm2i4GqFgJg",
  "handle": "@HarusakiAir",
  "subscribers": 202000,
- "fetched_at": "2026-11-30 05:20",
- "generated_at": "2026-11-30 05:21",
+ "fetched_at": "2026-12-01 05:20",
+ "generated_at": "2026-12-01 05:20",
  "period": {
-  "from": "2026-10-31 05:20",
-  "to": "2026-11-30 05:20",
+  "from": "2026-11-01 05:20",
+  "to": "2026-12-01 05:20",
   "days": 30
  },
  "streams_analyzed": 18,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1860,
  "members_confirmed": 370,
  "member_classes": {
@@ -269,7 +269,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "ff-oAUmsIlI",
+   "start": "2026-11-30 00:00",
+   "title": "【スプラトゥーン3】シーズン最終日！S+10いくぞ！【春崎エアル/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 421,
+   "view_count": 22040
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -411,7 +424,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 18,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1860,
    "members_confirmed": 370,
    "member_classes": {
@@ -466,7 +479,7 @@
     "gift_once": 6236
    },
    "avg_member_chatters": 101.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

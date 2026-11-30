@@ -3,27 +3,27 @@
  "channel_id": "UCK9l6rTwU3hiSZijIMq51Gw",
  "handle": "@VezaliusBandage",
  "subscribers": 238000,
- "fetched_at": "2026-11-30 05:40",
- "generated_at": "2026-11-30 05:40",
+ "fetched_at": "2026-12-01 05:32",
+ "generated_at": "2026-12-01 05:32",
  "period": {
-  "from": "2026-10-31 05:40",
-  "to": "2026-11-30 05:40",
+  "from": "2026-11-01 05:32",
+  "to": "2026-12-01 05:32",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 3,
- "unique_chatters": 1251,
- "members_confirmed": 514,
+ "streams_analyzed": 27,
+ "streams_missed": 4,
+ "unique_chatters": 1205,
+ "members_confirmed": 513,
  "member_classes": {
   "known": 110,
-  "unknown": 168,
+  "unknown": 167,
   "gift": 236
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 256
+   "members": 255
   },
   {
    "months": 1,
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 13,
   "rejoins": 5,
-  "milestones": 76,
+  "milestones": 73,
   "gift_purchases": 30,
   "gifted_total": 240,
   "gift_redemptions": 238
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 110,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 168.0,
-   "estimated_members": 278.0,
+   "allocated_unknown": 167.0,
+   "estimated_members": 277.0,
    "monthly_net_confirmed": 34300,
-   "monthly_net_estimated": 86685
+   "monthly_net_estimated": 86374
   }
  ],
  "revenue": {
-  "monthly_low": 86685,
-  "monthly_est": 86685,
+  "monthly_low": 86374,
+  "monthly_est": 86374,
   "gift_once": 74836,
-  "total_low": 161522,
-  "total_est": 161522,
-  "paying_members": 278,
+  "total_low": 161210,
+  "total_est": 161210,
+  "paying_members": 277,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,26 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Gppco_v86Jc",
-   "start": "2026-10-31 13:01",
-   "title": "【Whisper Mountain Outbreak】Sudden stream w/ Krisisis【NIJISANJI EN | Vezalius Bandage】",
-   "kind": "配信",
-   "chatters": 97,
-   "member_chatters": 46,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "-Yx_OfBFyvY",
-   "start": "2026-10-31 21:03",
-   "title": "【Don't Drop The Cake】Happy Halloween!【NIJISANJI EN | Vezalius Bandage】",
-   "kind": "配信",
-   "chatters": 121,
-   "member_chatters": 75,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "10sUSbUz_ng",
    "start": "2026-11-03 22:01",
@@ -415,6 +395,18 @@
    "members_level": "",
    "like_count": 40,
    "view_count": null
+  },
+  {
+   "video_id": "BaIuR92FljA",
+   "start": "2026-11-30 00:00",
+   "title": "【Member Only】A sick MakiZali pass time doing stuff(not talking)",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 76,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -426,6 +418,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 40,
+   "view_count": null
+  },
+  {
+   "video_id": "BaIuR92FljA",
+   "start": "2026-11-30 00:00",
+   "title": "【Member Only】A sick MakiZali pass time doing stuff(not talking)",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 76,
    "view_count": null
   }
  ],
@@ -569,7 +571,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 27,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 1205,
    "members_confirmed": 513,
    "member_classes": {
@@ -624,7 +626,7 @@
     "gift_once": 74836
    },
    "avg_member_chatters": 70.4,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

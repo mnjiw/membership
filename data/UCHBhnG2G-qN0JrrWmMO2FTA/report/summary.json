@@ -3,20 +3,20 @@
  "channel_id": "UCHBhnG2G-qN0JrrWmMO2FTA",
  "handle": "@ShellinBurgundy",
  "subscribers": 408000,
- "fetched_at": "2026-11-30 05:24",
- "generated_at": "2026-11-30 05:24",
+ "fetched_at": "2026-12-01 05:22",
+ "generated_at": "2026-12-01 05:22",
  "period": {
-  "from": "2026-10-31 05:24",
-  "to": "2026-11-30 05:24",
+  "from": "2026-11-01 05:22",
+  "to": "2026-12-01 05:22",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 1302,
- "members_confirmed": 329,
+ "unique_chatters": 1272,
+ "members_confirmed": 321,
  "member_classes": {
-  "unknown": 321,
-  "known": 8
+  "known": 8,
+  "unknown": 313
  },
  "badges": [
   {
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 47
+   "members": 46
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 231
+   "members": 224
   }
  ],
  "events": {
@@ -66,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 321.0,
-   "estimated_members": 329.0,
+   "allocated_unknown": 313.0,
+   "estimated_members": 321.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 102588
+   "monthly_net_estimated": 100094
   }
  ],
  "revenue": {
-  "monthly_low": 102588,
-  "monthly_est": 102588,
+  "monthly_low": 100094,
+  "monthly_est": 100094,
   "gift_once": 0,
-  "total_low": 102588,
-  "total_est": 102588,
-  "paying_members": 329,
+  "total_low": 100094,
+  "total_est": 100094,
+  "paying_members": 321,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -87,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "J8HbkSocw-4",
-   "start": "2026-10-31 16:57",
-   "title": "【マリオカートワールド】野良 or ラウンジ【シェリン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 213,
-   "member_chatters": 126,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "0WlrPtI_Y8Q",
    "start": "2026-11-02 16:59",
@@ -442,7 +432,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 119,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

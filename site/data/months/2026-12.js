@@ -1,0 +1,1 @@
+window.MW_MONTH = window.MW_MONTH || {}; window.MW_MONTH["2026-12"] = {"UC_a1ZYZ8ZTXpjg9xUY9sj8w":{"members":161,"chatters":325,"member_ratio":0.4954,"long_term_ratio":0.3292,"new_members":0,"streams":1,"rev_low":50515,"rev_est":50515,"partial":true,"coverage":{"from":"2026-12-01","to":"2026-12-01"}}};

@@ -3,15 +3,15 @@
  "channel_id": "UC0g1AE0DOjBYnLhkgoRWN1w",
  "handle": "@HonmaHimawari",
  "subscribers": 786000,
- "fetched_at": "2026-11-30 05:19",
- "generated_at": "2026-11-30 05:19",
+ "fetched_at": "2026-12-01 05:19",
+ "generated_at": "2026-12-01 05:19",
  "period": {
-  "from": "2026-10-31 05:19",
-  "to": "2026-11-30 05:19",
+  "from": "2026-11-01 05:19",
+  "to": "2026-12-01 05:19",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 1699,
  "members_confirmed": 236,
  "member_classes": {
@@ -311,6 +311,18 @@
    "members_level": "",
    "like_count": 117,
    "view_count": null
+  },
+  {
+   "video_id": "ALC50z-1f6w",
+   "start": "2026-11-30 20:00",
+   "title": "꒰メン限 / 11月꒱　そろそろ、ことしおわっちゃいそう。　˹ 本間ひまわり にじさんじ ˼",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 123,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -322,6 +334,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 117,
+   "view_count": null
+  },
+  {
+   "video_id": "ALC50z-1f6w",
+   "start": "2026-11-30 20:00",
+   "title": "꒰メン限 / 11月꒱　そろそろ、ことしおわっちゃいそう。　˹ 本間ひまわり にじさんじ ˼",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 123,
    "view_count": null
   }
  ],
@@ -480,7 +502,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 20,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1699,
    "members_confirmed": 236,
    "member_classes": {
@@ -543,7 +565,7 @@
     "gift_once": 1871
    },
    "avg_member_chatters": 80.3,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

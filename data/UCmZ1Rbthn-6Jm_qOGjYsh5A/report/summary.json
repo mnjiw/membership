@@ -3,20 +3,20 @@
  "channel_id": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
  "handle": "@Ibrahim",
  "subscribers": 932000,
- "fetched_at": "2026-11-30 05:26",
- "generated_at": "2026-11-30 05:26",
+ "fetched_at": "2026-12-01 05:23",
+ "generated_at": "2026-12-01 05:23",
  "period": {
-  "from": "2026-10-31 05:26",
-  "to": "2026-11-30 05:26",
+  "from": "2026-11-01 05:23",
+  "to": "2026-12-01 05:23",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 11213,
- "members_confirmed": 1367,
+ "unique_chatters": 11125,
+ "members_confirmed": 1357,
  "member_classes": {
-  "known": 131,
-  "unknown": 1144,
+  "unknown": 1135,
+  "known": 130,
   "gift": 92
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 81
+   "members": 80
   },
   {
    "months": 6,
@@ -43,17 +43,17 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 166
+   "members": 164
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 905
+   "members": 898
   }
  ],
  "events": {
   "new_members": 9,
-  "rejoins": 4,
+  "rejoins": 3,
   "milestones": 36,
   "gift_purchases": 23,
   "gifted_total": 192,
@@ -65,21 +65,21 @@
    "tier": "イブラヒムのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 131,
+   "confirmed_members": 130,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1144.0,
-   "estimated_members": 1275.0,
-   "monthly_net_confirmed": 40848,
-   "monthly_net_estimated": 397568
+   "allocated_unknown": 1135.0,
+   "estimated_members": 1265.0,
+   "monthly_net_confirmed": 40536,
+   "monthly_net_estimated": 394450
   }
  ],
  "revenue": {
-  "monthly_low": 397568,
-  "monthly_est": 397568,
+  "monthly_low": 394450,
+  "monthly_est": 394450,
   "gift_once": 59869,
-  "total_low": 457437,
-  "total_est": 457437,
-  "paying_members": 1275,
+  "total_low": 454319,
+  "total_est": 454319,
+  "paying_members": 1265,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "2aFAljxfwAo",
-   "start": "2026-10-31 21:03",
-   "title": "【ゼルダの伝説スカイウォードソード】完全初見初めてのマスターソードづくり②【にじさんじ/イブラヒム】",
-   "kind": "配信",
-   "chatters": 860,
-   "member_chatters": 400,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "SbcSRaMTWmQ",
    "start": "2026-11-01 20:18",
@@ -416,7 +406,7 @@
     "gift_once": 59869
    },
    "avg_member_chatters": 491.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],
