@@ -3,27 +3,27 @@
  "channel_id": "UCkpqb53xiOvOgNYEbNpFSyw",
  "handle": "@Canna_Akane",
  "subscribers": 54300,
- "fetched_at": "2026-11-30 06:39",
- "generated_at": "2026-11-30 06:39",
+ "fetched_at": "2026-12-01 06:35",
+ "generated_at": "2026-12-01 06:35",
  "period": {
-  "from": "2026-10-31 06:39",
-  "to": "2026-11-30 06:39",
+  "from": "2026-11-01 06:35",
+  "to": "2026-12-01 06:35",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 15,
  "streams_missed": 1,
  "unique_chatters": 356,
- "members_confirmed": 134,
+ "members_confirmed": 130,
  "member_classes": {
   "known": 31,
-  "unknown": 95,
-  "gift": 8
+  "unknown": 96,
+  "gift": 3
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 13
+   "members": 9
   },
   {
    "months": 1,
@@ -62,12 +62,12 @@
   }
  ],
  "events": {
-  "new_members": 3,
+  "new_members": 2,
   "rejoins": 0,
-  "milestones": 19,
-  "gift_purchases": 4,
-  "gifted_total": 8,
-  "gift_redemptions": 8
+  "milestones": 15,
+  "gift_purchases": 3,
+  "gifted_total": 3,
+  "gift_redemptions": 3
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 31,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 95.0,
-   "estimated_members": 126.0,
+   "allocated_unknown": 96.0,
+   "estimated_members": 127.0,
    "monthly_net_confirmed": 9666,
-   "monthly_net_estimated": 39289
+   "monthly_net_estimated": 39601
   }
  ],
  "revenue": {
-  "monthly_low": 39289,
-  "monthly_est": 39289,
-  "gift_once": 2495,
-  "total_low": 41784,
-  "total_est": 41784,
-  "paying_members": 126,
+  "monthly_low": 39601,
+  "monthly_est": 39601,
+  "gift_once": 935,
+  "total_low": 40536,
+  "total_est": 40536,
+  "paying_members": 127,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "YP_5NoZ9PBE",
-   "start": "2026-10-31 21:00",
-   "title": "【 雑談 】わんない！～定期お雑談配信～【茜音カンナ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 67,
-   "member_chatters": 51,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "UJvDNPucr6w",
    "start": "2026-11-02 22:00",
@@ -493,7 +483,7 @@
     "gift_once": 935
    },
    "avg_member_chatters": 48.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

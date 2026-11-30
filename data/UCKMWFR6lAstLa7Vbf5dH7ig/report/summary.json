@@ -3,53 +3,53 @@
  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
  "handle": "@RindoChihaya",
  "subscribers": 633000,
- "fetched_at": "2026-11-30 06:31",
- "generated_at": "2026-11-30 06:34",
+ "fetched_at": "2026-12-01 06:29",
+ "generated_at": "2026-12-01 06:29",
  "period": {
-  "from": "2026-10-31 06:31",
-  "to": "2026-11-30 06:31",
+  "from": "2026-11-01 06:29",
+  "to": "2026-12-01 06:29",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 11008,
- "members_confirmed": 2361,
+ "unique_chatters": 9861,
+ "members_confirmed": 2277,
  "member_classes": {
-  "unknown": 1704,
-  "known": 576,
+  "known": 564,
+  "unknown": 1632,
   "gift": 81
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 199
+   "members": 192
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 66
+   "members": 63
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 243
+   "members": 234
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 391
+   "members": 372
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1462
+   "members": 1416
   }
  ],
  "events": {
-  "new_members": 46,
-  "rejoins": 24,
-  "milestones": 84,
+  "new_members": 40,
+  "rejoins": 23,
+  "milestones": 80,
   "gift_purchases": 13,
   "gifted_total": 86,
   "gift_redemptions": 81
@@ -60,21 +60,21 @@
    "tier": "ガレージ輪堂",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 576,
+   "confirmed_members": 564,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1704.0,
-   "estimated_members": 2280.0,
-   "monthly_net_confirmed": 179607,
-   "monthly_net_estimated": 710945
+   "allocated_unknown": 1632.0,
+   "estimated_members": 2196.0,
+   "monthly_net_confirmed": 175865,
+   "monthly_net_estimated": 684753
   }
  ],
  "revenue": {
-  "monthly_low": 710945,
-  "monthly_est": 710945,
+  "monthly_low": 684753,
+  "monthly_est": 684753,
   "gift_once": 26816,
-  "total_low": 737762,
-  "total_est": 737762,
-  "paying_members": 2280,
+  "total_low": 711569,
+  "total_est": 711569,
+  "paying_members": 2196,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "m2pekd7ZL6c",
-   "start": "2026-10-31 21:37",
-   "title": "【ホロじゃん】ホロライブの麻雀やるぞおお！！！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
-   "kind": "配信",
-   "chatters": 2501,
-   "member_chatters": 748,
-   "new_members": 4,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "S1Ituq89HVE",
-   "start": "2026-11-01 05:44",
-   "title": "【F1同時視聴】メキシコGP！予選！！チャンピオンが決まる！？！？！【#輪堂千速 / #hololive #FLOWGLOW 】",
-   "kind": "配信",
-   "chatters": 423,
-   "member_chatters": 196,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "FZ7rqXi-Bvg",
    "start": "2026-11-02 04:45",
@@ -555,7 +535,7 @@
     "gift_once": 26816
    },
    "avg_member_chatters": 471,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

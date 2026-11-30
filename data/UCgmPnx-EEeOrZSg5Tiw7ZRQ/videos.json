@@ -780,8 +780,8 @@
    "checked_at": "2026-10-31 16:38",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1795988184.2401118,
-   "likes_checked_at": "2026-11-30 06:36"
+   "likes_checked_ts": 1796074399.5330205,
+   "likes_checked_at": "2026-12-01 06:33"
   },
   "mD093bq2UOk": {
    "id": "mD093bq2UOk",
@@ -1105,17 +1105,15 @@
    "start_ts": 1795705200.0,
    "start_jst": "2026-11-27 00:00",
    "duration_sec": null,
-   "view_count": 147621,
-   "like_count": 6543,
+   "view_count": 161718,
+   "like_count": 7007,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-11-30 12:29",
+   "checked_at": "2026-12-01 06:33",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1795814804.7560642
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "D816WOd-8OI": {
    "id": "D816WOd-8OI",
@@ -1125,15 +1123,15 @@
    "start_jst": "2026-11-28 10:00",
    "duration_sec": 4102,
    "view_count": null,
-   "like_count": 556,
+   "like_count": 567,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-28 13:01",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1795988184.2401118,
-   "likes_checked_at": "2026-11-30 06:36"
+   "likes_checked_ts": 1796074399.5330205,
+   "likes_checked_at": "2026-12-01 06:33"
   },
   "DilljQFndHI": {
    "id": "DilljQFndHI",
@@ -1187,14 +1185,33 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "GswLieVO22Y": {
+   "id": "GswLieVO22Y",
+   "title": "PLAY DICE! || HAKOS BAELZ LIVE 【#RatIdol3D】",
+   "kind": "video",
+   "start_ts": 1795964400.0,
+   "start_jst": "2026-11-30 00:00",
+   "duration_sec": null,
+   "view_count": 49872,
+   "like_count": 3296,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-01 06:33",
+   "info_limited": true,
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "video",
+   "status": "error",
+   "failed_since_ts": 1796074399.5330205
   }
  },
  "channel": "Hakos Baelz Ch. hololive",
  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
  "handle": "@HakosBaelz",
  "subscribers": 1240000,
- "fetched_at": "2026-11-30 12:29",
- "fetched_at_ts": 1796009389.914545,
- "checked_from": "2026-11-23 12:29",
+ "fetched_at": "2026-12-01 06:33",
+ "fetched_at_ts": 1796074399.5330205,
+ "checked_from": "2026-11-24 06:33",
  "initial_fetch_done": true
 }

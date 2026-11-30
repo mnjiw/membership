@@ -3,15 +3,15 @@
  "channel_id": "UCt30jJgChL8qeT9VPadidSw",
  "handle": "@ui_shig",
  "subscribers": 2300000,
- "fetched_at": "2026-11-30 06:52",
- "generated_at": "2026-11-30 06:56",
+ "fetched_at": "2026-12-01 06:46",
+ "generated_at": "2026-12-01 06:47",
  "period": {
-  "from": "2026-10-31 06:52",
-  "to": "2026-11-30 06:52",
+  "from": "2026-11-01 06:46",
+  "to": "2026-12-01 06:46",
   "days": 30
  },
  "streams_analyzed": 4,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 9701,
  "members_confirmed": 2047,
  "member_classes": {
@@ -144,8 +144,32 @@
    "gifted_total": 11
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "NZPekvadx3A",
+   "start": "2026-11-30 22:01",
+   "title": "メン限　やるぞ～！",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1009,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "NZPekvadx3A",
+   "start": "2026-11-30 22:01",
+   "title": "メン限　やるぞ～！",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1009,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -299,7 +323,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 4,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 9701,
    "members_confirmed": 2047,
    "member_classes": {
@@ -366,7 +390,7 @@
     "gift_once": 7484
    },
    "avg_member_chatters": 1016.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

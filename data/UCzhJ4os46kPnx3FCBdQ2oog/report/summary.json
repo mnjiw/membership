@@ -3,42 +3,42 @@
  "channel_id": "UCzhJ4os46kPnx3FCBdQ2oog",
  "handle": "@mumu_yumemi",
  "subscribers": 20200,
- "fetched_at": "2026-11-30 06:45",
- "generated_at": "2026-11-30 06:45",
+ "fetched_at": "2026-12-01 06:40",
+ "generated_at": "2026-12-01 06:40",
  "period": {
-  "from": "2026-10-31 06:45",
-  "to": "2026-11-30 06:45",
+  "from": "2026-11-01 06:40",
+  "to": "2026-12-01 06:40",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 23,
  "streams_missed": 7,
- "unique_chatters": 1521,
- "members_confirmed": 412,
+ "unique_chatters": 1320,
+ "members_confirmed": 349,
  "member_classes": {
-  "unknown": 224,
+  "unknown": 201,
   "known": 48,
-  "gift": 140
+  "gift": 100
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 193
+   "members": 155
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 60
+   "members": 44
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 60
+   "members": 55
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 46
+   "members": 42
   },
   {
    "months": 12,
@@ -50,9 +50,9 @@
   "new_members": 13,
   "rejoins": 4,
   "milestones": 10,
-  "gift_purchases": 33,
-  "gifted_total": 153,
-  "gift_redemptions": 142
+  "gift_purchases": 23,
+  "gifted_total": 113,
+  "gift_redemptions": 102
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 75.0,
-   "allocated_unknown": 168.0,
-   "estimated_members": 204.0,
+   "allocated_unknown": 150.8,
+   "estimated_members": 186.8,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 63611
+   "monthly_net_estimated": 58232
   },
   {
    "tier": "👑夢見むむグランドルート👑",
@@ -73,19 +73,19 @@
    "net_per_member": 1266.4,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 25.0,
-   "allocated_unknown": 56.0,
-   "estimated_members": 68.0,
+   "allocated_unknown": 50.2,
+   "estimated_members": 62.2,
    "monthly_net_confirmed": 15196,
-   "monthly_net_estimated": 86113
+   "monthly_net_estimated": 78831
   }
  ],
  "revenue": {
-  "monthly_low": 96269,
-  "monthly_est": 149724,
-  "gift_once": 47708,
-  "total_low": 143977,
-  "total_est": 197432,
-  "paying_members": 272,
+  "monthly_low": 89097,
+  "monthly_est": 137063,
+  "gift_once": 35235,
+  "total_low": 124333,
+  "total_est": 172299,
+  "paying_members": 249,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "NJ6-CCca6Ro",
-   "start": "2026-10-31 20:29",
-   "title": "【 #すぺしゃりて歌枠リレー 】初めての歌枠リレー参加✨３億年に１度の歌枠が今ここにっっ【夢見むむ / すぺしゃりて】",
-   "kind": "配信",
-   "chatters": 445,
-   "member_chatters": 180,
-   "new_members": 0,
-   "gifted_total": 40
-  },
   {
    "video_id": "AosEjfxElpA",
    "start": "2026-11-01 11:03",
@@ -663,7 +653,7 @@
     "gift_once": 35235
    },
    "avg_member_chatters": 81.9,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,61 +3,61 @@
  "channel_id": "UCez6PoUm-tuIzHLXiXDGKWg",
  "handle": "@PlaneiHoshikuzu",
  "subscribers": 37200,
- "fetched_at": "2026-11-30 06:44",
- "generated_at": "2026-11-30 06:45",
+ "fetched_at": "2026-12-01 06:39",
+ "generated_at": "2026-12-01 06:39",
  "period": {
-  "from": "2026-10-31 06:44",
-  "to": "2026-11-30 06:44",
+  "from": "2026-11-01 06:39",
+  "to": "2026-12-01 06:39",
   "days": 30
  },
- "streams_analyzed": 23,
+ "streams_analyzed": 22,
  "streams_missed": 4,
- "unique_chatters": 1227,
- "members_confirmed": 260,
+ "unique_chatters": 898,
+ "members_confirmed": 208,
  "member_classes": {
-  "unknown": 111,
-  "known": 33,
-  "gift": 116
+  "unknown": 122,
+  "known": 32,
+  "gift": 54
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 81
+   "members": 63
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 16
+   "members": 12
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 35
+   "members": 21
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 29
+   "members": 22
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 43
+   "members": 39
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 56
+   "members": 51
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 1,
+  "rejoins": 0,
   "milestones": 17,
-  "gift_purchases": 24,
-  "gifted_total": 117,
-  "gift_redemptions": 116
+  "gift_purchases": 14,
+  "gifted_total": 55,
+  "gift_redemptions": 54
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "ぷらねの侵略会議室",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 33,
+   "confirmed_members": 32,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 111.0,
-   "estimated_members": 144.0,
-   "monthly_net_confirmed": 10290,
-   "monthly_net_estimated": 44902
+   "allocated_unknown": 122.0,
+   "estimated_members": 154.0,
+   "monthly_net_confirmed": 9978,
+   "monthly_net_estimated": 48020
   }
  ],
  "revenue": {
-  "monthly_low": 44902,
-  "monthly_est": 44902,
-  "gift_once": 36483,
-  "total_low": 81385,
-  "total_est": 81385,
-  "paying_members": 144,
+  "monthly_low": 48020,
+  "monthly_est": 48020,
+  "gift_once": 17150,
+  "total_low": 65170,
+  "total_est": 65170,
+  "paying_members": 154,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "7c1uE_zHiOI",
-   "start": "2026-10-31 19:28",
-   "title": "【 #すぺしゃりて歌枠リレー 】ロボ好き宇宙人VTuber歌います🎤✨【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
-   "kind": "配信",
-   "chatters": 482,
-   "member_chatters": 134,
-   "new_members": 0,
-   "gifted_total": 62
-  },
   {
    "video_id": "_0Spgu76YR4",
    "start": "2026-11-01 18:59",
@@ -595,7 +585,7 @@
     "gift_once": 17150
    },
    "avg_member_chatters": 47.1,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

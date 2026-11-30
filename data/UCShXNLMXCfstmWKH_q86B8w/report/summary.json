@@ -3,27 +3,27 @@
  "channel_id": "UCShXNLMXCfstmWKH_q86B8w",
  "handle": "@Kano_",
  "subscribers": 544000,
- "fetched_at": "2026-11-30 06:48",
- "generated_at": "2026-11-30 06:48",
+ "fetched_at": "2026-12-01 06:43",
+ "generated_at": "2026-12-01 06:43",
  "period": {
-  "from": "2026-10-31 06:48",
-  "to": "2026-11-30 06:48",
+  "from": "2026-11-01 06:43",
+  "to": "2026-12-01 06:43",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 16,
  "streams_missed": 2,
- "unique_chatters": 1327,
- "members_confirmed": 355,
+ "unique_chatters": 1204,
+ "members_confirmed": 312,
  "member_classes": {
-  "known": 79,
-  "unknown": 238,
-  "gift": 38
+  "known": 74,
+  "unknown": 215,
+  "gift": 23
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 79
+   "members": 56
   },
   {
    "months": 1,
@@ -33,21 +33,21 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 131
+   "members": 120
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 125
+   "members": 116
   }
  ],
  "events": {
-  "new_members": 13,
+  "new_members": 11,
   "rejoins": 0,
-  "milestones": 29,
-  "gift_purchases": 7,
-  "gifted_total": 38,
-  "gift_redemptions": 38
+  "milestones": 20,
+  "gift_purchases": 5,
+  "gifted_total": 23,
+  "gift_redemptions": 23
  },
  "tiers_configured": true,
  "tiers": [
@@ -55,32 +55,32 @@
    "tier": "ばんび～の",
    "price": 290,
    "net_per_member": 184.5,
-   "confirmed_members": 21,
-   "share_of_confirmed_pct": 26.6,
-   "allocated_unknown": 63.3,
-   "estimated_members": 84.3,
-   "monthly_net_confirmed": 3875,
-   "monthly_net_estimated": 15551
+   "confirmed_members": 19,
+   "share_of_confirmed_pct": 25.7,
+   "allocated_unknown": 55.2,
+   "estimated_members": 74.2,
+   "monthly_net_confirmed": 3506,
+   "monthly_net_estimated": 13694
   },
   {
    "tier": "鹿友",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 58,
-   "share_of_confirmed_pct": 73.4,
-   "allocated_unknown": 174.7,
-   "estimated_members": 232.7,
-   "monthly_net_confirmed": 25467,
-   "monthly_net_estimated": 102191
+   "confirmed_members": 55,
+   "share_of_confirmed_pct": 74.3,
+   "allocated_unknown": 159.8,
+   "estimated_members": 214.8,
+   "monthly_net_confirmed": 24150,
+   "monthly_net_estimated": 94316
   }
  ],
  "revenue": {
-  "monthly_low": 73265,
-  "monthly_est": 117742,
-  "gift_once": 7013,
-  "total_low": 80277,
-  "total_est": 124755,
-  "paying_members": 317,
+  "monthly_low": 67334,
+  "monthly_est": 108009,
+  "gift_once": 4245,
+  "total_low": 71578,
+  "total_est": 112254,
+  "paying_members": 289,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -89,16 +89,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "d5X6P7wMibE",
-   "start": "2026-10-31 23:01",
-   "title": "【雑談】今月もおつかれさまだようヽ(.⊿·)【鹿乃まほろ/ミリプロ】",
-   "kind": "配信",
-   "chatters": 300,
-   "member_chatters": 144,
-   "new_members": 2,
-   "gifted_total": 15
-  },
   {
    "video_id": "ytlaS2AO4Pg",
    "start": "2026-11-01 14:00",
@@ -470,7 +460,7 @@
     "gift_once": 4245
    },
    "avg_member_chatters": 73.6,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

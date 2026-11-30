@@ -3,71 +3,71 @@
  "channel_id": "UChAnqc_AY5_I3Px5dig3X1Q",
  "handle": "@InugamiKorone",
  "subscribers": 2290000,
- "fetched_at": "2026-11-30 06:22",
- "generated_at": "2026-11-30 06:28",
+ "fetched_at": "2026-12-01 06:19",
+ "generated_at": "2026-12-01 06:19",
  "period": {
-  "from": "2026-10-31 06:22",
-  "to": "2026-11-30 06:22",
+  "from": "2026-11-01 06:19",
+  "to": "2026-12-01 06:19",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 18874,
- "members_confirmed": 3202,
+ "unique_chatters": 17691,
+ "members_confirmed": 3111,
  "member_classes": {
-  "known": 1019,
-  "unknown": 2150,
-  "gift": 33
+  "known": 1005,
+  "unknown": 2078,
+  "gift": 28
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 106
+   "members": 95
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 96
+   "members": 90
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 184
+   "members": 179
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 361
+   "members": 355
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 547
+   "members": 531
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 396
+   "members": 390
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 308
+   "members": 303
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1204
+   "members": 1168
   }
  ],
  "events": {
-  "new_members": 41,
-  "rejoins": 33,
-  "milestones": 324,
-  "gift_purchases": 8,
-  "gifted_total": 38,
-  "gift_redemptions": 33
+  "new_members": 40,
+  "rejoins": 31,
+  "milestones": 311,
+  "gift_purchases": 7,
+  "gifted_total": 33,
+  "gift_redemptions": 28
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,21 +75,21 @@
    "tier": "生贄の祭壇",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 1019,
+   "confirmed_members": 1005,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2150.0,
-   "estimated_members": 3169.0,
-   "monthly_net_confirmed": 447434,
-   "monthly_net_estimated": 1391479
+   "allocated_unknown": 2078.0,
+   "estimated_members": 3083.0,
+   "monthly_net_confirmed": 441286,
+   "monthly_net_estimated": 1353717
   }
  ],
  "revenue": {
-  "monthly_low": 1391479,
-  "monthly_est": 1391479,
-  "gift_once": 16685,
-  "total_low": 1408165,
-  "total_est": 1408165,
-  "paying_members": 3169,
+  "monthly_low": 1353717,
+  "monthly_est": 1353717,
+  "gift_once": 14490,
+  "total_low": 1368207,
+  "total_est": 1368207,
+  "paying_members": 3083,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "CsbKFQgZ51o",
-   "start": "2026-10-31 21:00",
-   "title": "【DbD】テリファーが好きすぎてさすがに遊んでみたい",
-   "kind": "配信",
-   "chatters": 3441,
-   "member_chatters": 1012,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "IXi0umJ1SpM",
    "start": "2026-11-01 21:01",
@@ -490,7 +480,7 @@
     "gift_once": 14490
    },
    "avg_member_chatters": 941.2,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

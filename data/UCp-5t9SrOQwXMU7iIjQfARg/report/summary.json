@@ -3,15 +3,15 @@
  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
  "handle": "@OokamiMio",
  "subscribers": 1360000,
- "fetched_at": "2026-11-30 12:28",
- "generated_at": "2026-11-30 12:29",
+ "fetched_at": "2026-12-01 06:19",
+ "generated_at": "2026-12-01 06:19",
  "period": {
-  "from": "2026-10-31 12:28",
-  "to": "2026-11-30 12:28",
+  "from": "2026-11-01 06:19",
+  "to": "2026-12-01 06:19",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 16060,
  "members_confirmed": 3907,
  "member_classes": {
@@ -314,8 +314,32 @@
    "gifted_total": 6
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "07xOB0-ZOQQ",
+   "start": "2026-11-30 23:02",
+   "title": "【メンバーシップ限定】朗読でまったりのんびり安眠すや～【月１ASMR】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1116,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "07xOB0-ZOQQ",
+   "start": "2026-11-30 23:02",
+   "title": "【メンバーシップ限定】朗読でまったりのんびり安眠すや～【月１ASMR】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1116,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -480,7 +504,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 21,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 16060,
    "members_confirmed": 3907,
    "member_classes": {
@@ -547,7 +571,7 @@
     "gift_once": 100717
    },
    "avg_member_chatters": 910.4,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

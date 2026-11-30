@@ -3,56 +3,56 @@
  "channel_id": "UCf-QRi_9sjik_BZBn7lFY_Q",
  "handle": "@neruko_kamitaba",
  "subscribers": 21900,
- "fetched_at": "2026-11-30 06:45",
- "generated_at": "2026-11-30 06:46",
+ "fetched_at": "2026-12-01 06:40",
+ "generated_at": "2026-12-01 06:41",
  "period": {
-  "from": "2026-10-31 06:45",
-  "to": "2026-11-30 06:45",
+  "from": "2026-11-01 06:40",
+  "to": "2026-12-01 06:40",
   "days": 30
  },
  "streams_analyzed": 36,
  "streams_missed": 12,
- "unique_chatters": 1508,
+ "unique_chatters": 1449,
  "members_confirmed": 709,
  "member_classes": {
-  "unknown": 326,
+  "unknown": 383,
   "known": 35,
-  "gift": 348
+  "gift": 291
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 405
+   "members": 406
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 55
+   "members": 52
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 64
+   "members": 66
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 61
+   "members": 62
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 124
+   "members": 123
   }
  ],
  "events": {
-  "new_members": 21,
-  "rejoins": 3,
+  "new_members": 20,
+  "rejoins": 4,
   "milestones": 0,
-  "gift_purchases": 47,
-  "gifted_total": 558,
-  "gift_redemptions": 348
+  "gift_purchases": 44,
+  "gifted_total": 501,
+  "gift_redemptions": 291
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 35,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 326.0,
-   "estimated_members": 361.0,
+   "allocated_unknown": 383.0,
+   "estimated_members": 418.0,
    "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 112566
+   "monthly_net_estimated": 130340
   }
  ],
  "revenue": {
-  "monthly_low": 112566,
-  "monthly_est": 112566,
-  "gift_once": 173995,
+  "monthly_low": 130340,
+  "monthly_est": 130340,
+  "gift_once": 156221,
   "total_low": 286561,
   "total_est": 286561,
-  "paying_members": 361,
+  "paying_members": 418,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "yZ50U83irQ4",
-   "start": "2026-10-31 18:58",
-   "title": "【#すぺしゃりて歌枠リレー】かーどねるへようこそ！今日は特別営業です♩【紙束ねるこ/すぺしゃりて】",
-   "kind": "配信",
-   "chatters": 434,
-   "member_chatters": 190,
-   "new_members": 1,
-   "gifted_total": 61
-  },
   {
    "video_id": "cz9OawKtlSM",
    "start": "2026-11-01 08:03",
@@ -442,6 +432,16 @@
    "member_chatters": 84,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ANdE2xCdTbI",
+   "start": "2026-12-01 00:30",
+   "title": "【雑談】深夜にくねくねドラゴンと雑談【紙束ねるこ/すぺしゃりて】",
+   "kind": "配信",
+   "chatters": 200,
+   "member_chatters": 132,
+   "new_members": 0,
+   "gifted_total": 4
   }
  ],
  "missed_streams": [
@@ -890,6 +890,67 @@
     "gift_once": 154974
    },
    "avg_member_chatters": 128.4,
+   "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 200,
+   "members_confirmed": 132,
+   "member_classes": {
+    "unknown": 121,
+    "known": 7,
+    "gift": 4
+   },
+   "long_term_members": 41,
+   "badges": [
+    {
+     "months": 0,
+     "members": 25
+    },
+    {
+     "months": 1,
+     "members": 15
+    },
+    {
+     "months": 2,
+     "members": 24
+    },
+    {
+     "months": 6,
+     "members": 27
+    },
+    {
+     "months": 12,
+     "members": 41
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 4
+   },
+   "tiers": [
+    {
+     "tier": "かーどねる",
+     "price": 490,
+     "confirmed_members": 7,
+     "estimated_members": 128.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 39913,
+    "monthly_est": 39913,
+    "gift_once": 1247
+   },
+   "avg_member_chatters": 132,
    "partial": true,
    "finalized": false
   }

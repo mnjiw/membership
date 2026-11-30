@@ -3,86 +3,86 @@
  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
  "handle": "@SakuraMiko",
  "subscribers": 2470000,
- "fetched_at": "2026-11-30 06:19",
- "generated_at": "2026-11-30 06:25",
+ "fetched_at": "2026-12-01 06:19",
+ "generated_at": "2026-12-01 06:28",
  "period": {
-  "from": "2026-10-31 06:19",
-  "to": "2026-11-30 06:19",
+  "from": "2026-11-01 06:19",
+  "to": "2026-12-01 06:19",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 2,
- "unique_chatters": 36801,
- "members_confirmed": 11141,
+ "streams_analyzed": 31,
+ "streams_missed": 1,
+ "unique_chatters": 39247,
+ "members_confirmed": 11951,
  "member_classes": {
-  "unknown": 10086,
-  "known": 357,
-  "gift": 698
+  "unknown": 10430,
+  "known": 380,
+  "gift": 1141
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1118
+   "members": 1535
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 169
+   "members": 202
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 473
+   "members": 494
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 910
+   "members": 942
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2258
+   "members": 2338
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 2361
+   "members": 2445
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1352
+   "members": 1419
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1175
+   "members": 1209
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 928
+   "members": 948
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 349
+   "members": 370
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 48
+   "members": 49
   }
  ],
  "events": {
-  "new_members": 119,
-  "rejoins": 101,
+  "new_members": 132,
+  "rejoins": 113,
   "milestones": 0,
-  "gift_purchases": 145,
-  "gifted_total": 759,
-  "gift_redemptions": 698
+  "gift_purchases": 198,
+  "gifted_total": 1203,
+  "gift_redemptions": 1141
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "さくら組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 357,
+   "confirmed_members": 380,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 10086.0,
-   "estimated_members": 10443.0,
-   "monthly_net_confirmed": 111319,
-   "monthly_net_estimated": 3256317
+   "allocated_unknown": 10430.0,
+   "estimated_members": 10810.0,
+   "monthly_net_confirmed": 118491,
+   "monthly_net_estimated": 3370755
   }
  ],
  "revenue": {
-  "monthly_low": 3256317,
-  "monthly_est": 3256317,
-  "gift_once": 236670,
-  "total_low": 3492987,
-  "total_est": 3492987,
-  "paying_members": 10443,
+  "monthly_low": 3370755,
+  "monthly_est": 3370755,
+  "gift_once": 375117,
+  "total_low": 3745872,
+  "total_est": 3745872,
+  "paying_members": 10810,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -402,21 +402,29 @@
    "member_chatters": 2570,
    "new_members": 6,
    "gifted_total": 6
+  },
+  {
+   "video_id": "xWhRN8TMgx8",
+   "start": "2026-11-30 19:00",
+   "title": "【#フブみこ大放出祭】Amazon ブラックフライデーで配信限定の特価商品を紹介！！【さくらみこ/白上フブキ/ホロライブ】",
+   "kind": "配信",
+   "chatters": 3107,
+   "member_chatters": 1497,
+   "new_members": 1,
+   "gifted_total": 1
+  },
+  {
+   "video_id": "Acda1E6qjyc",
+   "start": "2026-11-30 21:04",
+   "title": "【歌枠】昭和歌謡歌枠やるにぇええええええええぇえええええええ‼🎙【ホロライブ/さくらみこ】",
+   "kind": "配信",
+   "chatters": 7728,
+   "member_chatters": 4082,
+   "new_members": 12,
+   "gifted_total": 443
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "KMB0WIrPVwI",
-   "start": "2026-10-31 21:04",
-   "title": "【 メンバー限定】雑談しよおおお！咲き乱れみこち後夜祭まである。【ホロライブ/さくらみこ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 5813,
-   "view_count": null
-  },
   {
    "video_id": "uY3iNoXLSdY",
    "start": "2026-11-06 22:03",
@@ -431,16 +439,6 @@
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "KMB0WIrPVwI",
-   "start": "2026-10-31 21:04",
-   "title": "【 メンバー限定】雑談しよおおお！咲き乱れみこち後夜祭まである。【ホロライブ/さくらみこ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 5813,
-   "view_count": null
-  },
   {
    "video_id": "uY3iNoXLSdY",
    "start": "2026-11-06 22:03",
@@ -631,83 +629,83 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 29,
+   "streams_analyzed": 31,
    "streams_missed": 1,
-   "unique_chatters": 36801,
-   "members_confirmed": 11141,
+   "unique_chatters": 39247,
+   "members_confirmed": 11951,
    "member_classes": {
-    "unknown": 10086,
-    "known": 357,
-    "gift": 698
+    "unknown": 10430,
+    "known": 380,
+    "gift": 1141
    },
-   "long_term_members": 8471,
+   "long_term_members": 8778,
    "badges": [
     {
      "months": 0,
-     "members": 1118
+     "members": 1535
     },
     {
      "months": 1,
-     "members": 169
+     "members": 202
     },
     {
      "months": 2,
-     "members": 473
+     "members": 494
     },
     {
      "months": 6,
-     "members": 910
+     "members": 942
     },
     {
      "months": 12,
-     "members": 2258
+     "members": 2338
     },
     {
      "months": 24,
-     "members": 2361
+     "members": 2445
     },
     {
      "months": 36,
-     "members": 1352
+     "members": 1419
     },
     {
      "months": 48,
-     "members": 1175
+     "members": 1209
     },
     {
      "months": 60,
-     "members": 928
+     "members": 948
     },
     {
      "months": 72,
-     "members": 349
+     "members": 370
     },
     {
      "months": 84,
-     "members": 48
+     "members": 49
     }
    ],
    "events": {
-    "new_members": 119,
-    "rejoins": 101,
+    "new_members": 132,
+    "rejoins": 113,
     "milestones": 0,
-    "gifted_total": 759
+    "gifted_total": 1203
    },
    "tiers": [
     {
      "tier": "さくら組",
      "price": 490,
-     "confirmed_members": 357,
-     "estimated_members": 10443.0
+     "confirmed_members": 380,
+     "estimated_members": 10810.0
     }
    ],
    "revenue": {
-    "monthly_low": 3256317,
-    "monthly_est": 3256317,
-    "gift_once": 236670
+    "monthly_low": 3370755,
+    "monthly_est": 3370755,
+    "gift_once": 375117
    },
-   "avg_member_chatters": 2761.0,
-   "partial": true,
+   "avg_member_chatters": 2762.8,
+   "partial": false,
    "finalized": false
   }
  ],

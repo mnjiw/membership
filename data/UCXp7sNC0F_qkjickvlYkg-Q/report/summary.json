@@ -3,11 +3,11 @@
  "channel_id": "UCXp7sNC0F_qkjickvlYkg-Q",
  "handle": "@Kuku_Kazami",
  "subscribers": 130000,
- "fetched_at": "2026-11-30 06:39",
- "generated_at": "2026-11-30 06:39",
+ "fetched_at": "2026-12-01 06:35",
+ "generated_at": "2026-12-01 06:35",
  "period": {
-  "from": "2026-10-31 06:39",
-  "to": "2026-11-30 06:39",
+  "from": "2026-11-01 06:35",
+  "to": "2026-12-01 06:35",
   "days": 30
  },
  "streams_analyzed": 9,
@@ -196,18 +196,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "2p17f5TxWJY",
-   "start": "2026-10-31 20:23",
-   "title": "【月末メン限】ハロウィンハロウィン【風見くく / ななしいんく】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 60,
-   "view_count": null
-  },
-  {
    "video_id": "Xu4pyIhm4KE",
    "start": "2026-11-15 00:00",
    "title": "[#IzukukuChristmas] More updates to come regarding the offline event, and the lottery ends today!...",
@@ -218,17 +206,29 @@
    "members_level": "",
    "like_count": 251,
    "view_count": 3399
+  },
+  {
+   "video_id": "_EEDuVRDt6M",
+   "start": "2026-11-30 20:04",
+   "title": "【月末メン限】あの風見生きてる？【風見くく / ななしいんく】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 78,
+   "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "2p17f5TxWJY",
-   "start": "2026-10-31 20:23",
-   "title": "【月末メン限】ハロウィンハロウィン【風見くく / ななしいんく】",
+   "video_id": "_EEDuVRDt6M",
+   "start": "2026-11-30 20:04",
+   "title": "【月末メン限】あの風見生きてる？【風見くく / ななしいんく】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 60,
+   "like_count": 78,
    "view_count": null
   }
  ],
@@ -376,7 +376,7 @@
     "to": "2026-11-30"
    },
    "streams_analyzed": 9,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 207,
    "members_confirmed": 93,
    "member_classes": {
@@ -443,7 +443,7 @@
     "gift_once": 6236
    },
    "avg_member_chatters": 30.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

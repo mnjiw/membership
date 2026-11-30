@@ -3,51 +3,51 @@
  "channel_id": "UCP03XuewcMC2DaSFDJhqJmA",
  "handle": "@HanamaeHaru",
  "subscribers": 46200,
- "fetched_at": "2026-11-30 06:51",
- "generated_at": "2026-11-30 06:51",
+ "fetched_at": "2026-12-01 06:46",
+ "generated_at": "2026-12-01 06:47",
  "period": {
-  "from": "2026-10-31 06:51",
-  "to": "2026-11-30 06:51",
+  "from": "2026-11-01 06:46",
+  "to": "2026-12-01 06:46",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 4,
- "unique_chatters": 977,
- "members_confirmed": 262,
+ "unique_chatters": 979,
+ "members_confirmed": 276,
  "member_classes": {
-  "unknown": 111,
-  "known": 48,
-  "gift": 103
+  "unknown": 114,
+  "known": 54,
+  "gift": 108
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 141
+   "members": 154
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 16
+   "members": 17
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 47
+   "members": 45
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 58
+   "members": 60
   }
  ],
  "events": {
-  "new_members": 29,
+  "new_members": 35,
   "rejoins": 16,
   "milestones": 8,
-  "gift_purchases": 40,
-  "gifted_total": 104,
-  "gift_redemptions": 103
+  "gift_purchases": 41,
+  "gifted_total": 109,
+  "gift_redemptions": 108
  },
  "tiers_configured": true,
  "tiers": [
@@ -55,32 +55,32 @@
    "tier": "086Hz",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 44,
-   "share_of_confirmed_pct": 91.7,
-   "allocated_unknown": 101.8,
-   "estimated_members": 145.8,
-   "monthly_net_confirmed": 13720,
-   "monthly_net_estimated": 45448
+   "confirmed_members": 48,
+   "share_of_confirmed_pct": 88.9,
+   "allocated_unknown": 101.3,
+   "estimated_members": 149.3,
+   "monthly_net_confirmed": 14967,
+   "monthly_net_estimated": 46565
   },
   {
    "tier": "870Hz",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 4,
-   "share_of_confirmed_pct": 8.3,
-   "allocated_unknown": 9.2,
-   "estimated_members": 13.2,
-   "monthly_net_confirmed": 3284,
-   "monthly_net_estimated": 10877
+   "confirmed_members": 6,
+   "share_of_confirmed_pct": 11.1,
+   "allocated_unknown": 12.7,
+   "estimated_members": 18.7,
+   "monthly_net_confirmed": 4925,
+   "monthly_net_estimated": 15324
   }
  ],
  "revenue": {
-  "monthly_low": 51615,
-  "monthly_est": 56325,
-  "gift_once": 32429,
-  "total_low": 84045,
-  "total_est": 88754,
-  "paying_members": 159,
+  "monthly_low": 55440,
+  "monthly_est": 61888,
+  "gift_once": 33988,
+  "total_low": 89428,
+  "total_est": 95877,
+  "paying_members": 168,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -89,16 +89,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "ZWa8E3i3K58",
-   "start": "2026-10-31 19:00",
-   "title": "【 STREET FIGHTER 6 】とりっくおあらんくま(かなりゆるい回)/Mエレナ【花前ハル/REJECT】",
-   "kind": "配信",
-   "chatters": 87,
-   "member_chatters": 31,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "0lcl-dhkc8g",
    "start": "2026-11-01 18:59",
@@ -348,21 +338,19 @@
    "member_chatters": 60,
    "new_members": 0,
    "gifted_total": 8
+  },
+  {
+   "video_id": "m_1UweNXQ08",
+   "start": "2026-11-30 23:06",
+   "title": "【ASMR/Binaural】Deep, soothing ear cleaning to target your inner ears. Ear cleaning/Whispering - E...",
+   "kind": "配信",
+   "chatters": 78,
+   "member_chatters": 50,
+   "new_members": 6,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "nocr7667wL4",
-   "start": "2026-10-31 23:00",
-   "title": "【メン限】半年記念カウントダウンしよう【花前ハル/REJECT】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 109,
-   "view_count": null
-  },
   {
    "video_id": "TReVSbiFIkE",
    "start": "2026-11-02 00:02",
@@ -384,7 +372,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 169,
+   "like_count": 173,
    "view_count": null
   },
   {
@@ -397,21 +385,23 @@
    "members_only": true,
    "members_level": "",
    "like_count": 95,
+   "view_count": null
+  },
+  {
+   "video_id": "jBPfAqjEGno",
+   "start": "2026-12-01 00:07",
+   "title": "【メン限ASMR/バイノーラル】とろとろ睡眠導入。オイルマッサージしながら君を寝かしつける。オイルマッサージ/囁き - Oil Ear Massage for Sleep 【花前ハル/REJECT】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 118,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "nocr7667wL4",
-   "start": "2026-10-31 23:00",
-   "title": "【メン限】半年記念カウントダウンしよう【花前ハル/REJECT】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 109,
-   "view_count": null
-  },
-  {
    "video_id": "TReVSbiFIkE",
    "start": "2026-11-02 00:02",
    "title": "【メン限】はじめてのメン限ASMR【囁き】【癒し】【オノマトペ】【ダミヘ】",
@@ -428,7 +418,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 169,
+   "like_count": 173,
    "view_count": null
   },
   {
@@ -439,6 +429,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 95,
+   "view_count": null
+  },
+  {
+   "video_id": "jBPfAqjEGno",
+   "start": "2026-12-01 00:07",
+   "title": "【メン限ASMR/バイノーラル】とろとろ睡眠導入。オイルマッサージしながら君を寝かしつける。オイルマッサージ/囁き - Oil Ear Massage for Sleep 【花前ハル/REJECT】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 118,
    "view_count": null
   }
  ],
@@ -552,61 +552,61 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 25,
+   "streams_analyzed": 26,
    "streams_missed": 3,
-   "unique_chatters": 957,
-   "members_confirmed": 262,
+   "unique_chatters": 979,
+   "members_confirmed": 276,
    "member_classes": {
-    "unknown": 111,
-    "known": 48,
-    "gift": 103
+    "unknown": 114,
+    "known": 54,
+    "gift": 108
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 141
+     "members": 154
     },
     {
      "months": 1,
-     "members": 16
+     "members": 17
     },
     {
      "months": 2,
-     "members": 47
+     "members": 45
     },
     {
      "months": 6,
-     "members": 58
+     "members": 60
     }
    ],
    "events": {
-    "new_members": 29,
+    "new_members": 35,
     "rejoins": 16,
     "milestones": 8,
-    "gifted_total": 104
+    "gifted_total": 109
    },
    "tiers": [
     {
      "tier": "086Hz",
      "price": 490,
-     "confirmed_members": 44,
-     "estimated_members": 145.8
+     "confirmed_members": 48,
+     "estimated_members": 149.3
     },
     {
      "tier": "870Hz",
      "price": 1290,
-     "confirmed_members": 4,
-     "estimated_members": 13.2
+     "confirmed_members": 6,
+     "estimated_members": 18.7
     }
    ],
    "revenue": {
-    "monthly_low": 51615,
-    "monthly_est": 56325,
-    "gift_once": 32429
+    "monthly_low": 55440,
+    "monthly_est": 61888,
+    "gift_once": 33988
    },
-   "avg_member_chatters": 44.4,
-   "partial": true,
+   "avg_member_chatters": 44.7,
+   "partial": false,
    "finalized": false
   }
  ],

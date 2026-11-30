@@ -2,47 +2,47 @@
  "channel": "ロロ・オリフィス / Lolo Orifice",
  "channel_id": "UCPXWk2EYjlwaCj6p-XnLbUg",
  "handle": "@lolo_orifice",
- "subscribers": 18200,
- "fetched_at": "2026-11-30 12:32",
- "generated_at": "2026-11-30 12:32",
+ "subscribers": 18300,
+ "fetched_at": "2026-12-01 06:40",
+ "generated_at": "2026-12-01 06:41",
  "period": {
-  "from": "2026-10-31 12:32",
-  "to": "2026-11-30 12:32",
+  "from": "2026-11-01 06:40",
+  "to": "2026-12-01 06:40",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 1543,
- "members_confirmed": 323,
+ "unique_chatters": 1415,
+ "members_confirmed": 301,
  "member_classes": {
-  "unknown": 197,
+  "unknown": 213,
   "known": 73,
-  "gift": 53
+  "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 91
+   "members": 76
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 27
+   "members": 26
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 205
+   "members": 199
   }
  ],
  "events": {
-  "new_members": 7,
+  "new_members": 6,
   "rejoins": 5,
   "milestones": 38,
-  "gift_purchases": 11,
-  "gifted_total": 54,
-  "gift_redemptions": 53
+  "gift_purchases": 4,
+  "gifted_total": 16,
+  "gift_redemptions": 15
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 73,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 197.0,
-   "estimated_members": 270.0,
+   "allocated_unknown": 213.0,
+   "estimated_members": 286.0,
    "monthly_net_confirmed": 22763,
-   "monthly_net_estimated": 84191
+   "monthly_net_estimated": 89180
   }
  ],
  "revenue": {
-  "monthly_low": 84191,
-  "monthly_est": 84191,
-  "gift_once": 16838,
-  "total_low": 101029,
-  "total_est": 101029,
-  "paying_members": 270,
+  "monthly_low": 89180,
+  "monthly_est": 89180,
+  "gift_once": 4989,
+  "total_low": 94169,
+  "total_est": 94169,
+  "paying_members": 286,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "cDt1a4wxBTA",
-   "start": "2026-10-31 17:58",
-   "title": "【 #すぺしゃりて歌枠リレー 】時は満ちた！今日は歌います【 ロロ・オリフィス / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 489,
-   "member_chatters": 178,
-   "new_members": 1,
-   "gifted_total": 38
-  },
   {
    "video_id": "OCB5-YcTLic",
    "start": "2026-11-01 18:01",
@@ -362,6 +352,16 @@
    "member_chatters": 60,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "vLO3jS-Xl2g",
+   "start": "2026-11-30 19:00",
+   "title": "#5【 Bloodborne 】完全初見で最強の狩人目指してブラッドボーンをプレイするぞおおおおお！！！！【 ロロ・オリフィス / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 150,
+   "member_chatters": 73,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -494,12 +494,12 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 28,
+   "streams_analyzed": 29,
    "streams_missed": 1,
-   "unique_chatters": 1398,
-   "members_confirmed": 300,
+   "unique_chatters": 1415,
+   "members_confirmed": 301,
    "member_classes": {
-    "unknown": 212,
+    "unknown": 213,
     "known": 73,
     "gift": 15
    },
@@ -515,7 +515,7 @@
     },
     {
      "months": 2,
-     "members": 198
+     "members": 199
     }
    ],
    "events": {
@@ -529,16 +529,16 @@
      "tier": "協力者",
      "price": 490,
      "confirmed_members": 73,
-     "estimated_members": 285.0
+     "estimated_members": 286.0
     }
    ],
    "revenue": {
-    "monthly_low": 88868,
-    "monthly_est": 88868,
+    "monthly_low": 89180,
+    "monthly_est": 89180,
     "gift_once": 4989
    },
-   "avg_member_chatters": 94.6,
-   "partial": true,
+   "avg_member_chatters": 93.8,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,56 +3,56 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20400,
- "fetched_at": "2026-11-30 12:31",
- "generated_at": "2026-11-30 12:32",
+ "fetched_at": "2026-12-01 06:40",
+ "generated_at": "2026-12-01 06:40",
  "period": {
-  "from": "2026-10-31 12:31",
-  "to": "2026-11-30 12:31",
+  "from": "2026-11-01 06:40",
+  "to": "2026-12-01 06:40",
   "days": 30
  },
- "streams_analyzed": 30,
- "streams_missed": 4,
- "unique_chatters": 1205,
- "members_confirmed": 337,
+ "streams_analyzed": 29,
+ "streams_missed": 3,
+ "unique_chatters": 1071,
+ "members_confirmed": 267,
  "member_classes": {
-  "unknown": 171,
+  "unknown": 194,
   "known": 53,
-  "gift": 113
+  "gift": 20
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 124
+   "members": 77
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 40
+   "members": 31
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 41
+   "members": 34
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 42
+   "members": 40
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 90
+   "members": 85
   }
  ],
  "events": {
   "new_members": 9,
   "rejoins": 2,
   "milestones": 16,
-  "gift_purchases": 18,
-  "gifted_total": 113,
-  "gift_redemptions": 113
+  "gift_purchases": 3,
+  "gifted_total": 20,
+  "gift_redemptions": 20
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 53,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 171.0,
-   "estimated_members": 224.0,
+   "allocated_unknown": 194.0,
+   "estimated_members": 247.0,
    "monthly_net_confirmed": 16526,
-   "monthly_net_estimated": 69847
+   "monthly_net_estimated": 77019
   }
  ],
  "revenue": {
-  "monthly_low": 69847,
-  "monthly_est": 69847,
-  "gift_once": 35235,
-  "total_low": 105083,
-  "total_est": 105083,
-  "paying_members": 224,
+  "monthly_low": 77019,
+  "monthly_est": 77019,
+  "gift_once": 6236,
+  "total_low": 83255,
+  "total_est": 83255,
+  "paying_members": 247,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "V7po4JlnJ5k",
-   "start": "2026-10-31 16:59",
-   "title": "【 #すぺしゃりて歌枠リレー 】はじめての歌枠リレー、天使のターン！【 あいうらら / すぺしゃりて】",
-   "kind": "配信",
-   "chatters": 381,
-   "member_chatters": 222,
-   "new_members": 0,
-   "gifted_total": 93
-  },
   {
    "video_id": "W-9oVoy7gV4",
    "start": "2026-11-01 12:01",
@@ -386,18 +376,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "_appKGbPF98",
-   "start": "2026-10-31 23:34",
-   "title": "10月たのしいことありすぎた侍",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 86,
-   "view_count": null
-  },
-  {
    "video_id": "L7Uv8E2A7mA",
    "start": "2026-11-06 15:06",
    "title": "わいわいスカウトパ対戦会！みんなの自慢のポケモン教えて♡",
@@ -435,16 +413,6 @@
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "_appKGbPF98",
-   "start": "2026-10-31 23:34",
-   "title": "10月たのしいことありすぎた侍",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 86,
-   "view_count": null
-  },
   {
    "video_id": "L7Uv8E2A7mA",
    "start": "2026-11-06 15:06",
@@ -638,7 +606,7 @@
     "gift_once": 6236
    },
    "avg_member_chatters": 71.7,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],
