@@ -3,32 +3,32 @@
  "channel_id": "UC8SJPcLpIM3x8RdBJFfiluw",
  "handle": "@Kaisei_nijisanji",
  "subscribers": 368000,
- "fetched_at": "2026-11-30 05:33",
- "generated_at": "2026-11-30 05:35",
+ "fetched_at": "2026-11-30 12:26",
+ "generated_at": "2026-11-30 12:27",
  "period": {
-  "from": "2026-10-31 05:33",
-  "to": "2026-11-30 05:33",
+  "from": "2026-10-31 12:26",
+  "to": "2026-11-30 12:26",
   "days": 30
  },
- "streams_analyzed": 39,
+ "streams_analyzed": 40,
  "streams_missed": 1,
- "unique_chatters": 7782,
- "members_confirmed": 1325,
+ "unique_chatters": 7920,
+ "members_confirmed": 1352,
  "member_classes": {
-  "unknown": 1236,
-  "known": 65,
-  "gift": 24
+  "unknown": 1252,
+  "known": 66,
+  "gift": 34
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 77
+   "members": 87
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 34
+   "members": 36
   },
   {
    "months": 2,
@@ -38,21 +38,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 201
+   "members": 204
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 847
+   "members": 859
   }
  ],
  "events": {
-  "new_members": 29,
+  "new_members": 30,
   "rejoins": 16,
   "milestones": 0,
-  "gift_purchases": 5,
-  "gifted_total": 24,
-  "gift_redemptions": 24
+  "gift_purchases": 6,
+  "gifted_total": 34,
+  "gift_redemptions": 34
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "ファンキーな錠連",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 65,
+   "confirmed_members": 66,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1236.0,
-   "estimated_members": 1301.0,
-   "monthly_net_confirmed": 20268,
-   "monthly_net_estimated": 405675
+   "allocated_unknown": 1252.0,
+   "estimated_members": 1318.0,
+   "monthly_net_confirmed": 20580,
+   "monthly_net_estimated": 410976
   }
  ],
  "revenue": {
-  "monthly_low": 405675,
-  "monthly_est": 405675,
-  "gift_once": 7484,
-  "total_low": 413159,
-  "total_est": 413159,
-  "paying_members": 1301,
+  "monthly_low": 410976,
+  "monthly_est": 410976,
+  "gift_once": 10602,
+  "total_low": 421578,
+  "total_est": 421578,
+  "paying_members": 1318,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -472,6 +472,16 @@
    "member_chatters": 284,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "tY2oaeg2d7g",
+   "start": "2026-11-30 06:01",
+   "title": "[Morning Radio] November Wrap-Up Radio [Kaisei/NIJISANJI]",
+   "kind": "配信",
+   "chatters": 715,
+   "member_chatters": 368,
+   "new_members": 1,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -631,24 +641,24 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 37,
+   "streams_analyzed": 38,
    "streams_missed": 1,
-   "unique_chatters": 7707,
-   "members_confirmed": 1310,
+   "unique_chatters": 7845,
+   "members_confirmed": 1337,
    "member_classes": {
-    "unknown": 1222,
-    "known": 64,
-    "gift": 24
+    "unknown": 1238,
+    "known": 65,
+    "gift": 34
    },
-   "long_term_members": 838,
+   "long_term_members": 850,
    "badges": [
     {
      "months": 0,
-     "members": 77
+     "members": 87
     },
     {
      "months": 1,
-     "members": 33
+     "members": 35
     },
     {
      "months": 2,
@@ -656,33 +666,33 @@
     },
     {
      "months": 6,
-     "members": 199
+     "members": 202
     },
     {
      "months": 12,
-     "members": 838
+     "members": 850
     }
    ],
    "events": {
-    "new_members": 28,
+    "new_members": 29,
     "rejoins": 13,
     "milestones": 0,
-    "gifted_total": 24
+    "gifted_total": 34
    },
    "tiers": [
     {
      "tier": "ファンキーな錠連",
      "price": 490,
-     "confirmed_members": 64,
-     "estimated_members": 1286.0
+     "confirmed_members": 65,
+     "estimated_members": 1303.0
     }
    ],
    "revenue": {
-    "monthly_low": 400998,
-    "monthly_est": 400998,
-    "gift_once": 7484
+    "monthly_low": 406299,
+    "monthly_est": 406299,
+    "gift_once": 10602
    },
-   "avg_member_chatters": 275.7,
+   "avg_member_chatters": 278.1,
    "partial": true,
    "finalized": false
   }

@@ -3,26 +3,26 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31500,
- "fetched_at": "2026-11-30 06:46",
- "generated_at": "2026-11-30 06:46",
+ "fetched_at": "2026-11-30 12:32",
+ "generated_at": "2026-11-30 12:32",
  "period": {
-  "from": "2026-10-31 06:46",
-  "to": "2026-11-30 06:46",
+  "from": "2026-10-31 12:32",
+  "to": "2026-11-30 12:32",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 3,
- "unique_chatters": 70,
- "members_confirmed": 39,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 77,
+ "members_confirmed": 43,
  "member_classes": {
-  "unknown": 37,
+  "unknown": 41,
   "known": 2
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2
+   "members": 3
   },
   {
    "months": 2,
@@ -37,12 +37,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 3
+   "members": 4
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 18
+   "members": 20
   }
  ],
  "events": {
@@ -61,19 +61,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 37.0,
-   "estimated_members": 39.0,
+   "allocated_unknown": 41.0,
+   "estimated_members": 43.0,
    "monthly_net_confirmed": 624,
-   "monthly_net_estimated": 12161
+   "monthly_net_estimated": 13408
   }
  ],
  "revenue": {
-  "monthly_low": 12161,
-  "monthly_est": 12161,
+  "monthly_low": 13408,
+  "monthly_est": 13408,
   "gift_once": 0,
-  "total_low": 12161,
-  "total_est": 12161,
-  "paying_members": 39,
+  "total_low": 13408,
+  "total_est": 13408,
+  "paying_members": 43,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -251,6 +251,16 @@
    "member_chatters": 13,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "P-To97igTro",
+   "start": "2026-11-29 21:03",
+   "title": "【深夜ドライブイン】過去二回車で事故ってます。【瀬尾カザリ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 27,
+   "member_chatters": 20,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -277,18 +287,6 @@
    "members_level": "せおかざメンバーシップ",
    "like_count": 20,
    "view_count": null
-  },
-  {
-   "video_id": "P-To97igTro",
-   "start": "2026-11-29 00:00",
-   "title": "【深夜ドライブイン】過去二回車で事故ってます。【瀬尾カザリ / ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 39,
-   "view_count": 907
   }
  ],
  "members_only_content": [
@@ -426,23 +424,23 @@
     "from": "2026-11-01",
     "to": "2026-11-30"
    },
-   "streams_analyzed": 16,
-   "streams_missed": 3,
-   "unique_chatters": 69,
-   "members_confirmed": 38,
+   "streams_analyzed": 17,
+   "streams_missed": 2,
+   "unique_chatters": 77,
+   "members_confirmed": 43,
    "member_classes": {
-    "unknown": 36,
+    "unknown": 41,
     "known": 2
    },
-   "long_term_members": 21,
+   "long_term_members": 24,
    "badges": [
     {
      "months": 0,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
-     "members": 7
+     "members": 8
     },
     {
      "months": 6,
@@ -450,11 +448,11 @@
     },
     {
      "months": 12,
-     "members": 3
+     "members": 4
     },
     {
      "months": 24,
-     "members": 18
+     "members": 20
     }
    ],
    "events": {
@@ -468,15 +466,15 @@
      "tier": "せおかざメンバーシップ",
      "price": 490,
      "confirmed_members": 2,
-     "estimated_members": 38.0
+     "estimated_members": 43.0
     }
    ],
    "revenue": {
-    "monthly_low": 11849,
-    "monthly_est": 11849,
+    "monthly_low": 13408,
+    "monthly_est": 13408,
     "gift_once": 0
    },
-   "avg_member_chatters": 13.4,
+   "avg_member_chatters": 13.8,
    "partial": true,
    "finalized": false
   }
