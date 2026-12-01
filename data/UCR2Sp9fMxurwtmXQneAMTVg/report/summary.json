@@ -3,16 +3,16 @@
  "channel_id": "UCR2Sp9fMxurwtmXQneAMTVg",
  "handle": "@magomo_magomori",
  "subscribers": 14000,
- "fetched_at": "2026-12-01 19:59",
- "generated_at": "2026-12-01 19:59",
+ "fetched_at": "2026-12-02 06:44",
+ "generated_at": "2026-12-02 06:45",
  "period": {
-  "from": "2026-11-01 19:59",
-  "to": "2026-12-01 19:59",
+  "from": "2026-11-02 06:44",
+  "to": "2026-12-02 06:44",
   "days": 30
  },
  "streams_analyzed": 39,
- "streams_missed": 12,
- "unique_chatters": 678,
+ "streams_missed": 11,
+ "unique_chatters": 676,
  "members_confirmed": 151,
  "member_classes": {
   "unknown": 105,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Eviz8jadrvM",
-   "start": "2026-11-01 20:58",
-   "title": "【ナイト派】珍しいメンバーでオープン行くぞ～！【すぺしゃりて  / 新人vtuber  孫守まごも】スプラトゥーン3",
-   "kind": "配信",
-   "chatters": 71,
-   "member_chatters": 32,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "2t0TmukOaVA",
    "start": "2026-11-02 21:57",
@@ -472,6 +462,16 @@
    "member_chatters": 24,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "l3YbLx_o5wQ",
+   "start": "2026-12-01 16:13",
+   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖6日目！育て屋さんになりたい！！短め【 孫守まごも / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 56,
+   "member_chatters": 16,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -606,18 +606,6 @@
    "members_level": "",
    "like_count": 18,
    "view_count": null
-  },
-  {
-   "video_id": "l3YbLx_o5wQ",
-   "start": "2026-12-01 00:00",
-   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖6日目！育て屋さんになりたい！！短め【 孫守まごも / すぺしゃりて 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 203,
-   "view_count": 4235
   }
  ],
  "members_only_content": [
@@ -728,7 +716,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "",
-   "like_count": 23,
+   "like_count": 24,
    "view_count": null
   }
  ],
@@ -901,6 +889,66 @@
    },
    "avg_member_chatters": 26.0,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 56,
+   "members_confirmed": 16,
+   "member_classes": {
+    "unknown": 10,
+    "known": 6
+   },
+   "long_term_members": 6,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 4
+    },
+    {
+     "months": 12,
+     "members": 6
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "まごもをさらにかわいがる会",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 16.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 4989,
+    "monthly_est": 4989,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 16,
+   "partial": true,
    "finalized": false
   }
  ],

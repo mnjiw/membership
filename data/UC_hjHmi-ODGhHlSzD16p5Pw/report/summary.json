@@ -3,16 +3,16 @@
  "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
  "handle": "@Popo_Ieiri",
  "subscribers": 131000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:58",
+ "fetched_at": "2026-12-02 06:37",
+ "generated_at": "2026-12-02 06:38",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:37",
+  "to": "2026-12-02 06:37",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 1,
- "unique_chatters": 836,
+ "unique_chatters": 776,
  "members_confirmed": 119,
  "member_classes": {
   "unknown": 103,
@@ -48,12 +48,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 14
+   "members": 15
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 63
+   "members": 62
   }
  ],
  "events": {
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "bsoQjPCwKo8",
-   "start": "2026-11-01 21:00",
-   "title": "【BLEACH Mirrors High】BLEACHの新作アプリゲームが面白すぎる⁉原作者久保先生描き下ろしのキャラ15人⁉大ボリュームポポだああああああああ【家入ポポ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 184,
-   "member_chatters": 53,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Mjdh2Bn7axo",
    "start": "2026-11-03 19:57",
@@ -332,6 +322,16 @@
    "member_chatters": 42,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "C0feAX_1cMM",
+   "start": "2026-12-01 19:00",
+   "title": "【AmongUs3D】#黄泉ハル村 forever........ラストバトルポポだ！！【家入ポポ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 32,
+   "member_chatters": 20,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -556,6 +556,58 @@
    },
    "avg_member_chatters": 31.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 32,
+   "members_confirmed": 20,
+   "member_classes": {
+    "unknown": 18,
+    "known": 2
+   },
+   "long_term_members": 20,
+   "badges": [
+    {
+     "months": 12,
+     "members": 5
+    },
+    {
+     "months": 24,
+     "members": 2
+    },
+    {
+     "months": 36,
+     "members": 13
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ポポパーク",
+     "price": 490,
+     "confirmed_members": 2,
+     "estimated_members": 20.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 6236,
+    "monthly_est": 6236,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 20,
+   "partial": true,
    "finalized": false
   }
  ],

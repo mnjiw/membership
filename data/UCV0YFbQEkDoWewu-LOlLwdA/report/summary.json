@@ -3,19 +3,19 @@
  "channel_id": "UCV0YFbQEkDoWewu-LOlLwdA",
  "handle": "@MonicaMelodia",
  "subscribers": 29000,
- "fetched_at": "2026-12-01 20:00",
- "generated_at": "2026-12-01 20:00",
+ "fetched_at": "2026-12-02 06:49",
+ "generated_at": "2026-12-02 06:50",
  "period": {
-  "from": "2026-11-01 20:00",
-  "to": "2026-12-01 20:00",
+  "from": "2026-11-02 06:49",
+  "to": "2026-12-02 06:49",
   "days": 30
  },
- "streams_analyzed": 23,
+ "streams_analyzed": 24,
  "streams_missed": 3,
- "unique_chatters": 1665,
- "members_confirmed": 452,
+ "unique_chatters": 1711,
+ "members_confirmed": 454,
  "member_classes": {
-  "unknown": 370,
+  "unknown": 372,
   "known": 31,
   "gift": 51
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 112
+   "members": 113
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 77
+   "members": 78
   },
   {
    "months": 2,
@@ -52,10 +52,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 31,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 370.0,
-   "estimated_members": 401.0,
+   "allocated_unknown": 372.0,
+   "estimated_members": 403.0,
    "monthly_net_confirmed": 9666,
-   "monthly_net_estimated": 125039
+   "monthly_net_estimated": 125663
   },
   {
    "tier": "メロディア探偵事務所　探偵 Lv50",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 125039,
-  "monthly_est": 125039,
+  "monthly_low": 125663,
+  "monthly_est": 125663,
   "gift_once": 16838,
-  "total_low": 141877,
-  "total_est": 141877,
-  "paying_members": 401,
+  "total_low": 142501,
+  "total_est": 142501,
+  "paying_members": 403,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -335,6 +335,16 @@
    "member_chatters": 197,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "YKwxTwtKID4",
+   "start": "2026-12-01 18:00",
+   "title": "【ロマンシング サ・ガ3】【#3】 完全初見.ᐟ.ᐟ猫探偵、新たな冒険にでますっ.ᐟ.ᐟ ※ネタバレ注意【モニカ・メロディア / Varium】",
+   "kind": "配信",
+   "chatters": 401,
+   "member_chatters": 134,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -359,7 +369,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 402,
+   "like_count": 403,
    "view_count": null
   },
   {
@@ -371,7 +381,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 224,
+   "like_count": 225,
    "view_count": null
   }
  ],
@@ -393,7 +403,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 402,
+   "like_count": 403,
    "view_count": null
   },
   {
@@ -403,7 +413,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 224,
+   "like_count": 225,
    "view_count": null
   }
  ],
@@ -592,6 +602,76 @@
    },
    "avg_member_chatters": 135.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 401,
+   "members_confirmed": 134,
+   "member_classes": {
+    "unknown": 124,
+    "known": 10
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 17
+    },
+    {
+     "months": 1,
+     "members": 11
+    },
+    {
+     "months": 2,
+     "members": 106
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "メロディア探偵事務所　探偵 Lv1",
+     "price": 490,
+     "confirmed_members": 10,
+     "estimated_members": 134.0
+    },
+    {
+     "tier": "メロディア探偵事務所　探偵 Lv50",
+     "price": 1190,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "メロディア探偵事務所　探偵 Lv100",
+     "price": 2790,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "メロディア探偵事務所　探偵 Lv999",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 41784,
+    "monthly_est": 41784,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 134,
+   "partial": true,
    "finalized": false
   }
  ],

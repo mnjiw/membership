@@ -3,26 +3,26 @@
  "channel_id": "UCiMG6VdScBabPhJ1ZtaVmbw",
  "handle": "@nazunakaga",
  "subscribers": 502000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:58",
+ "fetched_at": "2026-12-02 06:39",
+ "generated_at": "2026-12-02 06:39",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:39",
+  "to": "2026-12-02 06:39",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 0,
- "unique_chatters": 2644,
- "members_confirmed": 482,
+ "unique_chatters": 2700,
+ "members_confirmed": 487,
  "member_classes": {
-  "unknown": 416,
-  "known": 66
+  "unknown": 418,
+  "known": 69
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 34
   },
   {
    "months": 1,
@@ -32,7 +32,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 46
+   "members": 47
   },
   {
    "months": 6,
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 97
+   "members": 98
   },
   {
    "months": 36,
@@ -57,7 +57,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 50
+   "members": 52
   },
   {
    "months": 60,
@@ -66,8 +66,8 @@
   }
  ],
  "events": {
-  "new_members": 18,
-  "rejoins": 6,
+  "new_members": 19,
+  "rejoins": 8,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -79,32 +79,32 @@
    "tier": "なずなの下僕",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 57,
-   "share_of_confirmed_pct": 86.4,
-   "allocated_unknown": 359.3,
-   "estimated_members": 416.3,
-   "monthly_net_confirmed": 17774,
-   "monthly_net_estimated": 129801
+   "confirmed_members": 59,
+   "share_of_confirmed_pct": 85.5,
+   "allocated_unknown": 357.4,
+   "estimated_members": 416.4,
+   "monthly_net_confirmed": 18397,
+   "monthly_net_estimated": 129847
   },
   {
    "tier": "なずなのあいじん候補",
    "price": 2790,
    "net_per_member": 1775.5,
-   "confirmed_members": 9,
-   "share_of_confirmed_pct": 13.6,
-   "allocated_unknown": 56.7,
-   "estimated_members": 65.7,
-   "monthly_net_confirmed": 15979,
-   "monthly_net_estimated": 116696
+   "confirmed_members": 10,
+   "share_of_confirmed_pct": 14.5,
+   "allocated_unknown": 60.6,
+   "estimated_members": 70.6,
+   "monthly_net_confirmed": 17755,
+   "monthly_net_estimated": 125311
   }
  ],
  "revenue": {
-  "monthly_low": 163469,
-  "monthly_est": 246497,
+  "monthly_low": 166492,
+  "monthly_est": 255158,
   "gift_once": 0,
-  "total_low": 163469,
-  "total_est": 246497,
-  "paying_members": 482,
+  "total_low": 166492,
+  "total_est": 255158,
+  "paying_members": 487,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -310,6 +310,16 @@
    "kind": "配信",
    "chatters": 325,
    "member_chatters": 89,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "3GevhE8Sb4s",
+   "start": "2026-12-01 18:55",
+   "title": "【Rust】ぶっ部活！？でストリーマーRust【ぶいすぽ/花芽なずな】",
+   "kind": "配信",
+   "chatters": 232,
+   "member_chatters": 111,
    "new_members": 1,
    "gifted_total": 0
   }
@@ -547,6 +557,88 @@
    },
    "avg_member_chatters": 123,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 232,
+   "members_confirmed": 111,
+   "member_classes": {
+    "known": 12,
+    "unknown": 99
+   },
+   "long_term_members": 94,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 5
+    },
+    {
+     "months": 6,
+     "members": 7
+    },
+    {
+     "months": 12,
+     "members": 25
+    },
+    {
+     "months": 24,
+     "members": 35
+    },
+    {
+     "months": 36,
+     "members": 12
+    },
+    {
+     "months": 48,
+     "members": 13
+    },
+    {
+     "months": 60,
+     "members": 9
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 2,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "なずなの下僕",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 74.0
+    },
+    {
+     "tier": "なずなのあいじん候補",
+     "price": 2790,
+     "confirmed_members": 4,
+     "estimated_members": 37.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 40466,
+    "monthly_est": 88766,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 111,
+   "partial": true,
    "finalized": false
   }
  ],

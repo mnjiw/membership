@@ -3,19 +3,19 @@
  "channel_id": "UCFaGKEDWe9_jOmWMsyatxSw",
  "handle": "@MukuroOwarino",
  "subscribers": 34700,
- "fetched_at": "2026-12-01 19:59",
- "generated_at": "2026-12-01 19:59",
+ "fetched_at": "2026-12-02 06:43",
+ "generated_at": "2026-12-02 06:43",
  "period": {
-  "from": "2026-11-01 19:59",
-  "to": "2026-12-01 19:59",
+  "from": "2026-11-02 06:43",
+  "to": "2026-12-02 06:43",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 1,
- "unique_chatters": 650,
- "members_confirmed": 175,
+ "unique_chatters": 605,
+ "members_confirmed": 167,
  "member_classes": {
-  "unknown": 126,
+  "unknown": 118,
   "known": 12,
   "gift": 37
  },
@@ -23,38 +23,38 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 55
+   "members": 53
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 13
+   "members": 11
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 12
+   "members": 11
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 17
+   "members": 16
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 42
+   "members": 39
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 36
+   "members": 37
   }
  ],
  "events": {
-  "new_members": 3,
+  "new_members": 2,
   "rejoins": 0,
-  "milestones": 4,
+  "milestones": 1,
   "gift_purchases": 4,
   "gifted_total": 151,
   "gift_redemptions": 37
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 126.0,
-   "estimated_members": 138.0,
+   "allocated_unknown": 118.0,
+   "estimated_members": 130.0,
    "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 43031
+   "monthly_net_estimated": 40536
   }
  ],
  "revenue": {
-  "monthly_low": 43031,
-  "monthly_est": 43031,
+  "monthly_low": 40536,
+  "monthly_est": 40536,
   "gift_once": 47085,
-  "total_low": 90115,
-  "total_est": 90115,
-  "paying_members": 138,
+  "total_low": 87621,
+  "total_est": 87621,
+  "paying_members": 130,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Y0aPEjLUTFo",
-   "start": "2026-11-01 23:01",
-   "title": "♰ 誕生日カウントダウン ♰ 告知あり！！！むくろの3回目のお誕生日がくる～～～！！！【 #終末むくろ / #すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 183,
-   "member_chatters": 82,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "KtaM5t2rkbI",
    "start": "2026-11-02 20:32",
@@ -327,6 +317,16 @@
    "member_chatters": 61,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "e8bzpi0L7Bo",
+   "start": "2026-12-01 17:00",
+   "title": "♰ #PR #アズールプロミリア ♰ ガチャ引いてストーリーも進める♩並走バトルDAY2いくぞー！【 #終末むくろ / #すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 55,
+   "member_chatters": 31,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -536,6 +536,70 @@
    },
    "avg_member_chatters": 40.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 55,
+   "members_confirmed": 31,
+   "member_classes": {
+    "unknown": 28,
+    "known": 3
+   },
+   "long_term_members": 23,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 14
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "むくろの冥土さん",
+     "price": 490,
+     "confirmed_members": 3,
+     "estimated_members": 31.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 9666,
+    "monthly_est": 9666,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 31,
+   "partial": true,
    "finalized": false
   }
  ],

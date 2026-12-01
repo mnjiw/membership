@@ -3,61 +3,61 @@
  "channel_id": "UCrV1Hf5r8P148idjoSfrGEQ",
  "handle": "@結城さくな",
  "subscribers": 1090000,
- "fetched_at": "2026-12-01 06:45",
- "generated_at": "2026-12-01 06:51",
+ "fetched_at": "2026-12-02 06:49",
+ "generated_at": "2026-12-02 06:53",
  "period": {
-  "from": "2026-11-01 06:45",
-  "to": "2026-12-01 06:45",
+  "from": "2026-11-02 06:49",
+  "to": "2026-12-02 06:49",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 11942,
- "members_confirmed": 2714,
+ "unique_chatters": 11762,
+ "members_confirmed": 2971,
  "member_classes": {
-  "unknown": 2635,
-  "known": 74,
-  "gift": 5
+  "unknown": 2855,
+  "known": 86,
+  "gift": 30
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 60
+   "members": 87
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 36
+   "members": 39
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 89
+   "members": 96
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 114
+   "members": 125
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 553
+   "members": 543
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1862
+   "members": 2081
   }
  ],
  "events": {
-  "new_members": 12,
-  "rejoins": 25,
+  "new_members": 14,
+  "rejoins": 29,
   "milestones": 0,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "gift_purchases": 3,
+  "gifted_total": 30,
+  "gift_redemptions": 30
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "さくなだふぁみりあ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 74,
+   "confirmed_members": 86,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2635.0,
-   "estimated_members": 2709.0,
-   "monthly_net_confirmed": 23075,
-   "monthly_net_estimated": 844715
+   "allocated_unknown": 2855.0,
+   "estimated_members": 2941.0,
+   "monthly_net_confirmed": 26816,
+   "monthly_net_estimated": 917057
   }
  ],
  "revenue": {
-  "monthly_low": 844715,
-  "monthly_est": 844715,
-  "gift_once": 1559,
-  "total_low": 846275,
-  "total_est": 846275,
-  "paying_members": 2709,
+  "monthly_low": 917057,
+  "monthly_est": 917057,
+  "gift_once": 9355,
+  "total_low": 926412,
+  "total_est": 926412,
+  "paying_members": 2941,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "KvsjV5UKmdg",
-   "start": "2026-11-01 19:01",
-   "title": "【ブルアカ】はじめてのガチャの時間だああああああああああああ！！！！！！！！！",
-   "kind": "配信",
-   "chatters": 2353,
-   "member_chatters": 803,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "LoKNvMQGPTI",
    "start": "2026-11-07 12:03",
@@ -237,6 +227,16 @@
    "member_chatters": 1390,
    "new_members": 4,
    "gifted_total": 0
+  },
+  {
+   "video_id": "MiILAXDsVUA",
+   "start": "2026-12-01 23:01",
+   "title": "I really want to celebrate your birthday with you!",
+   "kind": "配信",
+   "chatters": 2925,
+   "member_chatters": 1524,
+   "new_members": 3,
+   "gifted_total": 25
   }
  ],
  "missed_streams": [
@@ -249,7 +249,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1897,
+   "like_count": 1899,
    "view_count": null
   }
  ],
@@ -261,7 +261,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1897,
+   "like_count": 1899,
    "view_count": null
   }
  ],
@@ -442,6 +442,71 @@
    },
    "avg_member_chatters": 801.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 2925,
+   "members_confirmed": 1524,
+   "member_classes": {
+    "unknown": 1467,
+    "known": 32,
+    "gift": 25
+   },
+   "long_term_members": 1363,
+   "badges": [
+    {
+     "months": 0,
+     "members": 35
+    },
+    {
+     "months": 1,
+     "members": 14
+    },
+    {
+     "months": 2,
+     "members": 48
+    },
+    {
+     "months": 6,
+     "members": 64
+    },
+    {
+     "months": 12,
+     "members": 218
+    },
+    {
+     "months": 24,
+     "members": 1145
+    }
+   ],
+   "events": {
+    "new_members": 3,
+    "rejoins": 5,
+    "milestones": 0,
+    "gifted_total": 25
+   },
+   "tiers": [
+    {
+     "tier": "さくなだふぁみりあ",
+     "price": 490,
+     "confirmed_members": 32,
+     "estimated_members": 1499.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 467415,
+    "monthly_est": 467415,
+    "gift_once": 7795
+   },
+   "avg_member_chatters": 1524,
+   "partial": true,
    "finalized": false
   }
  ],

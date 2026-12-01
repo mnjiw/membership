@@ -3,16 +3,16 @@
  "channel_id": "UCzhJ4os46kPnx3FCBdQ2oog",
  "handle": "@mumu_yumemi",
  "subscribers": 20200,
- "fetched_at": "2026-12-01 19:59",
- "generated_at": "2026-12-01 19:59",
+ "fetched_at": "2026-12-02 06:44",
+ "generated_at": "2026-12-02 06:45",
  "period": {
-  "from": "2026-11-01 19:59",
-  "to": "2026-12-01 19:59",
+  "from": "2026-11-02 06:44",
+  "to": "2026-12-02 06:44",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 24,
  "streams_missed": 7,
- "unique_chatters": 1297,
+ "unique_chatters": 1330,
  "members_confirmed": 340,
  "member_classes": {
   "known": 48,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 151
+   "members": 150
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 52
+   "members": 53
   },
   {
    "months": 6,
@@ -313,6 +313,26 @@
    "member_chatters": 88,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "0Dtob7IjMK8",
+   "start": "2026-12-01 13:03",
+   "title": "【  #アズールプロミリア /  #PR 】話題のアズールプロミリアをプレイ！攻略最前線チャンネルはここ！✨( 並走バトル Day2) 【 夢見むむ / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 146,
+   "member_chatters": 52,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "qrig3XBprx4",
+   "start": "2026-12-02 01:00",
+   "title": "【 #アズールプロミリア  】話題の最新作！攻略最前線チャンネルはここ！２枠目✨【 夢見むむ / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 49,
+   "member_chatters": 29,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -397,7 +417,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "👑夢見むむグランドルート👑",
-   "like_count": 29,
+   "like_count": 30,
    "view_count": null
   }
  ],
@@ -459,7 +479,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "👑夢見むむグランドルート👑",
-   "like_count": 29,
+   "like_count": 30,
    "view_count": null
   }
  ],
@@ -644,6 +664,72 @@
    },
    "avg_member_chatters": 81.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 152,
+   "members_confirmed": 53,
+   "member_classes": {
+    "unknown": 41,
+    "known": 12
+   },
+   "long_term_members": 16,
+   "badges": [
+    {
+     "months": 0,
+     "members": 7
+    },
+    {
+     "months": 1,
+     "members": 4
+    },
+    {
+     "months": 2,
+     "members": 11
+    },
+    {
+     "months": 6,
+     "members": 15
+    },
+    {
+     "months": 12,
+     "members": 16
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "💜夢見むむルート💜",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 26.5
+    },
+    {
+     "tier": "👑夢見むむグランドルート👑",
+     "price": 1990,
+     "confirmed_members": 6,
+     "estimated_members": 26.5
+    }
+   ],
+   "revenue": {
+    "monthly_low": 22254,
+    "monthly_est": 41822,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 40.5,
+   "partial": true,
    "finalized": false
   }
  ],

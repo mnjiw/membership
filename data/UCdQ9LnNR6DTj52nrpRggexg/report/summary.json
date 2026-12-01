@@ -3,27 +3,27 @@
  "channel_id": "UCdQ9LnNR6DTj52nrpRggexg",
  "handle": "@SerenadeOxblood",
  "subscribers": 124000,
- "fetched_at": "2026-12-01 06:43",
- "generated_at": "2026-12-01 06:46",
+ "fetched_at": "2026-12-02 06:48",
+ "generated_at": "2026-12-02 06:48",
  "period": {
-  "from": "2026-11-01 06:43",
-  "to": "2026-12-01 06:43",
+  "from": "2026-11-02 06:48",
+  "to": "2026-12-02 06:48",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 1,
- "unique_chatters": 1808,
- "members_confirmed": 455,
+ "streams_analyzed": 12,
+ "streams_missed": 2,
+ "unique_chatters": 1793,
+ "members_confirmed": 445,
  "member_classes": {
   "unknown": 215,
   "known": 31,
-  "gift": 209
+  "gift": 199
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 218
+   "members": 208
   },
   {
    "months": 1,
@@ -53,11 +53,11 @@
  ],
  "events": {
   "new_members": 11,
-  "rejoins": 16,
+  "rejoins": 15,
   "milestones": 0,
-  "gift_purchases": 14,
-  "gifted_total": 211,
-  "gift_redemptions": 209
+  "gift_purchases": 13,
+  "gifted_total": 201,
+  "gift_redemptions": 199
  },
  "tiers_configured": true,
  "tiers": [
@@ -109,9 +109,9 @@
  "revenue": {
   "monthly_low": 77153,
   "monthly_est": 80242,
-  "gift_once": 65794,
-  "total_low": 142946,
-  "total_est": 146036,
+  "gift_once": 62675,
+  "total_low": 139828,
+  "total_est": 142918,
   "paying_members": 246,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Lo9A7ZNgvQw",
-   "start": "2026-11-01 23:00",
-   "title": "【#歌枠/#KARAOKE】Singing Stream !! 11月最初の安眠歌枠‪🌙*·̩͙【セレナーデ・オックスブラッド/Varium】",
-   "kind": "配信",
-   "chatters": 194,
-   "member_chatters": 96,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "A7zATNB9gIY",
    "start": "2026-11-03 17:46",
@@ -264,6 +254,18 @@
    "members_level": "",
    "like_count": 149,
    "view_count": null
+  },
+  {
+   "video_id": "zh27tnu_sUE",
+   "start": "2026-12-01 21:01",
+   "title": "【メン限】飲酒雑談しませう🍻【セレナーデ・オックスブラッド/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 186,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -275,6 +277,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 149,
+   "view_count": null
+  },
+  {
+   "video_id": "zh27tnu_sUE",
+   "start": "2026-12-01 21:01",
+   "title": "【メン限】飲酒雑談しませう🍻【セレナーデ・オックスブラッド/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 186,
    "view_count": null
   }
  ],

@@ -3,29 +3,29 @@
  "channel_id": "UCTMgd9qnUD9qKBX5oTtD6ug",
  "handle": "@virtual_obachan",
  "subscribers": 313000,
- "fetched_at": "2026-12-01 06:47",
- "generated_at": "2026-12-01 06:47",
+ "fetched_at": "2026-12-02 06:51",
+ "generated_at": "2026-12-02 06:52",
  "period": {
-  "from": "2026-11-01 06:47",
-  "to": "2026-12-01 06:47",
+  "from": "2026-11-02 06:51",
+  "to": "2026-12-02 06:51",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 0,
- "unique_chatters": 3145,
- "members_confirmed": 70,
+ "unique_chatters": 3109,
+ "members_confirmed": 72,
  "member_classes": {
-  "unknown": 70
+  "unknown": 72
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 70
+   "members": 72
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
   "milestones": 8,
   "gift_purchases": 0,
@@ -40,19 +40,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 0,
    "share_of_confirmed_pct": "",
-   "allocated_unknown": 70.0,
-   "estimated_members": 70.0,
+   "allocated_unknown": 72.0,
+   "estimated_members": 72.0,
    "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 21827
+   "monthly_net_estimated": 22451
   }
  ],
  "revenue": {
-  "monthly_low": 21827,
-  "monthly_est": 21827,
+  "monthly_low": 22451,
+  "monthly_est": 22451,
   "gift_once": 0,
-  "total_low": 21827,
-  "total_est": 21827,
-  "paying_members": 70,
+  "total_low": 22451,
+  "total_est": 22451,
+  "paying_members": 72,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -61,16 +61,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "RlN3-w3d4Ag",
-   "start": "2026-11-01 06:59",
-   "title": "【犬の日】おはようバーチャルおばあちゃん【2026年11月1日号】",
-   "kind": "配信",
-   "chatters": 517,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "htlRSLZwUV4",
    "start": "2026-11-03 21:00",
@@ -189,6 +179,16 @@
    "chatters": 479,
    "member_chatters": 14,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Xnz4VT7m1es",
+   "start": "2026-12-01 21:00",
+   "title": "バーチャルおばあちゃんがはじめて時のオカリナ～魂の神殿攻略篇～【ゼルダの伝説 時のオカリナ】#6",
+   "kind": "配信",
+   "chatters": 575,
+   "member_chatters": 21,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -313,6 +313,49 @@
    },
    "avg_member_chatters": 19.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 575,
+   "members_confirmed": 21,
+   "member_classes": {
+    "unknown": 21
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 21
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "メンバーシップ",
+     "price": 490,
+     "confirmed_members": 0,
+     "estimated_members": 21.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 6548,
+    "monthly_est": 6548,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 21,
+   "partial": true,
    "finalized": false
   }
  ],

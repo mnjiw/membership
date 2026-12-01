@@ -3,37 +3,37 @@
  "channel_id": "UCp6993wxpyDPHUpavwDFqgg",
  "handle": "@TokinoSora",
  "subscribers": 1360000,
- "fetched_at": "2026-12-01 06:18",
- "generated_at": "2026-12-01 06:19",
+ "fetched_at": "2026-12-02 06:18",
+ "generated_at": "2026-12-02 06:19",
  "period": {
-  "from": "2026-11-01 06:18",
-  "to": "2026-12-01 06:18",
+  "from": "2026-11-02 06:18",
+  "to": "2026-12-02 06:18",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 6364,
- "members_confirmed": 2443,
+ "unique_chatters": 6451,
+ "members_confirmed": 2463,
  "member_classes": {
-  "known": 471,
-  "unknown": 1592,
-  "gift": 380
+  "known": 479,
+  "unknown": 1599,
+  "gift": 385
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 492
+   "members": 497
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 44
+   "members": 45
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 201
+   "members": 199
   },
   {
    "months": 6,
@@ -43,31 +43,31 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 313
+   "members": 315
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 271
+   "members": 276
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 249
+   "members": 254
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 579
+   "members": 583
   }
  ],
  "events": {
-  "new_members": 66,
+  "new_members": 67,
   "rejoins": 35,
-  "milestones": 192,
-  "gift_purchases": 54,
-  "gifted_total": 398,
-  "gift_redemptions": 380
+  "milestones": 199,
+  "gift_purchases": 56,
+  "gifted_total": 453,
+  "gift_redemptions": 385
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,21 +75,21 @@
    "tier": "そらとも",
    "price": 290,
    "net_per_member": 184.5,
-   "confirmed_members": 471,
+   "confirmed_members": 479,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1592.0,
-   "estimated_members": 2063.0,
-   "monthly_net_confirmed": 86921,
-   "monthly_net_estimated": 380717
+   "allocated_unknown": 1599.0,
+   "estimated_members": 2078.0,
+   "monthly_net_confirmed": 88397,
+   "monthly_net_estimated": 383485
   }
  ],
  "revenue": {
-  "monthly_low": 380717,
-  "monthly_est": 380717,
-  "gift_once": 73449,
-  "total_low": 454166,
-  "total_est": 454166,
-  "paying_members": 2063,
+  "monthly_low": 383485,
+  "monthly_est": 383485,
+  "gift_once": 83599,
+  "total_low": 467085,
+  "total_est": 467085,
+  "paying_members": 2078,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -247,6 +247,16 @@
    "member_chatters": 466,
    "new_members": 1,
    "gifted_total": 5
+  },
+  {
+   "video_id": "0YJgrg9Cgsc",
+   "start": "2026-12-01 23:03",
+   "title": "[Recap Stream] Grand Reception ~An Invitation Filled with Gratitude~ [Tokino Sora/hololive]",
+   "kind": "配信",
+   "chatters": 774,
+   "member_chatters": 517,
+   "new_members": 1,
+   "gifted_total": 55
   }
  ],
  "missed_streams": [],
@@ -471,6 +481,79 @@
    },
    "avg_member_chatters": 578.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 774,
+   "members_confirmed": 517,
+   "member_classes": {
+    "unknown": 390,
+    "known": 122,
+    "gift": 5
+   },
+   "long_term_members": 387,
+   "badges": [
+    {
+     "months": 0,
+     "members": 22
+    },
+    {
+     "months": 1,
+     "members": 6
+    },
+    {
+     "months": 2,
+     "members": 29
+    },
+    {
+     "months": 6,
+     "members": 73
+    },
+    {
+     "months": 12,
+     "members": 70
+    },
+    {
+     "months": 24,
+     "members": 81
+    },
+    {
+     "months": 36,
+     "members": 65
+    },
+    {
+     "months": 48,
+     "members": 171
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 7,
+    "gifted_total": 55
+   },
+   "tiers": [
+    {
+     "tier": "そらとも",
+     "price": 290,
+     "confirmed_members": 122,
+     "estimated_members": 512.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 94487,
+    "monthly_est": 94487,
+    "gift_once": 10150
+   },
+   "avg_member_chatters": 517,
+   "partial": true,
    "finalized": false
   }
  ],

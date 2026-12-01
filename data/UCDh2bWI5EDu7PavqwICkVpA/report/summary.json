@@ -3,16 +3,16 @@
  "channel_id": "UCDh2bWI5EDu7PavqwICkVpA",
  "handle": "@Mico_Sekishiro",
  "subscribers": 112000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:58",
+ "fetched_at": "2026-12-02 06:36",
+ "generated_at": "2026-12-02 06:37",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:36",
+  "to": "2026-12-02 06:36",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 497,
+ "unique_chatters": 510,
  "members_confirmed": 150,
  "member_classes": {
   "unknown": 140,
@@ -58,7 +58,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 2,
-  "milestones": 6,
+  "milestones": 7,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -251,6 +251,16 @@
    "member_chatters": 59,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "IlIZx5cur40",
+   "start": "2026-12-01 18:01",
+   "title": "【 魔法少女ノ魔女裁判┆#12 】今度があると思ってはいけないんだよね....。【 堰代ミコ / ななしいんく 】",
+   "kind": "配信",
+   "chatters": 156,
+   "member_chatters": 67,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -263,7 +273,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
-   "like_count": 110,
+   "like_count": 113,
    "view_count": null
   }
  ],
@@ -275,7 +285,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
-   "like_count": 110,
+   "like_count": 113,
    "view_count": null
   }
  ],
@@ -475,6 +485,70 @@
    },
    "avg_member_chatters": 71.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 156,
+   "members_confirmed": 67,
+   "member_classes": {
+    "unknown": 59,
+    "known": 8
+   },
+   "long_term_members": 63,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 5
+    },
+    {
+     "months": 24,
+     "members": 10
+    },
+    {
+     "months": 36,
+     "members": 9
+    },
+    {
+     "months": 48,
+     "members": 39
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 67.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 20892,
+    "monthly_est": 20892,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 67,
+   "partial": true,
    "finalized": false
   }
  ],

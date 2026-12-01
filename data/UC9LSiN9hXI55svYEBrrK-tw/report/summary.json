@@ -3,53 +3,53 @@
  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
  "handle": "@IsakiRiona",
  "subscribers": 547000,
- "fetched_at": "2026-12-01 06:29",
- "generated_at": "2026-12-01 06:29",
+ "fetched_at": "2026-12-02 06:30",
+ "generated_at": "2026-12-02 06:33",
  "period": {
-  "from": "2026-11-01 06:29",
-  "to": "2026-12-01 06:29",
+  "from": "2026-11-02 06:30",
+  "to": "2026-12-02 06:30",
   "days": 30
  },
  "streams_analyzed": 22,
  "streams_missed": 1,
- "unique_chatters": 11925,
- "members_confirmed": 2755,
+ "unique_chatters": 11736,
+ "members_confirmed": 2753,
  "member_classes": {
-  "unknown": 1914,
-  "known": 449,
+  "unknown": 1911,
+  "known": 450,
   "gift": 392
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 578
+   "members": 576
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 80
+   "members": 78
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 371
+   "members": 345
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 740
+   "members": 748
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 986
+   "members": 1006
   }
  ],
  "events": {
-  "new_members": 77,
-  "rejoins": 21,
-  "milestones": 273,
+  "new_members": 72,
+  "rejoins": 19,
+  "milestones": 275,
   "gift_purchases": 76,
   "gifted_total": 725,
   "gift_redemptions": 392
@@ -60,21 +60,21 @@
    "tier": "響咲連合の溜まり場",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 449,
+   "confirmed_members": 450,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1914.0,
-   "estimated_members": 2363.0,
-   "monthly_net_confirmed": 140006,
-   "monthly_net_estimated": 736826
+   "allocated_unknown": 1911.0,
+   "estimated_members": 2361.0,
+   "monthly_net_confirmed": 140318,
+   "monthly_net_estimated": 736203
   }
  ],
  "revenue": {
-  "monthly_low": 736826,
-  "monthly_est": 736826,
+  "monthly_low": 736203,
+  "monthly_est": 736203,
   "gift_once": 226068,
-  "total_low": 962895,
-  "total_est": 962895,
-  "paying_members": 2363,
+  "total_low": 962271,
+  "total_est": 962271,
+  "paying_members": 2361,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Aj_IjmDH-qU",
-   "start": "2026-11-01 21:45",
-   "title": "【Dead by Daylight】人生初DBD✨愛しのアート・ザ・クラウン【ホロライブ  響咲リオナ】",
-   "kind": "配信",
-   "chatters": 1458,
-   "member_chatters": 604,
-   "new_members": 10,
-   "gifted_total": 5
-  },
   {
    "video_id": "Ke6CFcvkmpY",
    "start": "2026-11-02 20:31",
@@ -302,6 +292,16 @@
    "member_chatters": 563,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "zV1ERf0BbR0",
+   "start": "2026-12-01 22:00",
+   "title": "【Hammer these nails】病み上がりなので釘１万本打ちます・・・【ホロライブ  響咲リオナ】",
+   "kind": "配信",
+   "chatters": 1499,
+   "member_chatters": 777,
+   "new_members": 5,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -503,6 +503,67 @@
    },
    "avg_member_chatters": 640.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1499,
+   "members_confirmed": 777,
+   "member_classes": {
+    "unknown": 597,
+    "known": 175,
+    "gift": 5
+   },
+   "long_term_members": 369,
+   "badges": [
+    {
+     "months": 0,
+     "members": 64
+    },
+    {
+     "months": 1,
+     "members": 26
+    },
+    {
+     "months": 2,
+     "members": 82
+    },
+    {
+     "months": 6,
+     "members": 236
+    },
+    {
+     "months": 12,
+     "members": 369
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 2,
+    "milestones": 7,
+    "gifted_total": 5
+   },
+   "tiers": [
+    {
+     "tier": "響咲連合の溜まり場",
+     "price": 490,
+     "confirmed_members": 175,
+     "estimated_members": 772.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 240724,
+    "monthly_est": 240724,
+    "gift_once": 1559
+   },
+   "avg_member_chatters": 777,
+   "partial": true,
    "finalized": false
   }
  ],

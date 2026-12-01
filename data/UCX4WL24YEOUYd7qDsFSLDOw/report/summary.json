@@ -3,11 +3,11 @@
  "channel_id": "UCX4WL24YEOUYd7qDsFSLDOw",
  "handle": "@YanoKuromu",
  "subscribers": 634000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:59",
+ "fetched_at": "2026-12-02 06:40",
+ "generated_at": "2026-12-02 06:40",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:40",
+  "to": "2026-12-02 06:40",
   "days": 30
  },
  "streams_analyzed": 12,
@@ -211,18 +211,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "UfRhjQXmIjc",
-   "start": "2026-11-01 22:10",
-   "title": "〖 メン限 〗おんせんさいこうだぜ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ほね組",
-   "like_count": 252,
-   "view_count": null
-  },
-  {
    "video_id": "kggTT-YbEqM",
    "start": "2026-11-11 00:55",
    "title": "〖 メン限 〗おーい。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
@@ -267,22 +255,24 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ほね組",
-   "like_count": 247,
+   "like_count": 248,
+   "view_count": null
+  },
+  {
+   "video_id": "t5EEFz28bvI",
+   "start": "2026-12-01 22:48",
+   "title": "〖 メン限 〗スキンケアたーいむ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "ほね組",
+   "like_count": 211,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "UfRhjQXmIjc",
-   "start": "2026-11-01 22:10",
-   "title": "〖 メン限 〗おんせんさいこうだぜ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ほね組",
-   "like_count": 252,
-   "view_count": null
-  },
-  {
    "video_id": "kggTT-YbEqM",
    "start": "2026-11-11 00:55",
    "title": "〖 メン限 〗おーい。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
@@ -319,7 +309,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ほね組",
-   "like_count": 247,
+   "like_count": 248,
+   "view_count": null
+  },
+  {
+   "video_id": "t5EEFz28bvI",
+   "start": "2026-12-01 22:48",
+   "title": "〖 メン限 〗スキンケアたーいむ。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "ほね組",
+   "like_count": 211,
    "view_count": null
   }
  ],
@@ -514,10 +514,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-01"
+    "to": "2026-12-02"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 231,
    "members_confirmed": 149,
    "member_classes": {

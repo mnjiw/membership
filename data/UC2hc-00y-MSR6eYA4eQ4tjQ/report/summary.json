@@ -3,20 +3,20 @@
  "channel_id": "UC2hc-00y-MSR6eYA4eQ4tjQ",
  "handle": "@Rene_Ryugasaki",
  "subscribers": 250000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:58",
+ "fetched_at": "2026-12-02 06:37",
+ "generated_at": "2026-12-02 06:37",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:37",
+  "to": "2026-12-02 06:37",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 0,
- "unique_chatters": 1306,
- "members_confirmed": 174,
+ "unique_chatters": 1377,
+ "members_confirmed": 176,
  "member_classes": {
-  "unknown": 159,
-  "known": 15
+  "unknown": 160,
+  "known": 16
  },
  "badges": [
   {
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 36
+   "members": 37
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 34
+   "members": 35
   },
   {
    "months": 36,
@@ -58,7 +58,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 2,
-  "milestones": 5,
+  "milestones": 6,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,21 +69,21 @@
    "tier": "きりん組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 15,
+   "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 159.0,
-   "estimated_members": 174.0,
-   "monthly_net_confirmed": 4677,
-   "monthly_net_estimated": 54256
+   "allocated_unknown": 160.0,
+   "estimated_members": 176.0,
+   "monthly_net_confirmed": 4989,
+   "monthly_net_estimated": 54880
   }
  ],
  "revenue": {
-  "monthly_low": 54256,
-  "monthly_est": 54256,
+  "monthly_low": 54880,
+  "monthly_est": 54880,
   "gift_once": 0,
-  "total_low": 54256,
-  "total_est": 54256,
-  "paying_members": 174,
+  "total_low": 54880,
+  "total_est": 54880,
+  "paying_members": 176,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -259,6 +259,16 @@
    "kind": "配信",
    "chatters": 313,
    "member_chatters": 47,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "AOvdzi8bMIM",
+   "start": "2026-12-01 16:00",
+   "title": "【ドラクエV】人生初のドラクエ「ドラゴンクエスト5 天空の花嫁」初見実況プレイ #2【龍ヶ崎リン / ななしいんく】",
+   "kind": "配信",
+   "chatters": 293,
+   "member_chatters": 36,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -460,6 +470,66 @@
    },
    "avg_member_chatters": 40.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 293,
+   "members_confirmed": 36,
+   "member_classes": {
+    "unknown": 30,
+    "known": 6
+   },
+   "long_term_members": 33,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 4
+    },
+    {
+     "months": 24,
+     "members": 11
+    },
+    {
+     "months": 36,
+     "members": 18
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "きりん組",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 36.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 11225,
+    "monthly_est": 11225,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 36,
+   "partial": true,
    "finalized": false
   }
  ],

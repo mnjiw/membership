@@ -3,56 +3,56 @@
  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
  "handle": "@usadapekora",
  "subscribers": 2800000,
- "fetched_at": "2026-12-01 06:19",
- "generated_at": "2026-12-01 06:26",
+ "fetched_at": "2026-12-02 06:21",
+ "generated_at": "2026-12-02 06:26",
  "period": {
-  "from": "2026-11-01 06:19",
-  "to": "2026-12-01 06:19",
+  "from": "2026-11-02 06:21",
+  "to": "2026-12-02 06:21",
   "days": 30
  },
- "streams_analyzed": 38,
+ "streams_analyzed": 37,
  "streams_missed": 1,
- "unique_chatters": 32669,
- "members_confirmed": 7244,
+ "unique_chatters": 32746,
+ "members_confirmed": 7285,
  "member_classes": {
-  "unknown": 6201,
-  "known": 240,
-  "gift": 803
+  "unknown": 6221,
+  "known": 251,
+  "gift": 813
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 939
+   "members": 949
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 85
+   "members": 90
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 365
+   "members": 362
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 620
+   "members": 623
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 5235
+   "members": 5261
   }
  ],
  "events": {
-  "new_members": 84,
-  "rejoins": 80,
+  "new_members": 86,
+  "rejoins": 87,
   "milestones": 0,
   "gift_purchases": 124,
-  "gifted_total": 958,
-  "gift_redemptions": 803
+  "gifted_total": 963,
+  "gift_redemptions": 813
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "兎田ふぁみりあ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 240,
+   "confirmed_members": 251,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 6201.0,
-   "estimated_members": 6441.0,
-   "monthly_net_confirmed": 74836,
-   "monthly_net_estimated": 2008421
+   "allocated_unknown": 6221.0,
+   "estimated_members": 6472.0,
+   "monthly_net_confirmed": 78266,
+   "monthly_net_estimated": 2018087
   }
  ],
  "revenue": {
-  "monthly_low": 2008421,
-  "monthly_est": 2008421,
-  "gift_once": 298722,
-  "total_low": 2307143,
-  "total_est": 2307143,
-  "paying_members": 6441,
+  "monthly_low": 2018087,
+  "monthly_est": 2018087,
+  "gift_once": 300281,
+  "total_low": 2318368,
+  "total_est": 2318368,
+  "paying_members": 6472,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "03g_7timbg4",
-   "start": "2026-11-01 18:00",
-   "title": "【BLEACH Mirrors High】ブリーチ新作ゲームきｔら✨ぺこらはどの隊に入隊する？ぺこ！千年血戦篇のその後？！【兎田ぺこら/ホロライブ】",
-   "kind": "配信",
-   "chatters": 2316,
-   "member_chatters": 1191,
-   "new_members": 1,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "BWs4Co9bqr0",
-   "start": "2026-11-01 21:00",
-   "title": "【#ホロ鯖ARK】DAY22🦖きｔらああああああああああああああああああああ！！！【ホロライブ/兎田ぺこら】",
-   "kind": "配信",
-   "chatters": 3059,
-   "member_chatters": 1527,
-   "new_members": 2,
-   "gifted_total": 10
-  },
   {
    "video_id": "4kjr01cadqE",
    "start": "2026-11-02 20:59",
@@ -462,6 +442,16 @@
    "member_chatters": 1872,
    "new_members": 3,
    "gifted_total": 60
+  },
+  {
+   "video_id": "1rT5s72GzvM",
+   "start": "2026-12-01 20:01",
+   "title": "【#ホロじゃん】ガチャでクリスマスぺこら🎄引くぞおおおおおおおおおおお！！！ぺこ！【ホロライブ/兎田ぺこら】",
+   "kind": "配信",
+   "chatters": 4082,
+   "member_chatters": 1790,
+   "new_members": 5,
+   "gifted_total": 15
   }
  ],
  "missed_streams": [
@@ -652,6 +642,67 @@
    },
    "avg_member_chatters": 1636,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 4082,
+   "members_confirmed": 1790,
+   "member_classes": {
+    "unknown": 1716,
+    "known": 59,
+    "gift": 15
+   },
+   "long_term_members": 1523,
+   "badges": [
+    {
+     "months": 0,
+     "members": 34
+    },
+    {
+     "months": 1,
+     "members": 17
+    },
+    {
+     "months": 2,
+     "members": 56
+    },
+    {
+     "months": 6,
+     "members": 160
+    },
+    {
+     "months": 12,
+     "members": 1523
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 10,
+    "milestones": 0,
+    "gifted_total": 15
+   },
+   "tiers": [
+    {
+     "tier": "兎田ふぁみりあ",
+     "price": 490,
+     "confirmed_members": 59,
+     "estimated_members": 1775.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 553477,
+    "monthly_est": 553477,
+    "gift_once": 4677
+   },
+   "avg_member_chatters": 1790,
+   "partial": true,
    "finalized": false
   }
  ],

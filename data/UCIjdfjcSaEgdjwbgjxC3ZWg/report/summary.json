@@ -3,67 +3,67 @@
  "channel_id": "UCIjdfjcSaEgdjwbgjxC3ZWg",
  "handle": "@tsuna_nekota",
  "subscribers": 673000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:58",
+ "fetched_at": "2026-12-02 06:40",
+ "generated_at": "2026-12-02 06:41",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:40",
+  "to": "2026-12-02 06:40",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 16,
  "streams_missed": 1,
- "unique_chatters": 5110,
- "members_confirmed": 1905,
+ "unique_chatters": 5299,
+ "members_confirmed": 1970,
  "member_classes": {
-  "unknown": 1425,
-  "known": 474,
+  "unknown": 1478,
+  "known": 486,
   "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 242
+   "members": 251
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 113
+   "members": 118
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 307
+   "members": 313
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 227
+   "members": 232
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 376
+   "members": 390
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 243
+   "members": 257
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 153
+   "members": 159
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 244
+   "members": 250
   }
  ],
  "events": {
-  "new_members": 210,
-  "rejoins": 203,
+  "new_members": 215,
+  "rejoins": 209,
   "milestones": 0,
   "gift_purchases": 2,
   "gifted_total": 6,
@@ -75,21 +75,21 @@
    "tier": "つな友",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 474,
+   "confirmed_members": 486,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1425.0,
-   "estimated_members": 1899.0,
-   "monthly_net_confirmed": 147802,
-   "monthly_net_estimated": 592143
+   "allocated_unknown": 1478.0,
+   "estimated_members": 1964.0,
+   "monthly_net_confirmed": 151544,
+   "monthly_net_estimated": 612411
   }
  ],
  "revenue": {
-  "monthly_low": 592143,
-  "monthly_est": 592143,
+  "monthly_low": 612411,
+  "monthly_est": 612411,
   "gift_once": 1871,
-  "total_low": 594014,
-  "total_est": 594014,
-  "paying_members": 1899,
+  "total_low": 614282,
+  "total_est": 614282,
+  "paying_members": 1964,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -247,6 +247,16 @@
    "member_chatters": 205,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "kRJGFcZrBtI",
+   "start": "2026-12-01 21:36",
+   "title": "【歌枠】もう１２月だってよー！！歌っちゃおー！！【ぶいすぽ / 猫汰つな】",
+   "kind": "配信",
+   "chatters": 748,
+   "member_chatters": 458,
+   "new_members": 5,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -259,7 +269,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つな友",
-   "like_count": 1714,
+   "like_count": 1718,
    "view_count": null
   }
  ],
@@ -271,7 +281,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つな友",
-   "like_count": 1714,
+   "like_count": 1718,
    "view_count": null
   }
  ],
@@ -483,6 +493,78 @@
    },
    "avg_member_chatters": 324.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 748,
+   "members_confirmed": 458,
+   "member_classes": {
+    "unknown": 410,
+    "known": 48
+   },
+   "long_term_members": 298,
+   "badges": [
+    {
+     "months": 0,
+     "members": 43
+    },
+    {
+     "months": 1,
+     "members": 24
+    },
+    {
+     "months": 2,
+     "members": 47
+    },
+    {
+     "months": 6,
+     "members": 46
+    },
+    {
+     "months": 12,
+     "members": 121
+    },
+    {
+     "months": 24,
+     "members": 72
+    },
+    {
+     "months": 36,
+     "members": 50
+    },
+    {
+     "months": 48,
+     "members": 55
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 6,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "つな友",
+     "price": 490,
+     "confirmed_members": 48,
+     "estimated_members": 458.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 142813,
+    "monthly_est": 142813,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 458,
+   "partial": true,
    "finalized": false
   }
  ],

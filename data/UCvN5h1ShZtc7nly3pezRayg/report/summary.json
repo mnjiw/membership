@@ -3,56 +3,56 @@
  "channel_id": "UCvN5h1ShZtc7nly3pezRayg",
  "handle": "@holoen_ceciliaimmergreen",
  "subscribers": 556000,
- "fetched_at": "2026-12-01 06:34",
- "generated_at": "2026-12-01 06:34",
+ "fetched_at": "2026-12-02 06:36",
+ "generated_at": "2026-12-02 06:36",
  "period": {
-  "from": "2026-11-01 06:34",
-  "to": "2026-12-01 06:34",
+  "from": "2026-11-02 06:36",
+  "to": "2026-12-02 06:36",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 17,
  "streams_missed": 2,
- "unique_chatters": 20580,
- "members_confirmed": 3505,
+ "unique_chatters": 20379,
+ "members_confirmed": 3481,
  "member_classes": {
-  "known": 1607,
-  "unknown": 1563,
-  "gift": 335
+  "known": 1602,
+  "unknown": 1545,
+  "gift": 334
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 540
+   "members": 536
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 121
+   "members": 120
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 325
+   "members": 323
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 355
+   "members": 352
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2164
+   "members": 2150
   }
  ],
  "events": {
-  "new_members": 106,
+  "new_members": 101,
   "rejoins": 51,
-  "milestones": 804,
-  "gift_purchases": 55,
-  "gifted_total": 438,
-  "gift_redemptions": 336
+  "milestones": 798,
+  "gift_purchases": 54,
+  "gifted_total": 437,
+  "gift_redemptions": 335
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,32 +60,32 @@
    "tier": "otomems",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 1417,
-   "share_of_confirmed_pct": 88.2,
-   "allocated_unknown": 1378.2,
-   "estimated_members": 2795.2,
-   "monthly_net_confirmed": 622192,
-   "monthly_net_estimated": 1227348
+   "confirmed_members": 1415,
+   "share_of_confirmed_pct": 88.3,
+   "allocated_unknown": 1364.7,
+   "estimated_members": 2779.7,
+   "monthly_net_confirmed": 621314,
+   "monthly_net_estimated": 1220521
   },
   {
    "tier": "otocranks",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 190,
-   "share_of_confirmed_pct": 11.8,
-   "allocated_unknown": 184.8,
-   "estimated_members": 374.8,
-   "monthly_net_confirmed": 155973,
-   "monthly_net_estimated": 307675
+   "confirmed_members": 187,
+   "share_of_confirmed_pct": 11.7,
+   "allocated_unknown": 180.3,
+   "estimated_members": 367.3,
+   "monthly_net_confirmed": 153510,
+   "monthly_net_estimated": 301558
   }
  ],
  "revenue": {
-  "monthly_low": 1464464,
-  "monthly_est": 1535023,
-  "gift_once": 192322,
-  "total_low": 1656785,
-  "total_est": 1727345,
-  "paying_members": 3170,
+  "monthly_low": 1453219,
+  "monthly_est": 1522079,
+  "gift_once": 191883,
+  "total_low": 1645102,
+  "total_est": 1713961,
+  "paying_members": 3147,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Ae0g2ETlea0",
-   "start": "2026-11-02 04:11",
-   "title": "【not really ASMR】Literally and figuratively reading you a book!",
-   "kind": "配信",
-   "chatters": 1478,
-   "member_chatters": 635,
-   "new_members": 5,
-   "gifted_total": 1
-  },
   {
    "video_id": "MuPlYJbkzzA",
    "start": "2026-11-03 01:41",
@@ -285,7 +275,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "otomems",
-   "like_count": 1444,
+   "like_count": 1449,
    "view_count": null
   },
   {
@@ -297,7 +287,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "otomems",
-   "like_count": 542,
+   "like_count": 543,
    "view_count": null
   }
  ],
@@ -309,7 +299,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "otomems",
-   "like_count": 1444,
+   "like_count": 1449,
    "view_count": null
   },
   {
@@ -319,7 +309,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "otomems",
-   "like_count": 542,
+   "like_count": 543,
    "view_count": null
   }
  ],

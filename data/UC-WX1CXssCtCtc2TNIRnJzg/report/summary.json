@@ -3,19 +3,19 @@
  "channel_id": "UC-WX1CXssCtCtc2TNIRnJzg",
  "handle": "@Kokage_Tsumugi",
  "subscribers": 464000,
- "fetched_at": "2026-12-01 19:58",
- "generated_at": "2026-12-01 19:59",
+ "fetched_at": "2026-12-02 06:40",
+ "generated_at": "2026-12-02 06:41",
  "period": {
-  "from": "2026-11-01 19:58",
-  "to": "2026-12-01 19:58",
+  "from": "2026-11-02 06:40",
+  "to": "2026-12-02 06:40",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 0,
- "unique_chatters": 3376,
- "members_confirmed": 749,
+ "unique_chatters": 3327,
+ "members_confirmed": 736,
  "member_classes": {
-  "unknown": 477,
+  "unknown": 464,
   "known": 124,
   "gift": 148
  },
@@ -23,38 +23,38 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 187
+   "members": 185
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 26
+   "members": 25
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 59
+   "members": 60
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 84
+   "members": 83
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 142
+   "members": 137
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 251
+   "members": 246
   }
  ],
  "events": {
   "new_members": 17,
-  "rejoins": 7,
-  "milestones": 23,
+  "rejoins": 6,
+  "milestones": 24,
   "gift_purchases": 149,
   "gifted_total": 149,
   "gift_redemptions": 149
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 124,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 477.0,
-   "estimated_members": 601.0,
+   "allocated_unknown": 464.0,
+   "estimated_members": 588.0,
    "monthly_net_confirmed": 38665,
-   "monthly_net_estimated": 187403
+   "monthly_net_estimated": 183349
   }
  ],
  "revenue": {
-  "monthly_low": 187403,
-  "monthly_est": 187403,
+  "monthly_low": 183349,
+  "monthly_est": 183349,
   "gift_once": 46461,
-  "total_low": 233864,
-  "total_est": 233864,
-  "paying_members": 601,
+  "total_low": 229810,
+  "total_est": 229810,
+  "paying_members": 588,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "5vBnbIAOkvw",
-   "start": "2026-11-01 20:49",
-   "title": "【APEX】久しぶりのえぺ！ / 白雪レイド、藍沢エマ【ぶいすぽっ！ / 紡木こかげ】",
-   "kind": "配信",
-   "chatters": 334,
-   "member_chatters": 152,
-   "new_members": 0,
-   "gifted_total": 7
-  },
   {
    "video_id": "zKG2Lssl95k",
    "start": "2026-11-02 15:04",
@@ -377,6 +367,16 @@
    "member_chatters": 69,
    "new_members": 0,
    "gifted_total": 3
+  },
+  {
+   "video_id": "SER5Z2Ip3qI",
+   "start": "2026-12-01 19:05",
+   "title": "【VALORANT】デビクラ杯スクリム1日目 vs DEXLA’Z LABO【ぶいすぽっ！ / 紡木こかげ】",
+   "kind": "配信",
+   "chatters": 257,
+   "member_chatters": 118,
+   "new_members": 0,
+   "gifted_total": 7
   }
  ],
  "missed_streams": [],
@@ -566,6 +566,71 @@
    },
    "avg_member_chatters": 112.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 257,
+   "members_confirmed": 118,
+   "member_classes": {
+    "unknown": 86,
+    "known": 25,
+    "gift": 7
+   },
+   "long_term_members": 83,
+   "badges": [
+    {
+     "months": 0,
+     "members": 10
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 7
+    },
+    {
+     "months": 6,
+     "members": 17
+    },
+    {
+     "months": 12,
+     "members": 39
+    },
+    {
+     "months": 24,
+     "members": 44
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 1,
+    "gifted_total": 7
+   },
+   "tiers": [
+    {
+     "tier": "こもれびと",
+     "price": 490,
+     "confirmed_members": 25,
+     "estimated_members": 111.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 34612,
+    "monthly_est": 34612,
+    "gift_once": 2183
+   },
+   "avg_member_chatters": 118,
+   "partial": true,
    "finalized": false
   }
  ],

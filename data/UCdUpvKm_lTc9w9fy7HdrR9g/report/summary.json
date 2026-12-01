@@ -3,19 +3,19 @@
  "channel_id": "UCdUpvKm_lTc9w9fy7HdrR9g",
  "handle": "@babuch.7133",
  "subscribers": 99600,
- "fetched_at": "2026-12-01 06:46",
- "generated_at": "2026-12-01 06:46",
+ "fetched_at": "2026-12-02 06:50",
+ "generated_at": "2026-12-02 06:51",
  "period": {
-  "from": "2026-11-01 06:46",
-  "to": "2026-12-01 06:46",
+  "from": "2026-11-02 06:50",
+  "to": "2026-12-02 06:50",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 2,
- "unique_chatters": 120,
- "members_confirmed": 59,
+ "unique_chatters": 124,
+ "members_confirmed": 60,
  "member_classes": {
-  "unknown": 54,
+  "unknown": 55,
   "known": 5
  },
  "badges": [
@@ -32,7 +32,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 55
+   "members": 56
   }
  ],
  "events": {
@@ -51,19 +51,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 54.0,
-   "estimated_members": 59.0,
+   "allocated_unknown": 55.0,
+   "estimated_members": 60.0,
    "monthly_net_confirmed": 1559,
-   "monthly_net_estimated": 18397
+   "monthly_net_estimated": 18709
   }
  ],
  "revenue": {
-  "monthly_low": 18397,
-  "monthly_est": 18397,
+  "monthly_low": 18709,
+  "monthly_est": 18709,
   "gift_once": 0,
-  "total_low": 18397,
-  "total_est": 18397,
-  "paying_members": 59,
+  "total_low": 18709,
+  "total_est": 18709,
+  "paying_members": 60,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -178,6 +178,16 @@
    "title": "初ゲルド！！牢獄からスタート！！【ゼルダの伝説 時のオカリナ】#8",
    "kind": "配信",
    "chatters": 51,
+   "member_chatters": 34,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "xPl8zRVQBg4",
+   "start": "2026-12-01 21:00",
+   "title": "ついに賢者そろった！！！終わり近い？？【ゼルダの伝説 時のオカリナ】#9",
+   "kind": "配信",
+   "chatters": 47,
    "member_chatters": 34,
    "new_members": 0,
    "gifted_total": 0
@@ -367,6 +377,54 @@
    },
    "avg_member_chatters": 35.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 47,
+   "members_confirmed": 34,
+   "member_classes": {
+    "known": 3,
+    "unknown": 31
+   },
+   "long_term_members": 34,
+   "badges": [
+    {
+     "months": 12,
+     "members": 1
+    },
+    {
+     "months": 24,
+     "members": 33
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ベビーシッター",
+     "price": 490,
+     "confirmed_members": 3,
+     "estimated_members": 34.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 10602,
+    "monthly_est": 10602,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 34,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,46 +3,46 @@
  "channel_id": "UCvj_cfALhRaO8dxa0Q6bgfg",
  "handle": "@ArcanaGrimmybear",
  "subscribers": 31600,
- "fetched_at": "2026-12-01 06:44",
- "generated_at": "2026-12-01 06:45",
+ "fetched_at": "2026-12-02 06:49",
+ "generated_at": "2026-12-02 06:49",
  "period": {
-  "from": "2026-11-01 06:44",
-  "to": "2026-12-01 06:44",
+  "from": "2026-11-02 06:49",
+  "to": "2026-12-02 06:49",
   "days": 30
  },
  "streams_analyzed": 30,
  "streams_missed": 3,
- "unique_chatters": 1220,
- "members_confirmed": 751,
+ "unique_chatters": 1222,
+ "members_confirmed": 706,
  "member_classes": {
-  "unknown": 254,
-  "known": 18,
-  "gift": 479
+  "unknown": 258,
+  "known": 19,
+  "gift": 429
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 453
+   "members": 410
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 75
+   "members": 72
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 223
+   "members": 224
   }
  ],
  "events": {
   "new_members": 10,
-  "rejoins": 2,
+  "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 30,
-  "gifted_total": 483,
-  "gift_redemptions": 480
+  "gift_purchases": 29,
+  "gifted_total": 433,
+  "gift_redemptions": 430
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,12 +50,12 @@
    "tier": "🐾 見習い調査員 ✧",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 18,
+   "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 254.0,
-   "estimated_members": 272.0,
-   "monthly_net_confirmed": 5613,
-   "monthly_net_estimated": 84815
+   "allocated_unknown": 258.0,
+   "estimated_members": 277.0,
+   "monthly_net_confirmed": 5925,
+   "monthly_net_estimated": 86374
   },
   {
    "tier": "📖 正式調査員 ✧",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 84815,
-  "monthly_est": 84815,
-  "gift_once": 150608,
-  "total_low": 235423,
-  "total_est": 235423,
-  "paying_members": 272,
+  "monthly_low": 86374,
+  "monthly_est": 86374,
+  "gift_once": 135017,
+  "total_low": 221391,
+  "total_est": 221391,
+  "paying_members": 277,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "bSdf6Jhebg8",
-   "start": "2026-11-01 22:01",
-   "title": "【 雑談 】初見さん歓迎.ᐟ 一緒に今週を振り返りましょう✨【 アルカナ・グリミィベア/Varium 】",
-   "kind": "配信",
-   "chatters": 171,
-   "member_chatters": 164,
-   "new_members": 0,
-   "gifted_total": 50
-  },
   {
    "video_id": "VpwecawUq8E",
    "start": "2026-11-02 19:01",
@@ -405,6 +395,16 @@
    "member_chatters": 67,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "o0N1gdeX-9A",
+   "start": "2026-12-01 22:01",
+   "title": "【 恐怖診断 】プレイヤーが何を怖がるか診断して一番最悪なステージにしてくるホラーゲームを完全初見プレイ☠️✧ 【アルカナ・グリミィベア/Varium】",
+   "kind": "配信",
+   "chatters": 194,
+   "member_chatters": 127,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -652,6 +652,76 @@
    },
    "avg_member_chatters": 123.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 194,
+   "members_confirmed": 127,
+   "member_classes": {
+    "unknown": 122,
+    "known": 5
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 12
+    },
+    {
+     "months": 1,
+     "members": 19
+    },
+    {
+     "months": 2,
+     "members": 96
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "🐾 見習い調査員 ✧",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 127.0
+    },
+    {
+     "tier": "📖 正式調査員 ✧",
+     "price": 1190,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "🕯️ 特別調査官 ✧",
+     "price": 2790,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "👑 主席監察官 ✧",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 39601,
+    "monthly_est": 39601,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 127,
+   "partial": true,
    "finalized": false
   }
  ],

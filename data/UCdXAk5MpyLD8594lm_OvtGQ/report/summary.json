@@ -3,27 +3,27 @@
  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
  "handle": "@JuufuuteiRaden",
  "subscribers": 1280000,
- "fetched_at": "2026-12-01 06:27",
- "generated_at": "2026-12-01 06:29",
+ "fetched_at": "2026-12-02 06:29",
+ "generated_at": "2026-12-02 06:31",
  "period": {
-  "from": "2026-11-01 06:27",
-  "to": "2026-12-01 06:27",
+  "from": "2026-11-02 06:29",
+  "to": "2026-12-02 06:29",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 10247,
- "members_confirmed": 3108,
+ "unique_chatters": 10419,
+ "members_confirmed": 3138,
  "member_classes": {
-  "unknown": 2375,
-  "known": 408,
+  "unknown": 2404,
+  "known": 409,
   "gift": 325
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 403
+   "members": 405
   },
   {
    "months": 1,
@@ -33,33 +33,33 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 145
+   "members": 146
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 298
+   "members": 301
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 574
+   "members": 579
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 772
+   "members": 780
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 865
+   "members": 876
   }
  ],
  "events": {
   "new_members": 24,
   "rejoins": 22,
-  "milestones": 115,
+  "milestones": 116,
   "gift_purchases": 52,
   "gifted_total": 388,
   "gift_redemptions": 325
@@ -70,21 +70,21 @@
    "tier": "超でん同士",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 408,
+   "confirmed_members": 409,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2375.0,
-   "estimated_members": 2783.0,
-   "monthly_net_confirmed": 127222,
-   "monthly_net_estimated": 867790
+   "allocated_unknown": 2404.0,
+   "estimated_members": 2813.0,
+   "monthly_net_confirmed": 127534,
+   "monthly_net_estimated": 877145
   }
  ],
  "revenue": {
-  "monthly_low": 867790,
-  "monthly_est": 867790,
+  "monthly_low": 877145,
+  "monthly_est": 877145,
   "gift_once": 120985,
-  "total_low": 988775,
-  "total_est": 988775,
-  "paying_members": 2783,
+  "total_low": 998130,
+  "total_est": 998130,
+  "paying_members": 2813,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -212,6 +212,16 @@
    "member_chatters": 1165,
    "new_members": 5,
    "gifted_total": 152
+  },
+  {
+   "video_id": "UffZWLiKccc",
+   "start": "2026-12-01 22:00",
+   "title": "【#ホロじゃん】初心者人狼～この中にひとりだけいる初心者を当てよ！～【儒烏風亭らでん #ReGLOSS 】",
+   "kind": "配信",
+   "chatters": 873,
+   "member_chatters": 533,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -224,7 +234,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1118,
+   "like_count": 1125,
    "view_count": null
   },
   {
@@ -236,7 +246,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 910,
+   "like_count": 1038,
    "view_count": null
   }
  ],
@@ -248,7 +258,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1118,
+   "like_count": 1125,
    "view_count": null
   },
   {
@@ -258,7 +268,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 910,
+   "like_count": 1038,
    "view_count": null
   }
  ],
@@ -466,6 +476,74 @@
    },
    "avg_member_chatters": 763,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 873,
+   "members_confirmed": 533,
+   "member_classes": {
+    "unknown": 418,
+    "known": 115
+   },
+   "long_term_members": 435,
+   "badges": [
+    {
+     "months": 0,
+     "members": 9
+    },
+    {
+     "months": 1,
+     "members": 9
+    },
+    {
+     "months": 2,
+     "members": 21
+    },
+    {
+     "months": 6,
+     "members": 59
+    },
+    {
+     "months": 12,
+     "members": 100
+    },
+    {
+     "months": 24,
+     "members": 149
+    },
+    {
+     "months": 36,
+     "members": 186
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "超でん同士",
+     "price": 490,
+     "confirmed_members": 115,
+     "estimated_members": 533.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 166199,
+    "monthly_est": 166199,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 533,
+   "partial": true,
    "finalized": false
   }
  ],
