@@ -3,62 +3,62 @@
  "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
  "handle": "@InamiRai",
  "subscribers": 428000,
- "fetched_at": "2026-12-01 05:27",
- "generated_at": "2026-12-01 05:27",
+ "fetched_at": "2026-12-02 05:30",
+ "generated_at": "2026-12-02 05:33",
  "period": {
-  "from": "2026-11-01 05:27",
-  "to": "2026-12-01 05:27",
+  "from": "2026-11-02 05:30",
+  "to": "2026-12-02 05:30",
   "days": 30
  },
  "streams_analyzed": 30,
  "streams_missed": 0,
- "unique_chatters": 4492,
- "members_confirmed": 2211,
+ "unique_chatters": 4648,
+ "members_confirmed": 2260,
  "member_classes": {
-  "unknown": 1713,
-  "known": 498
+  "unknown": 1757,
+  "known": 503
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 211
+   "members": 188
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 141
+   "members": 165
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 271
+   "members": 275
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 352
+   "members": 366
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 787
+   "members": 805
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 280
+   "members": 287
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 169
+   "members": 174
   }
  ],
  "events": {
   "new_members": 33,
-  "rejoins": 23,
-  "milestones": 28,
+  "rejoins": 20,
+  "milestones": 33,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,21 +69,21 @@
    "tier": "伊波すたじお",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 498,
+   "confirmed_members": 503,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1713.0,
-   "estimated_members": 2211.0,
-   "monthly_net_confirmed": 155285,
-   "monthly_net_estimated": 689430
+   "allocated_unknown": 1757.0,
+   "estimated_members": 2260.0,
+   "monthly_net_confirmed": 156845,
+   "monthly_net_estimated": 704709
   }
  ],
  "revenue": {
-  "monthly_low": 689430,
-  "monthly_est": 689430,
+  "monthly_low": 704709,
+  "monthly_est": 704709,
   "gift_once": 0,
-  "total_low": 689430,
-  "total_est": 689430,
-  "paying_members": 2211,
+  "total_low": 704709,
+  "total_est": 704709,
+  "paying_members": 2260,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "dKAOP4jtan0",
-   "start": "2026-11-01 20:00",
-   "title": "【 スプラ３ 】チーム10かおあわせの会【 伊波ライ / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 876,
-   "member_chatters": 688,
-   "new_members": 5,
-   "gifted_total": 0
-  },
   {
    "video_id": "OjX-_6BQHO8",
    "start": "2026-11-02 19:01",
@@ -391,6 +381,16 @@
    "member_chatters": 435,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "hYnDxKpE6vw",
+   "start": "2026-12-01 23:00",
+   "title": "【 とり集 】12月もよろしくお願いします【 伊波ライ / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 1388,
+   "member_chatters": 939,
+   "new_members": 5,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -597,6 +597,74 @@
    },
    "avg_member_chatters": 582.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1388,
+   "members_confirmed": 939,
+   "member_classes": {
+    "unknown": 690,
+    "known": 249
+   },
+   "long_term_members": 579,
+   "badges": [
+    {
+     "months": 0,
+     "members": 19
+    },
+    {
+     "months": 1,
+     "members": 70
+    },
+    {
+     "months": 2,
+     "members": 90
+    },
+    {
+     "months": 6,
+     "members": 181
+    },
+    {
+     "months": 12,
+     "members": 365
+    },
+    {
+     "months": 24,
+     "members": 138
+    },
+    {
+     "months": 36,
+     "members": 76
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 0,
+    "milestones": 5,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "伊波すたじお",
+     "price": 490,
+     "confirmed_members": 249,
+     "estimated_members": 939.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 292797,
+    "monthly_est": 292797,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 939,
+   "partial": true,
    "finalized": false
   }
  ],

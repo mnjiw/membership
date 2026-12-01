@@ -3,20 +3,20 @@
  "channel_id": "UCkngxfPbmGyGl_RIq4FA3MQ",
  "handle": "@NishizonoChigusa",
  "subscribers": 712000,
- "fetched_at": "2026-12-01 19:52",
- "generated_at": "2026-12-01 19:52",
+ "fetched_at": "2026-12-02 05:26",
+ "generated_at": "2026-12-02 05:27",
  "period": {
-  "from": "2026-11-01 19:52",
-  "to": "2026-12-01 19:52",
+  "from": "2026-11-02 05:26",
+  "to": "2026-12-02 05:26",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 9,
- "unique_chatters": 4378,
- "members_confirmed": 220,
+ "unique_chatters": 4521,
+ "members_confirmed": 221,
  "member_classes": {
   "known": 33,
-  "unknown": 181,
+  "unknown": 182,
   "gift": 6
  },
  "badges": [
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 69
+   "members": 70
   }
  ],
  "events": {
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 25,
    "share_of_confirmed_pct": 75.8,
-   "allocated_unknown": 137.1,
-   "estimated_members": 162.1,
+   "allocated_unknown": 137.9,
+   "estimated_members": 162.9,
    "monthly_net_confirmed": 7795,
-   "monthly_net_estimated": 50552
+   "monthly_net_estimated": 50789
   },
   {
    "tier": "ちぐにゃーの裏庭",
@@ -88,19 +88,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 24.2,
-   "allocated_unknown": 43.9,
-   "estimated_members": 51.9,
+   "allocated_unknown": 44.1,
+   "estimated_members": 52.1,
    "monthly_net_confirmed": 6058,
-   "monthly_net_estimated": 39286
+   "monthly_net_estimated": 39470
   }
  ],
  "revenue": {
-  "monthly_low": 70293,
-  "monthly_est": 89839,
+  "monthly_low": 70605,
+  "monthly_est": 90259,
   "gift_once": 1871,
-  "total_low": 72164,
-  "total_est": 91710,
-  "paying_members": 214,
+  "total_low": 72475,
+  "total_est": 92129,
+  "paying_members": 215,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -278,6 +278,16 @@
    "member_chatters": 48,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "m377OaTUZ2Q",
+   "start": "2026-12-01 18:33",
+   "title": "【 ゼンゼロ 】とんでもねえ量の供給（PV）と直前生放送を皆と楽しむぜ～！【 にじさんじ / 西園チグサ 】",
+   "kind": "配信",
+   "chatters": 372,
+   "member_chatters": 38,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -386,7 +396,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ちぐにゃーの巣",
-   "like_count": 674,
+   "like_count": 675,
    "view_count": null
   }
  ],
@@ -478,7 +488,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ちぐにゃーの巣",
-   "like_count": 674,
+   "like_count": 675,
    "view_count": null
   }
  ],
@@ -720,6 +730,84 @@
    },
    "avg_member_chatters": 42.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 372,
+   "members_confirmed": 38,
+   "member_classes": {
+    "known": 7,
+    "unknown": 31
+   },
+   "long_term_members": 28,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 4
+    },
+    {
+     "months": 12,
+     "members": 6
+    },
+    {
+     "months": 24,
+     "members": 6
+    },
+    {
+     "months": 36,
+     "members": 4
+    },
+    {
+     "months": 48,
+     "members": 12
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ちぐにゃーの巣",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 27.1
+    },
+    {
+     "tier": "ちぐにゃーの裏庭",
+     "price": 1190,
+     "confirmed_members": 2,
+     "estimated_members": 10.9
+    }
+   ],
+   "revenue": {
+    "monthly_low": 12740,
+    "monthly_est": 16685,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 38,
+   "partial": true,
    "finalized": false
   }
  ],

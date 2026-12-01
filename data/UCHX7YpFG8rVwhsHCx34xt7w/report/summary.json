@@ -3,19 +3,19 @@
  "channel_id": "UCHX7YpFG8rVwhsHCx34xt7w",
  "handle": "@YukishiroMahiro",
  "subscribers": 213000,
- "fetched_at": "2026-12-01 19:51",
- "generated_at": "2026-12-01 19:51",
+ "fetched_at": "2026-12-02 05:21",
+ "generated_at": "2026-12-02 05:22",
  "period": {
-  "from": "2026-11-01 19:51",
-  "to": "2026-12-01 19:51",
+  "from": "2026-11-02 05:21",
+  "to": "2026-12-02 05:21",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 1018,
- "members_confirmed": 250,
+ "unique_chatters": 1069,
+ "members_confirmed": 253,
  "member_classes": {
-  "unknown": 195,
+  "unknown": 198,
   "known": 7,
   "gift": 48
  },
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 171
+   "members": 174
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 4,
    "share_of_confirmed_pct": 57.1,
-   "allocated_unknown": 111.4,
-   "estimated_members": 115.4,
+   "allocated_unknown": 113.1,
+   "estimated_members": 117.1,
    "monthly_net_confirmed": 1247,
-   "monthly_net_estimated": 35993
+   "monthly_net_estimated": 36527
   },
   {
    "tier": "ぬまひとも",
@@ -78,10 +78,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 42.9,
-   "allocated_unknown": 83.6,
-   "estimated_members": 86.6,
+   "allocated_unknown": 84.9,
+   "estimated_members": 87.9,
    "monthly_net_confirmed": 2272,
-   "monthly_net_estimated": 65558
+   "monthly_net_estimated": 66532
   },
   {
    "tier": "まひろはうす",
@@ -96,12 +96,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 64324,
-  "monthly_est": 101551,
+  "monthly_low": 65259,
+  "monthly_est": 103059,
   "gift_once": 14967,
-  "total_low": 79291,
-  "total_est": 116518,
-  "paying_members": 202,
+  "total_low": 80226,
+  "total_est": 118026,
+  "paying_members": 205,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -219,6 +219,16 @@
    "member_chatters": 102,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "TQFUVkKQyGg",
+   "start": "2026-12-01 20:32",
+   "title": "【雑談】遊戯王祭のお土産を開封するぞ！！！✨【雪城眞尋/にじさんじ】",
+   "kind": "配信",
+   "chatters": 204,
+   "member_chatters": 76,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -461,34 +471,34 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-01"
+    "to": "2026-12-02"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 268,
-   "members_confirmed": 102,
+   "unique_chatters": 403,
+   "members_confirmed": 134,
    "member_classes": {
-    "unknown": 96,
+    "unknown": 128,
     "known": 5,
     "gift": 1
    },
-   "long_term_members": 92,
+   "long_term_members": 119,
    "badges": [
     {
      "months": 0,
-     "members": 2
-    },
-    {
-     "months": 1,
-     "members": 1
-    },
-    {
-     "months": 2,
      "members": 3
     },
     {
-     "months": 6,
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
      "members": 4
+    },
+    {
+     "months": 6,
+     "members": 6
     },
     {
      "months": 12,
@@ -496,7 +506,7 @@
     },
     {
      "months": 24,
-     "members": 87
+     "members": 114
     }
    ],
    "events": {
@@ -510,13 +520,13 @@
      "tier": "まひとも",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 60.6
+     "estimated_members": 79.8
     },
     {
      "tier": "ぬまひとも",
      "price": 1190,
      "confirmed_members": 2,
-     "estimated_members": 40.4
+     "estimated_members": 53.2
     },
     {
      "tier": "まひろはうす",
@@ -526,11 +536,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 32385,
-    "monthly_est": 49490,
+    "monthly_low": 42363,
+    "monthly_est": 65170,
     "gift_once": 312
    },
-   "avg_member_chatters": 102,
+   "avg_member_chatters": 89,
    "partial": true,
    "finalized": false
   }

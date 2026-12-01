@@ -3,16 +3,16 @@
  "channel_id": "UCfQVs_KuXeNAlGa3fb8rlnQ",
  "handle": "@SakuraRitsuki",
  "subscribers": 281000,
- "fetched_at": "2026-12-01 19:51",
- "generated_at": "2026-12-01 19:51",
+ "fetched_at": "2026-12-02 05:20",
+ "generated_at": "2026-12-02 05:21",
  "period": {
-  "from": "2026-11-01 19:51",
-  "to": "2026-12-01 19:51",
+  "from": "2026-11-02 05:20",
+  "to": "2026-12-02 05:20",
   "days": 30
  },
  "streams_analyzed": 25,
  "streams_missed": 2,
- "unique_chatters": 1033,
+ "unique_chatters": 1032,
  "members_confirmed": 117,
  "member_classes": {
   "known": 26,
@@ -109,16 +109,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "l965LBI7ziE",
-   "start": "2026-11-01 21:44",
-   "title": "【#にじイカ祭り2026】ガチ練習プラベ【にじさんじ/桜凛月】",
-   "kind": "配信",
-   "chatters": 52,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "sLuZfDyj2v0",
    "start": "2026-11-02 10:13",
@@ -356,6 +346,16 @@
    "kind": "配信",
    "chatters": 118,
    "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "IFlo4vEyntw",
+   "start": "2026-12-01 19:03",
+   "title": "【APEX】ユン君先生とエペ 上手くなり方聞きたい！【にじさんじ/桜凛月】",
+   "kind": "配信",
+   "chatters": 53,
+   "member_chatters": 35,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -645,6 +645,76 @@
    },
    "avg_member_chatters": 37.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 53,
+   "members_confirmed": 35,
+   "member_classes": {
+    "unknown": 25,
+    "known": 10
+   },
+   "long_term_members": 33,
+   "badges": [
+    {
+     "months": 2,
+     "members": 1
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 4
+    },
+    {
+     "months": 24,
+     "members": 2
+    },
+    {
+     "months": 36,
+     "members": 3
+    },
+    {
+     "months": 48,
+     "members": 24
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "桜ンボの箱舟",
+     "price": 490,
+     "confirmed_members": 2,
+     "estimated_members": 7.0
+    },
+    {
+     "tier": "桜SP",
+     "price": 3490,
+     "confirmed_members": 8,
+     "estimated_members": 28.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 26186,
+    "monthly_est": 64368,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 35,
+   "partial": true,
    "finalized": false
   }
  ],

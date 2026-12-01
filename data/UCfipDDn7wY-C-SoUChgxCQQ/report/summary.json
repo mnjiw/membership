@@ -3,15 +3,15 @@
  "channel_id": "UCfipDDn7wY-C-SoUChgxCQQ",
  "handle": "@HayamaMarin",
  "subscribers": 639000,
- "fetched_at": "2026-12-01 19:51",
- "generated_at": "2026-12-01 19:51",
+ "fetched_at": "2026-12-02 05:22",
+ "generated_at": "2026-12-02 05:22",
  "period": {
-  "from": "2026-11-01 19:51",
-  "to": "2026-12-01 19:51",
+  "from": "2026-11-02 05:22",
+  "to": "2026-12-02 05:22",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 3606,
  "members_confirmed": 486,
  "member_classes": {
@@ -321,8 +321,54 @@
    "gifted_total": 15
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "KYiaLjt88jQ",
+   "start": "2026-12-01 23:17",
+   "title": "【 🐾👑 】15分だけ。【 ※アーカイブはメン限 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "超✧王覇山軍",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "GKA6NDNz_lE",
+   "start": "2026-12-01 23:36",
+   "title": "【 王覇山軍🚩メン限 】11月の王覇山🦊💜【 Members only 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "超✧王覇山軍",
+   "like_count": null,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "KYiaLjt88jQ",
+   "start": "2026-12-01 23:17",
+   "title": "【 🐾👑 】15分だけ。【 ※アーカイブはメン限 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "超✧王覇山軍",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "GKA6NDNz_lE",
+   "start": "2026-12-01 23:36",
+   "title": "【 王覇山軍🚩メン限 】11月の王覇山🦊💜【 Members only 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "超✧王覇山軍",
+   "like_count": null,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",

@@ -3,27 +3,27 @@
  "channel_id": "UCMzVa7B8UEdrvUGsPmSgyjA",
  "handle": "@DeremKado",
  "subscribers": 48600,
- "fetched_at": "2026-12-01 05:25",
- "generated_at": "2026-12-01 05:25",
+ "fetched_at": "2026-12-02 05:28",
+ "generated_at": "2026-12-02 05:28",
  "period": {
-  "from": "2026-11-01 05:25",
-  "to": "2026-12-01 05:25",
+  "from": "2026-11-02 05:28",
+  "to": "2026-12-02 05:28",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 0,
- "unique_chatters": 197,
- "members_confirmed": 115,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 187,
+ "members_confirmed": 90,
  "member_classes": {
   "known": 4,
   "unknown": 17,
-  "gift": 94
+  "gift": 69
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 93
+   "members": 68
   },
   {
    "months": 1,
@@ -60,9 +60,9 @@
   "new_members": 0,
   "rejoins": 0,
   "milestones": 3,
-  "gift_purchases": 20,
-  "gifted_total": 94,
-  "gift_redemptions": 94
+  "gift_purchases": 18,
+  "gifted_total": 69,
+  "gift_redemptions": 69
  },
  "tiers_configured": true,
  "tiers": [
@@ -81,9 +81,9 @@
  "revenue": {
   "monthly_low": 6548,
   "monthly_est": 6548,
-  "gift_once": 29311,
-  "total_low": 35859,
-  "total_est": 35859,
+  "gift_once": 21515,
+  "total_low": 28064,
+  "total_est": 28064,
   "paying_members": 21,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -93,26 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Nv_sxorU6sg",
-   "start": "2026-11-01 15:08",
-   "title": "【 Village in the Shade 】Curiosity can't end this Magical Girl o(￣┰￣*)ゞ【 NIJISANJI | Derem Kado 】",
-   "kind": "配信",
-   "chatters": 17,
-   "member_chatters": 22,
-   "new_members": 0,
-   "gifted_total": 20
-  },
-  {
-   "video_id": "zjHLqGDYHTY",
-   "start": "2026-11-01 22:03",
-   "title": "【 Village in the Shade 】Farming continues o(￣┰￣*)ゞ【 NIJISANJI | Derem Kado 】",
-   "kind": "配信",
-   "chatters": 23,
-   "member_chatters": 10,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "Fv_oaXog4dQ",
    "start": "2026-11-04 08:06",
@@ -264,8 +244,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "Heqaec2q_Uk",
+   "start": "2026-12-01 22:01",
+   "title": "【 Members-only 】Hi【 NIJISANJI | Derem Kado 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 13,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "Heqaec2q_Uk",
+   "start": "2026-12-01 22:01",
+   "title": "【 Members-only 】Hi【 NIJISANJI | Derem Kado 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 13,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",

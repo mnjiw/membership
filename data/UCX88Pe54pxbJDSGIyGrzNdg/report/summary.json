@@ -3,27 +3,27 @@
  "channel_id": "UCX88Pe54pxbJDSGIyGrzNdg",
  "handle": "@NaSera",
  "subscribers": 86100,
- "fetched_at": "2026-12-01 05:26",
- "generated_at": "2026-12-01 05:26",
+ "fetched_at": "2026-12-02 05:28",
+ "generated_at": "2026-12-02 05:28",
  "period": {
-  "from": "2026-11-01 05:26",
-  "to": "2026-12-01 05:26",
+  "from": "2026-11-02 05:28",
+  "to": "2026-12-02 05:28",
   "days": 30
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 342,
- "members_confirmed": 111,
+ "unique_chatters": 364,
+ "members_confirmed": 116,
  "member_classes": {
-  "unknown": 69,
-  "known": 21,
+  "unknown": 73,
+  "known": 22,
   "gift": 21
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 23
+   "members": 24
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 13
+   "members": 14
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 15
+   "members": 14
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 10
+   "members": 12
   },
   {
    "months": 36,
@@ -58,13 +58,13 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 31
+   "members": 33
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 2,
-  "milestones": 22,
+  "rejoins": 3,
+  "milestones": 23,
   "gift_purchases": 4,
   "gifted_total": 21,
   "gift_redemptions": 21
@@ -75,21 +75,21 @@
    "tier": "🌸🌙 ケセラ魔法クラス🌟케세라 마법 클래스",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 21,
+   "confirmed_members": 22,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 69.0,
-   "estimated_members": 90.0,
-   "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 28064
+   "allocated_unknown": 73.0,
+   "estimated_members": 95.0,
+   "monthly_net_confirmed": 6860,
+   "monthly_net_estimated": 29623
   }
  ],
  "revenue": {
-  "monthly_low": 28064,
-  "monthly_est": 28064,
+  "monthly_low": 29623,
+  "monthly_est": 29623,
   "gift_once": 6548,
-  "total_low": 34612,
-  "total_est": 34612,
-  "paying_members": 90,
+  "total_low": 36171,
+  "total_est": 36171,
+  "paying_members": 95,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -137,6 +137,16 @@
    "member_chatters": 54,
    "new_members": 0,
    "gifted_total": 6
+  },
+  {
+   "video_id": "fKKKhFSTzHg",
+   "start": "2026-12-01 20:00",
+   "title": "【浮気判定シート】果たしてこれは浮気なのか！？魔法少女基準編🔍【ナセラ/にじさんじ🌸🌙】",
+   "kind": "配信",
+   "chatters": 91,
+   "member_chatters": 42,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -287,6 +297,74 @@
    },
    "avg_member_chatters": 53,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 91,
+   "members_confirmed": 42,
+   "member_classes": {
+    "unknown": 29,
+    "known": 13
+   },
+   "long_term_members": 33,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 5
+    },
+    {
+     "months": 24,
+     "members": 8
+    },
+    {
+     "months": 36,
+     "members": 3
+    },
+    {
+     "months": 48,
+     "members": 17
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "🌸🌙 ケセラ魔法クラス🌟케세라 마법 클래스",
+     "price": 490,
+     "confirmed_members": 13,
+     "estimated_members": 42.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 13096,
+    "monthly_est": 13096,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 42,
+   "partial": true,
    "finalized": false
   }
  ],

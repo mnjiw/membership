@@ -3,20 +3,20 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-01 19:52",
- "generated_at": "2026-12-01 19:52",
+ "fetched_at": "2026-12-02 05:28",
+ "generated_at": "2026-12-02 05:28",
  "period": {
-  "from": "2026-11-01 19:52",
-  "to": "2026-12-01 19:52",
+  "from": "2026-11-02 05:28",
+  "to": "2026-12-02 05:28",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 0,
- "unique_chatters": 4620,
+ "streams_analyzed": 13,
+ "streams_missed": 1,
+ "unique_chatters": 4615,
  "members_confirmed": 358,
  "member_classes": {
-  "known": 54,
   "unknown": 139,
+  "known": 54,
   "gift": 165
  },
  "badges": [
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "FUZou5DuZHw",
-   "start": "2026-11-01 22:02",
-   "title": "【スプラ】顔合わせ  【ハユン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 45,
-   "member_chatters": 30,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "CN94e1CkPTY",
    "start": "2026-11-04 21:03",
@@ -229,7 +219,20 @@
    "gifted_total": 20
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "GKMj-5oeH04",
+   "start": "2026-12-01 00:00",
+   "title": "【APEX】 ここでは僕が師匠  W. 桜 凛月【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 249,
+   "view_count": 13815
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -429,10 +432,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-01"
+    "to": "2026-12-02"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 43,
    "members_confirmed": 49,
    "member_classes": {

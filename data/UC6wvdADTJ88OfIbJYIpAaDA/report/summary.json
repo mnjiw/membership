@@ -3,26 +3,26 @@
  "channel_id": "UC6wvdADTJ88OfIbJYIpAaDA",
  "handle": "@FuwaMinato",
  "subscribers": 1210000,
- "fetched_at": "2026-12-01 05:23",
- "generated_at": "2026-12-01 05:25",
+ "fetched_at": "2026-12-02 05:23",
+ "generated_at": "2026-12-02 05:24",
  "period": {
-  "from": "2026-11-01 05:23",
-  "to": "2026-12-01 05:23",
+  "from": "2026-11-02 05:23",
+  "to": "2026-12-02 05:23",
   "days": 30
  },
- "streams_analyzed": 21,
- "streams_missed": 1,
- "unique_chatters": 8730,
- "members_confirmed": 3417,
+ "streams_analyzed": 20,
+ "streams_missed": 2,
+ "unique_chatters": 8443,
+ "members_confirmed": 3347,
  "member_classes": {
-  "unknown": 3300,
-  "known": 117
+  "unknown": 3231,
+  "known": 116
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 84
+   "members": 81
   },
   {
    "months": 1,
@@ -32,32 +32,32 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 250
+   "members": 245
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 325
+   "members": 321
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 633
+   "members": 620
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1035
+   "members": 1012
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1055
+   "members": 1033
   }
  ],
  "events": {
-  "new_members": 50,
-  "rejoins": 43,
+  "new_members": 47,
+  "rejoins": 41,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -69,21 +69,21 @@
    "tier": "不破狂",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 117,
+   "confirmed_members": 116,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3300.0,
-   "estimated_members": 3417.0,
-   "monthly_net_confirmed": 36483,
-   "monthly_net_estimated": 1065483
+   "allocated_unknown": 3231.0,
+   "estimated_members": 3347.0,
+   "monthly_net_confirmed": 36171,
+   "monthly_net_estimated": 1043655
   }
  ],
  "revenue": {
-  "monthly_low": 1065483,
-  "monthly_est": 1065483,
+  "monthly_low": 1043655,
+  "monthly_est": 1043655,
   "gift_once": 0,
-  "total_low": 1065483,
-  "total_est": 1065483,
-  "paying_members": 3417,
+  "total_low": 1043655,
+  "total_est": 1043655,
+  "paying_members": 3347,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "5S0wP6a4gjg",
-   "start": "2026-11-01 20:47",
-   "title": "【スプラトゥーン3】魂のごちゃまぜプラべのち顔合わせ【不破湊/にじさんじ】",
-   "kind": "配信",
-   "chatters": 2102,
-   "member_chatters": 1319,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "bkQO7s08-yI",
    "start": "2026-11-02 18:53",
@@ -313,7 +303,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "不破狂",
-   "like_count": 1254,
+   "like_count": 1264,
+   "view_count": null
+  },
+  {
+   "video_id": "ms7AsGRmnWs",
+   "start": "2026-12-02 00:01",
+   "title": "【メン限】深夜だからこそ君と【不破湊/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "不破狂",
+   "like_count": 1063,
    "view_count": null
   }
  ],
@@ -325,7 +327,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "不破狂",
-   "like_count": 1254,
+   "like_count": 1264,
+   "view_count": null
+  },
+  {
+   "video_id": "ms7AsGRmnWs",
+   "start": "2026-12-02 00:01",
+   "title": "【メン限】深夜だからこそ君と【不破湊/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "不破狂",
+   "like_count": 1063,
    "view_count": null
   }
  ],

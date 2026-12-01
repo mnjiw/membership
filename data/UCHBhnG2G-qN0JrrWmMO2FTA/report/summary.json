@@ -3,26 +3,26 @@
  "channel_id": "UCHBhnG2G-qN0JrrWmMO2FTA",
  "handle": "@ShellinBurgundy",
  "subscribers": 408000,
- "fetched_at": "2026-12-01 19:51",
- "generated_at": "2026-12-01 19:51",
+ "fetched_at": "2026-12-02 05:23",
+ "generated_at": "2026-12-02 05:23",
  "period": {
-  "from": "2026-11-01 19:51",
-  "to": "2026-12-01 19:51",
+  "from": "2026-11-02 05:23",
+  "to": "2026-12-02 05:23",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 1272,
- "members_confirmed": 321,
+ "unique_chatters": 1325,
+ "members_confirmed": 327,
  "member_classes": {
   "known": 8,
-  "unknown": 313
+  "unknown": 319
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 6
+   "members": 7
   },
   {
    "months": 1,
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 224
+   "members": 229
   }
  ],
  "events": {
@@ -66,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 313.0,
-   "estimated_members": 321.0,
+   "allocated_unknown": 319.0,
+   "estimated_members": 327.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 100094
+   "monthly_net_estimated": 101965
   }
  ],
  "revenue": {
-  "monthly_low": 100094,
-  "monthly_est": 100094,
+  "monthly_low": 101965,
+  "monthly_est": 101965,
   "gift_once": 0,
-  "total_low": 100094,
-  "total_est": 100094,
-  "paying_members": 321,
+  "total_low": 101965,
+  "total_est": 101965,
+  "paying_members": 327,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -234,6 +234,16 @@
    "kind": "配信",
    "chatters": 310,
    "member_chatters": 109,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "GZxu2sa514I",
+   "start": "2026-12-01 16:57",
+   "title": "【ゼルダの伝説 時のオカリナ リメイク】大人の懐かしの伝説の伝説のこだわりのソースをゾーラ姫の膝にのせて【シェリン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 307,
+   "member_chatters": 126,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -433,6 +443,66 @@
    },
    "avg_member_chatters": 119,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 307,
+   "members_confirmed": 126,
+   "member_classes": {
+    "unknown": 125,
+    "known": 1
+   },
+   "long_term_members": 107,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 14
+    },
+    {
+     "months": 12,
+     "members": 17
+    },
+    {
+     "months": 24,
+     "members": 90
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "調査員",
+     "price": 490,
+     "confirmed_members": 1,
+     "estimated_members": 126.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 39289,
+    "monthly_est": 39289,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 126,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 480000,
- "fetched_at": "2026-12-01 19:54",
- "generated_at": "2026-12-01 19:54",
+ "fetched_at": "2026-12-02 05:36",
+ "generated_at": "2026-12-02 05:38",
  "period": {
-  "from": "2026-11-01 19:54",
-  "to": "2026-12-01 19:54",
+  "from": "2026-11-02 05:36",
+  "to": "2026-12-02 05:36",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 4,
- "unique_chatters": 1415,
- "members_confirmed": 287,
+ "streams_analyzed": 24,
+ "streams_missed": 3,
+ "unique_chatters": 1463,
+ "members_confirmed": 291,
  "member_classes": {
-  "known": 61,
-  "unknown": 98,
-  "gift": 128
+  "known": 63,
+  "unknown": 99,
+  "gift": 129
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 132
+   "members": 134
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 14
+   "members": 15
   },
   {
    "months": 6,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 82
+   "members": 83
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 6,
   "rejoins": 5,
-  "milestones": 35,
-  "gift_purchases": 18,
-  "gifted_total": 128,
-  "gift_redemptions": 128
+  "milestones": 37,
+  "gift_purchases": 19,
+  "gifted_total": 129,
+  "gift_redemptions": 129
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "The Dollhouse",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 61,
+   "confirmed_members": 63,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 98.0,
-   "estimated_members": 159.0,
-   "monthly_net_confirmed": 19021,
-   "monthly_net_estimated": 49579
+   "allocated_unknown": 99.0,
+   "estimated_members": 162.0,
+   "monthly_net_confirmed": 19645,
+   "monthly_net_estimated": 50515
   }
  ],
  "revenue": {
-  "monthly_low": 49579,
-  "monthly_est": 49579,
-  "gift_once": 39913,
-  "total_low": 89492,
-  "total_est": 89492,
-  "paying_members": 159,
+  "monthly_low": 50515,
+  "monthly_est": 50515,
+  "gift_once": 40225,
+  "total_low": 90739,
+  "total_est": 90739,
+  "paying_members": 162,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -317,21 +317,19 @@
    "member_chatters": 161,
    "new_members": 3,
    "gifted_total": 65
+  },
+  {
+   "video_id": "ha9GSdDUteU",
+   "start": "2026-12-01 16:02",
+   "title": "MY FIRST ZELDA GAME! Finale? The Legend of Zelda: Ocarina of Time【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 160,
+   "member_chatters": 36,
+   "new_members": 1,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "RxkySX6qFoU",
-   "start": "2026-11-01 22:01",
-   "title": "Membaship strim!! Ready for November?【Maria Marionette | NIJISANJI EN】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 24,
-   "view_count": null
-  },
   {
    "video_id": "7V2UXGOUXqM",
    "start": "2026-11-05 21:04",
@@ -353,7 +351,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 14,
+   "like_count": 15,
    "view_count": null
   },
   {
@@ -371,16 +369,6 @@
  ],
  "members_only_content": [
   {
-   "video_id": "RxkySX6qFoU",
-   "start": "2026-11-01 22:01",
-   "title": "Membaship strim!! Ready for November?【Maria Marionette | NIJISANJI EN】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 24,
-   "view_count": null
-  },
-  {
    "video_id": "7V2UXGOUXqM",
    "start": "2026-11-05 21:04",
    "title": "Membaship strim!! This Gamers Got Work To Do【Maria Marionette | NIJISANJI EN】",
@@ -397,7 +385,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 14,
+   "like_count": 15,
    "view_count": null
   },
   {
@@ -607,6 +595,67 @@
    },
    "avg_member_chatters": 36.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 160,
+   "members_confirmed": 36,
+   "member_classes": {
+    "unknown": 16,
+    "known": 19,
+    "gift": 1
+   },
+   "long_term_members": 26,
+   "badges": [
+    {
+     "months": 0,
+     "members": 5
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 12,
+     "members": 10
+    },
+    {
+     "months": 24,
+     "members": 16
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 2,
+    "gifted_total": 1
+   },
+   "tiers": [
+    {
+     "tier": "The Dollhouse",
+     "price": 490,
+     "confirmed_members": 19,
+     "estimated_members": 35.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 10914,
+    "monthly_est": 10914,
+    "gift_once": 312
+   },
+   "avg_member_chatters": 36,
+   "partial": true,
    "finalized": false
   }
  ],

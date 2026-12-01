@@ -2,17 +2,17 @@
  "channel": "Yuhi Riri Official",
  "channel_id": "UC48jH1ul-6HOrcSSfoR02fQ",
  "handle": "@YuhiRiri",
- "subscribers": 426000,
- "fetched_at": "2026-12-01 05:18",
- "generated_at": "2026-12-01 05:19",
+ "subscribers": 427000,
+ "fetched_at": "2026-12-02 05:18",
+ "generated_at": "2026-12-02 05:19",
  "period": {
-  "from": "2026-11-01 05:18",
-  "to": "2026-12-01 05:18",
+  "from": "2026-11-02 05:18",
+  "to": "2026-12-02 05:18",
   "days": 30
  },
  "streams_analyzed": 17,
  "streams_missed": 2,
- "unique_chatters": 1493,
+ "unique_chatters": 1511,
  "members_confirmed": 319,
  "member_classes": {
   "unknown": 294,
@@ -33,22 +33,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 25
+   "members": 24
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 38
+   "members": 40
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 30
+   "members": 28
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 200
+   "members": 201
   }
  ],
  "events": {
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "ACn1V06KsbU",
-   "start": "2026-11-01 21:00",
-   "title": "▶︎▷ スプラトゥーン3 ｜ TEAM20。すみません、まず弾のうち方を教えてください。 ｜ 夕陽リリ ￤ にじさんじ",
-   "kind": "配信",
-   "chatters": 121,
-   "member_chatters": 76,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "cO0D1Eyw3aI",
    "start": "2026-11-03 21:02",
@@ -255,6 +245,16 @@
    "kind": "配信",
    "chatters": 151,
    "member_chatters": 72,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "iC0ogE_iv0k",
+   "start": "2026-12-01 21:30",
+   "title": "▶︎▷ Dead by Dayligiht ｜ 面白い気がしてきた ｜ 夕陽リリ ￤ にじさんじ",
+   "kind": "配信",
+   "chatters": 171,
+   "member_chatters": 79,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -502,6 +502,70 @@
    },
    "avg_member_chatters": 81.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 171,
+   "members_confirmed": 79,
+   "member_classes": {
+    "unknown": 74,
+    "known": 5
+   },
+   "long_term_members": 66,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 7
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 57
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "Level5",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 79.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 24634,
+    "monthly_est": 24634,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 79,
+   "partial": true,
    "finalized": false
   }
  ],

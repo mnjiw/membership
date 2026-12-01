@@ -3,41 +3,41 @@
  "channel_id": "UCsFn_ueskBkMCEyzCEqAOvg",
  "handle": "@HanabatakeChaika",
  "subscribers": 575000,
- "fetched_at": "2026-12-01 05:19",
- "generated_at": "2026-12-01 05:20",
+ "fetched_at": "2026-12-02 05:19",
+ "generated_at": "2026-12-02 05:20",
  "period": {
-  "from": "2026-11-01 05:19",
-  "to": "2026-12-01 05:19",
+  "from": "2026-11-02 05:19",
+  "to": "2026-12-02 05:19",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 4,
- "unique_chatters": 4336,
- "members_confirmed": 613,
+ "unique_chatters": 4356,
+ "members_confirmed": 605,
  "member_classes": {
-  "unknown": 613
+  "unknown": 605
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 55
+   "members": 56
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 34
+   "members": 33
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 524
+   "members": 516
   }
  ],
  "events": {
   "new_members": 25,
-  "rejoins": 10,
-  "milestones": 64,
+  "rejoins": 9,
+  "milestones": 57,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -50,19 +50,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 0,
    "share_of_confirmed_pct": "",
-   "allocated_unknown": 613.0,
-   "estimated_members": 613.0,
+   "allocated_unknown": 605.0,
+   "estimated_members": 605.0,
    "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 191145
+   "monthly_net_estimated": 188650
   }
  ],
  "revenue": {
-  "monthly_low": 191145,
-  "monthly_est": 191145,
+  "monthly_low": 188650,
+  "monthly_est": 188650,
   "gift_once": 0,
-  "total_low": 191145,
-  "total_est": 191145,
-  "paying_members": 613,
+  "total_low": 188650,
+  "total_est": 188650,
+  "paying_members": 605,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -71,16 +71,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "vHZR6e8ML0w",
-   "start": "2026-11-01 18:32",
-   "title": "花畑チャイカとペルソナ3 リロード 10月8日 天田くん…いや天田さん…【ネタバレ注意】",
-   "kind": "配信",
-   "chatters": 494,
-   "member_chatters": 183,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "UhDKlwWA9o4",
    "start": "2026-11-04 20:02",
@@ -300,6 +290,16 @@
    "member_chatters": 125,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "b1G_FiUABsY",
+   "start": "2026-12-01 20:16",
+   "title": "花畑チャイカと魔法少女ノ魔女裁判 第3話  夢も希望もないんだよォーーーーーーーッ！！ ネタバレあり",
+   "kind": "配信",
+   "chatters": 619,
+   "member_chatters": 166,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -324,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 196,
+   "like_count": 197,
    "view_count": null
   },
   {
@@ -348,7 +348,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 185,
+   "like_count": 187,
    "view_count": null
   }
  ],
@@ -370,7 +370,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 196,
+   "like_count": 197,
    "view_count": null
   },
   {
@@ -390,7 +390,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 185,
+   "like_count": 187,
    "view_count": null
   }
  ],
@@ -548,6 +548,57 @@
    },
    "avg_member_chatters": 161.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 619,
+   "members_confirmed": 166,
+   "member_classes": {
+    "unknown": 166
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 9
+    },
+    {
+     "months": 2,
+     "members": 6
+    },
+    {
+     "months": 6,
+     "members": 151
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "メンバーシップ",
+     "price": 490,
+     "confirmed_members": 0,
+     "estimated_members": 166.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 51762,
+    "monthly_est": 51762,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 166,
+   "partial": true,
    "finalized": false
   }
  ],

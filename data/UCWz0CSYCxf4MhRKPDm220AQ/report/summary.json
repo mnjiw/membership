@@ -3,27 +3,27 @@
  "channel_id": "UCWz0CSYCxf4MhRKPDm220AQ",
  "handle": "@KandaShoichi",
  "subscribers": 268000,
- "fetched_at": "2026-12-01 05:20",
- "generated_at": "2026-12-01 05:20",
+ "fetched_at": "2026-12-02 05:20",
+ "generated_at": "2026-12-02 05:20",
  "period": {
-  "from": "2026-11-01 05:20",
-  "to": "2026-12-01 05:20",
+  "from": "2026-11-02 05:20",
+  "to": "2026-12-02 05:20",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 25,
  "streams_missed": 0,
- "unique_chatters": 882,
- "members_confirmed": 75,
+ "unique_chatters": 887,
+ "members_confirmed": 76,
  "member_classes": {
   "unknown": 61,
-  "known": 4,
+  "known": 5,
   "gift": 10
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 11
+   "members": 12
   },
   {
    "months": 2,
@@ -37,7 +37,7 @@
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
   "milestones": 1,
   "gift_purchases": 1,
@@ -50,21 +50,21 @@
    "tier": "奇特なトマト",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 4,
+   "confirmed_members": 5,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 61.0,
-   "estimated_members": 65.0,
-   "monthly_net_confirmed": 1247,
-   "monthly_net_estimated": 20268
+   "estimated_members": 66.0,
+   "monthly_net_confirmed": 1559,
+   "monthly_net_estimated": 20580
   }
  ],
  "revenue": {
-  "monthly_low": 20268,
-  "monthly_est": 20268,
+  "monthly_low": 20580,
+  "monthly_est": 20580,
   "gift_once": 3118,
-  "total_low": 23386,
-  "total_est": 23386,
-  "paying_members": 65,
+  "total_low": 23698,
+  "total_est": 23698,
+  "paying_members": 66,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -312,6 +312,16 @@
    "member_chatters": 12,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "XOpnqfjBdvw",
+   "start": "2026-12-01 22:03",
+   "title": "【 FF14 】 モグコレで憧れのオシャレアイテムを手に入れよう！ 【 ファイナルファンタジー14 / にじさんじ / 神田笑一 】",
+   "kind": "配信",
+   "chatters": 50,
+   "member_chatters": 18,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -482,6 +492,54 @@
    },
    "avg_member_chatters": 14.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 50,
+   "members_confirmed": 18,
+   "member_classes": {
+    "unknown": 17,
+    "known": 1
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 6,
+     "members": 17
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "奇特なトマト",
+     "price": 490,
+     "confirmed_members": 1,
+     "estimated_members": 18.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 5613,
+    "monthly_est": 5613,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 18,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,53 +3,53 @@
  "channel_id": "UCcx3crxPFi006DUhb_YU-tw",
  "handle": "@KitamiYusei",
  "subscribers": 297000,
- "fetched_at": "2026-12-01 05:28",
- "generated_at": "2026-12-01 05:28",
+ "fetched_at": "2026-12-02 05:32",
+ "generated_at": "2026-12-02 05:33",
  "period": {
-  "from": "2026-11-01 05:28",
-  "to": "2026-12-01 05:28",
+  "from": "2026-11-02 05:32",
+  "to": "2026-12-02 05:32",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 2228,
- "members_confirmed": 1106,
+ "unique_chatters": 2267,
+ "members_confirmed": 1118,
  "member_classes": {
-  "unknown": 960,
-  "known": 101,
+  "unknown": 971,
+  "known": 102,
   "gift": 45
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 74
+   "members": 73
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 149
+   "members": 154
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 195
+   "members": 194
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 296
+   "members": 297
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 392
+   "members": 400
   }
  ],
  "events": {
   "new_members": 11,
-  "rejoins": 5,
-  "milestones": 55,
+  "rejoins": 6,
+  "milestones": 56,
   "gift_purchases": 5,
   "gifted_total": 45,
   "gift_redemptions": 45
@@ -60,21 +60,21 @@
    "tier": "きたみんシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 101,
+   "confirmed_members": 102,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 960.0,
-   "estimated_members": 1061.0,
-   "monthly_net_confirmed": 31494,
-   "monthly_net_estimated": 330839
+   "allocated_unknown": 971.0,
+   "estimated_members": 1073.0,
+   "monthly_net_confirmed": 31805,
+   "monthly_net_estimated": 334581
   }
  ],
  "revenue": {
-  "monthly_low": 330839,
-  "monthly_est": 330839,
+  "monthly_low": 334581,
+  "monthly_est": 334581,
   "gift_once": 14032,
-  "total_low": 344871,
-  "total_est": 344871,
-  "paying_members": 1061,
+  "total_low": 348613,
+  "total_est": 348613,
+  "paying_members": 1073,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -252,6 +252,16 @@
    "member_chatters": 328,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "YcmCp1DZPZY",
+   "start": "2026-12-01 21:01",
+   "title": "[A Too-Casual RPG] I Feel Like Defeating the Demon King [Yusei Kitami/NIJISANJI]",
+   "kind": "配信",
+   "chatters": 402,
+   "member_chatters": 316,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -264,7 +274,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "きたみんシップ",
-   "like_count": 365,
+   "like_count": 368,
    "view_count": null
   }
  ],
@@ -276,7 +286,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "きたみんシップ",
-   "like_count": 365,
+   "like_count": 368,
    "view_count": null
   }
  ],
@@ -464,6 +474,66 @@
    },
    "avg_member_chatters": 338.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 402,
+   "members_confirmed": 316,
+   "member_classes": {
+    "unknown": 280,
+    "known": 36
+   },
+   "long_term_members": 221,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 1,
+     "members": 39
+    },
+    {
+     "months": 6,
+     "members": 52
+    },
+    {
+     "months": 12,
+     "members": 97
+    },
+    {
+     "months": 24,
+     "members": 124
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "きたみんシップ",
+     "price": 490,
+     "confirmed_members": 36,
+     "estimated_members": 316.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 98535,
+    "monthly_est": 98535,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 316,
+   "partial": true,
    "finalized": false
   }
  ],
