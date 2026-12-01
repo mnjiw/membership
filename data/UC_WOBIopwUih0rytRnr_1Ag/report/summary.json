@@ -3,21 +3,21 @@
  "channel_id": "UC_WOBIopwUih0rytRnr_1Ag",
  "handle": "@Rui_Seshima",
  "subscribers": 60200,
- "fetched_at": "2026-12-01 06:35",
- "generated_at": "2026-12-01 06:35",
+ "fetched_at": "2026-12-01 19:58",
+ "generated_at": "2026-12-01 19:58",
  "period": {
-  "from": "2026-11-01 06:35",
-  "to": "2026-12-01 06:35",
+  "from": "2026-11-01 19:58",
+  "to": "2026-12-01 19:58",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 573,
- "members_confirmed": 175,
+ "unique_chatters": 584,
+ "members_confirmed": 177,
  "member_classes": {
   "unknown": 87,
   "known": 40,
-  "gift": 48
+  "gift": 50
  },
  "badges": [
   {
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 2,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 12
+   "members": 11
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 13
+   "members": 15
   },
   {
    "months": 24,
@@ -69,10 +69,10 @@
  "events": {
   "new_members": 6,
   "rejoins": 4,
-  "milestones": 16,
-  "gift_purchases": 11,
-  "gifted_total": 48,
-  "gift_redemptions": 48
+  "milestones": 18,
+  "gift_purchases": 13,
+  "gifted_total": 50,
+  "gift_redemptions": 50
  },
  "tiers_configured": true,
  "tiers": [
@@ -91,9 +91,9 @@
  "revenue": {
   "monthly_low": 39601,
   "monthly_est": 39601,
-  "gift_once": 14967,
-  "total_low": 54568,
-  "total_est": 54568,
+  "gift_once": 15591,
+  "total_low": 55192,
+  "total_est": 55192,
   "paying_members": 127,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -272,6 +272,16 @@
    "member_chatters": 59,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "AFKevD8ib9g",
+   "start": "2026-12-01 17:02",
+   "title": "【 帰宅 】い　い　子　に　し　て　た　よ　ね　？　💗【 瀬島るい┋ななしいんく】",
+   "kind": "配信",
+   "chatters": 99,
+   "member_chatters": 51,
+   "new_members": 0,
+   "gifted_total": 2
   }
  ],
  "missed_streams": [
@@ -543,6 +553,83 @@
    },
    "avg_member_chatters": 39.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 99,
+   "members_confirmed": 51,
+   "member_classes": {
+    "unknown": 30,
+    "known": 19,
+    "gift": 2
+   },
+   "long_term_members": 37,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 6
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 7
+    },
+    {
+     "months": 24,
+     "members": 7
+    },
+    {
+     "months": 36,
+     "members": 6
+    },
+    {
+     "months": 48,
+     "members": 2
+    },
+    {
+     "months": 60,
+     "members": 15
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 2,
+    "gifted_total": 2
+   },
+   "tiers": [
+    {
+     "tier": "ふぁみるい",
+     "price": 490,
+     "confirmed_members": 19,
+     "estimated_members": 49.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 15279,
+    "monthly_est": 15279,
+    "gift_once": 624
+   },
+   "avg_member_chatters": 51,
+   "partial": true,
    "finalized": false
   }
  ],

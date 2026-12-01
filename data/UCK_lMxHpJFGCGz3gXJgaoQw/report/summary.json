@@ -3,16 +3,16 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27600,
- "fetched_at": "2026-12-01 06:39",
- "generated_at": "2026-12-01 06:40",
+ "fetched_at": "2026-12-01 19:59",
+ "generated_at": "2026-12-01 19:59",
  "period": {
-  "from": "2026-11-01 06:39",
-  "to": "2026-12-01 06:39",
+  "from": "2026-11-01 19:59",
+  "to": "2026-12-01 19:59",
   "days": 30
  },
- "streams_analyzed": 26,
+ "streams_analyzed": 27,
  "streams_missed": 1,
- "unique_chatters": 385,
+ "unique_chatters": 395,
  "members_confirmed": 138,
  "member_classes": {
   "known": 7,
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 9
+   "members": 7
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 20
+   "members": 22
   },
   {
    "months": 6,
@@ -347,6 +347,16 @@
    "member_chatters": 11,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "k8dx-Fgk0lA",
+   "start": "2026-12-01 00:02",
+   "title": "*❅ #Valheim┊YOUtopiaメンバーでサバイバル🔥DAY5〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "配信",
+   "chatters": 41,
+   "member_chatters": 12,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -560,6 +570,66 @@
    },
    "avg_member_chatters": 18.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 41,
+   "members_confirmed": 12,
+   "member_classes": {
+    "unknown": 8,
+    "known": 4
+   },
+   "long_term_members": 5,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 3
+    },
+    {
+     "months": 24,
+     "members": 2
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ゆきめにめろめろ",
+     "price": 490,
+     "confirmed_members": 4,
+     "estimated_members": 12.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 3742,
+    "monthly_est": 3742,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 12,
+   "partial": true,
    "finalized": false
   }
  ],

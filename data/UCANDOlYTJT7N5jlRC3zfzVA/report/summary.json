@@ -3,19 +3,19 @@
  "channel_id": "UCANDOlYTJT7N5jlRC3zfzVA",
  "handle": "@YukokuRoberu",
  "subscribers": 387000,
- "fetched_at": "2026-12-01 06:47",
- "generated_at": "2026-12-01 06:47",
+ "fetched_at": "2026-12-01 20:01",
+ "generated_at": "2026-12-01 20:01",
  "period": {
-  "from": "2026-11-01 06:47",
-  "to": "2026-12-01 06:47",
+  "from": "2026-11-01 20:01",
+  "to": "2026-12-01 20:01",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 20,
  "streams_missed": 0,
- "unique_chatters": 3723,
- "members_confirmed": 328,
+ "unique_chatters": 3780,
+ "members_confirmed": 329,
  "member_classes": {
-  "unknown": 307,
+  "unknown": 308,
   "known": 11,
   "gift": 10
  },
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 185
+   "members": 186
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 307.0,
-   "estimated_members": 318.0,
+   "allocated_unknown": 308.0,
+   "estimated_members": 319.0,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 99158
+   "monthly_net_estimated": 99470
   },
   {
    "tier": "ダブル",
@@ -96,12 +96,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 99158,
-  "monthly_est": 99158,
+  "monthly_low": 99470,
+  "monthly_est": 99470,
   "gift_once": 3118,
-  "total_low": 102276,
-  "total_est": 102276,
-  "paying_members": 318,
+  "total_low": 102588,
+  "total_est": 102588,
+  "paying_members": 319,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -297,6 +297,16 @@
    "kind": "配信",
    "chatters": 197,
    "member_chatters": 43,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "qplrm61pt7E",
+   "start": "2026-12-01 13:00",
+   "title": "【Pokémon LEGENDS Z-A】初見で挑むDLC『M次元ラッシュ』　1日目【夕刻ロベル/ホロスターズ】",
+   "kind": "配信",
+   "chatters": 224,
+   "member_chatters": 57,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -511,6 +521,78 @@
    },
    "avg_member_chatters": 75.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 224,
+   "members_confirmed": 57,
+   "member_classes": {
+    "unknown": 56,
+    "known": 1
+   },
+   "long_term_members": 48,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 6
+    },
+    {
+     "months": 12,
+     "members": 12
+    },
+    {
+     "months": 24,
+     "members": 36
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "シングル",
+     "price": 490,
+     "confirmed_members": 1,
+     "estimated_members": 57.0
+    },
+    {
+     "tier": "ダブル",
+     "price": 990,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "ボトルキープ",
+     "price": 3490,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 17774,
+    "monthly_est": 17774,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 57,
+   "partial": true,
    "finalized": false
   }
  ],

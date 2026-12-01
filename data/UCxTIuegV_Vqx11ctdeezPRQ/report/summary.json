@@ -2,32 +2,37 @@
  "channel": "神永タイガ / Kaminaga Taiga【にじさんじ】",
  "channel_id": "UCxTIuegV_Vqx11ctdeezPRQ",
  "handle": "@KaminagaTaiga",
- "subscribers": 216000,
- "fetched_at": "2026-12-01 05:32",
- "generated_at": "2026-12-01 05:32",
+ "subscribers": 217000,
+ "fetched_at": "2026-12-01 19:54",
+ "generated_at": "2026-12-01 19:55",
  "period": {
-  "from": "2026-11-01 05:32",
-  "to": "2026-12-01 05:32",
+  "from": "2026-11-01 19:54",
+  "to": "2026-12-01 19:54",
   "days": 30
  },
- "streams_analyzed": 33,
+ "streams_analyzed": 34,
  "streams_missed": 3,
- "unique_chatters": 7786,
- "members_confirmed": 2356,
+ "unique_chatters": 7979,
+ "members_confirmed": 2382,
  "member_classes": {
-  "known": 1455,
-  "unknown": 862,
+  "known": 1465,
+  "unknown": 878,
   "gift": 39
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2356
+   "members": 1979
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 403
   }
  ],
  "events": {
-  "new_members": 299,
+  "new_members": 310,
   "rejoins": 0,
   "milestones": 0,
   "gift_purchases": 7,
@@ -40,21 +45,21 @@
    "tier": "虎っ子部",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1455,
+   "confirmed_members": 1465,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 862.0,
-   "estimated_members": 2317.0,
-   "monthly_net_confirmed": 453695,
-   "monthly_net_estimated": 722483
+   "allocated_unknown": 878.0,
+   "estimated_members": 2343.0,
+   "monthly_net_confirmed": 456814,
+   "monthly_net_estimated": 730590
   }
  ],
  "revenue": {
-  "monthly_low": 722483,
-  "monthly_est": 722483,
+  "monthly_low": 730590,
+  "monthly_est": 730590,
   "gift_once": 12473,
-  "total_low": 734955,
-  "total_est": 734955,
-  "paying_members": 2317,
+  "total_low": 743063,
+  "total_est": 743063,
+  "paying_members": 2343,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -392,6 +397,16 @@
    "member_chatters": 501,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "58yXX6uzi4g",
+   "start": "2026-12-01 06:01",
+   "title": "【朝活#３５】朝活配信！✉〜12月1日(火)〜　# ０２【神永タイガ / にじさんじ】",
+   "kind": "配信",
+   "chatters": 1005,
+   "member_chatters": 580,
+   "new_members": 11,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -580,6 +595,54 @@
    },
    "avg_member_chatters": 519.2,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1005,
+   "members_confirmed": 580,
+   "member_classes": {
+    "unknown": 163,
+    "known": 417
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 177
+    },
+    {
+     "months": 1,
+     "members": 403
+    }
+   ],
+   "events": {
+    "new_members": 11,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "虎っ子部",
+     "price": 490,
+     "confirmed_members": 417,
+     "estimated_members": 580.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 180855,
+    "monthly_est": 180855,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 580,
+   "partial": true,
    "finalized": false
   }
  ],

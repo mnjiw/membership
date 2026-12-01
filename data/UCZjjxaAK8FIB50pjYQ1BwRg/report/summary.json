@@ -3,27 +3,27 @@
  "channel_id": "UCZjjxaAK8FIB50pjYQ1BwRg",
  "handle": "@KureaShuri",
  "subscribers": 36000,
- "fetched_at": "2026-12-01 06:44",
- "generated_at": "2026-12-01 06:44",
+ "fetched_at": "2026-12-01 20:00",
+ "generated_at": "2026-12-01 20:00",
  "period": {
-  "from": "2026-11-01 06:44",
-  "to": "2026-12-01 06:44",
+  "from": "2026-11-01 20:00",
+  "to": "2026-12-01 20:00",
   "days": 30
  },
  "streams_analyzed": 32,
  "streams_missed": 4,
- "unique_chatters": 1988,
- "members_confirmed": 1180,
+ "unique_chatters": 1950,
+ "members_confirmed": 1177,
  "member_classes": {
-  "unknown": 450,
-  "known": 35,
+  "unknown": 445,
+  "known": 37,
   "gift": 695
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 721
+   "members": 717
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 268
+   "members": 269
   }
  ],
  "events": {
-  "new_members": 15,
-  "rejoins": 8,
+  "new_members": 16,
+  "rejoins": 9,
   "milestones": 0,
   "gift_purchases": 38,
   "gifted_total": 745,
@@ -50,23 +50,23 @@
    "tier": "おにがしま -うめ-",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 34,
-   "share_of_confirmed_pct": 97.1,
-   "allocated_unknown": 437.1,
-   "estimated_members": 471.1,
-   "monthly_net_confirmed": 10602,
-   "monthly_net_estimated": 146911
+   "confirmed_members": 36,
+   "share_of_confirmed_pct": 97.3,
+   "allocated_unknown": 433.0,
+   "estimated_members": 469.0,
+   "monthly_net_confirmed": 11225,
+   "monthly_net_estimated": 146234
   },
   {
    "tier": "おにがしま -たけ-",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 1,
-   "share_of_confirmed_pct": 2.9,
-   "allocated_unknown": 12.9,
-   "estimated_members": 13.9,
+   "share_of_confirmed_pct": 2.7,
+   "allocated_unknown": 12.0,
+   "estimated_members": 13.0,
    "monthly_net_confirmed": 757,
-   "monthly_net_estimated": 10494
+   "monthly_net_estimated": 9865
   },
   {
    "tier": "おにがしま -まつ-",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 151677,
-  "monthly_est": 157405,
+  "monthly_low": 150742,
+  "monthly_est": 156099,
   "gift_once": 232305,
-  "total_low": 383982,
-  "total_est": 389709,
-  "paying_members": 485,
+  "total_low": 383046,
+  "total_est": 388404,
+  "paying_members": 482,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "ycqhy2UNQZ0",
-   "start": "2026-11-01 07:00",
-   "title": "【 エースコンバット8 】# 4 最後まで！はじめてのエスコン！コックピット視点で大空を駆け巡る！┊︎ACE COMBAT 8: WINGS OF THEVE【紅愛しゅり/Varium】",
-   "kind": "配信",
-   "chatters": 184,
-   "member_chatters": 75,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "9NFZeuSryc8",
    "start": "2026-11-02 22:00",
@@ -425,6 +415,16 @@
    "member_chatters": 111,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "45nIYkV0YPc",
+   "start": "2026-12-01 16:00",
+   "title": "【 DQM4 】体験版！シリーズ完全初見！どんなモンスターに出会えるのかなっ✨『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』※ネタバレあり【紅愛しゅり/Varium】",
+   "kind": "配信",
+   "chatters": 175,
+   "member_chatters": 77,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -704,6 +704,76 @@
    },
    "avg_member_chatters": 146.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 175,
+   "members_confirmed": 77,
+   "member_classes": {
+    "unknown": 69,
+    "known": 8
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 11
+    },
+    {
+     "months": 1,
+     "members": 18
+    },
+    {
+     "months": 2,
+     "members": 48
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "おにがしま -うめ-",
+     "price": 490,
+     "confirmed_members": 7,
+     "estimated_members": 67.4
+    },
+    {
+     "tier": "おにがしま -たけ-",
+     "price": 1190,
+     "confirmed_members": 1,
+     "estimated_members": 9.6
+    },
+    {
+     "tier": "おにがしま -まつ-",
+     "price": 2790,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "おにがしま -ごくじょう-",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 24455,
+    "monthly_est": 28298,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 77,
+   "partial": true,
    "finalized": false
   }
  ],

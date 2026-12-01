@@ -2,16 +2,16 @@
  "channel": "麻倉シノ",
  "channel_id": "UCTxoJgb4DzMd7tiM8cvf4PA",
  "handle": "@Shino_Asakura",
- "subscribers": 80200,
- "fetched_at": "2026-12-01 06:42",
- "generated_at": "2026-12-01 06:42",
+ "subscribers": 80300,
+ "fetched_at": "2026-12-01 20:00",
+ "generated_at": "2026-12-01 20:00",
  "period": {
-  "from": "2026-11-01 06:42",
-  "to": "2026-12-01 06:42",
+  "from": "2026-11-01 20:00",
+  "to": "2026-12-01 20:00",
   "days": 30
  },
  "streams_analyzed": 27,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1197,
  "members_confirmed": 115,
  "member_classes": {
@@ -359,7 +359,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "pH2uCR0NBXI",
+   "start": "2026-12-01 00:00",
+   "title": "【Valorant】しゅぎょう【麻倉シノ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 290,
+   "view_count": 35154
+  }
+ ],
  "members_only_content": [],
  "history": [
   {

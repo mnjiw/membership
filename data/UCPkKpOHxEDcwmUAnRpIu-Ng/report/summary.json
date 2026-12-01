@@ -3,19 +3,19 @@
  "channel_id": "UCPkKpOHxEDcwmUAnRpIu-Ng",
  "handle": "@AizawaEma",
  "subscribers": 708000,
- "fetched_at": "2026-12-01 06:37",
- "generated_at": "2026-12-01 06:37",
+ "fetched_at": "2026-12-01 19:58",
+ "generated_at": "2026-12-01 19:59",
  "period": {
-  "from": "2026-11-01 06:37",
-  "to": "2026-12-01 06:37",
+  "from": "2026-11-01 19:58",
+  "to": "2026-12-01 19:58",
   "days": 30
  },
  "streams_analyzed": 34,
  "streams_missed": 8,
- "unique_chatters": 8381,
- "members_confirmed": 3446,
+ "unique_chatters": 8287,
+ "members_confirmed": 3444,
  "member_classes": {
-  "unknown": 1456,
+  "unknown": 1454,
   "known": 1563,
   "gift": 427
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1682
+   "members": 1681
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 303
+   "members": 304
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 292
+   "members": 293
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 270
+   "members": 269
   },
   {
    "months": 36,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 217
+   "members": 215
   },
   {
    "months": 60,
@@ -67,9 +67,9 @@
   }
  ],
  "events": {
-  "new_members": 1074,
-  "rejoins": 285,
-  "milestones": 70,
+  "new_members": 1073,
+  "rejoins": 286,
+  "milestones": 69,
   "gift_purchases": 32,
   "gifted_total": 438,
   "gift_redemptions": 428
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 1563,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1456.0,
-   "estimated_members": 3019.0,
+   "allocated_unknown": 1454.0,
+   "estimated_members": 3017.0,
    "monthly_net_confirmed": 487372,
-   "monthly_net_estimated": 941379
+   "monthly_net_estimated": 940755
   }
  ],
  "revenue": {
-  "monthly_low": 941379,
-  "monthly_est": 941379,
+  "monthly_low": 940755,
+  "monthly_est": 940755,
   "gift_once": 136576,
-  "total_low": 1077955,
-  "total_est": 1077955,
-  "paying_members": 3019,
+  "total_low": 1077332,
+  "total_est": 1077332,
+  "paying_members": 3017,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "xRGfs0lL4vo",
-   "start": "2026-11-01 15:06",
-   "title": "【スト6】ねみねみ【ぶいすぽっ！/ 藍沢エマ】",
-   "kind": "配信",
-   "chatters": 441,
-   "member_chatters": 152,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "UBSesV20ATU",
    "start": "2026-11-01 20:48",
@@ -442,6 +432,16 @@
    "member_chatters": 430,
    "new_members": 12,
    "gifted_total": 5
+  },
+  {
+   "video_id": "FEnhn00OWh8",
+   "start": "2026-12-01 07:01",
+   "title": "にじさんじの清楚担当と清楚対決をするエマ【ぶいすぽっ！/ 藍沢エマ/ソフィア・ヴァレンタイン/格付けスト6】",
+   "kind": "プレミア",
+   "chatters": 38,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -827,6 +827,74 @@
    },
    "avg_member_chatters": 272.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 38,
+   "members_confirmed": 30,
+   "member_classes": {
+    "unknown": 24,
+    "known": 6
+   },
+   "long_term_members": 25,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 7
+    },
+    {
+     "months": 36,
+     "members": 6
+    },
+    {
+     "months": 48,
+     "members": 3
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 2,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "エマの藍方",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 30.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 9355,
+    "monthly_est": 9355,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 30,
+   "partial": true,
    "finalized": false
   }
  ],

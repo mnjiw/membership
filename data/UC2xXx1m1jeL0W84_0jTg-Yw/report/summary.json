@@ -2,33 +2,33 @@
  "channel": "銀城サイネ / Ginjo Saine",
  "channel_id": "UC2xXx1m1jeL0W84_0jTg-Yw",
  "handle": "@Saine_Ginjo",
- "subscribers": 215000,
- "fetched_at": "2026-12-01 06:38",
- "generated_at": "2026-12-01 06:38",
+ "subscribers": 216000,
+ "fetched_at": "2026-12-01 19:59",
+ "generated_at": "2026-12-01 19:59",
  "period": {
-  "from": "2026-11-01 06:38",
-  "to": "2026-12-01 06:38",
+  "from": "2026-11-01 19:59",
+  "to": "2026-12-01 19:59",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 2,
- "unique_chatters": 4996,
- "members_confirmed": 688,
+ "unique_chatters": 5196,
+ "members_confirmed": 692,
  "member_classes": {
-  "unknown": 625,
-  "known": 49,
+  "unknown": 627,
+  "known": 51,
   "gift": 14
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 41
+   "members": 44
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 28
+   "members": 27
   },
   {
    "months": 2,
@@ -38,11 +38,11 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 444
+   "members": 446
   }
  ],
  "events": {
-  "new_members": 16,
+  "new_members": 17,
   "rejoins": 11,
   "milestones": 0,
   "gift_purchases": 11,
@@ -55,21 +55,21 @@
    "tier": "ヘリウ民の皆様",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 49,
+   "confirmed_members": 51,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 625.0,
-   "estimated_members": 674.0,
-   "monthly_net_confirmed": 15279,
-   "monthly_net_estimated": 210165
+   "allocated_unknown": 627.0,
+   "estimated_members": 678.0,
+   "monthly_net_confirmed": 15903,
+   "monthly_net_estimated": 211413
   }
  ],
  "revenue": {
-  "monthly_low": 210165,
-  "monthly_est": 210165,
+  "monthly_low": 211413,
+  "monthly_est": 211413,
   "gift_once": 5925,
-  "total_low": 216090,
-  "total_est": 216090,
-  "paying_members": 674,
+  "total_low": 217337,
+  "total_est": 217337,
+  "paying_members": 678,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -277,6 +277,16 @@
    "member_chatters": 171,
    "new_members": 4,
    "gifted_total": 2
+  },
+  {
+   "video_id": "ipqZDVPkBso",
+   "start": "2026-12-01 10:30",
+   "title": "【スト6】朝ランク！マスターが見えてきてはいる。【ぶいすぽっ！ #銀城サイネ 】",
+   "kind": "配信",
+   "chatters": 546,
+   "member_chatters": 88,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -488,6 +498,62 @@
    },
    "avg_member_chatters": 117,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 546,
+   "members_confirmed": 88,
+   "member_classes": {
+    "unknown": 76,
+    "known": 12
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 7
+    },
+    {
+     "months": 1,
+     "members": 4
+    },
+    {
+     "months": 2,
+     "members": 22
+    },
+    {
+     "months": 6,
+     "members": 55
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ヘリウ民の皆様",
+     "price": 490,
+     "confirmed_members": 12,
+     "estimated_members": 88.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 27440,
+    "monthly_est": 27440,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 88,
+   "partial": true,
    "finalized": false
   }
  ],

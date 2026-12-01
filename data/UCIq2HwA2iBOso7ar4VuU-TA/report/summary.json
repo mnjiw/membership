@@ -3,27 +3,27 @@
  "channel_id": "UCIq2HwA2iBOso7ar4VuU-TA",
  "handle": "@KadouMikaru",
  "subscribers": 139000,
- "fetched_at": "2026-12-01 05:29",
- "generated_at": "2026-12-01 05:29",
+ "fetched_at": "2026-12-01 19:53",
+ "generated_at": "2026-12-01 19:54",
  "period": {
-  "from": "2026-11-01 05:29",
-  "to": "2026-12-01 05:29",
+  "from": "2026-11-01 19:53",
+  "to": "2026-12-01 19:53",
   "days": 30
  },
  "streams_analyzed": 25,
  "streams_missed": 3,
- "unique_chatters": 4337,
- "members_confirmed": 676,
+ "unique_chatters": 4346,
+ "members_confirmed": 682,
  "member_classes": {
-  "unknown": 611,
-  "known": 35,
+  "unknown": 614,
+  "known": 38,
   "gift": 30
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 83
+   "members": 85
   },
   {
    "months": 1,
@@ -33,22 +33,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 122
+   "members": 123
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 141
+   "members": 143
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 294
+   "members": 295
   }
  ],
  "events": {
-  "new_members": 15,
-  "rejoins": 2,
+  "new_members": 17,
+  "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 3,
   "gifted_total": 50,
@@ -60,21 +60,21 @@
    "tier": "かたつむり組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 35,
+   "confirmed_members": 38,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 611.0,
-   "estimated_members": 646.0,
-   "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 201435
+   "allocated_unknown": 614.0,
+   "estimated_members": 652.0,
+   "monthly_net_confirmed": 11849,
+   "monthly_net_estimated": 203305
   }
  ],
  "revenue": {
-  "monthly_low": 201435,
-  "monthly_est": 201435,
+  "monthly_low": 203305,
+  "monthly_est": 203305,
   "gift_once": 15591,
-  "total_low": 217025,
-  "total_est": 217025,
-  "paying_members": 646,
+  "total_low": 218896,
+  "total_est": 218896,
+  "paying_members": 652,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "U9f9pu96fwo",
-   "start": "2026-11-01 19:00",
-   "title": "【 ラジオ📻 】 # 08　告知あり！ののとみかの 「」らじお 【 にじさんじ / 蝸堂みかる / 十河ののは 】",
-   "kind": "配信",
-   "chatters": 446,
-   "member_chatters": 184,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "glyG3Hky7Jc",
    "start": "2026-11-01 20:17",
@@ -331,6 +321,16 @@
    "chatters": 399,
    "member_chatters": 180,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "QF47A_0lBoU",
+   "start": "2026-12-01 10:14",
+   "title": "[ Morning Stream ] It's December. Guitars, flutes, and stuff. [ Mikaru Kado / NIJISANJI ]",
+   "kind": "配信",
+   "chatters": 391,
+   "member_chatters": 152,
+   "new_members": 2,
    "gifted_total": 0
   }
  ],
@@ -588,6 +588,66 @@
    },
    "avg_member_chatters": 176.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 391,
+   "members_confirmed": 152,
+   "member_classes": {
+    "unknown": 143,
+    "known": 9
+   },
+   "long_term_members": 76,
+   "badges": [
+    {
+     "months": 0,
+     "members": 14
+    },
+    {
+     "months": 1,
+     "members": 5
+    },
+    {
+     "months": 2,
+     "members": 27
+    },
+    {
+     "months": 6,
+     "members": 30
+    },
+    {
+     "months": 12,
+     "members": 76
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "かたつむり組",
+     "price": 490,
+     "confirmed_members": 9,
+     "estimated_members": 152.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 47396,
+    "monthly_est": 47396,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 152,
+   "partial": true,
    "finalized": false
   }
  ],

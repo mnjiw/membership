@@ -3,26 +3,26 @@
  "channel_id": "UCqjTqdVlvIipZXIKeCkHKUA",
  "handle": "@OliverEvans",
  "subscribers": 358000,
- "fetched_at": "2026-12-01 05:25",
- "generated_at": "2026-12-01 05:25",
+ "fetched_at": "2026-12-01 19:52",
+ "generated_at": "2026-12-01 19:52",
  "period": {
-  "from": "2026-11-01 05:25",
-  "to": "2026-12-01 05:25",
+  "from": "2026-11-01 19:52",
+  "to": "2026-12-01 19:52",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 16,
  "streams_missed": 3,
- "unique_chatters": 2244,
- "members_confirmed": 422,
+ "unique_chatters": 2370,
+ "members_confirmed": 434,
  "member_classes": {
-  "known": 60,
-  "unknown": 362
+  "known": 61,
+  "unknown": 373
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 9
+   "members": 12
   },
   {
    "months": 1,
@@ -37,7 +37,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 22
+   "members": 23
   },
   {
    "months": 12,
@@ -47,13 +47,13 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 331
+   "members": 339
   }
  ],
  "events": {
   "new_members": 5,
   "rejoins": 1,
-  "milestones": 43,
+  "milestones": 46,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -64,32 +64,32 @@
    "tier": "ゼミ打ち上げ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 24,
-   "share_of_confirmed_pct": 40.0,
-   "allocated_unknown": 144.8,
-   "estimated_members": 168.8,
-   "monthly_net_confirmed": 7484,
-   "monthly_net_estimated": 52635
+   "confirmed_members": 25,
+   "share_of_confirmed_pct": 41.0,
+   "allocated_unknown": 152.9,
+   "estimated_members": 177.9,
+   "monthly_net_confirmed": 7795,
+   "monthly_net_estimated": 55463
   },
   {
    "tier": "ゼミアルバム",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 36,
-   "share_of_confirmed_pct": 60.0,
-   "allocated_unknown": 217.2,
-   "estimated_members": 253.2,
+   "share_of_confirmed_pct": 59.0,
+   "allocated_unknown": 220.1,
+   "estimated_members": 256.1,
    "monthly_net_confirmed": 27262,
-   "monthly_net_estimated": 191741
+   "monthly_net_estimated": 193961
   }
  ],
  "revenue": {
-  "monthly_low": 147624,
-  "monthly_est": 244376,
+  "monthly_low": 151365,
+  "monthly_est": 249424,
   "gift_once": 0,
-  "total_low": 147624,
-  "total_est": 244376,
-  "paying_members": 422,
+  "total_low": 151365,
+  "total_est": 249424,
+  "paying_members": 434,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -245,6 +245,16 @@
    "kind": "配信",
    "chatters": 197,
    "member_chatters": 119,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "4bFTU-5MdZQ",
+   "start": "2026-12-01 07:32",
+   "title": "【朝雑談】師走【オリバー・エバンス/にじさんじ】",
+   "kind": "配信",
+   "chatters": 338,
+   "member_chatters": 143,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -531,6 +541,72 @@
    },
    "avg_member_chatters": 139.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 338,
+   "members_confirmed": 143,
+   "member_classes": {
+    "known": 30,
+    "unknown": 113
+   },
+   "long_term_members": 123,
+   "badges": [
+    {
+     "months": 0,
+     "members": 5
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 12
+    },
+    {
+     "months": 12,
+     "members": 13
+    },
+    {
+     "months": 24,
+     "members": 110
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 3,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ゼミ打ち上げ",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 38.1
+    },
+    {
+     "tier": "ゼミアルバム",
+     "price": 1190,
+     "confirmed_members": 22,
+     "estimated_members": 104.9
+    }
+   ],
+   "revenue": {
+    "monthly_low": 54390,
+    "monthly_est": 91303,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 143,
+   "partial": true,
    "finalized": false
   }
  ],

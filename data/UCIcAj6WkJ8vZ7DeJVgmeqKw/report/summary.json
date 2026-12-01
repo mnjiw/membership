@@ -3,27 +3,27 @@
  "channel_id": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
  "handle": "@963Noah",
  "subscribers": 815000,
- "fetched_at": "2026-12-01 06:37",
- "generated_at": "2026-12-01 06:37",
+ "fetched_at": "2026-12-01 19:58",
+ "generated_at": "2026-12-01 19:58",
  "period": {
-  "from": "2026-11-01 06:37",
-  "to": "2026-12-01 06:37",
+  "from": "2026-11-01 19:58",
+  "to": "2026-12-01 19:58",
   "days": 30
  },
  "streams_analyzed": 37,
- "streams_missed": 0,
- "unique_chatters": 4042,
- "members_confirmed": 1194,
+ "streams_missed": 1,
+ "unique_chatters": 3975,
+ "members_confirmed": 1185,
  "member_classes": {
-  "unknown": 1027,
+  "unknown": 1028,
   "known": 85,
-  "gift": 82
+  "gift": 72
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 143
+   "members": 132
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 69
+   "members": 70
   },
   {
    "months": 6,
@@ -43,22 +43,22 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 203
+   "members": 202
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 194
+   "members": 193
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 175
+   "members": 177
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 149
+   "members": 150
   },
   {
    "months": 60,
@@ -67,12 +67,12 @@
   }
  ],
  "events": {
-  "new_members": 31,
-  "rejoins": 13,
+  "new_members": 30,
+  "rejoins": 14,
   "milestones": 0,
-  "gift_purchases": 9,
-  "gifted_total": 82,
-  "gift_redemptions": 82
+  "gift_purchases": 8,
+  "gifted_total": 72,
+  "gift_redemptions": 72
  },
  "tiers_configured": true,
  "tiers": [
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 85,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1027.0,
-   "estimated_members": 1112.0,
+   "allocated_unknown": 1028.0,
+   "estimated_members": 1113.0,
    "monthly_net_confirmed": 26505,
-   "monthly_net_estimated": 346742
+   "monthly_net_estimated": 347054
   }
  ],
  "revenue": {
-  "monthly_low": 346742,
-  "monthly_est": 346742,
-  "gift_once": 25569,
-  "total_low": 372311,
-  "total_est": 372311,
-  "paying_members": 1112,
+  "monthly_low": 347054,
+  "monthly_est": 347054,
+  "gift_once": 22451,
+  "total_low": 369505,
+  "total_est": 369505,
+  "paying_members": 1113,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "2cRwnxUpd9M",
-   "start": "2026-11-01 18:37",
-   "title": "【 APEX 】仲間を募集しています【 ぶいすぽっ！胡桃のあ 】",
-   "kind": "配信",
-   "chatters": 443,
-   "member_chatters": 245,
-   "new_members": 1,
-   "gifted_total": 10
-  },
   {
    "video_id": "2zQHCM4dJYA",
    "start": "2026-11-02 13:38",
@@ -472,9 +462,32 @@
    "member_chatters": 95,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "M_WPqW1hfnI",
+   "start": "2026-12-01 19:02",
+   "title": "【 #ぶいすPOP 】革命デュアリズム (cover) 【 胡桃のあ/猫汰つな 】",
+   "kind": "プレミア",
+   "chatters": 120,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "oLqA4skexDg",
+   "start": "2026-12-01 00:00",
+   "title": "【 APEX 】１９時にぶいすPOPの切り抜きあがるよ【 ぶいすぽっ！胡桃のあ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1326,
+   "view_count": 61804
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -697,6 +710,82 @@
    },
    "avg_member_chatters": 181.0,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 120,
+   "members_confirmed": 90,
+   "member_classes": {
+    "unknown": 87,
+    "known": 3
+   },
+   "long_term_members": 78,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 5
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 17
+    },
+    {
+     "months": 24,
+     "members": 17
+    },
+    {
+     "months": 36,
+     "members": 17
+    },
+    {
+     "months": 48,
+     "members": 17
+    },
+    {
+     "months": 60,
+     "members": 10
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "963fam",
+     "price": 490,
+     "confirmed_members": 3,
+     "estimated_members": 90.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 28064,
+    "monthly_est": 28064,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 90,
+   "partial": true,
    "finalized": false
   }
  ],
