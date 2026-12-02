@@ -3,26 +3,26 @@
  "channel_id": "UCFimqykDM5g9a5KxlW_e7ZQ",
  "handle": "@Onotora_Y4T4",
  "subscribers": 131000,
- "fetched_at": "2026-12-03 02:40",
- "generated_at": "2026-12-03 02:40",
+ "fetched_at": "2026-12-03 05:23",
+ "generated_at": "2026-12-03 05:23",
  "period": {
-  "from": "2026-11-03 02:40",
-  "to": "2026-12-03 02:40",
+  "from": "2026-11-03 05:23",
+  "to": "2026-12-03 05:23",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 23,
  "streams_missed": 3,
- "unique_chatters": 2288,
- "members_confirmed": 374,
+ "unique_chatters": 2376,
+ "members_confirmed": 375,
  "member_classes": {
-  "unknown": 330,
+  "unknown": 331,
   "known": 44
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 66
+   "members": 64
   },
   {
    "months": 1,
@@ -32,7 +32,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 281
+   "members": 284
   }
  ],
  "events": {
@@ -51,19 +51,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 44,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 330.0,
-   "estimated_members": 374.0,
+   "allocated_unknown": 331.0,
+   "estimated_members": 375.0,
    "monthly_net_confirmed": 13720,
-   "monthly_net_estimated": 116620
+   "monthly_net_estimated": 116932
   }
  ],
  "revenue": {
-  "monthly_low": 116620,
-  "monthly_est": 116620,
+  "monthly_low": 116932,
+  "monthly_est": 116932,
   "gift_once": 0,
-  "total_low": 116620,
-  "total_est": 116620,
-  "paying_members": 374,
+  "total_low": 116932,
+  "total_est": 116932,
+  "paying_members": 375,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -289,6 +289,16 @@
    "kind": "配信",
    "chatters": 342,
    "member_chatters": 109,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "V9xF05R8oNY",
+   "start": "2026-12-02 19:08",
+   "title": "【LOL】にじクアドラ　TEAM KUZUHA顔合わせ！【 男虎 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 227,
+   "member_chatters": 85,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -523,6 +533,58 @@
    },
    "avg_member_chatters": 107.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 227,
+   "members_confirmed": 85,
+   "member_classes": {
+    "unknown": 77,
+    "known": 8
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 7
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 70
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "オノヘッズ",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 85.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 26505,
+    "monthly_est": 26505,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 85,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,26 +3,26 @@
  "channel_id": "UC_4QF0dL-9XI9VajsNkMtmQ",
  "handle": "@Rei7_Y4T4",
  "subscribers": 184000,
- "fetched_at": "2026-12-03 02:40",
- "generated_at": "2026-12-03 02:41",
+ "fetched_at": "2026-12-03 05:23",
+ "generated_at": "2026-12-03 05:24",
  "period": {
-  "from": "2026-11-03 02:40",
-  "to": "2026-12-03 02:40",
+  "from": "2026-11-03 05:23",
+  "to": "2026-12-03 05:23",
   "days": 30
  },
- "streams_analyzed": 26,
- "streams_missed": 3,
- "unique_chatters": 4820,
- "members_confirmed": 608,
+ "streams_analyzed": 27,
+ "streams_missed": 2,
+ "unique_chatters": 4873,
+ "members_confirmed": 614,
  "member_classes": {
-  "unknown": 542,
-  "known": 66
+  "unknown": 546,
+  "known": 68
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 64
+   "members": 65
   },
   {
    "months": 1,
@@ -32,12 +32,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 515
+   "members": 520
   }
  ],
  "events": {
-  "new_members": 30,
-  "rejoins": 5,
+  "new_members": 31,
+  "rejoins": 6,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -49,21 +49,21 @@
    "tier": "Ris7",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 66,
+   "confirmed_members": 68,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 542.0,
-   "estimated_members": 608.0,
-   "monthly_net_confirmed": 20580,
-   "monthly_net_estimated": 189585
+   "allocated_unknown": 546.0,
+   "estimated_members": 614.0,
+   "monthly_net_confirmed": 21204,
+   "monthly_net_estimated": 191456
   }
  ],
  "revenue": {
-  "monthly_low": 189585,
-  "monthly_est": 189585,
+  "monthly_low": 191456,
+  "monthly_est": 191456,
   "gift_once": 0,
-  "total_low": 189585,
-  "total_est": 189585,
-  "paying_members": 608,
+  "total_low": 191456,
+  "total_est": 191456,
+  "paying_members": 614,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -331,6 +331,16 @@
    "member_chatters": 119,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "9MA-R_L6-5Q",
+   "start": "2026-12-02 20:41",
+   "title": "#10 【 ドラゴンクエストモンスターズ　テリーのワンダーランドRETRO 】ウルトラガチラスト回【 Rei7 / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 449,
+   "member_chatters": 114,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -347,18 +357,6 @@
    "view_count": null
   },
   {
-   "video_id": "9MA-R_L6-5Q",
-   "start": "2026-12-02 00:00",
-   "title": "#10 【 ドラゴンクエストモンスターズ　テリーのワンダーランドRETRO 】ウルトラガチラスト回【 Rei7 / にじさんじ 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1129,
-   "view_count": 52409
-  },
-  {
    "video_id": "TvffRKTkmK0",
    "start": "2026-12-02 00:00",
    "title": "[Casual Chat] Rei7 shares tips on how to avoid hangovers completely, tries to wear roller skates ...",
@@ -367,8 +365,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 411,
-   "view_count": 19002
+   "like_count": 421,
+   "view_count": 19776
   }
  ],
  "members_only_content": [
@@ -543,6 +541,58 @@
    },
    "avg_member_chatters": 132.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 449,
+   "members_confirmed": 114,
+   "member_classes": {
+    "unknown": 106,
+    "known": 8
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 5
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 101
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "Ris7",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 114.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 35547,
+    "monthly_est": 35547,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 114,
+   "partial": true,
    "finalized": false
   }
  ],

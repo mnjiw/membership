@@ -3,19 +3,19 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-03 02:25",
- "generated_at": "2026-12-03 02:26",
+ "fetched_at": "2026-12-03 05:18",
+ "generated_at": "2026-12-03 05:18",
  "period": {
-  "from": "2026-11-03 02:25",
-  "to": "2026-12-03 02:25",
+  "from": "2026-11-03 05:18",
+  "to": "2026-12-03 05:18",
   "days": 30
  },
- "streams_analyzed": 37,
- "streams_missed": 4,
- "unique_chatters": 822,
- "members_confirmed": 252,
+ "streams_analyzed": 38,
+ "streams_missed": 3,
+ "unique_chatters": 830,
+ "members_confirmed": 254,
  "member_classes": {
-  "unknown": 189,
+  "unknown": 191,
   "known": 39,
   "gift": 24
  },
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 15
+   "members": 16
   },
   {
    "months": 36,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 135
+   "members": 136
   }
  ],
  "events": {
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 39,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 189.0,
-   "estimated_members": 228.0,
+   "allocated_unknown": 191.0,
+   "estimated_members": 230.0,
    "monthly_net_confirmed": 12161,
-   "monthly_net_estimated": 71095
+   "monthly_net_estimated": 71718
   }
  ],
  "revenue": {
-  "monthly_low": 71095,
-  "monthly_est": 71095,
+  "monthly_low": 71718,
+  "monthly_est": 71718,
   "gift_once": 7484,
-  "total_low": 78578,
-  "total_est": 78578,
-  "paying_members": 228,
+  "total_low": 79202,
+  "total_est": 79202,
+  "paying_members": 230,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -467,6 +467,16 @@
    "member_chatters": 61,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "yBPnVkr76t4",
+   "start": "2026-12-02 22:06",
+   "title": "08 私の名前は、静凛。ニコライ・ジノビエフを探しにやって来たものです | BIOHAZARD requiem【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 99,
+   "member_chatters": 64,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -505,18 +515,6 @@
    "members_level": "",
    "like_count": 133,
    "view_count": null
-  },
-  {
-   "video_id": "yBPnVkr76t4",
-   "start": "2026-12-02 22:06",
-   "title": "08 私の名前は、静凛。ニコライ・ジノビエフを探しにやって来たものです | BIOHAZARD requiem【静凛/にじさんじ】",
-   "kind": "live",
-   "status": "processing",
-   "reason": "アーカイブ処理中（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 249,
-   "view_count": 1349
   }
  ],
  "members_only_content": [
@@ -779,15 +777,15 @@
     "from": "2026-12-01",
     "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
-   "streams_missed": 1,
-   "unique_chatters": 86,
-   "members_confirmed": 61,
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 140,
+   "members_confirmed": 88,
    "member_classes": {
-    "unknown": 50,
-    "known": 11
+    "unknown": 73,
+    "known": 15
    },
-   "long_term_members": 52,
+   "long_term_members": 79,
    "badges": [
     {
      "months": 0,
@@ -803,19 +801,19 @@
     },
     {
      "months": 12,
-     "members": 7
+     "members": 9
     },
     {
      "months": 24,
-     "members": 4
+     "members": 8
     },
     {
      "months": 36,
-     "members": 1
+     "members": 2
     },
     {
      "months": 48,
-     "members": 40
+     "members": 60
     }
    ],
    "events": {
@@ -828,16 +826,16 @@
     {
      "tier": "しずりんのメンバーシップだよ！",
      "price": 490,
-     "confirmed_members": 11,
-     "estimated_members": 61.0
+     "confirmed_members": 15,
+     "estimated_members": 88.0
     }
    ],
    "revenue": {
-    "monthly_low": 19021,
-    "monthly_est": 19021,
+    "monthly_low": 27440,
+    "monthly_est": 27440,
     "gift_once": 0
    },
-   "avg_member_chatters": 61,
+   "avg_member_chatters": 62.5,
    "partial": true,
    "finalized": false
   }
