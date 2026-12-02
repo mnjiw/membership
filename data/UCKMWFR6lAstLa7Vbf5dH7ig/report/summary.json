@@ -3,56 +3,56 @@
  "channel_id": "UCKMWFR6lAstLa7Vbf5dH7ig",
  "handle": "@RindoChihaya",
  "subscribers": 633000,
- "fetched_at": "2026-12-02 06:31",
- "generated_at": "2026-12-02 06:32",
+ "fetched_at": "2026-12-03 02:57",
+ "generated_at": "2026-12-03 02:59",
  "period": {
-  "from": "2026-11-02 06:31",
-  "to": "2026-12-02 06:31",
+  "from": "2026-11-03 02:57",
+  "to": "2026-12-03 02:57",
   "days": 30
  },
  "streams_analyzed": 22,
  "streams_missed": 3,
- "unique_chatters": 9697,
- "members_confirmed": 2261,
+ "unique_chatters": 9235,
+ "members_confirmed": 2124,
  "member_classes": {
-  "known": 563,
-  "unknown": 1617,
-  "gift": 81
+  "known": 540,
+  "unknown": 1511,
+  "gift": 73
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 188
+   "members": 170
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 62
+   "members": 58
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 232
+   "members": 221
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 371
+   "members": 344
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1408
+   "members": 1331
   }
  ],
  "events": {
-  "new_members": 39,
-  "rejoins": 23,
-  "milestones": 80,
-  "gift_purchases": 13,
-  "gifted_total": 86,
-  "gift_redemptions": 81
+  "new_members": 33,
+  "rejoins": 24,
+  "milestones": 78,
+  "gift_purchases": 9,
+  "gifted_total": 78,
+  "gift_redemptions": 73
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "ガレージ輪堂",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 563,
+   "confirmed_members": 540,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1617.0,
-   "estimated_members": 2180.0,
-   "monthly_net_confirmed": 175554,
-   "monthly_net_estimated": 679764
+   "allocated_unknown": 1511.0,
+   "estimated_members": 2051.0,
+   "monthly_net_confirmed": 168382,
+   "monthly_net_estimated": 639539
   }
  ],
  "revenue": {
-  "monthly_low": 679764,
-  "monthly_est": 679764,
-  "gift_once": 26816,
-  "total_low": 706580,
-  "total_est": 706580,
-  "paying_members": 2180,
+  "monthly_low": 639539,
+  "monthly_est": 639539,
+  "gift_once": 24322,
+  "total_low": 663861,
+  "total_est": 663861,
+  "paying_members": 2051,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "X2vuO3s1vBE",
-   "start": "2026-11-02 19:33",
-   "title": "【歌枠/KARAOKE】やっとこさ新アプリ！『楽』試してみるぞい！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
-   "kind": "配信",
-   "chatters": 1915,
-   "member_chatters": 984,
-   "new_members": 7,
-   "gifted_total": 8
-  },
   {
    "video_id": "N_77GxuprFY",
    "start": "2026-11-04 21:01",
@@ -302,6 +292,16 @@
    "member_chatters": 201,
    "new_members": 1,
    "gifted_total": 1
+  },
+  {
+   "video_id": "WpuhUVKA7rQ",
+   "start": "2026-12-02 21:09",
+   "title": "【 #ホロ年末CUP2026 】本番で走るコース見に行こう！！！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
+   "kind": "配信",
+   "chatters": 983,
+   "member_chatters": 558,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -338,7 +338,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1082,
+   "like_count": 1113,
    "view_count": null
   }
  ],
@@ -360,7 +360,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1082,
+   "like_count": 1113,
    "view_count": null
   }
  ],
@@ -548,6 +548,66 @@
    },
    "avg_member_chatters": 471,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 983,
+   "members_confirmed": 558,
+   "member_classes": {
+    "unknown": 326,
+    "known": 232
+   },
+   "long_term_members": 415,
+   "badges": [
+    {
+     "months": 0,
+     "members": 15
+    },
+    {
+     "months": 1,
+     "members": 15
+    },
+    {
+     "months": 2,
+     "members": 55
+    },
+    {
+     "months": 6,
+     "members": 58
+    },
+    {
+     "months": 12,
+     "members": 415
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 2,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ガレージ輪堂",
+     "price": 490,
+     "confirmed_members": 232,
+     "estimated_members": 558.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 173995,
+    "monthly_est": 173995,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 558,
+   "partial": true,
    "finalized": false
   }
  ],

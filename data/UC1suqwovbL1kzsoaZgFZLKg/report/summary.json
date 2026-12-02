@@ -3,27 +3,27 @@
  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
  "handle": "@YuzukiChoco",
  "subscribers": 1130000,
- "fetched_at": "2026-12-02 06:18",
- "generated_at": "2026-12-02 06:18",
+ "fetched_at": "2026-12-03 02:45",
+ "generated_at": "2026-12-03 02:46",
  "period": {
-  "from": "2026-11-02 06:18",
-  "to": "2026-12-02 06:18",
+  "from": "2026-11-03 02:45",
+  "to": "2026-12-03 02:45",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 4804,
- "members_confirmed": 561,
+ "unique_chatters": 5333,
+ "members_confirmed": 608,
  "member_classes": {
-  "unknown": 342,
-  "known": 91,
-  "gift": 128
+  "unknown": 378,
+  "known": 96,
+  "gift": 134
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 163
+   "members": 167
   },
   {
    "months": 1,
@@ -33,36 +33,36 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 31
+   "members": 30
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 37
+   "members": 45
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 68
+   "members": 79
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 61
+   "members": 73
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 188
+   "members": 201
   }
  ],
  "events": {
   "new_members": 25,
-  "rejoins": 17,
-  "milestones": 27,
-  "gift_purchases": 12,
-  "gifted_total": 129,
-  "gift_redemptions": 128
+  "rejoins": 18,
+  "milestones": 32,
+  "gift_purchases": 14,
+  "gifted_total": 135,
+  "gift_redemptions": 134
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 91,
+   "confirmed_members": 96,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 342.0,
-   "estimated_members": 433.0,
-   "monthly_net_confirmed": 28375,
-   "monthly_net_estimated": 135017
+   "allocated_unknown": 378.0,
+   "estimated_members": 474.0,
+   "monthly_net_confirmed": 29935,
+   "monthly_net_estimated": 147802
   }
  ],
  "revenue": {
-  "monthly_low": 135017,
-  "monthly_est": 135017,
-  "gift_once": 40225,
-  "total_low": 175242,
-  "total_est": 175242,
-  "paying_members": 433,
+  "monthly_low": 147802,
+  "monthly_est": 147802,
+  "gift_once": 42095,
+  "total_low": 189897,
+  "total_est": 189897,
+  "paying_members": 474,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -232,6 +232,16 @@
    "member_chatters": 101,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Mpa8iCQxE2o",
+   "start": "2026-12-02 23:43",
+   "title": "【告知あり】深夜逆凸！まだ起きてますか！寝る前におやすみ聞かせてください！！！！【ホロライブ/癒月ちょこ】",
+   "kind": "配信",
+   "chatters": 1017,
+   "member_chatters": 191,
+   "new_members": 0,
+   "gifted_total": 6
   }
  ],
  "missed_streams": [
@@ -244,7 +254,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 338,
+   "like_count": 360,
    "view_count": null
   }
  ],
@@ -256,7 +266,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 338,
+   "like_count": 360,
    "view_count": null
   }
  ],
@@ -468,6 +478,75 @@
    },
    "avg_member_chatters": 111.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 1017,
+   "members_confirmed": 191,
+   "member_classes": {
+    "known": 28,
+    "unknown": 157,
+    "gift": 6
+   },
+   "long_term_members": 154,
+   "badges": [
+    {
+     "months": 0,
+     "members": 12
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 6
+    },
+    {
+     "months": 6,
+     "members": 16
+    },
+    {
+     "months": 12,
+     "members": 36
+    },
+    {
+     "months": 24,
+     "members": 33
+    },
+    {
+     "months": 36,
+     "members": 85
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 5,
+    "gifted_total": 6
+   },
+   "tiers": [
+    {
+     "tier": "メンバーシップ",
+     "price": 490,
+     "confirmed_members": 28,
+     "estimated_members": 185.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 57686,
+    "monthly_est": 57686,
+    "gift_once": 1871
+   },
+   "avg_member_chatters": 191,
+   "partial": true,
    "finalized": false
   }
  ],

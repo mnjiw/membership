@@ -3,37 +3,37 @@
  "channel_id": "UCzUNASdzI4PV5SlqtYwAkKQ",
  "handle": "@Met_Komori",
  "subscribers": 850000,
- "fetched_at": "2026-12-02 06:40",
- "generated_at": "2026-12-02 06:40",
+ "fetched_at": "2026-12-03 03:05",
+ "generated_at": "2026-12-03 03:06",
  "period": {
-  "from": "2026-11-02 06:40",
-  "to": "2026-12-02 06:40",
+  "from": "2026-11-03 03:05",
+  "to": "2026-12-03 03:05",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 4654,
- "members_confirmed": 722,
+ "unique_chatters": 5210,
+ "members_confirmed": 755,
  "member_classes": {
-  "unknown": 639,
-  "known": 54,
-  "gift": 29
+  "unknown": 668,
+  "known": 56,
+  "gift": 31
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 56
+   "members": 58
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 17
+   "members": 19
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 41
+   "members": 43
   },
   {
    "months": 6,
@@ -43,41 +43,41 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 136
+   "members": 143
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 135
+   "members": 141
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 145
+   "members": 154
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 82
+   "members": 84
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 34
+   "members": 35
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 18
+   "members": 20
   }
  ],
  "events": {
   "new_members": 11,
-  "rejoins": 12,
+  "rejoins": 14,
   "milestones": 0,
-  "gift_purchases": 12,
-  "gifted_total": 29,
-  "gift_redemptions": 29
+  "gift_purchases": 14,
+  "gifted_total": 31,
+  "gift_redemptions": 31
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,21 +85,21 @@
    "tier": "ドロメイト",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 54,
+   "confirmed_members": 56,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 639.0,
-   "estimated_members": 693.0,
-   "monthly_net_confirmed": 16838,
-   "monthly_net_estimated": 216090
+   "allocated_unknown": 668.0,
+   "estimated_members": 724.0,
+   "monthly_net_confirmed": 17462,
+   "monthly_net_estimated": 225756
   }
  ],
  "revenue": {
-  "monthly_low": 216090,
-  "monthly_est": 216090,
-  "gift_once": 9043,
-  "total_low": 225133,
-  "total_est": 225133,
-  "paying_members": 693,
+  "monthly_low": 225756,
+  "monthly_est": 225756,
+  "gift_once": 9666,
+  "total_low": 235423,
+  "total_est": 235423,
+  "paying_members": 724,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -247,6 +247,16 @@
    "member_chatters": 134,
    "new_members": 1,
    "gifted_total": 1
+  },
+  {
+   "video_id": "PD584UZ4CJo",
+   "start": "2026-12-02 15:12",
+   "title": "【potato please】昼チル【 ぶいすぽっ！ / 小森めと 】",
+   "kind": "配信",
+   "chatters": 1092,
+   "member_chatters": 200,
+   "new_members": 0,
+   "gifted_total": 2
   }
  ],
  "missed_streams": [
@@ -259,7 +269,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 220,
+   "like_count": 224,
    "view_count": null
   }
  ],
@@ -271,7 +281,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 220,
+   "like_count": 224,
    "view_count": null
   }
  ],
@@ -508,6 +518,87 @@
    },
    "avg_member_chatters": 174.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1092,
+   "members_confirmed": 200,
+   "member_classes": {
+    "unknown": 183,
+    "known": 15,
+    "gift": 2
+   },
+   "long_term_members": 169,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 1,
+     "members": 4
+    },
+    {
+     "months": 2,
+     "members": 12
+    },
+    {
+     "months": 6,
+     "members": 12
+    },
+    {
+     "months": 12,
+     "members": 36
+    },
+    {
+     "months": 24,
+     "members": 42
+    },
+    {
+     "months": 36,
+     "members": 45
+    },
+    {
+     "months": 48,
+     "members": 25
+    },
+    {
+     "months": 60,
+     "members": 13
+    },
+    {
+     "months": 72,
+     "members": 8
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 2,
+    "milestones": 0,
+    "gifted_total": 2
+   },
+   "tiers": [
+    {
+     "tier": "ドロメイト",
+     "price": 490,
+     "confirmed_members": 15,
+     "estimated_members": 198.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 61740,
+    "monthly_est": 61740,
+    "gift_once": 624
+   },
+   "avg_member_chatters": 200,
+   "partial": true,
    "finalized": false
   }
  ],

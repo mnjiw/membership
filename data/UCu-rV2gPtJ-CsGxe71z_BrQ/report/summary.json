@@ -3,19 +3,19 @@
  "channel_id": "UCu-rV2gPtJ-CsGxe71z_BrQ",
  "handle": "@IgarashiRika",
  "subscribers": 365000,
- "fetched_at": "2026-12-02 05:28",
- "generated_at": "2026-12-02 05:29",
+ "fetched_at": "2026-12-03 02:35",
+ "generated_at": "2026-12-03 02:36",
  "period": {
-  "from": "2026-11-02 05:28",
-  "to": "2026-12-02 05:28",
+  "from": "2026-11-03 02:35",
+  "to": "2026-12-03 02:35",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 3851,
- "members_confirmed": 714,
+ "unique_chatters": 3989,
+ "members_confirmed": 719,
  "member_classes": {
-  "unknown": 613,
+  "unknown": 618,
   "known": 50,
   "gift": 51
  },
@@ -33,21 +33,21 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 36
+   "members": 37
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 101
+   "members": 102
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 465
+   "members": 468
   }
  ],
  "events": {
-  "new_members": 26,
+  "new_members": 25,
   "rejoins": 8,
   "milestones": 0,
   "gift_purchases": 2,
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 50,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 613.0,
-   "estimated_members": 663.0,
+   "allocated_unknown": 618.0,
+   "estimated_members": 668.0,
    "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 206735
+   "monthly_net_estimated": 208295
   }
  ],
  "revenue": {
-  "monthly_low": 206735,
-  "monthly_est": 206735,
+  "monthly_low": 208295,
+  "monthly_est": 208295,
   "gift_once": 15903,
-  "total_low": 222638,
-  "total_est": 222638,
-  "paying_members": 663,
+  "total_low": 224197,
+  "total_est": 224197,
+  "paying_members": 668,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "BshHEU-9E-4",
-   "start": "2026-11-02 22:00",
-   "title": "#にじイカ祭り2026┊︎チーム04の対抗戦したくない？【 にじさんじ / 五十嵐梨花 】",
-   "kind": "配信",
-   "chatters": 518,
-   "member_chatters": 253,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "BpkOiwYdIwI",
    "start": "2026-11-04 11:35",
@@ -312,6 +302,16 @@
    "member_chatters": 243,
    "new_members": 4,
    "gifted_total": 0
+  },
+  {
+   "video_id": "utLB2-ODyzk",
+   "start": "2026-12-02 21:36",
+   "title": "Potato Please┊︎じゃがいもの皮って剥くのめんどいよね、雑談【 にじさんじ / 五十嵐梨花 】",
+   "kind": "配信",
+   "chatters": 670,
+   "member_chatters": 271,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -528,21 +528,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 489,
-   "members_confirmed": 243,
+   "unique_chatters": 935,
+   "members_confirmed": 333,
    "member_classes": {
-    "known": 18,
-    "unknown": 225
+    "known": 20,
+    "unknown": 313
    },
-   "long_term_members": 177,
+   "long_term_members": 246,
    "badges": [
     {
      "months": 0,
-     "members": 15
+     "members": 17
     },
     {
      "months": 1,
@@ -550,15 +550,15 @@
     },
     {
      "months": 2,
-     "members": 10
+     "members": 15
     },
     {
      "months": 6,
-     "members": 34
+     "members": 48
     },
     {
      "months": 12,
-     "members": 177
+     "members": 246
     }
    ],
    "events": {
@@ -571,16 +571,16 @@
     {
      "tier": "五十嵐の監督さんたち",
      "price": 490,
-     "confirmed_members": 18,
-     "estimated_members": 243.0
+     "confirmed_members": 20,
+     "estimated_members": 333.0
     }
    ],
    "revenue": {
-    "monthly_low": 75772,
-    "monthly_est": 75772,
+    "monthly_low": 103835,
+    "monthly_est": 103835,
     "gift_once": 0
    },
-   "avg_member_chatters": 243,
+   "avg_member_chatters": 257,
    "partial": true,
    "finalized": false
   }

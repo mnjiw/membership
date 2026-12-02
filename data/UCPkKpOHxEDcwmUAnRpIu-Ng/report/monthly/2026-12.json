@@ -2,75 +2,76 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 1624,
- "members_confirmed": 259,
+ "unique_chatters": 2043,
+ "members_confirmed": 562,
  "member_classes": {
-  "unknown": 202,
-  "known": 57
+  "unknown": 414,
+  "known": 109,
+  "gift": 39
  },
- "long_term_members": 141,
+ "long_term_members": 301,
  "badges": [
   {
    "months": 0,
-   "members": 51
+   "members": 122
   },
   {
    "months": 1,
-   "members": 6
+   "members": 18
   },
   {
    "months": 2,
-   "members": 37
+   "members": 70
   },
   {
    "months": 6,
-   "members": 24
+   "members": 51
   },
   {
    "months": 12,
-   "members": 31
+   "members": 83
   },
   {
    "months": 24,
-   "members": 37
+   "members": 79
   },
   {
    "months": 36,
-   "members": 24
+   "members": 55
   },
   {
    "months": 48,
-   "members": 33
+   "members": 59
   },
   {
    "months": 60,
-   "members": 16
+   "members": 25
   }
  ],
  "events": {
-  "new_members": 5,
-  "rejoins": 6,
-  "milestones": 1,
-  "gifted_total": 0
+  "new_members": 13,
+  "rejoins": 11,
+  "milestones": 10,
+  "gifted_total": 40
  },
  "tiers": [
   {
    "tier": "エマの藍方",
    "price": 490,
-   "confirmed_members": 57,
-   "estimated_members": 259.0
+   "confirmed_members": 109,
+   "estimated_members": 523.0
   }
  ],
  "revenue": {
-  "monthly_low": 80761,
-  "monthly_est": 80761,
-  "gift_once": 0
+  "monthly_low": 163081,
+  "monthly_est": 163081,
+  "gift_once": 12473
  },
- "avg_member_chatters": 134.5,
+ "avg_member_chatters": 222,
  "partial": true,
  "finalized": false
 }

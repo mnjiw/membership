@@ -3,58 +3,58 @@
  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
  "handle": "@KoyanagiRou",
  "subscribers": 509000,
- "fetched_at": "2026-12-02 05:30",
- "generated_at": "2026-12-02 05:30",
+ "fetched_at": "2026-12-03 02:36",
+ "generated_at": "2026-12-03 02:37",
  "period": {
-  "from": "2026-11-02 05:30",
-  "to": "2026-12-02 05:30",
+  "from": "2026-11-03 02:36",
+  "to": "2026-12-03 02:36",
   "days": 30
  },
  "streams_analyzed": 36,
  "streams_missed": 0,
- "unique_chatters": 7819,
- "members_confirmed": 2826,
+ "unique_chatters": 7731,
+ "members_confirmed": 2806,
  "member_classes": {
   "known": 807,
-  "unknown": 1972,
+  "unknown": 1952,
   "gift": 47
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 231
+   "members": 228
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 62
+   "members": 64
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 195
+   "members": 193
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 513
+   "members": 505
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 714
+   "members": 711
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1111
+   "members": 1105
   }
  ],
  "events": {
-  "new_members": 98,
-  "rejoins": 51,
-  "milestones": 513,
+  "new_members": 93,
+  "rejoins": 49,
+  "milestones": 517,
   "gift_purchases": 8,
   "gifted_total": 48,
   "gift_redemptions": 47
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 807,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1972.0,
-   "estimated_members": 2779.0,
+   "allocated_unknown": 1952.0,
+   "estimated_members": 2759.0,
    "monthly_net_confirmed": 251637,
-   "monthly_net_estimated": 866543
+   "monthly_net_estimated": 860306
   }
  ],
  "revenue": {
-  "monthly_low": 866543,
-  "monthly_est": 866543,
+  "monthly_low": 860306,
+  "monthly_est": 860306,
   "gift_once": 14967,
-  "total_low": 881510,
-  "total_est": 881510,
-  "paying_members": 2779,
+  "total_low": 875274,
+  "total_est": 875274,
+  "paying_members": 2759,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "BMFlyLUsmLA",
-   "start": "2026-11-02 19:03",
-   "title": "【スプラ】錆落とし【小柳ロウ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1408,
-   "member_chatters": 821,
-   "new_members": 5,
-   "gifted_total": 0
-  },
   {
    "video_id": "K0LvAF2atCg",
    "start": "2026-11-03 17:33",
@@ -447,6 +437,16 @@
    "member_chatters": 618,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "T82xEq1GBdQ",
+   "start": "2026-12-02 18:05",
+   "title": "【lol】にじクアドラ　黄【小柳ロウ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 823,
+   "member_chatters": 597,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -647,6 +647,70 @@
    },
    "avg_member_chatters": 698.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 823,
+   "members_confirmed": 597,
+   "member_classes": {
+    "unknown": 373,
+    "known": 224
+   },
+   "long_term_members": 435,
+   "badges": [
+    {
+     "months": 0,
+     "members": 17
+    },
+    {
+     "months": 1,
+     "members": 11
+    },
+    {
+     "months": 2,
+     "members": 41
+    },
+    {
+     "months": 6,
+     "members": 93
+    },
+    {
+     "months": 12,
+     "members": 159
+    },
+    {
+     "months": 24,
+     "members": 276
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 7,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ロウルフ",
+     "price": 490,
+     "confirmed_members": 224,
+     "estimated_members": 597.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 186155,
+    "monthly_est": 186155,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 597,
+   "partial": true,
    "finalized": false
   }
  ],

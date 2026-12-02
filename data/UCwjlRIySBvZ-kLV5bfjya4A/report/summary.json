@@ -2,47 +2,47 @@
  "channel": "御子神琴音 / Mikogami Kotone【にじさんじ】",
  "channel_id": "UCwjlRIySBvZ-kLV5bfjya4A",
  "handle": "@MikogamiKotone_Y4T4",
- "subscribers": 266000,
- "fetched_at": "2026-12-02 05:36",
- "generated_at": "2026-12-02 05:36",
+ "subscribers": 267000,
+ "fetched_at": "2026-12-03 02:40",
+ "generated_at": "2026-12-03 02:44",
  "period": {
-  "from": "2026-11-02 05:36",
-  "to": "2026-12-02 05:36",
+  "from": "2026-11-03 02:40",
+  "to": "2026-12-03 02:40",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 8903,
- "members_confirmed": 1435,
+ "unique_chatters": 9051,
+ "members_confirmed": 1478,
  "member_classes": {
-  "known": 321,
-  "unknown": 1071,
-  "gift": 43
+  "unknown": 1097,
+  "known": 333,
+  "gift": 48
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 384
+   "members": 387
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 80
+   "members": 93
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 971
+   "members": 998
   }
  ],
  "events": {
-  "new_members": 161,
-  "rejoins": 10,
-  "milestones": 21,
-  "gift_purchases": 10,
-  "gifted_total": 43,
-  "gift_redemptions": 43
+  "new_members": 160,
+  "rejoins": 13,
+  "milestones": 30,
+  "gift_purchases": 11,
+  "gifted_total": 48,
+  "gift_redemptions": 48
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,21 +50,21 @@
    "tier": "御子神家使用人",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 321,
+   "confirmed_members": 333,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1071.0,
-   "estimated_members": 1392.0,
-   "monthly_net_confirmed": 100094,
-   "monthly_net_estimated": 434051
+   "allocated_unknown": 1097.0,
+   "estimated_members": 1430.0,
+   "monthly_net_confirmed": 103835,
+   "monthly_net_estimated": 445900
   }
  ],
  "revenue": {
-  "monthly_low": 434051,
-  "monthly_est": 434051,
-  "gift_once": 13408,
-  "total_low": 447459,
-  "total_est": 447459,
-  "paying_members": 1392,
+  "monthly_low": 445900,
+  "monthly_est": 445900,
+  "gift_once": 14967,
+  "total_low": 460867,
+  "total_est": 460867,
+  "paying_members": 1430,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "CqsCTmKlR38",
-   "start": "2026-11-02 22:31",
-   "title": "【スプラトゥーン3】イカ祭りチーム1の皆様と顔合わせ！琴音お姉さん、参ります。【御子神琴音 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 2002,
-   "member_chatters": 468,
-   "new_members": 6,
-   "gifted_total": 0
-  },
   {
    "video_id": "sAnYl-lYVcs",
    "start": "2026-11-03 22:31",
@@ -222,6 +212,16 @@
    "member_chatters": 219,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "n95Mc__KqTM",
+   "start": "2026-12-02 21:42",
+   "title": "【掃除】お掃除配信【御子神琴音 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 1818,
+   "member_chatters": 592,
+   "new_members": 5,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -410,6 +410,59 @@
    },
    "avg_member_chatters": 431.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1818,
+   "members_confirmed": 592,
+   "member_classes": {
+    "unknown": 469,
+    "known": 118,
+    "gift": 5
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 88
+    },
+    {
+     "months": 1,
+     "members": 48
+    },
+    {
+     "months": 2,
+     "members": 456
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 3,
+    "milestones": 9,
+    "gifted_total": 5
+   },
+   "tiers": [
+    {
+     "tier": "御子神家使用人",
+     "price": 490,
+     "confirmed_members": 118,
+     "estimated_members": 587.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 183037,
+    "monthly_est": 183037,
+    "gift_once": 1559
+   },
+   "avg_member_chatters": 592,
+   "partial": true,
    "finalized": false
   }
  ],

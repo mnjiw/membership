@@ -3,19 +3,19 @@
  "channel_id": "UCZjjxaAK8FIB50pjYQ1BwRg",
  "handle": "@KureaShuri",
  "subscribers": 36000,
- "fetched_at": "2026-12-02 06:48",
- "generated_at": "2026-12-02 06:49",
+ "fetched_at": "2026-12-03 03:14",
+ "generated_at": "2026-12-03 03:15",
  "period": {
-  "from": "2026-11-02 06:48",
-  "to": "2026-12-02 06:48",
+  "from": "2026-11-03 03:14",
+  "to": "2026-12-03 03:14",
   "days": 30
  },
- "streams_analyzed": 33,
- "streams_missed": 4,
- "unique_chatters": 1984,
- "members_confirmed": 1182,
+ "streams_analyzed": 32,
+ "streams_missed": 5,
+ "unique_chatters": 1958,
+ "members_confirmed": 1174,
  "member_classes": {
-  "unknown": 449,
+  "unknown": 441,
   "known": 37,
   "gift": 696
  },
@@ -23,17 +23,17 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 716
+   "members": 713
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 195
+   "members": 193
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 271
+   "members": 268
   }
  ],
  "events": {
@@ -52,10 +52,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 97.3,
-   "allocated_unknown": 436.9,
-   "estimated_members": 472.9,
+   "allocated_unknown": 429.1,
+   "estimated_members": 465.1,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 147448
+   "monthly_net_estimated": 145021
   },
   {
    "tier": "おにがしま -たけ-",
@@ -63,10 +63,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 2.7,
-   "allocated_unknown": 12.1,
-   "estimated_members": 13.1,
+   "allocated_unknown": 11.9,
+   "estimated_members": 12.9,
    "monthly_net_confirmed": 757,
-   "monthly_net_estimated": 9947
+   "monthly_net_estimated": 9783
   },
   {
    "tier": "おにがしま -まつ-",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 151989,
-  "monthly_est": 157395,
+  "monthly_low": 149495,
+  "monthly_est": 154804,
   "gift_once": 232616,
-  "total_low": 384605,
-  "total_est": 390011,
-  "paying_members": 486,
+  "total_low": 382111,
+  "total_est": 387420,
+  "paying_members": 478,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "9NFZeuSryc8",
-   "start": "2026-11-02 22:00",
-   "title": "【 雑談コラボ 】#おとしゅり でゆったり夜トーク♪‧₊˚✧【紅愛しゅり/Varium】",
-   "kind": "配信",
-   "chatters": 217,
-   "member_chatters": 133,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Kku-EVV5RHQ",
    "start": "2026-11-03 15:59",
@@ -483,7 +473,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 227,
+   "like_count": 228,
+   "view_count": null
+  },
+  {
+   "video_id": "9aaFr_wJNj8",
+   "start": "2026-12-02 22:31",
+   "title": "【メン限】鬼ハートちゃん、深夜のドライブデートしよっっ【紅愛しゅり/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 233,
    "view_count": null
   }
  ],
@@ -525,7 +527,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 227,
+   "like_count": 228,
+   "view_count": null
+  },
+  {
+   "video_id": "9aaFr_wJNj8",
+   "start": "2026-12-02 22:31",
+   "title": "【メン限】鬼ハートちゃん、深夜のドライブデートしよっっ【紅愛しゅり/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 233,
    "view_count": null
   }
  ],
@@ -720,10 +732,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 409,
    "members_confirmed": 168,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UC0Owc36U9lOyi9Gx9Ic-4qg",
  "handle": "@Inaba_Haneru",
  "subscribers": 378000,
- "fetched_at": "2026-12-02 06:36",
- "generated_at": "2026-12-02 06:37",
+ "fetched_at": "2026-12-03 03:02",
+ "generated_at": "2026-12-03 03:02",
  "period": {
-  "from": "2026-11-02 06:36",
-  "to": "2026-12-02 06:36",
+  "from": "2026-11-03 03:02",
+  "to": "2026-12-03 03:02",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 719,
- "members_confirmed": 195,
+ "unique_chatters": 733,
+ "members_confirmed": 198,
  "member_classes": {
-  "unknown": 183,
+  "unknown": 186,
   "known": 7,
   "gift": 5
  },
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 4
+   "members": 5
   },
   {
    "months": 12,
@@ -48,12 +48,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 178
+   "members": 180
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 2,
   "gift_purchases": 1,
   "gifted_total": 5,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 183.0,
-   "estimated_members": 190.0,
+   "allocated_unknown": 186.0,
+   "estimated_members": 193.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 59245
+   "monthly_net_estimated": 60181
   }
  ],
  "revenue": {
-  "monthly_low": 59245,
-  "monthly_est": 59245,
+  "monthly_low": 60181,
+  "monthly_est": 60181,
   "gift_once": 1559,
-  "total_low": 60805,
-  "total_est": 60805,
-  "paying_members": 190,
+  "total_low": 61740,
+  "total_est": 61740,
+  "paying_members": 193,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "NAu6BgemJDU",
-   "start": "2026-11-02 23:31",
-   "title": "【Feeling Under the Weather】【Inaba Haneru / Nanashi Ink】",
-   "kind": "配信",
-   "chatters": 116,
-   "member_chatters": 80,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "BcEaUcxlAiI",
    "start": "2026-11-04 22:00",
@@ -277,6 +267,16 @@
    "member_chatters": 55,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "M7ESiVlrBuc",
+   "start": "2026-12-02 23:02",
+   "title": "【雑談】忘年会という行事に参加しちゃった！！！！！（大事件）【因幡はねる / ななしいんく】",
+   "kind": "配信",
+   "chatters": 139,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -301,7 +301,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 109,
+   "like_count": 110,
    "view_count": null
   }
  ],
@@ -323,7 +323,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 109,
+   "like_count": 110,
    "view_count": null
   }
  ],
@@ -502,6 +502,66 @@
    },
    "avg_member_chatters": 75.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 139,
+   "members_confirmed": 90,
+   "member_classes": {
+    "known": 4,
+    "unknown": 86
+   },
+   "long_term_members": 85,
+   "badges": [
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 2
+    },
+    {
+     "months": 12,
+     "members": 4
+    },
+    {
+     "months": 24,
+     "members": 81
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "因幡組",
+     "price": 490,
+     "confirmed_members": 4,
+     "estimated_members": 90.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 28064,
+    "monthly_est": 28064,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 90,
+   "partial": true,
    "finalized": false
   }
  ],

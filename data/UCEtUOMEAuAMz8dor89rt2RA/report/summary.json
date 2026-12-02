@@ -3,27 +3,27 @@
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-12-02 06:45",
- "generated_at": "2026-12-02 06:46",
+ "fetched_at": "2026-12-03 03:12",
+ "generated_at": "2026-12-03 03:12",
  "period": {
-  "from": "2026-11-02 06:45",
-  "to": "2026-12-02 06:45",
+  "from": "2026-11-03 03:12",
+  "to": "2026-12-03 03:12",
   "days": 30
  },
  "streams_analyzed": 32,
  "streams_missed": 6,
- "unique_chatters": 1046,
- "members_confirmed": 303,
+ "unique_chatters": 989,
+ "members_confirmed": 285,
  "member_classes": {
-  "unknown": 107,
   "known": 73,
-  "gift": 123
+  "unknown": 106,
+  "gift": 106
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 136
+   "members": 121
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 26
+   "members": 25
   },
   {
    "months": 6,
@@ -43,26 +43,26 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 36
+   "members": 34
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 22
+   "members": 23
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 57
+   "members": 56
   }
  ],
  "events": {
   "new_members": 8,
   "rejoins": 3,
-  "milestones": 49,
-  "gift_purchases": 18,
-  "gifted_total": 123,
-  "gift_redemptions": 123
+  "milestones": 50,
+  "gift_purchases": 13,
+  "gifted_total": 106,
+  "gift_redemptions": 106
  },
  "tiers_configured": true,
  "tiers": [
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 73,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 107.0,
-   "estimated_members": 180.0,
+   "allocated_unknown": 106.0,
+   "estimated_members": 179.0,
    "monthly_net_confirmed": 22763,
-   "monthly_net_estimated": 56127
+   "monthly_net_estimated": 55815
   }
  ],
  "revenue": {
-  "monthly_low": 56127,
-  "monthly_est": 56127,
-  "gift_once": 38354,
-  "total_low": 94481,
-  "total_est": 94481,
-  "paying_members": 180,
+  "monthly_low": 55815,
+  "monthly_est": 55815,
+  "gift_once": 33053,
+  "total_low": 88868,
+  "total_est": 88868,
+  "paying_members": 179,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "dgphPBulhVI",
-   "start": "2026-11-02 08:06",
-   "title": "〖 ALGS Year 6 Split 2╎MATCH POINT FINALウォチパ 〗 世界王者が決まる.ᐟ全力応援会場です📢🌟〖 心白てと / ネオポルテ 〗",
-   "kind": "配信",
-   "chatters": 184,
-   "member_chatters": 58,
-   "new_members": 0,
-   "gifted_total": 17
-  },
   {
    "video_id": "j5JgIwmhZVc",
    "start": "2026-11-03 19:10",
@@ -412,6 +402,16 @@
    "member_chatters": 41,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "UU7VitX3Ns8",
+   "start": "2026-12-01 19:01",
+   "title": "〖 APEX 〗 さてジブのお時間です〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 122,
+   "member_chatters": 50,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -476,16 +476,16 @@
    "view_count": null
   },
   {
-   "video_id": "UU7VitX3Ns8",
-   "start": "2026-12-01 00:00",
-   "title": "〖 APEX 〗 さてジブのお時間です〖 心白てと / ネオポルテ 〗",
+   "video_id": "jDm_BofQ3_0",
+   "start": "2026-12-02 00:00",
+   "title": "〖 APEX 〗 カタリスト╎壁╎難しいよね〖 心白てと / ネオポルテ 〗",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 363,
-   "view_count": 23911
+   "like_count": 383,
+   "view_count": 21022
   }
  ],
  "members_only_content": [
@@ -727,6 +727,70 @@
    },
    "avg_member_chatters": 49.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 122,
+   "members_confirmed": 50,
+   "member_classes": {
+    "known": 27,
+    "unknown": 23
+   },
+   "long_term_members": 39,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 5
+    },
+    {
+     "months": 12,
+     "members": 12
+    },
+    {
+     "months": 24,
+     "members": 8
+    },
+    {
+     "months": 36,
+     "members": 19
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "心白糖 Member",
+     "price": 490,
+     "confirmed_members": 27,
+     "estimated_members": 50.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 15591,
+    "monthly_est": 15591,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 50,
+   "partial": true,
    "finalized": false
   }
  ],

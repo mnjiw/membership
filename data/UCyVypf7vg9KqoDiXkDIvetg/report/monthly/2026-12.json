@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 1,
- "unique_chatters": 61,
- "members_confirmed": 233,
+ "unique_chatters": 150,
+ "members_confirmed": 264,
  "member_classes": {
-  "unknown": 28,
-  "gift": 205
+  "unknown": 58,
+  "gift": 205,
+  "known": 1
  },
- "long_term_members": 22,
+ "long_term_members": 47,
  "badges": [
   {
    "months": 0,
-   "members": 204
+   "members": 203
   },
   {
    "months": 1,
@@ -24,19 +25,19 @@
   },
   {
    "months": 2,
-   "members": 3
+   "members": 7
   },
   {
    "months": 6,
-   "members": 3
+   "members": 6
   },
   {
    "months": 12,
-   "members": 13
+   "members": 27
   },
   {
    "months": 24,
-   "members": 9
+   "members": 20
   }
  ],
  "events": {
@@ -49,8 +50,8 @@
   {
    "tier": "海汐海賊団　見習い",
    "price": 490,
-   "confirmed_members": 0,
-   "estimated_members": 28.0
+   "confirmed_members": 1,
+   "estimated_members": 59.0
   },
   {
    "tier": "海汐海賊団　お掃除係",
@@ -72,11 +73,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 8731,
-  "monthly_est": 8731,
+  "monthly_low": 18397,
+  "monthly_est": 18397,
   "gift_once": 63923
  },
- "avg_member_chatters": 233,
+ "avg_member_chatters": 141,
  "partial": true,
  "finalized": false
 }

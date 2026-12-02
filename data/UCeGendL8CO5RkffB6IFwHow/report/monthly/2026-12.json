@@ -2,33 +2,45 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 51,
- "members_confirmed": 13,
+ "unique_chatters": 100,
+ "members_confirmed": 36,
  "member_classes": {
-  "unknown": 10,
-  "known": 3
+  "unknown": 30,
+  "known": 6
  },
- "long_term_members": 11,
+ "long_term_members": 29,
  "badges": [
   {
    "months": 0,
    "members": 2
   },
   {
-   "months": 12,
-   "members": 2
+   "months": 2,
+   "members": 1
   },
   {
-   "months": 36,
+   "months": 6,
    "members": 4
   },
   {
+   "months": 12,
+   "members": 4
+  },
+  {
+   "months": 24,
+   "members": 6
+  },
+  {
+   "months": 36,
+   "members": 7
+  },
+  {
    "months": 48,
-   "members": 5
+   "members": 12
   }
  ],
  "events": {
@@ -41,16 +53,16 @@
   {
    "tier": "セフィナイトの温室",
    "price": 490,
-   "confirmed_members": 3,
-   "estimated_members": 13.0
+   "confirmed_members": 6,
+   "estimated_members": 36.0
   }
  ],
  "revenue": {
-  "monthly_low": 4054,
-  "monthly_est": 4054,
+  "monthly_low": 11225,
+  "monthly_est": 11225,
   "gift_once": 0
  },
- "avg_member_chatters": 13,
+ "avg_member_chatters": 20.5,
  "partial": true,
  "finalized": false
 }

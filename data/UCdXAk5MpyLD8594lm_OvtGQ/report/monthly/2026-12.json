@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 873,
- "members_confirmed": 533,
+ "unique_chatters": 2014,
+ "members_confirmed": 1087,
  "member_classes": {
-  "unknown": 418,
-  "known": 115
+  "unknown": 853,
+  "known": 179,
+  "gift": 55
  },
- "long_term_members": 435,
+ "long_term_members": 835,
  "badges": [
   {
    "months": 0,
-   "members": 9
+   "members": 75
   },
   {
    "months": 1,
-   "members": 9
+   "members": 16
   },
   {
    "months": 2,
-   "members": 21
+   "members": 43
   },
   {
    "months": 6,
-   "members": 59
+   "members": 118
   },
   {
    "months": 12,
-   "members": 100
+   "members": 208
   },
   {
    "months": 24,
-   "members": 149
+   "members": 282
   },
   {
    "months": 36,
-   "members": 186
+   "members": 345
   }
  ],
  "events": {
-  "new_members": 0,
-  "rejoins": 0,
-  "milestones": 1,
-  "gifted_total": 0
+  "new_members": 3,
+  "rejoins": 2,
+  "milestones": 3,
+  "gifted_total": 55
  },
  "tiers": [
   {
    "tier": "超でん同士",
    "price": 490,
-   "confirmed_members": 115,
-   "estimated_members": 533.0
+   "confirmed_members": 179,
+   "estimated_members": 1032.0
   }
  ],
  "revenue": {
-  "monthly_low": 166199,
-  "monthly_est": 166199,
-  "gift_once": 0
+  "monthly_low": 321796,
+  "monthly_est": 321796,
+  "gift_once": 17150
  },
- "avg_member_chatters": 533,
+ "avg_member_chatters": 699,
  "partial": true,
  "finalized": false
 }

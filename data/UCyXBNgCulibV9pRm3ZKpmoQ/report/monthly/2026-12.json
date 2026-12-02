@@ -2,41 +2,41 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 217,
- "members_confirmed": 173,
+ "unique_chatters": 360,
+ "members_confirmed": 258,
  "member_classes": {
-  "unknown": 135,
-  "known": 38
+  "unknown": 207,
+  "known": 51
  },
- "long_term_members": 114,
+ "long_term_members": 161,
  "badges": [
   {
    "months": 0,
-   "members": 4
+   "members": 12
   },
   {
    "months": 1,
-   "members": 3
+   "members": 6
   },
   {
    "months": 2,
-   "members": 23
-  },
-  {
-   "months": 6,
    "members": 29
   },
   {
+   "months": 6,
+   "members": 50
+  },
+  {
    "months": 12,
-   "members": 58
+   "members": 80
   },
   {
    "months": 24,
-   "members": 56
+   "members": 81
   }
  ],
  "events": {
@@ -49,16 +49,16 @@
   {
    "tier": "ネッシー",
    "price": 490,
-   "confirmed_members": 38,
-   "estimated_members": 173.0
+   "confirmed_members": 51,
+   "estimated_members": 258.0
   }
  ],
  "revenue": {
-  "monthly_low": 53945,
-  "monthly_est": 53945,
+  "monthly_low": 80449,
+  "monthly_est": 80449,
   "gift_once": 0
  },
- "avg_member_chatters": 173,
+ "avg_member_chatters": 186,
  "partial": true,
  "finalized": false
 }

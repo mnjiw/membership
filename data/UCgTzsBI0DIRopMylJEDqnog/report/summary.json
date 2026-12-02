@@ -3,15 +3,15 @@
  "channel_id": "UCgTzsBI0DIRopMylJEDqnog",
  "handle": "@totokogara",
  "subscribers": 309000,
- "fetched_at": "2026-12-02 06:39",
- "generated_at": "2026-12-02 06:39",
+ "fetched_at": "2026-12-03 03:04",
+ "generated_at": "2026-12-03 03:04",
  "period": {
-  "from": "2026-11-02 06:39",
-  "to": "2026-12-02 06:39",
+  "from": "2026-11-03 03:04",
+  "to": "2026-12-03 03:04",
   "days": 30
  },
  "streams_analyzed": 11,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 842,
  "members_confirmed": 312,
  "member_classes": {
@@ -231,7 +231,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "OuxEtVieLxQ",
+   "start": "2026-12-02 00:00",
+   "title": "【 RUST 】2日目です、よろしくお願いします！【 ぶいすぽ / 小雀とと 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 923,
+   "view_count": 38663
+  }
+ ],
  "members_only_content": [
   {
    "video_id": "Tug3X2lU6Nw",
@@ -483,10 +496,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 172,
    "members_confirmed": 105,
    "member_classes": {

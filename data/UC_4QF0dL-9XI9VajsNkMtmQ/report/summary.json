@@ -3,41 +3,41 @@
  "channel_id": "UC_4QF0dL-9XI9VajsNkMtmQ",
  "handle": "@Rei7_Y4T4",
  "subscribers": 184000,
- "fetched_at": "2026-12-02 05:36",
- "generated_at": "2026-12-02 05:36",
+ "fetched_at": "2026-12-03 02:40",
+ "generated_at": "2026-12-03 02:41",
  "period": {
-  "from": "2026-11-02 05:36",
-  "to": "2026-12-02 05:36",
+  "from": "2026-11-03 02:40",
+  "to": "2026-12-03 02:40",
   "days": 30
  },
- "streams_analyzed": 28,
- "streams_missed": 1,
- "unique_chatters": 5248,
- "members_confirmed": 656,
+ "streams_analyzed": 26,
+ "streams_missed": 3,
+ "unique_chatters": 4820,
+ "members_confirmed": 608,
  "member_classes": {
-  "unknown": 587,
-  "known": 69
+  "unknown": 542,
+  "known": 66
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 69
+   "members": 64
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 31
+   "members": 29
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 556
+   "members": 515
   }
  ],
  "events": {
-  "new_members": 35,
-  "rejoins": 6,
+  "new_members": 30,
+  "rejoins": 5,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -49,21 +49,21 @@
    "tier": "Ris7",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 69,
+   "confirmed_members": 66,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 587.0,
-   "estimated_members": 656.0,
-   "monthly_net_confirmed": 21515,
-   "monthly_net_estimated": 204553
+   "allocated_unknown": 542.0,
+   "estimated_members": 608.0,
+   "monthly_net_confirmed": 20580,
+   "monthly_net_estimated": 189585
   }
  ],
  "revenue": {
-  "monthly_low": 204553,
-  "monthly_est": 204553,
+  "monthly_low": 189585,
+  "monthly_est": 189585,
   "gift_once": 0,
-  "total_low": 204553,
-  "total_est": 204553,
-  "paying_members": 656,
+  "total_low": 189585,
+  "total_est": 189585,
+  "paying_members": 608,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -72,26 +72,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "YcQT3aO4kMk",
-   "start": "2026-11-02 07:01",
-   "title": "世界で一番お日様が似合う女の子が呼んでます。【 Rei7 / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 655,
-   "member_chatters": 191,
-   "new_members": 5,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "Ej_8wGh4EmI",
-   "start": "2026-11-02 19:50",
-   "title": "【スプラトゥーン3】起きたらこの時間だった。【 Rei7 / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 576,
-   "member_chatters": 179,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "BQxwDEYCS-s",
    "start": "2026-11-03 17:18",
@@ -363,8 +343,32 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "Ris7",
-   "like_count": 263,
+   "like_count": 264,
    "view_count": null
+  },
+  {
+   "video_id": "9MA-R_L6-5Q",
+   "start": "2026-12-02 00:00",
+   "title": "#10 【 ドラゴンクエストモンスターズ　テリーのワンダーランドRETRO 】ウルトラガチラスト回【 Rei7 / にじさんじ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1129,
+   "view_count": 52409
+  },
+  {
+   "video_id": "TvffRKTkmK0",
+   "start": "2026-12-02 00:00",
+   "title": "[Casual Chat] Rei7 shares tips on how to avoid hangovers completely, tries to wear roller skates ...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 411,
+   "view_count": 19002
   }
  ],
  "members_only_content": [
@@ -375,7 +379,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "Ris7",
-   "like_count": 263,
+   "like_count": 264,
    "view_count": null
   }
  ],

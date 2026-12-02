@@ -3,19 +3,19 @@
  "channel_id": "UC48jH1ul-6HOrcSSfoR02fQ",
  "handle": "@YuhiRiri",
  "subscribers": 427000,
- "fetched_at": "2026-12-02 05:18",
- "generated_at": "2026-12-02 05:19",
+ "fetched_at": "2026-12-03 02:25",
+ "generated_at": "2026-12-03 02:26",
  "period": {
-  "from": "2026-11-02 05:18",
-  "to": "2026-12-02 05:18",
+  "from": "2026-11-03 02:25",
+  "to": "2026-12-03 02:25",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 1511,
- "members_confirmed": 319,
+ "unique_chatters": 1562,
+ "members_confirmed": 323,
  "member_classes": {
-  "unknown": 294,
+  "unknown": 298,
   "known": 21,
   "gift": 4
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 11
+   "members": 10
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 24
+   "members": 25
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 28
+   "members": 29
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 201
+   "members": 204
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 21,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 294.0,
-   "estimated_members": 315.0,
+   "allocated_unknown": 298.0,
+   "estimated_members": 319.0,
    "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 98223
+   "monthly_net_estimated": 99470
   }
  ],
  "revenue": {
-  "monthly_low": 98223,
-  "monthly_est": 98223,
+  "monthly_low": 99470,
+  "monthly_est": 99470,
   "gift_once": 1247,
-  "total_low": 99470,
-  "total_est": 99470,
-  "paying_members": 315,
+  "total_low": 100717,
+  "total_est": 100717,
+  "paying_members": 319,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -255,6 +255,16 @@
    "kind": "配信",
    "chatters": 171,
    "member_chatters": 79,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "VOSmgupbr6A",
+   "start": "2026-12-02 21:25",
+   "title": "▶︎▷ League of legends ｜ #にじクアドラ ここまで来たらもうSUPメインな気がしてきた ｜ 夕陽リリ ￤ にじさんじ",
+   "kind": "配信",
+   "chatters": 159,
+   "member_chatters": 76,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -508,17 +518,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 171,
-   "members_confirmed": 79,
+   "unique_chatters": 256,
+   "members_confirmed": 98,
    "member_classes": {
-    "unknown": 74,
+    "unknown": 93,
     "known": 5
    },
-   "long_term_members": 66,
+   "long_term_members": 83,
    "badges": [
     {
      "months": 0,
@@ -530,19 +540,19 @@
     },
     {
      "months": 2,
-     "members": 3
+     "members": 4
     },
     {
      "months": 6,
-     "members": 7
+     "members": 8
     },
     {
      "months": 12,
-     "members": 9
+     "members": 11
     },
     {
      "months": 24,
-     "members": 57
+     "members": 72
     }
    ],
    "events": {
@@ -556,15 +566,15 @@
      "tier": "Level5",
      "price": 490,
      "confirmed_members": 5,
-     "estimated_members": 79.0
+     "estimated_members": 98.0
     }
    ],
    "revenue": {
-    "monthly_low": 24634,
-    "monthly_est": 24634,
+    "monthly_low": 30558,
+    "monthly_est": 30558,
     "gift_once": 0
    },
-   "avg_member_chatters": 79,
+   "avg_member_chatters": 77.5,
    "partial": true,
    "finalized": false
   }

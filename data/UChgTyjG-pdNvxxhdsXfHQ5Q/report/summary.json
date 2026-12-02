@@ -3,27 +3,27 @@
  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
  "handle": "@PavoliaReine",
  "subscribers": 859000,
- "fetched_at": "2026-12-02 06:34",
- "generated_at": "2026-12-02 06:35",
+ "fetched_at": "2026-12-03 03:00",
+ "generated_at": "2026-12-03 03:00",
  "period": {
-  "from": "2026-11-02 06:34",
-  "to": "2026-12-02 06:34",
+  "from": "2026-11-03 03:00",
+  "to": "2026-12-03 03:00",
   "days": 30
  },
- "streams_analyzed": 22,
- "streams_missed": 0,
- "unique_chatters": 3939,
- "members_confirmed": 408,
+ "streams_analyzed": 21,
+ "streams_missed": 1,
+ "unique_chatters": 3886,
+ "members_confirmed": 400,
  "member_classes": {
-  "unknown": 216,
   "known": 144,
-  "gift": 48
+  "unknown": 213,
+  "gift": 43
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 67
+   "members": 61
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 19
+   "members": 18
   },
   {
    "months": 6,
@@ -63,16 +63,16 @@
   {
    "months": 60,
    "label": "5年",
-   "members": 118
+   "members": 117
   }
  ],
  "events": {
   "new_members": 7,
-  "rejoins": 14,
-  "milestones": 56,
-  "gift_purchases": 16,
-  "gifted_total": 48,
-  "gift_redemptions": 48
+  "rejoins": 13,
+  "milestones": 52,
+  "gift_purchases": 15,
+  "gifted_total": 43,
+  "gift_redemptions": 43
  },
  "tiers_configured": true,
  "tiers": [
@@ -82,19 +82,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 144,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 216.0,
-   "estimated_members": 360.0,
+   "allocated_unknown": 213.0,
+   "estimated_members": 357.0,
    "monthly_net_confirmed": 63229,
-   "monthly_net_estimated": 158073
+   "monthly_net_estimated": 156755
   }
  ],
  "revenue": {
-  "monthly_low": 158073,
-  "monthly_est": 158073,
-  "gift_once": 21076,
-  "total_low": 179149,
-  "total_est": 179149,
-  "paying_members": 360,
+  "monthly_low": 156755,
+  "monthly_est": 156755,
+  "gift_once": 18881,
+  "total_low": 175636,
+  "total_est": 175636,
+  "paying_members": 357,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "rIyRCMIzNJw",
-   "start": "2026-11-02 22:04",
-   "title": "Tending to Bizarre Guests as a Servant of the Lake (PART 2)【Pavolia Reine/hololive】",
-   "kind": "配信",
-   "chatters": 282,
-   "member_chatters": 110,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "DGcQ7bTSOnw",
    "start": "2026-11-04 21:09",
@@ -324,7 +314,20 @@
    "gifted_total": 10
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "1c4QOz8Z0Nc",
+   "start": "2026-12-02 00:00",
+   "title": "【GTA VI】My Favorite Sport is Swimming in Cash【Pavolia Reine/hololive】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3406,
+   "view_count": 39514
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -553,10 +556,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 814,
    "members_confirmed": 145,
    "member_classes": {

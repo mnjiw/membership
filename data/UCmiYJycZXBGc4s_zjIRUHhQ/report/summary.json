@@ -3,32 +3,32 @@
  "channel_id": "UCmiYJycZXBGc4s_zjIRUHhQ",
  "handle": "@urame0711",
  "subscribers": 290000,
- "fetched_at": "2026-12-02 06:42",
- "generated_at": "2026-12-02 06:43",
+ "fetched_at": "2026-12-03 03:07",
+ "generated_at": "2026-12-03 03:08",
  "period": {
-  "from": "2026-11-02 06:42",
-  "to": "2026-12-02 06:42",
+  "from": "2026-11-03 03:07",
+  "to": "2026-12-03 03:07",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 26,
  "streams_missed": 5,
- "unique_chatters": 1693,
- "members_confirmed": 785,
+ "unique_chatters": 1729,
+ "members_confirmed": 798,
  "member_classes": {
-  "unknown": 448,
-  "known": 116,
-  "gift": 221
+  "unknown": 452,
+  "known": 121,
+  "gift": 225
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 254
+   "members": 260
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 15
+   "members": 17
   },
   {
    "months": 2,
@@ -38,26 +38,26 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 53
+   "members": 54
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 148
+   "members": 150
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 269
+   "members": 271
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 4,
-  "milestones": 49,
-  "gift_purchases": 44,
-  "gifted_total": 221,
-  "gift_redemptions": 221
+  "new_members": 20,
+  "rejoins": 5,
+  "milestones": 52,
+  "gift_purchases": 45,
+  "gifted_total": 226,
+  "gift_redemptions": 226
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "うらめのつまみ会",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 116,
+   "confirmed_members": 121,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 448.0,
-   "estimated_members": 564.0,
-   "monthly_net_confirmed": 36171,
-   "monthly_net_estimated": 175865
+   "allocated_unknown": 452.0,
+   "estimated_members": 573.0,
+   "monthly_net_confirmed": 37730,
+   "monthly_net_estimated": 178672
   }
  ],
  "revenue": {
-  "monthly_low": 175865,
-  "monthly_est": 175865,
-  "gift_once": 68912,
-  "total_low": 244777,
-  "total_est": 244777,
-  "paying_members": 564,
+  "monthly_low": 178672,
+  "monthly_est": 178672,
+  "gift_once": 70471,
+  "total_low": 249143,
+  "total_est": 249143,
+  "paying_members": 573,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -337,6 +337,16 @@
    "member_chatters": 155,
    "new_members": 1,
    "gifted_total": 1
+  },
+  {
+   "video_id": "b8w8QRH7_Qc",
+   "start": "2026-12-02 21:01",
+   "title": "【#雑談 】　絶　対　に　２　時　間　で　終　了　す　る　飲　酒　【#春雨麗女 #あおぎり高校】",
+   "kind": "配信",
+   "chatters": 293,
+   "member_chatters": 203,
+   "new_members": 1,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -397,7 +407,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "うらめのつまみ会",
-   "like_count": 174,
+   "like_count": 176,
    "view_count": null
   }
  ],
@@ -449,7 +459,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "うらめのつまみ会",
-   "like_count": 174,
+   "like_count": 176,
    "view_count": null
   }
  ],
@@ -638,6 +648,71 @@
    },
    "avg_member_chatters": 167.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 293,
+   "members_confirmed": 203,
+   "member_classes": {
+    "unknown": 150,
+    "known": 48,
+    "gift": 5
+   },
+   "long_term_members": 151,
+   "badges": [
+    {
+     "months": 0,
+     "members": 17
+    },
+    {
+     "months": 1,
+     "members": 7
+    },
+    {
+     "months": 2,
+     "members": 11
+    },
+    {
+     "months": 6,
+     "members": 17
+    },
+    {
+     "months": 12,
+     "members": 52
+    },
+    {
+     "months": 24,
+     "members": 99
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 1,
+    "milestones": 3,
+    "gifted_total": 5
+   },
+   "tiers": [
+    {
+     "tier": "うらめのつまみ会",
+     "price": 490,
+     "confirmed_members": 48,
+     "estimated_members": 198.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 61740,
+    "monthly_est": 61740,
+    "gift_once": 1559
+   },
+   "avg_member_chatters": 203,
+   "partial": true,
    "finalized": false
   }
  ],

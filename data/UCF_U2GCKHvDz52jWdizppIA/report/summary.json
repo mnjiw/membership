@@ -3,57 +3,57 @@
  "channel_id": "UCF_U2GCKHvDz52jWdizppIA",
  "handle": "@asumi_sena",
  "subscribers": 531000,
- "fetched_at": "2026-12-02 06:39",
- "generated_at": "2026-12-02 06:39",
+ "fetched_at": "2026-12-03 03:05",
+ "generated_at": "2026-12-03 03:05",
  "period": {
-  "from": "2026-11-02 06:39",
-  "to": "2026-12-02 06:39",
+  "from": "2026-11-03 03:05",
+  "to": "2026-12-03 03:05",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 3092,
- "members_confirmed": 771,
+ "unique_chatters": 3100,
+ "members_confirmed": 769,
  "member_classes": {
-  "unknown": 604,
-  "known": 134,
+  "unknown": 601,
+  "known": 135,
   "gift": 33
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 62
+   "members": 63
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 20
+   "members": 21
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 107
+   "members": 105
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 97
+   "members": 94
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 128
+   "members": 130
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 132
+   "members": 133
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 128
+   "members": 126
   },
   {
    "months": 48,
@@ -62,7 +62,7 @@
   }
  ],
  "events": {
-  "new_members": 25,
+  "new_members": 26,
   "rejoins": 18,
   "milestones": 34,
   "gift_purchases": 6,
@@ -75,21 +75,21 @@
    "tier": "空澄色 -ぽぐもん-",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 134,
+   "confirmed_members": 135,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 604.0,
-   "estimated_members": 738.0,
-   "monthly_net_confirmed": 41784,
-   "monthly_net_estimated": 230122
+   "allocated_unknown": 601.0,
+   "estimated_members": 736.0,
+   "monthly_net_confirmed": 42095,
+   "monthly_net_estimated": 229498
   }
  ],
  "revenue": {
-  "monthly_low": 230122,
-  "monthly_est": 230122,
+  "monthly_low": 229498,
+  "monthly_est": 229498,
   "gift_once": 10290,
-  "total_low": 240412,
-  "total_est": 240412,
-  "paying_members": 738,
+  "total_low": 239788,
+  "total_est": 239788,
+  "paying_members": 736,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "Zc3sj_1Cbok",
-   "start": "2026-11-02 17:06",
-   "title": "【LoL】Season: Finale CC NEXT DAY5 17:00~スクリム 20:10～本番vs LR #LTK 【空澄セナ/叶3/獅子堂あかり/鷹宮リオン3/Yufuna/ぶいすぽっ！】",
-   "kind": "配信",
-   "chatters": 261,
-   "member_chatters": 156,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "JP7H2GffJA8",
    "start": "2026-11-03 14:08",
@@ -287,6 +277,16 @@
    "member_chatters": 195,
    "new_members": 1,
    "gifted_total": 1
+  },
+  {
+   "video_id": "VBGHtT6oArw",
+   "start": "2026-12-02 17:01",
+   "title": "【TFT】TFT新シーズンいくよ w/おしず【空澄セナ/ぶいすぽっ！】",
+   "kind": "配信",
+   "chatters": 211,
+   "member_chatters": 119,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -299,7 +299,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 334,
+   "like_count": 338,
    "view_count": null
   }
  ],
@@ -311,7 +311,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 334,
+   "like_count": 338,
    "view_count": null
   }
  ],
@@ -524,6 +524,78 @@
    },
    "avg_member_chatters": 149.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 211,
+   "members_confirmed": 119,
+   "member_classes": {
+    "known": 27,
+    "unknown": 92
+   },
+   "long_term_members": 87,
+   "badges": [
+    {
+     "months": 0,
+     "members": 5
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 10
+    },
+    {
+     "months": 6,
+     "members": 15
+    },
+    {
+     "months": 12,
+     "members": 27
+    },
+    {
+     "months": 24,
+     "members": 23
+    },
+    {
+     "months": 36,
+     "members": 18
+    },
+    {
+     "months": 48,
+     "members": 19
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 2,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "空澄色 -ぽぐもん-",
+     "price": 490,
+     "confirmed_members": 27,
+     "estimated_members": 119.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 37106,
+    "monthly_est": 37106,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 119,
+   "partial": true,
    "finalized": false
   }
  ],

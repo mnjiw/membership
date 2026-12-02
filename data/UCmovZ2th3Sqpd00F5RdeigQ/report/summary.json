@@ -3,57 +3,57 @@
  "channel_id": "UCmovZ2th3Sqpd00F5RdeigQ",
  "handle": "@KagamiHayato",
  "subscribers": 970000,
- "fetched_at": "2026-12-02 05:22",
- "generated_at": "2026-12-02 05:28",
+ "fetched_at": "2026-12-03 02:29",
+ "generated_at": "2026-12-03 02:30",
  "period": {
-  "from": "2026-11-02 05:22",
-  "to": "2026-12-02 05:22",
+  "from": "2026-11-03 02:29",
+  "to": "2026-12-03 02:29",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 2,
- "unique_chatters": 11103,
- "members_confirmed": 3838,
+ "streams_missed": 3,
+ "unique_chatters": 11083,
+ "members_confirmed": 3830,
  "member_classes": {
-  "unknown": 3672,
-  "known": 91,
+  "unknown": 3666,
+  "known": 89,
   "gift": 75
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 172
+   "members": 175
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 63
+   "members": 61
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 254
+   "members": 259
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 554
+   "members": 551
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 846
+   "members": 842
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1949
+   "members": 1942
   }
  ],
  "events": {
-  "new_members": 42,
-  "rejoins": 25,
+  "new_members": 40,
+  "rejoins": 24,
   "milestones": 0,
   "gift_purchases": 13,
   "gifted_total": 76,
@@ -65,21 +65,21 @@
    "tier": "加賀美ハヤトのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 91,
+   "confirmed_members": 89,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3672.0,
-   "estimated_members": 3763.0,
-   "monthly_net_confirmed": 28375,
-   "monthly_net_estimated": 1173372
+   "allocated_unknown": 3666.0,
+   "estimated_members": 3755.0,
+   "monthly_net_confirmed": 27752,
+   "monthly_net_estimated": 1170877
   }
  ],
  "revenue": {
-  "monthly_low": 1173372,
-  "monthly_est": 1173372,
+  "monthly_low": 1170877,
+  "monthly_est": 1170877,
   "gift_once": 23698,
-  "total_low": 1197070,
-  "total_est": 1197070,
-  "paying_members": 3763,
+  "total_low": 1194575,
+  "total_est": 1194575,
+  "paying_members": 3755,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "KmMPBMqXI5s",
-   "start": "2026-11-02 23:00",
-   "title": "【Japanese Ramen Simulator】　もう、止められない。 ＃５【にじさんじ/加賀美ハヤト】",
-   "kind": "配信",
-   "chatters": 1288,
-   "member_chatters": 902,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "Umxdkoxuaa0",
    "start": "2026-11-03 22:30",
@@ -277,6 +267,16 @@
    "member_chatters": 2951,
    "new_members": 27,
    "gifted_total": 72
+  },
+  {
+   "video_id": "KS6kCOmC_Mo",
+   "start": "2026-12-02 19:02",
+   "title": "ギビュリタ feat.GUMI / Vell【加賀美ハヤト Cover】",
+   "kind": "プレミア",
+   "chatters": 675,
+   "member_chatters": 444,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -301,8 +301,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1003,
+   "like_count": 1007,
    "view_count": null
+  },
+  {
+   "video_id": "blTXKHd7cqI",
+   "start": "2026-12-02 00:00",
+   "title": "【SHRED A BILLION】何故か10億ドルをシュレッダーにかけるゲーム【にじさんじ/加賀美ハヤト】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2921,
+   "view_count": 85753
   }
  ],
  "members_only_content": [
@@ -323,7 +335,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1003,
+   "like_count": 1007,
    "view_count": null
   }
  ],
@@ -529,22 +541,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-02"
+    "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
-   "streams_missed": 0,
-   "unique_chatters": 5296,
-   "members_confirmed": 2951,
+   "streams_analyzed": 2,
+   "streams_missed": 1,
+   "unique_chatters": 5446,
+   "members_confirmed": 2998,
    "member_classes": {
-    "unknown": 2811,
+    "unknown": 2858,
     "known": 69,
     "gift": 71
    },
-   "long_term_members": 2126,
+   "long_term_members": 2157,
    "badges": [
     {
      "months": 0,
-     "members": 145
+     "members": 150
     },
     {
      "months": 1,
@@ -552,19 +564,19 @@
     },
     {
      "months": 2,
-     "members": 199
+     "members": 205
     },
     {
      "months": 6,
-     "members": 436
+     "members": 441
     },
     {
      "months": 12,
-     "members": 678
+     "members": 686
     },
     {
      "months": 24,
-     "members": 1448
+     "members": 1471
     }
    ],
    "events": {
@@ -578,15 +590,15 @@
      "tier": "加賀美ハヤトのメンバーシップ",
      "price": 490,
      "confirmed_members": 69,
-     "estimated_members": 2880.0
+     "estimated_members": 2927.0
     }
    ],
    "revenue": {
-    "monthly_low": 898036,
-    "monthly_est": 898036,
+    "monthly_low": 912692,
+    "monthly_est": 912692,
     "gift_once": 22451
    },
-   "avg_member_chatters": 2951,
+   "avg_member_chatters": 1697.5,
    "partial": true,
    "finalized": false
   }

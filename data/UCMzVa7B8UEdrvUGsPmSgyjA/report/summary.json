@@ -3,15 +3,15 @@
  "channel_id": "UCMzVa7B8UEdrvUGsPmSgyjA",
  "handle": "@DeremKado",
  "subscribers": 48600,
- "fetched_at": "2026-12-02 05:28",
- "generated_at": "2026-12-02 05:28",
+ "fetched_at": "2026-12-03 02:34",
+ "generated_at": "2026-12-03 02:34",
  "period": {
-  "from": "2026-11-02 05:28",
-  "to": "2026-12-02 05:28",
+  "from": "2026-11-03 02:34",
+  "to": "2026-12-03 02:34",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 187,
  "members_confirmed": 90,
  "member_classes": {
@@ -254,8 +254,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 13,
+   "like_count": 15,
    "view_count": null
+  },
+  {
+   "video_id": "BYEhG14-RlI",
+   "start": "2026-12-02 00:00",
+   "title": "【 Working 】【 NIJISANJI | Derem Kado 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 137,
+   "view_count": 784
   }
  ],
  "members_only_content": [
@@ -266,7 +278,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 13,
+   "like_count": 15,
    "view_count": null
   }
  ],

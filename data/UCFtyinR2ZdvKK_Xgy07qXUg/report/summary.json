@@ -3,19 +3,19 @@
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 315000,
- "fetched_at": "2026-12-02 05:32",
- "generated_at": "2026-12-02 05:32",
+ "fetched_at": "2026-12-03 02:36",
+ "generated_at": "2026-12-03 02:38",
  "period": {
-  "from": "2026-11-02 05:32",
-  "to": "2026-12-02 05:32",
+  "from": "2026-11-03 02:36",
+  "to": "2026-12-03 02:36",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 0,
- "unique_chatters": 2234,
- "members_confirmed": 946,
+ "unique_chatters": 2287,
+ "members_confirmed": 968,
  "member_classes": {
-  "unknown": 871,
+  "unknown": 893,
   "known": 65,
   "gift": 10
  },
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 100
+   "members": 103
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 244
+   "members": 253
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 488
+   "members": 498
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 65,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 871.0,
-   "estimated_members": 936.0,
+   "allocated_unknown": 893.0,
+   "estimated_members": 958.0,
    "monthly_net_confirmed": 20268,
-   "monthly_net_estimated": 291862
+   "monthly_net_estimated": 298722
   }
  ],
  "revenue": {
-  "monthly_low": 291862,
-  "monthly_est": 291862,
+  "monthly_low": 298722,
+  "monthly_est": 298722,
   "gift_once": 3118,
-  "total_low": 294980,
-  "total_est": 294980,
-  "paying_members": 936,
+  "total_low": 301840,
+  "total_est": 301840,
+  "paying_members": 958,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-11-01）"
  },
  "streams": [
-  {
-   "video_id": "MP-El5s-gwY",
-   "start": "2026-11-02 21:02",
-   "title": "【#にじイカ祭り2026｜チーム練】　ミラン視点  ２日目　『スプラ３』【ミラン・ケストレル/にじさんじ】",
-   "kind": "配信",
-   "chatters": 324,
-   "member_chatters": 233,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "odaQC3nC9Dc",
    "start": "2026-11-04 13:51",
@@ -342,6 +332,16 @@
    "member_chatters": 242,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ea-R-vcpxBg",
+   "start": "2026-12-02 22:03",
+   "title": "【雑談】変わらぬ日常に、一輪の花を。私というね♪【にじさんじ/ミラン・ケストレル】",
+   "kind": "配信",
+   "chatters": 511,
+   "member_chatters": 354,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -530,6 +530,66 @@
    },
    "avg_member_chatters": 231.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 511,
+   "members_confirmed": 354,
+   "member_classes": {
+    "unknown": 335,
+    "known": 19
+   },
+   "long_term_members": 194,
+   "badges": [
+    {
+     "months": 0,
+     "members": 18
+    },
+    {
+     "months": 1,
+     "members": 13
+    },
+    {
+     "months": 2,
+     "members": 43
+    },
+    {
+     "months": 6,
+     "members": 86
+    },
+    {
+     "months": 12,
+     "members": 194
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "魔道の入門書",
+     "price": 490,
+     "confirmed_members": 19,
+     "estimated_members": 354.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 110384,
+    "monthly_est": 110384,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 354,
+   "partial": true,
    "finalized": false
   }
  ],

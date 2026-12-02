@@ -3,20 +3,20 @@
  "channel_id": "UCqe0-vqZwAvZUb22wCMu1fA",
  "handle": "@_nonono_nono",
  "subscribers": 704000,
- "fetched_at": "2026-12-02 06:47",
- "generated_at": "2026-12-02 06:47",
+ "fetched_at": "2026-12-03 03:13",
+ "generated_at": "2026-12-03 03:13",
  "period": {
-  "from": "2026-11-02 06:47",
-  "to": "2026-12-02 06:47",
+  "from": "2026-11-03 03:13",
+  "to": "2026-12-03 03:13",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 0,
- "unique_chatters": 3034,
- "members_confirmed": 392,
+ "unique_chatters": 3128,
+ "members_confirmed": 396,
  "member_classes": {
   "known": 131,
-  "unknown": 252,
+  "unknown": 256,
   "gift": 9
  },
  "badges": [
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 124
+   "members": 125
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 79
+   "members": 82
   },
   {
    "months": 12,
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 131,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 252.0,
-   "estimated_members": 383.0,
+   "allocated_unknown": 256.0,
+   "estimated_members": 387.0,
    "monthly_net_confirmed": 40848,
-   "monthly_net_estimated": 119426
+   "monthly_net_estimated": 120674
   }
  ],
  "revenue": {
-  "monthly_low": 119426,
-  "monthly_est": 119426,
+  "monthly_low": 120674,
+  "monthly_est": 120674,
   "gift_once": 2806,
-  "total_low": 122233,
-  "total_est": 122233,
-  "paying_members": 383,
+  "total_low": 123480,
+  "total_est": 123480,
+  "paying_members": 387,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -220,6 +220,16 @@
    "kind": "配信",
    "chatters": 150,
    "member_chatters": 64,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "6Ckz_JeS7zk",
+   "start": "2026-12-02 16:16",
+   "title": "MTGまでスマホでゴロゴロ",
+   "kind": "配信",
+   "chatters": 278,
+   "member_chatters": 62,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -413,6 +423,74 @@
    },
    "avg_member_chatters": 114.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 278,
+   "members_confirmed": 62,
+   "member_classes": {
+    "known": 18,
+    "unknown": 44
+   },
+   "long_term_members": 17,
+   "badges": [
+    {
+     "months": 0,
+     "members": 6
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 15
+    },
+    {
+     "months": 6,
+     "members": 21
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 5
+    },
+    {
+     "months": 36,
+     "members": 3
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "のののちくわ",
+     "price": 490,
+     "confirmed_members": 18,
+     "estimated_members": 62.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 19333,
+    "monthly_est": 19333,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 62,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
  "handle": "@ShiroganeNoel",
  "subscribers": 2060000,
- "fetched_at": "2026-12-02 06:23",
- "generated_at": "2026-12-02 06:23",
+ "fetched_at": "2026-12-03 02:50",
+ "generated_at": "2026-12-03 02:53",
  "period": {
-  "from": "2026-11-02 06:23",
-  "to": "2026-12-02 06:23",
+  "from": "2026-11-03 02:50",
+  "to": "2026-12-03 02:50",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 0,
- "unique_chatters": 13520,
- "members_confirmed": 2738,
+ "unique_chatters": 13859,
+ "members_confirmed": 2778,
  "member_classes": {
-  "unknown": 1708,
-  "known": 804,
+  "unknown": 1742,
+  "known": 810,
   "gift": 226
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 334
+   "members": 332
   },
   {
    "months": 1,
@@ -33,27 +33,27 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 153
+   "members": 155
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 211
+   "members": 215
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 464
+   "members": 466
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 431
+   "members": 441
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 375
+   "members": 385
   },
   {
    "months": 48,
@@ -63,13 +63,13 @@
   {
    "months": 60,
    "label": "5年",
-   "members": 452
+   "members": 466
   }
  ],
  "events": {
-  "new_members": 69,
-  "rejoins": 36,
-  "milestones": 605,
+  "new_members": 71,
+  "rejoins": 39,
+  "milestones": 609,
   "gift_purchases": 58,
   "gifted_total": 238,
   "gift_redemptions": 227
@@ -80,21 +80,21 @@
    "tier": "白銀愛好会",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 804,
+   "confirmed_members": 810,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1708.0,
-   "estimated_members": 2512.0,
-   "monthly_net_confirmed": 250702,
-   "monthly_net_estimated": 783287
+   "allocated_unknown": 1742.0,
+   "estimated_members": 2552.0,
+   "monthly_net_confirmed": 252573,
+   "monthly_net_estimated": 795760
   }
  ],
  "revenue": {
-  "monthly_low": 783287,
-  "monthly_est": 783287,
+  "monthly_low": 795760,
+  "monthly_est": 795760,
   "gift_once": 74213,
-  "total_low": 857500,
-  "total_est": 857500,
-  "paying_members": 2512,
+  "total_low": 869973,
+  "total_est": 869973,
+  "paying_members": 2552,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -272,6 +272,16 @@
    "member_chatters": 662,
    "new_members": 3,
    "gifted_total": 31
+  },
+  {
+   "video_id": "4OQx5IjeDig",
+   "start": "2026-12-02 19:00",
+   "title": "マリフレから誕生日プレゼントいただい太郎✨早速開封の儀じゃ～ッ💗【白銀ノエル/ホロライブ】",
+   "kind": "配信",
+   "chatters": 1863,
+   "member_chatters": 788,
+   "new_members": 2,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -508,6 +518,82 @@
    },
    "avg_member_chatters": 717,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-03"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1863,
+   "members_confirmed": 788,
+   "member_classes": {
+    "unknown": 508,
+    "known": 280
+   },
+   "long_term_members": 650,
+   "badges": [
+    {
+     "months": 0,
+     "members": 21
+    },
+    {
+     "months": 1,
+     "members": 14
+    },
+    {
+     "months": 2,
+     "members": 42
+    },
+    {
+     "months": 6,
+     "members": 61
+    },
+    {
+     "months": 12,
+     "members": 116
+    },
+    {
+     "months": 24,
+     "members": 162
+    },
+    {
+     "months": 36,
+     "members": 136
+    },
+    {
+     "months": 48,
+     "members": 87
+    },
+    {
+     "months": 60,
+     "members": 149
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 3,
+    "milestones": 4,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "白銀愛好会",
+     "price": 490,
+     "confirmed_members": 280,
+     "estimated_members": 788.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 245713,
+    "monthly_est": 245713,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 788,
+   "partial": true,
    "finalized": false
   }
  ],
