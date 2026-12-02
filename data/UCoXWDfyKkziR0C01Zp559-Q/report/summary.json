@@ -3,46 +3,46 @@
  "channel_id": "UCoXWDfyKkziR0C01Zp559-Q",
  "handle": "@Mirine_Shionari",
  "subscribers": 14300,
- "fetched_at": "2026-12-03 03:04",
- "generated_at": "2026-12-03 03:04",
+ "fetched_at": "2026-12-03 06:19",
+ "generated_at": "2026-12-03 06:19",
  "period": {
-  "from": "2026-11-03 03:04",
-  "to": "2026-12-03 03:04",
+  "from": "2026-11-03 06:19",
+  "to": "2026-12-03 06:19",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 3,
- "unique_chatters": 874,
- "members_confirmed": 517,
+ "streams_analyzed": 26,
+ "streams_missed": 2,
+ "unique_chatters": 911,
+ "members_confirmed": 523,
  "member_classes": {
   "known": 67,
-  "unknown": 165,
-  "gift": 285
+  "unknown": 166,
+  "gift": 290
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 261
+   "members": 265
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 72
+   "members": 73
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 184
+   "members": 185
   }
  ],
  "events": {
   "new_members": 7,
   "rejoins": 1,
   "milestones": 44,
-  "gift_purchases": 54,
-  "gifted_total": 286,
-  "gift_redemptions": 286
+  "gift_purchases": 55,
+  "gifted_total": 291,
+  "gift_redemptions": 291
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 67,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 165.0,
-   "estimated_members": 232.0,
+   "allocated_unknown": 166.0,
+   "estimated_members": 233.0,
    "monthly_net_confirmed": 20892,
-   "monthly_net_estimated": 72342
+   "monthly_net_estimated": 72654
   }
  ],
  "revenue": {
-  "monthly_low": 72342,
-  "monthly_est": 72342,
-  "gift_once": 89180,
-  "total_low": 161522,
-  "total_est": 161522,
-  "paying_members": 232,
+  "monthly_low": 72654,
+  "monthly_est": 72654,
+  "gift_once": 90739,
+  "total_low": 163393,
+  "total_est": 163393,
+  "paying_members": 233,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -322,6 +322,16 @@
    "member_chatters": 105,
    "new_members": 2,
    "gifted_total": 18
+  },
+  {
+   "video_id": "HZv1zhRyeiI",
+   "start": "2026-12-03 01:01",
+   "title": "【ゲリラ歌枠】深夜に突然の練習。【汐鳴みりね / ななしいんく】",
+   "kind": "配信",
+   "chatters": 111,
+   "member_chatters": 55,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -348,18 +358,6 @@
    "members_level": "",
    "like_count": 42,
    "view_count": null
-  },
-  {
-   "video_id": "HZv1zhRyeiI",
-   "start": "2026-12-02 00:00",
-   "title": "【ゲリラ歌枠】深夜に突然の練習。【汐鳴みりね / ななしいんく】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 321,
-   "view_count": 3365
   }
  ],
  "members_only_content": [
@@ -541,50 +539,50 @@
     "from": "2026-12-01",
     "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
-   "streams_missed": 1,
-   "unique_chatters": 192,
-   "members_confirmed": 105,
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 264,
+   "members_confirmed": 133,
    "member_classes": {
-    "known": 34,
-    "unknown": 53,
-    "gift": 18
+    "known": 41,
+    "unknown": 69,
+    "gift": 23
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 21
+     "members": 27
     },
     {
      "months": 1,
-     "members": 12
+     "members": 16
     },
     {
      "months": 2,
-     "members": 72
+     "members": 90
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
     "milestones": 3,
-    "gifted_total": 18
+    "gifted_total": 23
    },
    "tiers": [
     {
      "tier": "みりねちーむ",
      "price": 490,
-     "confirmed_members": 34,
-     "estimated_members": 87.0
+     "confirmed_members": 41,
+     "estimated_members": 110.0
     }
    ],
    "revenue": {
-    "monthly_low": 27128,
-    "monthly_est": 27128,
-    "gift_once": 5613
+    "monthly_low": 34300,
+    "monthly_est": 34300,
+    "gift_once": 7172
    },
-   "avg_member_chatters": 105,
+   "avg_member_chatters": 80,
    "partial": true,
    "finalized": false
   }

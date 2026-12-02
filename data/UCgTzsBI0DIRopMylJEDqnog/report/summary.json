@@ -3,27 +3,27 @@
  "channel_id": "UCgTzsBI0DIRopMylJEDqnog",
  "handle": "@totokogara",
  "subscribers": 309000,
- "fetched_at": "2026-12-03 03:04",
- "generated_at": "2026-12-03 03:04",
+ "fetched_at": "2026-12-03 06:19",
+ "generated_at": "2026-12-03 06:20",
  "period": {
-  "from": "2026-11-03 03:04",
-  "to": "2026-12-03 03:04",
+  "from": "2026-11-03 06:19",
+  "to": "2026-12-03 06:19",
   "days": 30
  },
- "streams_analyzed": 11,
- "streams_missed": 1,
- "unique_chatters": 842,
- "members_confirmed": 312,
+ "streams_analyzed": 12,
+ "streams_missed": 0,
+ "unique_chatters": 862,
+ "members_confirmed": 324,
  "member_classes": {
-  "unknown": 219,
-  "known": 71,
-  "gift": 22
+  "unknown": 220,
+  "known": 72,
+  "gift": 32
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 35
+   "members": 46
   },
   {
    "months": 1,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 49
+   "members": 50
   },
   {
    "months": 36,
@@ -62,12 +62,12 @@
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 6,
   "rejoins": 3,
   "milestones": 33,
-  "gift_purchases": 3,
-  "gifted_total": 22,
-  "gift_redemptions": 22
+  "gift_purchases": 4,
+  "gifted_total": 32,
+  "gift_redemptions": 32
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,43 +75,43 @@
    "tier": "金糸雀",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 30,
-   "share_of_confirmed_pct": 42.3,
-   "allocated_unknown": 92.5,
-   "estimated_members": 122.5,
-   "monthly_net_confirmed": 9355,
-   "monthly_net_estimated": 38209
+   "confirmed_members": 31,
+   "share_of_confirmed_pct": 43.1,
+   "allocated_unknown": 94.7,
+   "estimated_members": 125.7,
+   "monthly_net_confirmed": 9666,
+   "monthly_net_estimated": 39202
   },
   {
    "tier": "とりかご",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 25,
-   "share_of_confirmed_pct": 35.2,
-   "allocated_unknown": 77.1,
-   "estimated_members": 102.1,
+   "share_of_confirmed_pct": 34.7,
+   "allocated_unknown": 76.4,
+   "estimated_members": 101.4,
    "monthly_net_confirmed": 18932,
-   "monthly_net_estimated": 77327
+   "monthly_net_estimated": 76779
   },
   {
    "tier": "ゴンザレス",
    "price": 6300,
    "net_per_member": 4009.1,
    "confirmed_members": 16,
-   "share_of_confirmed_pct": 22.5,
-   "allocated_unknown": 49.4,
-   "estimated_members": 65.4,
+   "share_of_confirmed_pct": 22.2,
+   "allocated_unknown": 48.9,
+   "estimated_members": 64.9,
    "monthly_net_confirmed": 64145,
-   "monthly_net_estimated": 262003
+   "monthly_net_estimated": 260145
   }
  ],
  "revenue": {
-  "monthly_low": 160720,
-  "monthly_est": 377538,
-  "gift_once": 6860,
-  "total_low": 167580,
-  "total_est": 384398,
-  "paying_members": 290,
+  "monthly_low": 161344,
+  "monthly_est": 376127,
+  "gift_once": 9978,
+  "total_low": 171322,
+  "total_est": 386105,
+  "paying_members": 292,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -229,22 +229,19 @@
    "member_chatters": 105,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "OuxEtVieLxQ",
-   "start": "2026-12-02 00:00",
+   "start": "2026-12-02 19:01",
    "title": "【 RUST 】2日目です、よろしくお願いします！【 ぶいすぽ / 小雀とと 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 923,
-   "view_count": 38663
+   "kind": "配信",
+   "chatters": 134,
+   "member_chatters": 93,
+   "new_members": 1,
+   "gifted_total": 10
   }
  ],
+ "missed_streams": [],
  "members_only_content": [
   {
    "video_id": "Tug3X2lU6Nw",
@@ -498,23 +495,24 @@
     "from": "2026-12-01",
     "to": "2026-12-03"
    },
-   "streams_analyzed": 1,
-   "streams_missed": 1,
-   "unique_chatters": 172,
-   "members_confirmed": 105,
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 215,
+   "members_confirmed": 128,
    "member_classes": {
-    "known": 34,
-    "unknown": 71
+    "known": 39,
+    "unknown": 79,
+    "gift": 10
    },
-   "long_term_members": 89,
+   "long_term_members": 98,
    "badges": [
     {
      "months": 0,
-     "members": 2
+     "members": 13
     },
     {
      "months": 1,
-     "members": 1
+     "members": 2
     },
     {
      "months": 2,
@@ -522,7 +520,7 @@
     },
     {
      "months": 6,
-     "members": 9
+     "members": 11
     },
     {
      "months": 12,
@@ -530,49 +528,49 @@
     },
     {
      "months": 24,
-     "members": 25
+     "members": 27
     },
     {
      "months": 36,
-     "members": 19
+     "members": 24
     },
     {
      "months": 48,
-     "members": 28
+     "members": 30
     }
    ],
    "events": {
-    "new_members": 0,
+    "new_members": 1,
     "rejoins": 0,
     "milestones": 1,
-    "gifted_total": 0
+    "gifted_total": 10
    },
    "tiers": [
     {
      "tier": "金糸雀",
      "price": 490,
-     "confirmed_members": 8,
-     "estimated_members": 24.7
+     "confirmed_members": 12,
+     "estimated_members": 36.3
     },
     {
      "tier": "とりかご",
      "price": 1190,
      "confirmed_members": 15,
-     "estimated_members": 46.3
+     "estimated_members": 45.4
     },
     {
      "tier": "ゴンザレス",
      "price": 6300,
-     "confirmed_members": 11,
-     "estimated_members": 34.0
+     "confirmed_members": 12,
+     "estimated_members": 36.3
     }
    ],
    "revenue": {
-    "monthly_low": 80093,
-    "monthly_est": 178974,
-    "gift_once": 0
+    "monthly_low": 87844,
+    "monthly_est": 191251,
+    "gift_once": 3118
    },
-   "avg_member_chatters": 105,
+   "avg_member_chatters": 99,
    "partial": true,
    "finalized": false
   }
