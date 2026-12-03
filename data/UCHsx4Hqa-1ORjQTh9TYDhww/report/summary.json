@@ -3,27 +3,27 @@
  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
  "handle": "@TakanashiKiara",
  "subscribers": 1660000,
- "fetched_at": "2026-12-03 03:00",
- "generated_at": "2026-12-03 03:00",
+ "fetched_at": "2026-12-04 06:33",
+ "generated_at": "2026-12-04 06:35",
  "period": {
-  "from": "2026-11-03 03:00",
-  "to": "2026-12-03 03:00",
+  "from": "2026-11-04 06:33",
+  "to": "2026-12-04 06:33",
   "days": 30
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 9,
  "streams_missed": 2,
- "unique_chatters": 6880,
- "members_confirmed": 1298,
+ "unique_chatters": 7177,
+ "members_confirmed": 1345,
  "member_classes": {
-  "known": 441,
-  "unknown": 824,
-  "gift": 33
+  "known": 448,
+  "unknown": 851,
+  "gift": 46
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 40
+   "members": 53
   },
   {
    "months": 1,
@@ -33,51 +33,51 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 72
+   "members": 75
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 81
+   "members": 85
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 152
+   "members": 155
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 151
+   "members": 154
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 130
+   "members": 133
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 190
+   "members": 194
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 293
+   "members": 299
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 185
+   "members": 193
   }
  ],
  "events": {
   "new_members": 6,
-  "rejoins": 12,
-  "milestones": 256,
-  "gift_purchases": 12,
-  "gifted_total": 33,
-  "gift_redemptions": 33
+  "rejoins": 13,
+  "milestones": 267,
+  "gift_purchases": 17,
+  "gifted_total": 46,
+  "gift_redemptions": 46
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,27 +85,27 @@
    "tier": "KFP (Kiara Fried Phoenix)",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 441,
+   "confirmed_members": 448,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 824.0,
-   "estimated_members": 1265.0,
-   "monthly_net_confirmed": 193639,
-   "monthly_net_estimated": 555450
+   "allocated_unknown": 851.0,
+   "estimated_members": 1299.0,
+   "monthly_net_confirmed": 196713,
+   "monthly_net_estimated": 570379
   }
  ],
  "revenue": {
-  "monthly_low": 555450,
-  "monthly_est": 555450,
-  "gift_once": 14490,
-  "total_low": 569940,
-  "total_est": 569940,
-  "paying_members": 1265,
+  "monthly_low": 570379,
+  "monthly_est": 570379,
+  "gift_once": 20198,
+  "total_low": 590577,
+  "total_est": 590577,
+  "paying_members": 1299,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -187,6 +187,16 @@
    "member_chatters": 498,
    "new_members": 1,
    "gifted_total": 6
+  },
+  {
+   "video_id": "qVWVy4w5oRA",
+   "start": "2026-12-03 01:00",
+   "title": "【The Legend Of Zelda: Ocarina of Time】kakariko sightseeing #kfp #キアライブ",
+   "kind": "配信",
+   "chatters": 1185,
+   "member_chatters": 444,
+   "new_members": 0,
+   "gifted_total": 13
   }
  ],
  "missed_streams": [
@@ -449,6 +459,83 @@
    },
    "avg_member_chatters": 485.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 1185,
+   "members_confirmed": 444,
+   "member_classes": {
+    "unknown": 245,
+    "known": 186,
+    "gift": 13
+   },
+   "long_term_members": 383,
+   "badges": [
+    {
+     "months": 0,
+     "members": 15
+    },
+    {
+     "months": 2,
+     "members": 22
+    },
+    {
+     "months": 6,
+     "members": 24
+    },
+    {
+     "months": 12,
+     "members": 42
+    },
+    {
+     "months": 24,
+     "members": 43
+    },
+    {
+     "months": 36,
+     "members": 45
+    },
+    {
+     "months": 48,
+     "members": 62
+    },
+    {
+     "months": 60,
+     "members": 117
+    },
+    {
+     "months": 72,
+     "members": 74
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 11,
+    "gifted_total": 13
+   },
+   "tiers": [
+    {
+     "tier": "KFP (Kiara Fried Phoenix)",
+     "price": 690,
+     "confirmed_members": 186,
+     "estimated_members": 431.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 189248,
+    "monthly_est": 189248,
+    "gift_once": 5708
+   },
+   "avg_member_chatters": 444,
+   "partial": true,
    "finalized": false
   }
  ],

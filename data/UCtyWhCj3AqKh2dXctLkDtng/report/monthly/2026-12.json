@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 790,
- "members_confirmed": 204,
+ "unique_chatters": 1394,
+ "members_confirmed": 527,
  "member_classes": {
-  "known": 66,
-  "unknown": 138
+  "known": 156,
+  "unknown": 281,
+  "gift": 90
  },
- "long_term_members": 160,
+ "long_term_members": 341,
  "badges": [
   {
    "months": 0,
-   "members": 3
+   "members": 102
   },
   {
    "months": 1,
-   "members": 5
+   "members": 15
   },
   {
    "months": 2,
-   "members": 11
+   "members": 26
   },
   {
    "months": 6,
-   "members": 25
+   "members": 43
   },
   {
    "months": 12,
-   "members": 46
+   "members": 96
   },
   {
    "months": 24,
-   "members": 40
+   "members": 102
   },
   {
    "months": 36,
-   "members": 74
+   "members": 143
   }
  ],
  "events": {
-  "new_members": 0,
-  "rejoins": 0,
-  "milestones": 0,
-  "gifted_total": 0
+  "new_members": 4,
+  "rejoins": 2,
+  "milestones": 5,
+  "gifted_total": 90
  },
  "tiers": [
   {
    "tier": "一条Corp.",
    "price": 490,
-   "confirmed_members": 66,
-   "estimated_members": 204.0
+   "confirmed_members": 156,
+   "estimated_members": 437.0
   }
  ],
  "revenue": {
-  "monthly_low": 63611,
-  "monthly_est": 63611,
-  "gift_once": 0
+  "monthly_low": 136265,
+  "monthly_est": 136265,
+  "gift_once": 28064
  },
- "avg_member_chatters": 204,
+ "avg_member_chatters": 322,
  "partial": true,
  "finalized": false
 }

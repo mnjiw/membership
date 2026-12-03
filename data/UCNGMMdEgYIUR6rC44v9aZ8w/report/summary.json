@@ -3,16 +3,16 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31600,
- "fetched_at": "2026-12-03 03:12",
- "generated_at": "2026-12-03 03:12",
+ "fetched_at": "2026-12-04 06:45",
+ "generated_at": "2026-12-04 06:45",
  "period": {
-  "from": "2026-11-03 03:12",
-  "to": "2026-12-03 03:12",
+  "from": "2026-11-04 06:45",
+  "to": "2026-12-04 06:45",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 114,
+ "unique_chatters": 115,
  "members_confirmed": 139,
  "member_classes": {
   "unknown": 57,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 19
   },
   {
    "months": 12,
@@ -85,7 +85,7 @@
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -255,6 +255,16 @@
    "kind": "プレミア",
    "chatters": 38,
    "member_chatters": 32,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "y462QaJWvA8",
+   "start": "2026-12-03 22:04",
+   "title": "【Potato please】チル芋むきむきげーむです。【瀬尾カザリ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 17,
+   "member_chatters": 16,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -477,6 +487,61 @@
    },
    "avg_member_chatters": 20.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 17,
+   "members_confirmed": 16,
+   "member_classes": {
+    "unknown": 16
+   },
+   "long_term_members": 6,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 6
+    },
+    {
+     "months": 24,
+     "members": 6
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "せおかざメンバーシップ",
+     "price": 490,
+     "confirmed_members": 0,
+     "estimated_members": 16.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 4989,
+    "monthly_est": 4989,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 16,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,19 +3,19 @@
  "channel_id": "UCFsWaTQ7kT76jNNGeGIKNSA",
  "handle": "@Hikari_Hira",
  "subscribers": 118000,
- "fetched_at": "2026-12-03 03:03",
- "generated_at": "2026-12-03 03:03",
+ "fetched_at": "2026-12-04 06:36",
+ "generated_at": "2026-12-04 06:36",
  "period": {
-  "from": "2026-11-03 03:03",
-  "to": "2026-12-03 03:03",
+  "from": "2026-11-04 06:36",
+  "to": "2026-12-04 06:36",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 725,
- "members_confirmed": 78,
+ "unique_chatters": 756,
+ "members_confirmed": 79,
  "member_classes": {
-  "unknown": 71,
+  "unknown": 72,
   "known": 7
  },
  "badges": [
@@ -37,7 +37,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 12,
@@ -76,25 +76,25 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 71.0,
-   "estimated_members": 78.0,
+   "allocated_unknown": 72.0,
+   "estimated_members": 79.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 24322
+   "monthly_net_estimated": 24634
   }
  ],
  "revenue": {
-  "monthly_low": 24322,
-  "monthly_est": 24322,
+  "monthly_low": 24634,
+  "monthly_est": 24634,
   "gift_once": 0,
-  "total_low": 24322,
-  "total_est": 24322,
-  "paying_members": 78,
+  "total_low": 24634,
+  "total_est": 24634,
+  "paying_members": 79,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -234,6 +234,16 @@
    "kind": "配信",
    "chatters": 116,
    "member_chatters": 28,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "g9y0fM0O4Z0",
+   "start": "2026-12-03 08:01",
+   "title": "【テイルズ オブ エターニア リマスター】完全初見🔰最終回きちゃったんですけども；－；【飛良ひかり / ななしいんく】",
+   "kind": "配信",
+   "chatters": 109,
+   "member_chatters": 27,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -453,17 +463,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 116,
-   "members_confirmed": 28,
+   "unique_chatters": 173,
+   "members_confirmed": 33,
    "member_classes": {
-    "unknown": 27,
-    "known": 1
+    "unknown": 31,
+    "known": 2
    },
-   "long_term_members": 26,
+   "long_term_members": 28,
    "badges": [
     {
      "months": 1,
@@ -471,7 +481,11 @@
     },
     {
      "months": 2,
-     "members": 1
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 2
     },
     {
      "months": 12,
@@ -487,7 +501,7 @@
     },
     {
      "months": 48,
-     "members": 19
+     "members": 21
     }
    ],
    "events": {
@@ -500,16 +514,16 @@
     {
      "tier": "かぶぬし",
      "price": 490,
-     "confirmed_members": 1,
-     "estimated_members": 28.0
+     "confirmed_members": 2,
+     "estimated_members": 33.0
     }
    ],
    "revenue": {
-    "monthly_low": 8731,
-    "monthly_est": 8731,
+    "monthly_low": 10290,
+    "monthly_est": 10290,
     "gift_once": 0
    },
-   "avg_member_chatters": 28,
+   "avg_member_chatters": 27.5,
    "partial": true,
    "finalized": false
   }

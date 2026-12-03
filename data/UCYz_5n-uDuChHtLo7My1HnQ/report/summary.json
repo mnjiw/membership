@@ -3,71 +3,71 @@
  "channel_id": "UCYz_5n-uDuChHtLo7My1HnQ",
  "handle": "@KureijiOllie",
  "subscribers": 1420000,
- "fetched_at": "2026-12-03 02:59",
- "generated_at": "2026-12-03 03:00",
+ "fetched_at": "2026-12-04 06:32",
+ "generated_at": "2026-12-04 06:33",
  "period": {
-  "from": "2026-11-03 02:59",
-  "to": "2026-12-03 02:59",
+  "from": "2026-11-04 06:32",
+  "to": "2026-12-04 06:32",
   "days": 30
  },
- "streams_analyzed": 7,
+ "streams_analyzed": 8,
  "streams_missed": 4,
- "unique_chatters": 2193,
- "members_confirmed": 306,
+ "unique_chatters": 3001,
+ "members_confirmed": 559,
  "member_classes": {
-  "unknown": 170,
-  "known": 117,
-  "gift": 19
+  "unknown": 181,
+  "known": 183,
+  "gift": 195
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 47
+   "members": 222
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 8
+   "members": 15
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 33
+   "members": 41
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 26
+   "members": 33
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 64
+   "members": 81
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 34
+   "members": 45
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 28
+   "members": 35
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 66
+   "members": 87
   }
  ],
  "events": {
-  "new_members": 10,
-  "rejoins": 4,
-  "milestones": 30,
-  "gift_purchases": 7,
-  "gifted_total": 19,
-  "gift_redemptions": 19
+  "new_members": 15,
+  "rejoins": 7,
+  "milestones": 91,
+  "gift_purchases": 22,
+  "gifted_total": 198,
+  "gift_redemptions": 196
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,27 +75,27 @@
    "tier": "ZOMILY",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 117,
+   "confirmed_members": 183,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 170.0,
-   "estimated_members": 287.0,
-   "monthly_net_confirmed": 51374,
-   "monthly_net_estimated": 126019
+   "allocated_unknown": 181.0,
+   "estimated_members": 364.0,
+   "monthly_net_confirmed": 80354,
+   "monthly_net_estimated": 159829
   }
  ],
  "revenue": {
-  "monthly_low": 126019,
-  "monthly_est": 126019,
-  "gift_once": 8343,
-  "total_low": 134362,
-  "total_est": 134362,
-  "paying_members": 287,
+  "monthly_low": 159829,
+  "monthly_est": 159829,
+  "gift_once": 86940,
+  "total_low": 246769,
+  "total_est": 246769,
+  "paying_members": 364,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -167,6 +167,16 @@
    "member_chatters": 88,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "2HQCvX7z-7c",
+   "start": "2026-12-04 00:59",
+   "title": "【ANNIVERSARY COUNTDOWN 2026】 CAN YOU BELIEVE THAT MY DEBUT WAS 6 YEARS AGO?? 【Kureiji Ollie】",
+   "kind": "配信",
+   "chatters": 1213,
+   "member_chatters": 391,
+   "new_members": 5,
+   "gifted_total": 179
   }
  ],
  "missed_streams": [
@@ -191,7 +201,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 177,
+   "like_count": 178,
    "view_count": null
   },
   {
@@ -215,7 +225,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 187,
+   "like_count": 189,
    "view_count": null
   }
  ],
@@ -237,7 +247,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 177,
+   "like_count": 178,
    "view_count": null
   },
   {
@@ -247,7 +257,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 187,
+   "like_count": 189,
    "view_count": null
   }
  ],
@@ -471,6 +481,79 @@
    },
    "avg_member_chatters": 112.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1213,
+   "members_confirmed": 391,
+   "member_classes": {
+    "unknown": 94,
+    "known": 121,
+    "gift": 176
+   },
+   "long_term_members": 155,
+   "badges": [
+    {
+     "months": 0,
+     "members": 186
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 25
+    },
+    {
+     "months": 6,
+     "members": 17
+    },
+    {
+     "months": 12,
+     "members": 47
+    },
+    {
+     "months": 24,
+     "members": 28
+    },
+    {
+     "months": 36,
+     "members": 24
+    },
+    {
+     "months": 48,
+     "members": 56
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 3,
+    "milestones": 61,
+    "gifted_total": 179
+   },
+   "tiers": [
+    {
+     "tier": "ZOMILY",
+     "price": 690,
+     "confirmed_members": 121,
+     "estimated_members": 215.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 94405,
+    "monthly_est": 94405,
+    "gift_once": 78597
+   },
+   "avg_member_chatters": 391,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,42 +3,42 @@
  "channel_id": "UC2BJwSA_iewqrMHX9rrO59g",
  "handle": "@meru_onino",
  "subscribers": 12800,
- "fetched_at": "2026-12-03 03:09",
- "generated_at": "2026-12-03 03:10",
+ "fetched_at": "2026-12-04 06:43",
+ "generated_at": "2026-12-04 06:43",
  "period": {
-  "from": "2026-11-03 03:09",
-  "to": "2026-12-03 03:09",
+  "from": "2026-11-04 06:43",
+  "to": "2026-12-04 06:43",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 16,
  "streams_missed": 2,
- "unique_chatters": 378,
- "members_confirmed": 163,
+ "unique_chatters": 342,
+ "members_confirmed": 153,
  "member_classes": {
-  "unknown": 126,
-  "known": 18,
+  "unknown": 118,
+  "known": 16,
   "gift": 19
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 73
+   "members": 64
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 29
+   "members": 27
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 22
+   "members": 24
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 27
+   "members": 26
   },
   {
    "months": 12,
@@ -60,49 +60,29 @@
    "tier": "鬼ノめるを救い隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 18,
+   "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 126.0,
-   "estimated_members": 144.0,
-   "monthly_net_confirmed": 5613,
-   "monthly_net_estimated": 44902
+   "allocated_unknown": 118.0,
+   "estimated_members": 134.0,
+   "monthly_net_confirmed": 4989,
+   "monthly_net_estimated": 41784
   }
  ],
  "revenue": {
-  "monthly_low": 44902,
-  "monthly_est": 44902,
+  "monthly_low": 41784,
+  "monthly_est": 41784,
   "gift_once": 6236,
-  "total_low": 51138,
-  "total_est": 51138,
-  "paying_members": 144,
+  "total_low": 48020,
+  "total_est": 48020,
+  "paying_members": 134,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MlDRd1C75ag",
-   "start": "2026-11-03 19:00",
-   "title": "【 ポケモンチャンピオンズ 】魂の6匹スカウトぽよ！俺はコイツと旅に出る！【 鬼ノめる / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 129,
-   "member_chatters": 57,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "vRVgtBE1D2s",
-   "start": "2026-11-03 22:32",
-   "title": "【 #にゃにゃ鯖ARK 】DAY5! 残り2日たのしむぞ🎶【 鬼ノめる / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 27,
-   "member_chatters": 11,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "1_s0AqcZzHY",
    "start": "2026-11-04 21:56",
@@ -252,6 +232,16 @@
    "member_chatters": 15,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "zmKyzNtpp9w",
+   "start": "2026-12-03 21:58",
+   "title": "【 Japanese Ramen Simulator 】ソロでラーメン屋開店します！【 鬼ノめる / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 75,
+   "member_chatters": 33,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -276,7 +266,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 33,
+   "like_count": 40,
    "view_count": null
   }
  ],
@@ -298,7 +288,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 33,
+   "like_count": 40,
    "view_count": null
   }
  ],
@@ -471,6 +461,66 @@
    },
    "avg_member_chatters": 29.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 75,
+   "members_confirmed": 33,
+   "member_classes": {
+    "unknown": 28,
+    "known": 5
+   },
+   "long_term_members": 5,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 10
+    },
+    {
+     "months": 6,
+     "members": 12
+    },
+    {
+     "months": 12,
+     "members": 5
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "鬼ノめるを救い隊",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 33.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 10290,
+    "monthly_est": 10290,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 33,
+   "partial": true,
    "finalized": false
   }
  ],

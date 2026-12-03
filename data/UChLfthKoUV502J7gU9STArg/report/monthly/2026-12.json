@@ -2,22 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 3,
- "streams_missed": 0,
- "unique_chatters": 2349,
- "members_confirmed": 204,
+ "streams_analyzed": 4,
+ "streams_missed": 2,
+ "unique_chatters": 2844,
+ "members_confirmed": 236,
  "member_classes": {
-  "unknown": 192,
-  "known": 6,
-  "gift": 6
+  "unknown": 218,
+  "known": 7,
+  "gift": 11
  },
- "long_term_members": 184,
+ "long_term_members": 210,
  "badges": [
   {
    "months": 0,
-   "members": 8
+   "members": 13
   },
   {
    "months": 1,
@@ -29,43 +29,43 @@
   },
   {
    "months": 6,
-   "members": 5
+   "members": 6
   },
   {
    "months": 12,
-   "members": 24
+   "members": 27
   },
   {
    "months": 24,
-   "members": 32
+   "members": 36
   },
   {
    "months": 36,
-   "members": 44
+   "members": 49
   },
   {
    "months": 48,
-   "members": 84
+   "members": 98
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 0,
-  "gifted_total": 6
+  "gifted_total": 11
  },
  "tiers": [
   {
    "tier": "バイト",
    "price": 490,
-   "confirmed_members": 5,
-   "estimated_members": 165.0
+   "confirmed_members": 6,
+   "estimated_members": 192.9
   },
   {
    "tier": "バイトリーダー",
    "price": 1190,
    "confirmed_members": 1,
-   "estimated_members": 33.0
+   "estimated_members": 32.1
   },
   {
    "tier": "店長",
@@ -81,11 +81,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 62185,
-  "monthly_est": 76440,
-  "gift_once": 1871
+  "monthly_low": 70605,
+  "monthly_est": 84477,
+  "gift_once": 3430
  },
- "avg_member_chatters": 127.3,
+ "avg_member_chatters": 129.2,
  "partial": true,
  "finalized": false
 }

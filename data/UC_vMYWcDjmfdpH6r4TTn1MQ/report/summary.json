@@ -3,36 +3,36 @@
  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
  "handle": "@kazamairoha",
  "subscribers": 1150000,
- "fetched_at": "2026-12-03 02:55",
- "generated_at": "2026-12-03 02:55",
+ "fetched_at": "2026-12-04 06:27",
+ "generated_at": "2026-12-04 06:30",
  "period": {
-  "from": "2026-11-03 02:55",
-  "to": "2026-12-03 02:55",
+  "from": "2026-11-04 06:27",
+  "to": "2026-12-04 06:27",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 22,
  "streams_missed": 3,
- "unique_chatters": 12262,
- "members_confirmed": 3111,
+ "unique_chatters": 12597,
+ "members_confirmed": 3182,
  "member_classes": {
-  "known": 1112,
-  "unknown": 1999
+  "known": 1123,
+  "unknown": 2059
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 89
+   "members": 90
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 56
+   "members": 60
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 197
+   "members": 204
   },
   {
    "months": 6,
@@ -42,23 +42,23 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 677
+   "members": 702
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 419
+   "members": 422
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1397
+   "members": 1428
   }
  ],
  "events": {
-  "new_members": 24,
-  "rejoins": 21,
-  "milestones": 852,
+  "new_members": 26,
+  "rejoins": 22,
+  "milestones": 860,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,27 +69,27 @@
    "tier": "かざま隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1112,
+   "confirmed_members": 1123,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1999.0,
-   "estimated_members": 3111.0,
-   "monthly_net_confirmed": 346742,
-   "monthly_net_estimated": 970066
+   "allocated_unknown": 2059.0,
+   "estimated_members": 3182.0,
+   "monthly_net_confirmed": 350172,
+   "monthly_net_estimated": 992205
   }
  ],
  "revenue": {
-  "monthly_low": 970066,
-  "monthly_est": 970066,
+  "monthly_low": 992205,
+  "monthly_est": 992205,
   "gift_once": 0,
-  "total_low": 970066,
-  "total_est": 970066,
-  "paying_members": 3111,
+  "total_low": 992205,
+  "total_est": 992205,
+  "paying_members": 3182,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -291,6 +291,26 @@
    "member_chatters": 1866,
    "new_members": 9,
    "gifted_total": 0
+  },
+  {
+   "video_id": "EGakieVPlnU",
+   "start": "2026-12-03 08:00",
+   "title": "[Mario Kart 8 Deluxe] Morning Practice with Grit and Determination DAY 1🚙 [Kazama Iroha / hololiv...",
+   "kind": "配信",
+   "chatters": 946,
+   "member_chatters": 472,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "b3DPF2PAH1g",
+   "start": "2026-12-03 22:02",
+   "title": "【雑談】#風真いろは5周年 振り返り💭裏話いっぱいある✨【風真いろは/ホロライブ】",
+   "kind": "配信",
+   "chatters": 1186,
+   "member_chatters": 852,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -315,7 +335,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 1147,
+   "like_count": 1148,
    "view_count": null
   },
   {
@@ -327,7 +347,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 764,
+   "like_count": 770,
    "view_count": null
   }
  ],
@@ -349,7 +369,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 1147,
+   "like_count": 1148,
    "view_count": null
   },
   {
@@ -359,7 +379,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 764,
+   "like_count": 770,
    "view_count": null
   }
  ],
@@ -568,6 +588,74 @@
    },
    "avg_member_chatters": 669.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 1803,
+   "members_confirmed": 1052,
+   "member_classes": {
+    "unknown": 576,
+    "known": 476
+   },
+   "long_term_members": 859,
+   "badges": [
+    {
+     "months": 0,
+     "members": 20
+    },
+    {
+     "months": 1,
+     "members": 20
+    },
+    {
+     "months": 2,
+     "members": 63
+    },
+    {
+     "months": 6,
+     "members": 90
+    },
+    {
+     "months": 12,
+     "members": 241
+    },
+    {
+     "months": 24,
+     "members": 139
+    },
+    {
+     "months": 36,
+     "members": 479
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 1,
+    "milestones": 8,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "かざま隊",
+     "price": 490,
+     "confirmed_members": 476,
+     "estimated_members": 1052.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 328033,
+    "monthly_est": 328033,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 662,
+   "partial": true,
    "finalized": false
   }
  ],

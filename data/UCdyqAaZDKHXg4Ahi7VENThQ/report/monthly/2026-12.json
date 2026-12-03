@@ -2,75 +2,76 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 1863,
- "members_confirmed": 788,
+ "unique_chatters": 2903,
+ "members_confirmed": 1036,
  "member_classes": {
-  "unknown": 508,
-  "known": 280
+  "unknown": 675,
+  "known": 350,
+  "gift": 11
  },
- "long_term_members": 650,
+ "long_term_members": 833,
  "badges": [
   {
    "months": 0,
-   "members": 21
-  },
-  {
-   "months": 1,
-   "members": 14
-  },
-  {
-   "months": 2,
    "members": 42
   },
   {
+   "months": 1,
+   "members": 17
+  },
+  {
+   "months": 2,
+   "members": 56
+  },
+  {
    "months": 6,
-   "members": 61
+   "members": 88
   },
   {
    "months": 12,
-   "members": 116
+   "members": 168
   },
   {
    "months": 24,
-   "members": 162
+   "members": 195
   },
   {
    "months": 36,
-   "members": 136
+   "members": 175
   },
   {
    "months": 48,
-   "members": 87
+   "members": 110
   },
   {
    "months": 60,
-   "members": 149
+   "members": 185
   }
  ],
  "events": {
-  "new_members": 2,
-  "rejoins": 3,
-  "milestones": 4,
-  "gifted_total": 0
+  "new_members": 5,
+  "rejoins": 5,
+  "milestones": 13,
+  "gifted_total": 11
  },
  "tiers": [
   {
    "tier": "白銀愛好会",
    "price": 490,
-   "confirmed_members": 280,
-   "estimated_members": 788.0
+   "confirmed_members": 350,
+   "estimated_members": 1025.0
   }
  ],
  "revenue": {
-  "monthly_low": 245713,
-  "monthly_est": 245713,
-  "gift_once": 0
+  "monthly_low": 319614,
+  "monthly_est": 319614,
+  "gift_once": 3430
  },
- "avg_member_chatters": 788,
+ "avg_member_chatters": 745,
  "partial": true,
  "finalized": false
 }

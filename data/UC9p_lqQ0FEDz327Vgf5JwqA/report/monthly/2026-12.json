@@ -2,71 +2,72 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 2632,
- "members_confirmed": 699,
+ "unique_chatters": 4401,
+ "members_confirmed": 960,
  "member_classes": {
-  "known": 363,
-  "unknown": 336
+  "known": 476,
+  "unknown": 482,
+  "gift": 2
  },
- "long_term_members": 567,
+ "long_term_members": 772,
  "badges": [
   {
    "months": 0,
-   "members": 16
+   "members": 29
   },
   {
    "months": 1,
-   "members": 15
+   "members": 23
   },
   {
    "months": 2,
-   "members": 38
+   "members": 54
   },
   {
    "months": 6,
-   "members": 63
+   "members": 82
   },
   {
    "months": 12,
-   "members": 567
+   "members": 772
   }
  ],
  "events": {
-  "new_members": 1,
+  "new_members": 2,
   "rejoins": 2,
-  "milestones": 18,
-  "gifted_total": 0
+  "milestones": 29,
+  "gifted_total": 2
  },
  "tiers": [
   {
    "tier": "Gemlins",
    "price": 690,
-   "confirmed_members": 348,
-   "estimated_members": 670.1
+   "confirmed_members": 458,
+   "estimated_members": 921.8
   },
   {
    "tier": "The Boulders",
    "price": 1990,
-   "confirmed_members": 1,
-   "estimated_members": 1.9
+   "confirmed_members": 3,
+   "estimated_members": 6.0
   },
   {
    "tier": "Moai Moai Kyun",
    "price": 3490,
-   "confirmed_members": 14,
-   "estimated_members": 27.0
+   "confirmed_members": 15,
+   "estimated_members": 30.2
   }
  ],
  "revenue": {
-  "monthly_low": 332697,
-  "monthly_est": 356553,
-  "gift_once": 0
+  "monthly_low": 449858,
+  "monthly_est": 479435,
+  "gift_once": 878
  },
- "avg_member_chatters": 699,
+ "avg_member_chatters": 722,
  "partial": true,
  "finalized": false
 }

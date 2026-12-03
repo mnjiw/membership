@@ -3,15 +3,15 @@
  "channel_id": "UC7Xglp1fske9zmRe7Oj8YyA",
  "handle": "@rikosolari",
  "subscribers": 73200,
- "fetched_at": "2026-12-03 06:20",
- "generated_at": "2026-12-03 06:20",
+ "fetched_at": "2026-12-04 06:41",
+ "generated_at": "2026-12-04 06:41",
  "period": {
-  "from": "2026-11-03 06:20",
-  "to": "2026-12-03 06:20",
+  "from": "2026-11-04 06:41",
+  "to": "2026-12-04 06:41",
   "days": 30
  },
  "streams_analyzed": 8,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 602,
  "members_confirmed": 86,
  "member_classes": {
@@ -85,7 +85,7 @@
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -169,7 +169,20 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "rxW_odIOK3A",
+   "start": "2026-12-03 00:00",
+   "title": "【FRIDAY NIGHT FUNKIN'】jamming on a thursday smile【#VSPOEN #RikoSolari】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 382,
+   "view_count": 5565
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -361,10 +374,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 134,
    "members_confirmed": 33,
    "member_classes": {

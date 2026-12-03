@@ -3,16 +3,16 @@
  "channel_id": "UC7wZb5INldbGweowOhBIs8Q",
  "handle": "@akari0415",
  "subscribers": 204000,
- "fetched_at": "2026-12-03 03:07",
- "generated_at": "2026-12-03 03:07",
+ "fetched_at": "2026-12-04 06:41",
+ "generated_at": "2026-12-04 06:41",
  "period": {
-  "from": "2026-11-03 03:07",
-  "to": "2026-12-03 03:07",
+  "from": "2026-11-04 06:41",
+  "to": "2026-12-04 06:41",
   "days": 30
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 288,
+ "unique_chatters": 294,
  "members_confirmed": 103,
  "member_classes": {
   "unknown": 90,
@@ -32,22 +32,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 17
+   "members": 18
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 25
+   "members": 24
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 24
+   "members": 25
   },
   {
    "months": 36,
@@ -89,7 +89,7 @@
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -139,6 +139,16 @@
    "kind": "配信",
    "chatters": 71,
    "member_chatters": 41,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "166Pa317eZA",
+   "start": "2026-12-03 19:01",
+   "title": "【Echo Mates】I hear you explore with your voice, but making noise seems like a bad idea",
+   "kind": "配信",
+   "chatters": 45,
+   "member_chatters": 29,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -340,6 +350,62 @@
    },
    "avg_member_chatters": 51.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 45,
+   "members_confirmed": 29,
+   "member_classes": {
+    "unknown": 26,
+    "known": 3
+   },
+   "long_term_members": 23,
+   "badges": [
+    {
+     "months": 6,
+     "members": 6
+    },
+    {
+     "months": 12,
+     "members": 7
+    },
+    {
+     "months": 24,
+     "members": 9
+    },
+    {
+     "months": 36,
+     "members": 7
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "石狩のメンバーシップ",
+     "price": 490,
+     "confirmed_members": 3,
+     "estimated_members": 29.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 9043,
+    "monthly_est": 9043,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 29,
+   "partial": true,
    "finalized": false
   }
  ],

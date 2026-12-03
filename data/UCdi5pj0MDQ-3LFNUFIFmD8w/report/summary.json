@@ -3,16 +3,16 @@
  "channel_id": "UCdi5pj0MDQ-3LFNUFIFmD8w",
  "handle": "@urutoragaru0831",
  "subscribers": 102000,
- "fetched_at": "2026-12-03 03:08",
- "generated_at": "2026-12-03 03:08",
+ "fetched_at": "2026-12-04 06:42",
+ "generated_at": "2026-12-04 06:42",
  "period": {
-  "from": "2026-11-03 03:08",
-  "to": "2026-12-03 03:08",
+  "from": "2026-11-04 06:42",
+  "to": "2026-12-04 06:42",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 0,
- "unique_chatters": 879,
+ "unique_chatters": 873,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -28,16 +28,6 @@
  "tiers": [],
  "revenue": null,
  "streams": [
-  {
-   "video_id": "b3JsorETVqY",
-   "start": "2026-11-03 22:00",
-   "title": "[ HoloDori ] Only 11 Left!! The Journey to Complete the Fishing Log! Aiming for Completion! [ Uru...",
-   "kind": "配信",
-   "chatters": 61,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "mJLPR2NleLo",
    "start": "2026-11-05 20:03",
@@ -217,6 +207,16 @@
    "member_chatters": 0,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "HdekpiHj0yc",
+   "start": "2026-12-03 19:01",
+   "title": "[Echo Mates] There's definitely someone in this group who will die from screaming loudly [Aogiri ...",
+   "kind": "配信",
+   "chatters": 33,
+   "member_chatters": 0,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -297,6 +297,31 @@
    "revenue": null,
    "avg_member_chatters": 0,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 33,
+   "members_confirmed": 0,
+   "member_classes": {},
+   "long_term_members": 0,
+   "badges": [],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [],
+   "revenue": null,
+   "avg_member_chatters": 0,
+   "partial": true,
    "finalized": false
   }
  ],
