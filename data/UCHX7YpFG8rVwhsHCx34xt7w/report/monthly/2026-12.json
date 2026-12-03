@@ -2,18 +2,18 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 403,
- "members_confirmed": 134,
+ "unique_chatters": 523,
+ "members_confirmed": 156,
  "member_classes": {
-  "unknown": 128,
-  "known": 5,
-  "gift": 1
+  "unknown": 148,
+  "known": 6,
+  "gift": 2
  },
- "long_term_members": 119,
+ "long_term_members": 137,
  "badges": [
   {
    "months": 0,
@@ -25,39 +25,39 @@
   },
   {
    "months": 2,
-   "members": 4
-  },
-  {
-   "months": 6,
-   "members": 6
-  },
-  {
-   "months": 12,
    "members": 5
   },
   {
+   "months": 6,
+   "members": 9
+  },
+  {
+   "months": 12,
+   "members": 12
+  },
+  {
    "months": 24,
-   "members": 114
+   "members": 125
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 0,
-  "gifted_total": 1
+  "gifted_total": 2
  },
  "tiers": [
   {
    "tier": "まひとも",
    "price": 490,
-   "confirmed_members": 3,
-   "estimated_members": 79.8
+   "confirmed_members": 4,
+   "estimated_members": 102.7
   },
   {
    "tier": "ぬまひとも",
    "price": 1190,
    "confirmed_members": 2,
-   "estimated_members": 53.2
+   "estimated_members": 51.3
   },
   {
    "tier": "まひろはうす",
@@ -67,11 +67,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 42363,
-  "monthly_est": 65170,
-  "gift_once": 312
+  "monthly_low": 48911,
+  "monthly_est": 70887,
+  "gift_once": 624
  },
- "avg_member_chatters": 89,
+ "avg_member_chatters": 91.7,
  "partial": true,
  "finalized": false
 }

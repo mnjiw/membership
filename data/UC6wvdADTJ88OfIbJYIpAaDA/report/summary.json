@@ -3,61 +3,61 @@
  "channel_id": "UC6wvdADTJ88OfIbJYIpAaDA",
  "handle": "@FuwaMinato",
  "subscribers": 1210000,
- "fetched_at": "2026-12-03 02:30",
- "generated_at": "2026-12-03 02:31",
+ "fetched_at": "2026-12-04 05:23",
+ "generated_at": "2026-12-04 05:26",
  "period": {
-  "from": "2026-11-03 02:30",
-  "to": "2026-12-03 02:30",
+  "from": "2026-11-04 05:23",
+  "to": "2026-12-04 05:23",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 8335,
- "members_confirmed": 3329,
+ "unique_chatters": 8282,
+ "members_confirmed": 3334,
  "member_classes": {
-  "unknown": 3214,
+  "unknown": 3219,
   "known": 115
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 80
+   "members": 82
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 35
+   "members": 39
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 244
+   "members": 241
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 319
+   "members": 321
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 619
+   "members": 617
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1006
+   "members": 1005
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1026
+   "members": 1029
   }
  ],
  "events": {
   "new_members": 45,
-  "rejoins": 39,
+  "rejoins": 35,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -71,37 +71,27 @@
    "net_per_member": 311.8,
    "confirmed_members": 115,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3214.0,
-   "estimated_members": 3329.0,
+   "allocated_unknown": 3219.0,
+   "estimated_members": 3334.0,
    "monthly_net_confirmed": 35859,
-   "monthly_net_estimated": 1038043
+   "monthly_net_estimated": 1039602
   }
  ],
  "revenue": {
-  "monthly_low": 1038043,
-  "monthly_est": 1038043,
+  "monthly_low": 1039602,
+  "monthly_est": 1039602,
   "gift_once": 0,
-  "total_low": 1038043,
-  "total_est": 1038043,
-  "paying_members": 3329,
+  "total_low": 1039602,
+  "total_est": 1039602,
+  "paying_members": 3334,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "TR8YJ3hMX6I",
-   "start": "2026-11-03 20:34",
-   "title": "【スプラトゥーン3】魂のコーチングそして対抗戦【不破湊/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1503,
-   "member_chatters": 978,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "9I816TAgf5w",
    "start": "2026-11-04 20:01",
@@ -281,6 +271,16 @@
    "member_chatters": 2022,
    "new_members": 10,
    "gifted_total": 0
+  },
+  {
+   "video_id": "dCVq1Raw9hk",
+   "start": "2026-12-03 20:45",
+   "title": "【#おかえり渋ハルカスタム】ただいまって言っていいんだよ【不破湊/渋谷/ハセシン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 1076,
+   "member_chatters": 863,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -293,7 +293,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "不破狂",
-   "like_count": 1270,
+   "like_count": 1272,
    "view_count": null
   },
   {
@@ -305,7 +305,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "不破狂",
-   "like_count": 1304,
+   "like_count": 1323,
    "view_count": null
   }
  ],
@@ -317,7 +317,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "不破狂",
-   "like_count": 1270,
+   "like_count": 1272,
    "view_count": null
   },
   {
@@ -327,7 +327,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "不破狂",
-   "like_count": 1304,
+   "like_count": 1323,
    "view_count": null
   }
  ],
@@ -536,6 +536,74 @@
    },
    "avg_member_chatters": 1004.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 1076,
+   "members_confirmed": 863,
+   "member_classes": {
+    "unknown": 844,
+    "known": 19
+   },
+   "long_term_members": 718,
+   "badges": [
+    {
+     "months": 0,
+     "members": 16
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 48
+    },
+    {
+     "months": 6,
+     "members": 73
+    },
+    {
+     "months": 12,
+     "members": 141
+    },
+    {
+     "months": 24,
+     "members": 256
+    },
+    {
+     "months": 48,
+     "members": 321
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 2,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "不破狂",
+     "price": 490,
+     "confirmed_members": 19,
+     "estimated_members": 863.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 269099,
+    "monthly_est": 269099,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 863,
+   "partial": true,
    "finalized": false
   }
  ],

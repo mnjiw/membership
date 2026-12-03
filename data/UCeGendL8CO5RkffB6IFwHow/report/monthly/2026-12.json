@@ -2,67 +2,72 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 100,
- "members_confirmed": 36,
+ "unique_chatters": 245,
+ "members_confirmed": 61,
  "member_classes": {
-  "unknown": 30,
-  "known": 6
+  "unknown": 47,
+  "known": 8,
+  "gift": 6
  },
- "long_term_members": 29,
+ "long_term_members": 41,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 9
   },
   {
-   "months": 2,
+   "months": 1,
    "members": 1
   },
   {
+   "months": 2,
+   "members": 2
+  },
+  {
    "months": 6,
-   "members": 4
+   "members": 8
   },
   {
    "months": 12,
-   "members": 4
-  },
-  {
-   "months": 24,
    "members": 6
   },
   {
+   "months": 24,
+   "members": 9
+  },
+  {
    "months": 36,
-   "members": 7
+   "members": 8
   },
   {
    "months": 48,
-   "members": 12
+   "members": 18
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 1,
-  "milestones": 0,
-  "gifted_total": 0
+  "milestones": 1,
+  "gifted_total": 6
  },
  "tiers": [
   {
    "tier": "セフィナイトの温室",
    "price": 490,
-   "confirmed_members": 6,
-   "estimated_members": 36.0
+   "confirmed_members": 8,
+   "estimated_members": 55.0
   }
  ],
  "revenue": {
-  "monthly_low": 11225,
-  "monthly_est": 11225,
-  "gift_once": 0
+  "monthly_low": 17150,
+  "monthly_est": 17150,
+  "gift_once": 1871
  },
- "avg_member_chatters": 20.5,
+ "avg_member_chatters": 31,
  "partial": true,
  "finalized": false
 }

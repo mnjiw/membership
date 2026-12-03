@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 1531,
- "members_confirmed": 1038,
+ "unique_chatters": 2360,
+ "members_confirmed": 1290,
  "member_classes": {
-  "known": 351,
-  "unknown": 687
+  "known": 426,
+  "unknown": 863,
+  "gift": 1
  },
- "long_term_members": 692,
+ "long_term_members": 838,
  "badges": [
   {
    "months": 0,
-   "members": 42
+   "members": 59
   },
   {
    "months": 1,
-   "members": 34
+   "members": 49
   },
   {
    "months": 2,
-   "members": 144
+   "members": 176
   },
   {
    "months": 6,
-   "members": 126
+   "members": 168
   },
   {
    "months": 12,
-   "members": 300
+   "members": 372
   },
   {
    "months": 24,
-   "members": 253
+   "members": 301
   },
   {
    "months": 36,
-   "members": 139
+   "members": 165
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 8,
-  "milestones": 19,
-  "gifted_total": 0
+  "new_members": 13,
+  "rejoins": 11,
+  "milestones": 24,
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "インショウ派",
    "price": 490,
-   "confirmed_members": 351,
-   "estimated_members": 1038.0
+   "confirmed_members": 426,
+   "estimated_members": 1289.0
   }
  ],
  "revenue": {
-  "monthly_low": 323667,
-  "monthly_est": 323667,
-  "gift_once": 0
+  "monthly_low": 401934,
+  "monthly_est": 401934,
+  "gift_once": 312
  },
- "avg_member_chatters": 728.5,
+ "avg_member_chatters": 643.8,
  "partial": true,
  "finalized": false
 }

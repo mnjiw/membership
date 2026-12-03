@@ -3,16 +3,16 @@
  "channel_id": "UCjlmCrq4TP1I4xguOtJ-31w",
  "handle": "@DebidebiDebiru",
  "subscribers": 644000,
- "fetched_at": "2026-12-03 02:27",
- "generated_at": "2026-12-03 02:28",
+ "fetched_at": "2026-12-04 05:21",
+ "generated_at": "2026-12-04 05:21",
  "period": {
-  "from": "2026-11-03 02:27",
-  "to": "2026-12-03 02:27",
+  "from": "2026-11-04 05:21",
+  "to": "2026-12-04 05:21",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 11,
  "streams_missed": 1,
- "unique_chatters": 1449,
+ "unique_chatters": 1458,
  "members_confirmed": 492,
  "member_classes": {
   "unknown": 459,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 10
+   "members": 9
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 22
+   "members": 23
   },
   {
    "months": 12,
@@ -96,7 +96,7 @@
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -196,6 +196,16 @@
    "kind": "配信",
    "chatters": 298,
    "member_chatters": 197,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Wylo3YjK_bo",
+   "start": "2026-12-03 18:02",
+   "title": "⑦名作オブラ・ディン号の帰還にでびら・でぃんが挑む【でびでび・でびる/にじさんじ】",
+   "kind": "配信",
+   "chatters": 111,
+   "member_chatters": 74,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -440,6 +450,72 @@
    },
    "avg_member_chatters": 158.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 111,
+   "members_confirmed": 74,
+   "member_classes": {
+    "unknown": 65,
+    "known": 9
+   },
+   "long_term_members": 68,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 1
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 10
+    },
+    {
+     "months": 24,
+     "members": 58
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "崇拝",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 49.3
+    },
+    {
+     "tier": "アイスつき崇拝",
+     "price": 990,
+     "confirmed_members": 3,
+     "estimated_members": 24.7
+    }
+   ],
+   "revenue": {
+    "monthly_low": 24029,
+    "monthly_est": 30923,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 74,
+   "partial": true,
    "finalized": false
   }
  ],

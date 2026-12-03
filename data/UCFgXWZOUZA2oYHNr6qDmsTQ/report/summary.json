@@ -3,27 +3,27 @@
  "channel_id": "UCFgXWZOUZA2oYHNr6qDmsTQ",
  "handle": "@ScarleYonaguni",
  "subscribers": 355000,
- "fetched_at": "2026-12-03 02:42",
- "generated_at": "2026-12-03 02:42",
+ "fetched_at": "2026-12-04 05:36",
+ "generated_at": "2026-12-04 05:36",
  "period": {
-  "from": "2026-11-03 02:42",
-  "to": "2026-12-03 02:42",
+  "from": "2026-11-04 05:36",
+  "to": "2026-12-04 05:36",
   "days": 30
  },
- "streams_analyzed": 38,
- "streams_missed": 2,
- "unique_chatters": 2044,
- "members_confirmed": 427,
+ "streams_analyzed": 37,
+ "streams_missed": 3,
+ "unique_chatters": 1970,
+ "members_confirmed": 421,
  "member_classes": {
-  "known": 234,
-  "unknown": 81,
-  "gift": 112
+  "known": 233,
+  "unknown": 77,
+  "gift": 111
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 115
+   "members": 113
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 22
+   "members": 21
   },
   {
    "months": 6,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 53
+   "members": 51
   },
   {
    "months": 36,
@@ -58,16 +58,16 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 47
+   "members": 46
   }
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 13,
-  "milestones": 161,
-  "gift_purchases": 39,
-  "gifted_total": 126,
-  "gift_redemptions": 114
+  "rejoins": 11,
+  "milestones": 153,
+  "gift_purchases": 38,
+  "gifted_total": 125,
+  "gift_redemptions": 113
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,39 +75,29 @@
    "tier": "✨Apprenticeship✨",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 234,
+   "confirmed_members": 233,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 81.0,
-   "estimated_members": 315.0,
-   "monthly_net_confirmed": 102747,
-   "monthly_net_estimated": 138314
+   "allocated_unknown": 77.0,
+   "estimated_members": 310.0,
+   "monthly_net_confirmed": 102308,
+   "monthly_net_estimated": 136118
   }
  ],
  "revenue": {
-  "monthly_low": 138314,
-  "monthly_est": 138314,
-  "gift_once": 55325,
-  "total_low": 193639,
-  "total_est": 193639,
-  "paying_members": 315,
+  "monthly_low": 136118,
+  "monthly_est": 136118,
+  "gift_once": 54886,
+  "total_low": 191005,
+  "total_est": 191005,
+  "paying_members": 310,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Gi6TPJZRrtM",
-   "start": "2026-11-03 12:09",
-   "title": "MOMMY VOICE ONLY",
-   "kind": "配信",
-   "chatters": 368,
-   "member_chatters": 113,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "cARfMHKrlD8",
    "start": "2026-11-04 12:04",
@@ -503,6 +493,18 @@
    "members_level": "",
    "like_count": 42,
    "view_count": null
+  },
+  {
+   "video_id": "KMIDMiDCESY",
+   "start": "2026-12-03 00:00",
+   "title": "PLAYING MY FIRST LEGEND OF ZELDA GAME EVER! Let's Play The Legend of Zelda: Ocarina of Time 💚✨Part 5",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 486,
+   "view_count": 6180
   }
  ],
  "members_only_content": [
@@ -753,10 +755,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 322,
    "members_confirmed": 116,
    "member_classes": {

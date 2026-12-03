@@ -3,46 +3,46 @@
  "channel_id": "UCllKI7VjyANuS1RXatizfLQ",
  "handle": "@YamagamiKaruta",
  "subscribers": 295000,
- "fetched_at": "2026-12-03 02:30",
- "generated_at": "2026-12-03 02:30",
+ "fetched_at": "2026-12-04 05:23",
+ "generated_at": "2026-12-04 05:23",
  "period": {
-  "from": "2026-11-03 02:30",
-  "to": "2026-12-03 02:30",
+  "from": "2026-11-04 05:23",
+  "to": "2026-12-04 05:23",
   "days": 30
  },
  "streams_analyzed": 12,
  "streams_missed": 2,
- "unique_chatters": 1633,
- "members_confirmed": 321,
+ "unique_chatters": 1376,
+ "members_confirmed": 302,
  "member_classes": {
-  "unknown": 292,
-  "known": 29
+  "unknown": 275,
+  "known": 27
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 4
+   "members": 3
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 6
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 12
+   "members": 9
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 50
+   "members": 48
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 55
+   "members": 53
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 141
+   "members": 134
   }
  ],
  "events": {
@@ -74,39 +74,29 @@
    "tier": "かるたっこ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 29,
+   "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 292.0,
-   "estimated_members": 321.0,
-   "monthly_net_confirmed": 9043,
-   "monthly_net_estimated": 100094
+   "allocated_unknown": 275.0,
+   "estimated_members": 302.0,
+   "monthly_net_confirmed": 8419,
+   "monthly_net_estimated": 94169
   }
  ],
  "revenue": {
-  "monthly_low": 100094,
-  "monthly_est": 100094,
+  "monthly_low": 94169,
+  "monthly_est": 94169,
   "gift_once": 0,
-  "total_low": 100094,
-  "total_est": 100094,
-  "paying_members": 321,
+  "total_low": 94169,
+  "total_est": 94169,
+  "paying_members": 302,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "d88hHwjUcho",
-   "start": "2026-11-03 19:01",
-   "title": "【BLEACH Mirrors High】BLEACH新作アプリゲーム！✨護廷十三隊に入隊出来るんですか･･･！？【にじさんじ/山神カルタ】",
-   "kind": "配信",
-   "chatters": 469,
-   "member_chatters": 128,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "I4KAd-0bDgI",
    "start": "2026-11-05 22:01",
@@ -214,6 +204,16 @@
    "kind": "配信",
    "chatters": 219,
    "member_chatters": 87,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "7bsfLOMY9p0",
+   "start": "2026-12-03 22:03",
+   "title": "【Splatoon3】新シーズンをちら見🎵【にじさんじ/山神カルタ】",
+   "kind": "配信",
+   "chatters": 155,
+   "member_chatters": 74,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -483,6 +483,66 @@
    },
    "avg_member_chatters": 97.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 155,
+   "members_confirmed": 74,
+   "member_classes": {
+    "unknown": 65,
+    "known": 9
+   },
+   "long_term_members": 71,
+   "badges": [
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 6
+    },
+    {
+     "months": 24,
+     "members": 5
+    },
+    {
+     "months": 36,
+     "members": 18
+    },
+    {
+     "months": 48,
+     "members": 42
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "かるたっこ",
+     "price": 490,
+     "confirmed_members": 9,
+     "estimated_members": 74.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 23075,
+    "monthly_est": 23075,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 74,
+   "partial": true,
    "finalized": false
   }
  ],

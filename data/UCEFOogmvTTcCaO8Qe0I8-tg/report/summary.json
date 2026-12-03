@@ -3,41 +3,41 @@
  "channel_id": "UCEFOogmvTTcCaO8Qe0I8-tg",
  "handle": "@KaelixDebonair",
  "subscribers": 246000,
- "fetched_at": "2026-12-03 02:43",
- "generated_at": "2026-12-03 02:43",
+ "fetched_at": "2026-12-04 05:37",
+ "generated_at": "2026-12-04 05:37",
  "period": {
-  "from": "2026-11-03 02:43",
-  "to": "2026-12-03 02:43",
+  "from": "2026-11-04 05:37",
+  "to": "2026-12-04 05:37",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 1,
- "unique_chatters": 5943,
- "members_confirmed": 1552,
+ "streams_analyzed": 17,
+ "streams_missed": 2,
+ "unique_chatters": 5710,
+ "members_confirmed": 1471,
  "member_classes": {
-  "unknown": 1188,
-  "known": 78,
-  "gift": 286
+  "unknown": 1173,
+  "known": 72,
+  "gift": 226
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 778
+   "members": 713
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 774
+   "members": 758
   }
  ],
  "events": {
-  "new_members": 47,
+  "new_members": 39,
   "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 73,
-  "gifted_total": 292,
-  "gift_redemptions": 286
+  "gift_purchases": 47,
+  "gifted_total": 231,
+  "gift_redemptions": 226
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,39 +45,29 @@
    "tier": "Debonheir Royale",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 78,
+   "confirmed_members": 72,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1188.0,
-   "estimated_members": 1266.0,
-   "monthly_net_confirmed": 34249,
-   "monthly_net_estimated": 555889
+   "allocated_unknown": 1173.0,
+   "estimated_members": 1245.0,
+   "monthly_net_confirmed": 31615,
+   "monthly_net_estimated": 546668
   }
  ],
  "revenue": {
-  "monthly_low": 555889,
-  "monthly_est": 555889,
-  "gift_once": 128215,
-  "total_low": 684104,
-  "total_est": 684104,
-  "paying_members": 1266,
+  "monthly_low": 546668,
+  "monthly_est": 546668,
+  "gift_once": 101430,
+  "total_low": 648098,
+  "total_est": 648098,
+  "paying_members": 1245,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "nnSLox8NyBU",
-   "start": "2026-11-03 08:56",
-   "title": "【JUST CHATTING】 i'm sick 【NIJISANJI EN | Kaelix Debonair】",
-   "kind": "配信",
-   "chatters": 1130,
-   "member_chatters": 491,
-   "new_members": 8,
-   "gifted_total": 61
-  },
   {
    "video_id": "k0WOG1jRGgE",
    "start": "2026-11-04 10:01",
@@ -259,7 +249,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 337,
+   "like_count": 339,
+   "view_count": null
+  },
+  {
+   "video_id": "msNAG2nl-M4",
+   "start": "2026-12-03 21:00",
+   "title": "i am alive !!!!!!!!!!! 😎",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 349,
    "view_count": null
   }
  ],
@@ -271,7 +273,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 337,
+   "like_count": 339,
+   "view_count": null
+  },
+  {
+   "video_id": "msNAG2nl-M4",
+   "start": "2026-12-03 21:00",
+   "title": "i am alive !!!!!!!!!!! 😎",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 349,
    "view_count": null
   }
  ],

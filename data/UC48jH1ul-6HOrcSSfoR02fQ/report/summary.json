@@ -3,19 +3,19 @@
  "channel_id": "UC48jH1ul-6HOrcSSfoR02fQ",
  "handle": "@YuhiRiri",
  "subscribers": 427000,
- "fetched_at": "2026-12-03 02:25",
- "generated_at": "2026-12-03 02:26",
+ "fetched_at": "2026-12-04 05:18",
+ "generated_at": "2026-12-04 05:19",
  "period": {
-  "from": "2026-11-03 02:25",
-  "to": "2026-12-03 02:25",
+  "from": "2026-11-04 05:18",
+  "to": "2026-12-04 05:18",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 1562,
- "members_confirmed": 323,
+ "unique_chatters": 1572,
+ "members_confirmed": 324,
  "member_classes": {
-  "unknown": 298,
+  "unknown": 299,
   "known": 21,
   "gift": 4
  },
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 40
+   "members": 41
   },
   {
    "months": 12,
@@ -67,37 +67,27 @@
    "net_per_member": 311.8,
    "confirmed_members": 21,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 298.0,
-   "estimated_members": 319.0,
+   "allocated_unknown": 299.0,
+   "estimated_members": 320.0,
    "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 99470
+   "monthly_net_estimated": 99782
   }
  ],
  "revenue": {
-  "monthly_low": 99470,
-  "monthly_est": 99470,
+  "monthly_low": 99782,
+  "monthly_est": 99782,
   "gift_once": 1247,
-  "total_low": 100717,
-  "total_est": 100717,
-  "paying_members": 319,
+  "total_low": 101029,
+  "total_est": 101029,
+  "paying_members": 320,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "cO0D1Eyw3aI",
-   "start": "2026-11-03 21:02",
-   "title": "▶︎▷ スプラトゥーン3 ｜ TEAM20。すみません、スペシャルって何ですか 𝒀𝒐𝒖 𝒂𝒓𝒆 𝒎𝒚 𝒔𝒑𝒆𝒄𝒊𝒂𝒍... ｜ 夕陽リリ ￤ にじさんじ",
-   "kind": "配信",
-   "chatters": 88,
-   "member_chatters": 64,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "f-wMCG7LYgQ",
    "start": "2026-11-04 21:14",
@@ -265,6 +255,16 @@
    "kind": "配信",
    "chatters": 159,
    "member_chatters": 76,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "EN5HK6EV38U",
+   "start": "2026-12-03 22:12",
+   "title": "▶︎▷ League of legends ｜ #にじクアドラ 信用する。信用しない。ちょっと信用する。ちょっとしない。 ｜ 夕陽リリ ￤ にじさんじ",
+   "kind": "配信",
+   "chatters": 95,
+   "member_chatters": 51,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -518,17 +518,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 256,
-   "members_confirmed": 98,
+   "unique_chatters": 283,
+   "members_confirmed": 104,
    "member_classes": {
-    "unknown": 93,
+    "unknown": 99,
     "known": 5
    },
-   "long_term_members": 83,
+   "long_term_members": 88,
    "badges": [
     {
      "months": 0,
@@ -544,7 +544,7 @@
     },
     {
      "months": 6,
-     "members": 8
+     "members": 9
     },
     {
      "months": 12,
@@ -552,7 +552,7 @@
     },
     {
      "months": 24,
-     "members": 72
+     "members": 77
     }
    ],
    "events": {
@@ -566,15 +566,15 @@
      "tier": "Level5",
      "price": 490,
      "confirmed_members": 5,
-     "estimated_members": 98.0
+     "estimated_members": 104.0
     }
    ],
    "revenue": {
-    "monthly_low": 30558,
-    "monthly_est": 30558,
+    "monthly_low": 32429,
+    "monthly_est": 32429,
     "gift_once": 0
    },
-   "avg_member_chatters": 77.5,
+   "avg_member_chatters": 68.7,
    "partial": true,
    "finalized": false
   }

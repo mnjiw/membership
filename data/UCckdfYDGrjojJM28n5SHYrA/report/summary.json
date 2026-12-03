@@ -3,15 +3,15 @@
  "channel_id": "UCckdfYDGrjojJM28n5SHYrA",
  "handle": "@VoxAkuma",
  "subscribers": 1300000,
- "fetched_at": "2026-12-03 02:41",
- "generated_at": "2026-12-03 02:41",
+ "fetched_at": "2026-12-04 05:35",
+ "generated_at": "2026-12-04 05:35",
  "period": {
-  "from": "2026-11-03 02:41",
-  "to": "2026-12-03 02:41",
+  "from": "2026-11-04 05:35",
+  "to": "2026-12-04 05:35",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1870,
  "members_confirmed": 763,
  "member_classes": {
@@ -85,7 +85,7 @@
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -219,7 +219,20 @@
    "gifted_total": 81
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "9wOn1eYvqI0",
+   "start": "2026-12-03 00:00",
+   "title": "Welcome back",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1965,
+   "view_count": 22544
+  }
+ ],
  "members_only_content": [],
  "history": [
   {

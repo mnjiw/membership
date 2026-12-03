@@ -3,32 +3,32 @@
  "channel_id": "UChKXd7oqD18qiIYBoRIHTlw",
  "handle": "@MelocoKyoran",
  "subscribers": 736000,
- "fetched_at": "2026-12-03 02:42",
- "generated_at": "2026-12-03 02:42",
+ "fetched_at": "2026-12-04 05:36",
+ "generated_at": "2026-12-04 05:37",
  "period": {
-  "from": "2026-11-03 02:42",
-  "to": "2026-12-03 02:42",
+  "from": "2026-11-04 05:36",
+  "to": "2026-12-04 05:36",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 5868,
- "members_confirmed": 473,
+ "unique_chatters": 5708,
+ "members_confirmed": 492,
  "member_classes": {
   "unknown": 350,
-  "known": 97,
-  "gift": 26
+  "known": 96,
+  "gift": 46
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 63
+   "members": 77
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 19
+   "members": 24
   },
   {
    "months": 2,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 137
+   "members": 134
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 129
+   "members": 132
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 10,
-  "rejoins": 5,
-  "milestones": 25,
-  "gift_purchases": 3,
-  "gifted_total": 26,
-  "gift_redemptions": 26
+  "new_members": 11,
+  "rejoins": 6,
+  "milestones": 24,
+  "gift_purchases": 4,
+  "gifted_total": 46,
+  "gift_redemptions": 46
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,39 +65,29 @@
    "tier": "Meloveship",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 97,
+   "confirmed_members": 96,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 350.0,
-   "estimated_members": 447.0,
-   "monthly_net_confirmed": 30246,
-   "monthly_net_estimated": 139383
+   "estimated_members": 446.0,
+   "monthly_net_confirmed": 29935,
+   "monthly_net_estimated": 139071
   }
  ],
  "revenue": {
-  "monthly_low": 139383,
-  "monthly_est": 139383,
-  "gift_once": 8107,
-  "total_low": 147490,
-  "total_est": 147490,
-  "paying_members": 447,
+  "monthly_low": 139071,
+  "monthly_est": 139071,
+  "gift_once": 14344,
+  "total_low": 153415,
+  "total_est": 153415,
+  "paying_members": 446,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "-QmtT7Tfjlg",
-   "start": "2026-11-03 23:51",
-   "title": "【Megastore: Tidy Up Together】CHILL 深夜のショッピングモールお片付け【NIJISANJI EN￤Meloco Kyoran】",
-   "kind": "配信",
-   "chatters": 784,
-   "member_chatters": 174,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "6kH3aFPfgGA",
    "start": "2026-11-04 21:00",
@@ -227,6 +217,26 @@
    "member_chatters": 97,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "PH9H9H91wks",
+   "start": "2026-12-03 20:01",
+   "title": "【Waltz and Jam￤ワルツとジャム】不思議な死後の世界を旅するアクションアドベンチャーゲーム【NIJISANJI EN￤Meloco Kyoran】",
+   "kind": "配信",
+   "chatters": 164,
+   "member_chatters": 88,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "IRJlXZtc-YY",
+   "start": "2026-12-03 23:36",
+   "title": "【No Asteroids】IKZ 90日後、地球に衝突する小惑星を砕いて売ってチル。【NIJISANJI EN￤Meloco Kyoran】",
+   "kind": "配信",
+   "chatters": 475,
+   "member_chatters": 137,
+   "new_members": 0,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -451,6 +461,71 @@
    },
    "avg_member_chatters": 123.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 562,
+   "members_confirmed": 177,
+   "member_classes": {
+    "unknown": 111,
+    "known": 46,
+    "gift": 20
+   },
+   "long_term_members": 75,
+   "badges": [
+    {
+     "months": 0,
+     "members": 27
+    },
+    {
+     "months": 1,
+     "members": 13
+    },
+    {
+     "months": 2,
+     "members": 18
+    },
+    {
+     "months": 6,
+     "members": 44
+    },
+    {
+     "months": 12,
+     "members": 44
+    },
+    {
+     "months": 24,
+     "members": 31
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 1,
+    "milestones": 2,
+    "gifted_total": 20
+   },
+   "tiers": [
+    {
+     "tier": "Meloveship",
+     "price": 490,
+     "confirmed_members": 46,
+     "estimated_members": 157.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 48955,
+    "monthly_est": 48955,
+    "gift_once": 6236
+   },
+   "avg_member_chatters": 112.5,
+   "partial": true,
    "finalized": false
   }
  ],
