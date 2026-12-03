@@ -4,7 +4,7 @@
  "handle": "@RyuHari",
  "subscribers": 45200,
  "fetched_at": "2026-12-03 02:34",
- "generated_at": "2026-12-03 02:34",
+ "generated_at": "2026-12-03 23:25",
  "period": {
   "from": "2026-11-03 02:34",
   "to": "2026-12-03 02:34",
@@ -40,12 +40,23 @@
    "tier": "리몽",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 15,
-   "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 36.0,
-   "estimated_members": 51.0,
-   "monthly_net_confirmed": 4677,
-   "monthly_net_estimated": 15903
+   "confirmed_members": 10,
+   "share_of_confirmed_pct": 66.7,
+   "allocated_unknown": 24.0,
+   "estimated_members": 34.0,
+   "monthly_net_confirmed": 3118,
+   "monthly_net_estimated": 10602
+  },
+  {
+   "tier": "RIMONG",
+   "price": 490,
+   "net_per_member": 311.8,
+   "confirmed_members": 5,
+   "share_of_confirmed_pct": 33.3,
+   "allocated_unknown": 12.0,
+   "estimated_members": 17.0,
+   "monthly_net_confirmed": 1559,
+   "monthly_net_estimated": 5301
   }
  ],
  "revenue": {
@@ -55,12 +66,12 @@
   "total_low": 22451,
   "total_est": 22451,
   "paying_members": 51,
-  "single_tier": true,
+  "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": true,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -355,8 +366,14 @@
     {
      "tier": "리몽",
      "price": 490,
-     "confirmed_members": 15,
-     "estimated_members": 51.0
+     "confirmed_members": 10,
+     "estimated_members": 34.0
+    },
+    {
+     "tier": "RIMONG",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 17.0
     }
    ],
    "revenue": {
@@ -377,12 +394,22 @@
    "tier": "리몽",
    "price": 490,
    "before": null
+  },
+  {
+   "date": "2026-12-03",
+   "tier": "RIMONG",
+   "price": 490,
+   "before": null
   }
  ],
  "price_notes": [
   {
    "date": "2026-10-07",
    "note": "리몽: （初回） → ¥490（メンバー登録画面で自動確認）"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "RIMONG: （初回） → ¥490（メンバー登録画面で自動確認）"
   }
  ]
 }

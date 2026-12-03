@@ -4,7 +4,7 @@
  "handle": "@HanamaeHaru",
  "subscribers": 46300,
  "fetched_at": "2026-12-03 03:16",
- "generated_at": "2026-12-03 03:16",
+ "generated_at": "2026-12-03 23:25",
  "period": {
   "from": "2026-11-03 03:16",
   "to": "2026-12-03 03:16",
@@ -15,8 +15,8 @@
  "unique_chatters": 876,
  "members_confirmed": 237,
  "member_classes": {
-  "unknown": 103,
-  "known": 43,
+  "known": 49,
+  "unknown": 97,
   "gift": 91
  },
  "badges": [
@@ -56,37 +56,59 @@
    "price": 490,
    "net_per_member": 311.8,
    "confirmed_members": 37,
-   "share_of_confirmed_pct": 86.0,
-   "allocated_unknown": 88.6,
-   "estimated_members": 125.6,
+   "share_of_confirmed_pct": 75.5,
+   "allocated_unknown": 73.2,
+   "estimated_members": 110.2,
    "monthly_net_confirmed": 11537,
-   "monthly_net_estimated": 39173
+   "monthly_net_estimated": 34376
   },
   {
    "tier": "870Hz",
    "price": 1290,
    "net_per_member": 820.9,
    "confirmed_members": 6,
-   "share_of_confirmed_pct": 14.0,
-   "allocated_unknown": 14.4,
-   "estimated_members": 20.4,
+   "share_of_confirmed_pct": 12.2,
+   "allocated_unknown": 11.9,
+   "estimated_members": 17.9,
    "monthly_net_confirmed": 4925,
-   "monthly_net_estimated": 16724
+   "monthly_net_estimated": 14676
+  },
+  {
+   "tier": "8700000Hz",
+   "price": 3490,
+   "net_per_member": 2220.9,
+   "confirmed_members": 4,
+   "share_of_confirmed_pct": 8.2,
+   "allocated_unknown": 7.9,
+   "estimated_members": 11.9,
+   "monthly_net_confirmed": 8884,
+   "monthly_net_estimated": 26470
+  },
+  {
+   "tier": "伝説の花灯さん",
+   "price": 14000,
+   "net_per_member": 8909.1,
+   "confirmed_members": 2,
+   "share_of_confirmed_pct": 4.1,
+   "allocated_unknown": 4.0,
+   "estimated_members": 6.0,
+   "monthly_net_confirmed": 17818,
+   "monthly_net_estimated": 53091
   }
  ],
  "revenue": {
-  "monthly_low": 48580,
-  "monthly_est": 55897,
+  "monthly_low": 73411,
+  "monthly_est": 128613,
   "gift_once": 28687,
-  "total_low": 77267,
-  "total_est": 84584,
+  "total_low": 102098,
+  "total_est": 157300,
   "paying_members": 146,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
   "overseas": false,
   "currency": "JPY",
-  "price_source": "メンバー登録画面で確認（2026-11-01）"
+  "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
   {
@@ -495,8 +517,8 @@
    "unique_chatters": 979,
    "members_confirmed": 276,
    "member_classes": {
-    "unknown": 114,
-    "known": 54,
+    "unknown": 108,
+    "known": 60,
     "gift": 108
    },
    "long_term_members": 0,
@@ -529,18 +551,30 @@
      "tier": "086Hz",
      "price": 490,
      "confirmed_members": 48,
-     "estimated_members": 149.3
+     "estimated_members": 134.4
     },
     {
      "tier": "870Hz",
      "price": 1290,
      "confirmed_members": 6,
-     "estimated_members": 18.7
+     "estimated_members": 16.8
+    },
+    {
+     "tier": "8700000Hz",
+     "price": 3490,
+     "confirmed_members": 4,
+     "estimated_members": 11.2
+    },
+    {
+     "tier": "伝説の花灯さん",
+     "price": 14000,
+     "confirmed_members": 2,
+     "estimated_members": 5.6
     }
    ],
    "revenue": {
-    "monthly_low": 55440,
-    "monthly_est": 61888,
+    "monthly_low": 80271,
+    "monthly_est": 130465,
     "gift_once": 33988
    },
    "avg_member_chatters": 44.7,
@@ -562,12 +596,28 @@
    "tier": "870Hz",
    "price": 1290,
    "before": null
+  },
+  {
+   "date": "2026-12-03",
+   "tier": "8700000Hz",
+   "price": 3490,
+   "before": null
+  },
+  {
+   "date": "2026-12-03",
+   "tier": "伝説の花灯さん",
+   "price": 14000,
+   "before": null
   }
  ],
  "price_notes": [
   {
    "date": "2026-10-08",
    "note": "086Hz: （初回） → ¥490 / 870Hz: （初回） → ¥1,290（メンバー登録画面で自動確認）"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "8700000Hz: （初回） → ¥3,490 / 伝説の花灯さん: （初回） → ¥14,000（メンバー登録画面で自動確認）"
   }
  ]
 }
