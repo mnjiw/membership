@@ -3,19 +3,19 @@
  "channel_id": "UCL34fAoFim9oHLbVzMKFavQ",
  "handle": "@YorumiRena",
  "subscribers": 606000,
- "fetched_at": "2026-12-04 05:22",
- "generated_at": "2026-12-04 05:22",
+ "fetched_at": "2026-12-04 20:03",
+ "generated_at": "2026-12-04 20:04",
  "period": {
-  "from": "2026-11-04 05:22",
-  "to": "2026-12-04 05:22",
+  "from": "2026-11-04 20:03",
+  "to": "2026-12-04 20:03",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 1,
- "unique_chatters": 2583,
- "members_confirmed": 243,
+ "streams_analyzed": 14,
+ "streams_missed": 0,
+ "unique_chatters": 2769,
+ "members_confirmed": 252,
  "member_classes": {
-  "unknown": 230,
+  "unknown": 239,
   "known": 13
  },
  "badges": [
@@ -27,43 +27,43 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 6
+   "members": 5
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 13
+   "members": 15
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 25
+   "members": 24
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 25
+   "members": 26
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 27
+   "members": 28
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 24
+   "members": 25
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 122
+   "members": 128
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 2,
-  "milestones": 8,
+  "milestones": 9,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -76,19 +76,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 230.0,
-   "estimated_members": 243.0,
+   "allocated_unknown": 239.0,
+   "estimated_members": 252.0,
    "monthly_net_confirmed": 4054,
-   "monthly_net_estimated": 75772
+   "monthly_net_estimated": 78578
   }
  ],
  "revenue": {
-  "monthly_low": 75772,
-  "monthly_est": 75772,
+  "monthly_low": 78578,
+  "monthly_est": 78578,
   "gift_once": 0,
-  "total_low": 75772,
-  "total_est": 75772,
-  "paying_members": 243,
+  "total_low": 78578,
+  "total_est": 78578,
+  "paying_members": 252,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -226,22 +226,19 @@
    "member_chatters": 96,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "v303p4WZbdM",
-   "start": "2026-12-03 00:00",
+   "start": "2026-12-04 00:00",
    "title": "【 Potato Please 】 ジャガイモの皮をむきます【 にじさんじ / 夜見れな 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1760,
-   "view_count": 22916
+   "kind": "配信",
+   "chatters": 415,
+   "member_chatters": 108,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -468,6 +465,74 @@
    },
    "avg_member_chatters": 86.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 415,
+   "members_confirmed": 108,
+   "member_classes": {
+    "known": 8,
+    "unknown": 100
+   },
+   "long_term_members": 102,
+   "badges": [
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 4
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 6
+    },
+    {
+     "months": 36,
+     "members": 14
+    },
+    {
+     "months": 48,
+     "members": 13
+    },
+    {
+     "months": 60,
+     "members": 60
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "夜見のひよこプラン",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 108.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 33676,
+    "monthly_est": 33676,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 108,
+   "partial": true,
    "finalized": false
   }
  ],

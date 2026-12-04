@@ -3,37 +3,37 @@
  "channel_id": "UCo96eJdTpPOrxHFztYajbtg",
  "handle": "@ShinomiyaYuno",
  "subscribers": 116000,
- "fetched_at": "2026-12-04 05:33",
- "generated_at": "2026-12-04 05:33",
+ "fetched_at": "2026-12-04 20:06",
+ "generated_at": "2026-12-04 20:06",
  "period": {
-  "from": "2026-11-04 05:33",
-  "to": "2026-12-04 05:33",
+  "from": "2026-11-04 20:06",
+  "to": "2026-12-04 20:06",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 927,
- "members_confirmed": 353,
+ "unique_chatters": 933,
+ "members_confirmed": 349,
  "member_classes": {
-  "unknown": 310,
-  "known": 23,
+  "unknown": 304,
+  "known": 25,
   "gift": 20
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 44
+   "members": 41
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 24
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 93
+   "members": 86
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 125
+   "members": 128
   }
  ],
  "events": {
@@ -60,21 +60,21 @@
    "tier": "しのみーるさん",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 23,
+   "confirmed_members": 25,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 310.0,
-   "estimated_members": 333.0,
-   "monthly_net_confirmed": 7172,
-   "monthly_net_estimated": 103835
+   "allocated_unknown": 304.0,
+   "estimated_members": 329.0,
+   "monthly_net_confirmed": 7795,
+   "monthly_net_estimated": 102588
   }
  ],
  "revenue": {
-  "monthly_low": 103835,
-  "monthly_est": 103835,
+  "monthly_low": 102588,
+  "monthly_est": 102588,
   "gift_once": 6236,
-  "total_low": 110072,
-  "total_est": 110072,
-  "paying_members": 333,
+  "total_low": 108825,
+  "total_est": 108825,
+  "paying_members": 329,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "bACR1k2xDEk",
-   "start": "2026-11-04 07:05",
-   "title": "【 縦型朝活 】最高難度行為「早めの起床」やってみた【 篠宮ゆの / すぷれあ / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 212,
-   "member_chatters": 110,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "HppCRq2R7aI",
    "start": "2026-11-05 00:01",
@@ -211,6 +201,16 @@
    "chatters": 238,
    "member_chatters": 122,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "XfAEYv7dMB4",
+   "start": "2026-12-04 07:02",
+   "title": "【 縦型朝活 】羽毛布団、いい加減にして、ありがとう【 篠宮ゆの / すぷれあ / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 213,
+   "member_chatters": 100,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -420,6 +420,66 @@
    },
    "avg_member_chatters": 97.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-04"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 213,
+   "members_confirmed": 100,
+   "member_classes": {
+    "unknown": 92,
+    "known": 8
+   },
+   "long_term_members": 46,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 24
+    },
+    {
+     "months": 6,
+     "members": 19
+    },
+    {
+     "months": 12,
+     "members": 46
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "しのみーるさん",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 100.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 31182,
+    "monthly_est": 31182,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 100,
+   "partial": true,
    "finalized": false
   }
  ],

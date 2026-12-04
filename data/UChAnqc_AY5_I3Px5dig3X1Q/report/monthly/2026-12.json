@@ -4,69 +4,70 @@
   "from": "2026-12-01",
   "to": "2026-12-04"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 3072,
- "members_confirmed": 1123,
+ "unique_chatters": 5184,
+ "members_confirmed": 1357,
  "member_classes": {
-  "known": 490,
-  "unknown": 633
+  "known": 559,
+  "unknown": 783,
+  "gift": 15
  },
- "long_term_members": 903,
+ "long_term_members": 1068,
  "badges": [
   {
    "months": 0,
-   "members": 6
+   "members": 24
   },
   {
    "months": 1,
-   "members": 17
+   "members": 19
   },
   {
    "months": 2,
-   "members": 66
+   "members": 83
   },
   {
    "months": 6,
-   "members": 131
+   "members": 163
   },
   {
    "months": 12,
-   "members": 213
+   "members": 258
   },
   {
    "months": 24,
-   "members": 158
+   "members": 180
   },
   {
    "months": 36,
-   "members": 106
+   "members": 130
   },
   {
    "months": 48,
-   "members": 426
+   "members": 500
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 4,
-  "milestones": 52,
-  "gifted_total": 0
+  "milestones": 59,
+  "gifted_total": 15
  },
  "tiers": [
   {
    "tier": "生贄の祭壇",
    "price": 690,
-   "confirmed_members": 490,
-   "estimated_members": 1123.0
+   "confirmed_members": 559,
+   "estimated_members": 1342.0
   }
  ],
  "revenue": {
-  "monthly_low": 493099,
-  "monthly_est": 493099,
-  "gift_once": 0
+  "monthly_low": 589260,
+  "monthly_est": 589260,
+  "gift_once": 6586
  },
- "avg_member_chatters": 760,
+ "avg_member_chatters": 729.7,
  "partial": true,
  "finalized": false
 }

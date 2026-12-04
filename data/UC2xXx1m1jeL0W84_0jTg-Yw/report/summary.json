@@ -3,42 +3,42 @@
  "channel_id": "UC2xXx1m1jeL0W84_0jTg-Yw",
  "handle": "@Saine_Ginjo",
  "subscribers": 216000,
- "fetched_at": "2026-12-04 06:40",
- "generated_at": "2026-12-04 06:40",
+ "fetched_at": "2026-12-04 20:12",
+ "generated_at": "2026-12-04 20:12",
  "period": {
-  "from": "2026-11-04 06:40",
-  "to": "2026-12-04 06:40",
+  "from": "2026-11-04 20:12",
+  "to": "2026-12-04 20:12",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 2,
- "unique_chatters": 5391,
- "members_confirmed": 696,
+ "unique_chatters": 5349,
+ "members_confirmed": 691,
  "member_classes": {
   "unknown": 631,
-  "known": 50,
-  "gift": 15
+  "known": 49,
+  "gift": 11
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 46
+   "members": 45
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 25
+   "members": 24
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 175
+   "members": 174
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 450
+   "members": 448
   }
  ],
  "events": {
@@ -46,8 +46,8 @@
   "rejoins": 11,
   "milestones": 0,
   "gift_purchases": 12,
-  "gifted_total": 20,
-  "gift_redemptions": 15
+  "gifted_total": 16,
+  "gift_redemptions": 11
  },
  "tiers_configured": true,
  "tiers": [
@@ -55,21 +55,21 @@
    "tier": "ヘリウ民の皆様",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 50,
+   "confirmed_members": 49,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 631.0,
-   "estimated_members": 681.0,
-   "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 212348
+   "estimated_members": 680.0,
+   "monthly_net_confirmed": 15279,
+   "monthly_net_estimated": 212036
   }
  ],
  "revenue": {
-  "monthly_low": 212348,
-  "monthly_est": 212348,
-  "gift_once": 6236,
-  "total_low": 218585,
-  "total_est": 218585,
-  "paying_members": 681,
+  "monthly_low": 212036,
+  "monthly_est": 212036,
+  "gift_once": 4989,
+  "total_low": 217025,
+  "total_est": 217025,
+  "paying_members": 680,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "HmR4ULq_qaQ",
-   "start": "2026-11-04 14:00",
-   "title": "【スト6】やるんだよおおおお【ぶいすぽっ！ #銀城サイネ 】",
-   "kind": "配信",
-   "chatters": 370,
-   "member_chatters": 83,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "AREX4Jyvp0Y",
    "start": "2026-11-05 21:01",
@@ -317,6 +307,16 @@
    "member_chatters": 73,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "zmIDJqWzH4Y",
+   "start": "2026-12-04 03:11",
+   "title": "【LOL】こんな時間から突発カスタム！？【ぶいすぽっ！ #銀城サイネ 】",
+   "kind": "配信",
+   "chatters": 116,
+   "member_chatters": 44,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -536,20 +536,20 @@
     "from": "2026-12-01",
     "to": "2026-12-04"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 1003,
-   "members_confirmed": 185,
+   "unique_chatters": 1079,
+   "members_confirmed": 202,
    "member_classes": {
-    "unknown": 164,
+    "unknown": 180,
     "known": 19,
-    "gift": 2
+    "gift": 3
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 14
+     "members": 15
     },
     {
      "months": 1,
@@ -557,33 +557,33 @@
     },
     {
      "months": 2,
-     "members": 37
+     "members": 38
     },
     {
      "months": 6,
-     "members": 129
+     "members": 144
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 1,
     "milestones": 0,
-    "gifted_total": 2
+    "gifted_total": 3
    },
    "tiers": [
     {
      "tier": "ヘリウ民の皆様",
      "price": 490,
      "confirmed_members": 19,
-     "estimated_members": 183.0
+     "estimated_members": 199.0
     }
    ],
    "revenue": {
-    "monthly_low": 57063,
-    "monthly_est": 57063,
-    "gift_once": 624
+    "monthly_low": 62052,
+    "monthly_est": 62052,
+    "gift_once": 935
    },
-   "avg_member_chatters": 73.8,
+   "avg_member_chatters": 68.8,
    "partial": true,
    "finalized": false
   }

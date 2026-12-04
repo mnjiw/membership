@@ -3,15 +3,15 @@
  "channel_id": "UChgTyjG-pdNvxxhdsXfHQ5Q",
  "handle": "@PavoliaReine",
  "subscribers": 859000,
- "fetched_at": "2026-12-04 06:33",
- "generated_at": "2026-12-04 06:33",
+ "fetched_at": "2026-12-04 20:09",
+ "generated_at": "2026-12-04 20:09",
  "period": {
-  "from": "2026-11-04 06:33",
-  "to": "2026-12-04 06:33",
+  "from": "2026-11-04 20:09",
+  "to": "2026-12-04 20:09",
   "days": 30
  },
  "streams_analyzed": 22,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3971,
  "members_confirmed": 413,
  "member_classes": {
@@ -324,7 +324,20 @@
    "gifted_total": 11
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "gBObRqEYDm4",
+   "start": "2026-12-03 00:00",
+   "title": "【GTA VI】Getting Jason an Anime Tattoo & More Vice City Road Rage【Pavolia Reine/hololive】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3173,
+   "view_count": 53155
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -556,7 +569,7 @@
     "to": "2026-12-04"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1063,
    "members_confirmed": 188,
    "member_classes": {
