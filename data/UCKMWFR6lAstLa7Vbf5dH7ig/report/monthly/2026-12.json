@@ -2,59 +2,60 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 2,
- "streams_missed": 2,
- "unique_chatters": 1445,
- "members_confirmed": 722,
+ "streams_analyzed": 4,
+ "streams_missed": 1,
+ "unique_chatters": 2733,
+ "members_confirmed": 1234,
  "member_classes": {
-  "unknown": 439,
-  "known": 283
+  "unknown": 766,
+  "known": 380,
+  "gift": 88
  },
- "long_term_members": 537,
+ "long_term_members": 816,
  "badges": [
   {
    "months": 0,
-   "members": 18
+   "members": 111
   },
   {
    "months": 1,
-   "members": 20
+   "members": 31
   },
   {
    "months": 2,
-   "members": 68
+   "members": 119
   },
   {
    "months": 6,
-   "members": 79
+   "members": 157
   },
   {
    "months": 12,
-   "members": 537
+   "members": 816
   }
  ],
  "events": {
-  "new_members": 3,
-  "rejoins": 4,
-  "milestones": 3,
-  "gifted_total": 0
+  "new_members": 4,
+  "rejoins": 6,
+  "milestones": 14,
+  "gifted_total": 88
  },
  "tiers": [
   {
    "tier": "ガレージ輪堂",
    "price": 490,
-   "confirmed_members": 283,
-   "estimated_members": 722.0
+   "confirmed_members": 380,
+   "estimated_members": 1146.0
   }
  ],
  "revenue": {
-  "monthly_low": 225133,
-  "monthly_est": 225133,
-  "gift_once": 0
+  "monthly_low": 357344,
+  "monthly_est": 357344,
+  "gift_once": 27440
  },
- "avg_member_chatters": 505.5,
+ "avg_member_chatters": 567.5,
  "partial": true,
  "finalized": false
 }

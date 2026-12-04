@@ -3,37 +3,37 @@
  "channel_id": "UC7Xglp1fske9zmRe7Oj8YyA",
  "handle": "@rikosolari",
  "subscribers": 73200,
- "fetched_at": "2026-12-04 20:12",
- "generated_at": "2026-12-04 20:13",
+ "fetched_at": "2026-12-05 06:37",
+ "generated_at": "2026-12-05 06:37",
  "period": {
-  "from": "2026-11-04 20:12",
-  "to": "2026-12-04 20:12",
+  "from": "2026-11-05 06:37",
+  "to": "2026-12-05 06:37",
   "days": 30
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 9,
  "streams_missed": 0,
- "unique_chatters": 541,
- "members_confirmed": 82,
+ "unique_chatters": 573,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 41,
+  "unknown": 43,
   "known": 40,
-  "gift": 1
+  "gift": 2
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 8
+   "members": 9
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 5
+   "members": 4
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 9
+   "members": 10
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 23
+   "members": 25
   },
   {
    "months": 24,
@@ -54,10 +54,10 @@
  "events": {
   "new_members": 6,
   "rejoins": 1,
-  "milestones": 13,
-  "gift_purchases": 1,
-  "gifted_total": 1,
-  "gift_redemptions": 1
+  "milestones": 14,
+  "gift_purchases": 2,
+  "gifted_total": 2,
+  "gift_redemptions": 2
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 40,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 41.0,
-   "estimated_members": 81.0,
+   "allocated_unknown": 43.0,
+   "estimated_members": 83.0,
    "monthly_net_confirmed": 12473,
-   "monthly_net_estimated": 25257
+   "monthly_net_estimated": 25881
   }
  ],
  "revenue": {
-  "monthly_low": 25257,
-  "monthly_est": 25257,
-  "gift_once": 312,
-  "total_low": 25569,
-  "total_est": 25569,
-  "paying_members": 81,
+  "monthly_low": 25881,
+  "monthly_est": 25881,
+  "gift_once": 624,
+  "total_low": 26505,
+  "total_est": 26505,
+  "paying_members": 83,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -167,6 +167,16 @@
    "member_chatters": 22,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "b_ISIvi9AnU",
+   "start": "2026-12-04 22:03",
+   "title": "【JUST VOLLEYBALL】GAME IS OUT, TIME TO GRIND【#VSPOEN #RikoSolari】",
+   "kind": "配信",
+   "chatters": 121,
+   "member_chatters": 28,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [],
@@ -361,22 +371,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 205,
-   "members_confirmed": 38,
+   "unique_chatters": 263,
+   "members_confirmed": 47,
    "member_classes": {
-    "known": 22,
-    "unknown": 15,
-    "gift": 1
+    "known": 25,
+    "unknown": 20,
+    "gift": 2
    },
-   "long_term_members": 22,
+   "long_term_members": 28,
    "badges": [
     {
      "months": 0,
-     "members": 6
+     "members": 7
     },
     {
      "months": 1,
@@ -384,7 +394,7 @@
     },
     {
      "months": 2,
-     "members": 5
+     "members": 7
     },
     {
      "months": 6,
@@ -392,33 +402,33 @@
     },
     {
      "months": 12,
-     "members": 9
+     "members": 13
     },
     {
      "months": 24,
-     "members": 13
+     "members": 15
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
-    "milestones": 2,
-    "gifted_total": 1
+    "milestones": 3,
+    "gifted_total": 2
    },
    "tiers": [
     {
      "tier": "Rikonaut",
      "price": 490,
-     "confirmed_members": 22,
-     "estimated_members": 37.0
+     "confirmed_members": 25,
+     "estimated_members": 45.0
     }
    ],
    "revenue": {
-    "monthly_low": 11537,
-    "monthly_est": 11537,
-    "gift_once": 312
+    "monthly_low": 14032,
+    "monthly_est": 14032,
+    "gift_once": 624
    },
-   "avg_member_chatters": 27.5,
+   "avg_member_chatters": 27.7,
    "partial": true,
    "finalized": false
   }

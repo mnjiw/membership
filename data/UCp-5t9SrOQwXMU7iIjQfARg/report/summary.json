@@ -3,52 +3,52 @@
  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
  "handle": "@OokamiMio",
  "subscribers": 1360000,
- "fetched_at": "2026-12-04 06:18",
- "generated_at": "2026-12-04 06:19",
+ "fetched_at": "2026-12-05 06:19",
+ "generated_at": "2026-12-05 06:21",
  "period": {
-  "from": "2026-11-04 06:18",
-  "to": "2026-12-04 06:18",
+  "from": "2026-11-05 06:19",
+  "to": "2026-12-05 06:19",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 14135,
- "members_confirmed": 3669,
+ "unique_chatters": 13171,
+ "members_confirmed": 3621,
  "member_classes": {
-  "known": 575,
-  "unknown": 2877,
-  "gift": 217
+  "unknown": 2851,
+  "known": 573,
+  "gift": 197
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 279
+   "members": 259
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 52
+   "members": 47
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 162
+   "members": 164
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 273
+   "members": 262
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 773
+   "members": 770
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 635
+   "members": 629
   },
   {
    "months": 36,
@@ -58,21 +58,21 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 392
+   "members": 384
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 703
+   "members": 706
   }
  ],
  "events": {
-  "new_members": 27,
-  "rejoins": 28,
-  "milestones": 180,
-  "gift_purchases": 40,
-  "gifted_total": 219,
-  "gift_redemptions": 218
+  "new_members": 26,
+  "rejoins": 26,
+  "milestones": 179,
+  "gift_purchases": 37,
+  "gifted_total": 199,
+  "gift_redemptions": 198
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "ミオファの森のミオファ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 575,
+   "confirmed_members": 573,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2877.0,
-   "estimated_members": 3452.0,
-   "monthly_net_confirmed": 179295,
-   "monthly_net_estimated": 1076396
+   "allocated_unknown": 2851.0,
+   "estimated_members": 3424.0,
+   "monthly_net_confirmed": 178672,
+   "monthly_net_estimated": 1067665
   }
  ],
  "revenue": {
-  "monthly_low": 1076396,
-  "monthly_est": 1076396,
-  "gift_once": 68288,
-  "total_low": 1144685,
-  "total_est": 1144685,
-  "paying_members": 3452,
+  "monthly_low": 1067665,
+  "monthly_est": 1067665,
+  "gift_once": 62052,
+  "total_low": 1129717,
+  "total_est": 1129717,
+  "paying_members": 3424,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "KrQBNXaPMlA",
-   "start": "2026-11-04 18:00",
-   "title": "【トルネコの大冒険】そろそろドラゴン・・会えるかな？！ 【ネタバレあり】",
-   "kind": "配信",
-   "chatters": 2755,
-   "member_chatters": 915,
-   "new_members": 1,
-   "gifted_total": 20
-  },
   {
    "video_id": "ztic5ij8o48",
    "start": "2026-11-06 23:01",
@@ -292,6 +282,16 @@
    "member_chatters": 690,
    "new_members": 0,
    "gifted_total": 2
+  },
+  {
+   "video_id": "nq5mZF4smYQ",
+   "start": "2026-12-04 21:59",
+   "title": "【 #ホロ7DTD 】次は焼け野原だ～～！！！次の襲撃に向けて！【大神ミオ視点】",
+   "kind": "配信",
+   "chatters": 917,
+   "member_chatters": 651,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -304,7 +304,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1234,
+   "like_count": 1247,
    "view_count": null
   }
  ],
@@ -316,7 +316,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1234,
+   "like_count": 1247,
    "view_count": null
   }
  ],
@@ -558,76 +558,76 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 1037,
-   "members_confirmed": 690,
+   "unique_chatters": 1406,
+   "members_confirmed": 906,
    "member_classes": {
-    "known": 179,
-    "unknown": 509,
+    "known": 218,
+    "unknown": 686,
     "gift": 2
    },
-   "long_term_members": 614,
+   "long_term_members": 801,
    "badges": [
     {
      "months": 0,
-     "members": 9
+     "members": 11
     },
     {
      "months": 1,
-     "members": 5
+     "members": 6
     },
     {
      "months": 2,
-     "members": 26
+     "members": 39
     },
     {
      "months": 6,
-     "members": 36
+     "members": 49
     },
     {
      "months": 12,
-     "members": 129
+     "members": 178
     },
     {
      "months": 24,
-     "members": 148
+     "members": 182
     },
     {
      "months": 36,
-     "members": 80
+     "members": 101
     },
     {
      "months": 48,
-     "members": 84
+     "members": 109
     },
     {
      "months": 60,
-     "members": 173
+     "members": 231
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 2,
-    "milestones": 1,
+    "rejoins": 3,
+    "milestones": 6,
     "gifted_total": 2
    },
    "tiers": [
     {
      "tier": "ミオファの森のミオファ",
      "price": 490,
-     "confirmed_members": 179,
-     "estimated_members": 688.0
+     "confirmed_members": 218,
+     "estimated_members": 904.0
     }
    ],
    "revenue": {
-    "monthly_low": 214531,
-    "monthly_est": 214531,
+    "monthly_low": 281884,
+    "monthly_est": 281884,
     "gift_once": 624
    },
-   "avg_member_chatters": 690,
+   "avg_member_chatters": 670.5,
    "partial": true,
    "finalized": false
   }

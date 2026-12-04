@@ -2,71 +2,72 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 1288,
- "members_confirmed": 358,
+ "unique_chatters": 1624,
+ "members_confirmed": 536,
  "member_classes": {
-  "unknown": 244,
-  "known": 114
+  "unknown": 359,
+  "known": 165,
+  "gift": 12
  },
- "long_term_members": 304,
+ "long_term_members": 445,
  "badges": [
   {
    "months": 0,
-   "members": 8
+   "members": 22
   },
   {
    "months": 1,
-   "members": 3
+   "members": 7
   },
   {
    "months": 2,
-   "members": 16
+   "members": 23
   },
   {
    "months": 6,
-   "members": 27
+   "members": 39
   },
   {
    "months": 12,
-   "members": 56
+   "members": 96
   },
   {
    "months": 24,
-   "members": 63
+   "members": 95
   },
   {
    "months": 36,
-   "members": 55
+   "members": 77
   },
   {
    "months": 48,
-   "members": 130
+   "members": 177
   }
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 1,
-  "milestones": 1,
-  "gifted_total": 0
+  "rejoins": 3,
+  "milestones": 3,
+  "gifted_total": 12
  },
  "tiers": [
   {
    "tier": "幹部PONs'",
    "price": 490,
-   "confirmed_members": 114,
-   "estimated_members": 358.0
+   "confirmed_members": 165,
+   "estimated_members": 524.0
   }
  ],
  "revenue": {
-  "monthly_low": 111631,
-  "monthly_est": 111631,
-  "gift_once": 0
+  "monthly_low": 163393,
+  "monthly_est": 163393,
+  "gift_once": 3742
  },
- "avg_member_chatters": 189,
+ "avg_member_chatters": 251.7,
  "partial": true,
  "finalized": false
 }

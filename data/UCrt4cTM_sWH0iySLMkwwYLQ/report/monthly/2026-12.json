@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 154,
- "members_confirmed": 43,
+ "unique_chatters": 350,
+ "members_confirmed": 71,
  "member_classes": {
-  "known": 15,
-  "unknown": 28
+  "known": 23,
+  "unknown": 43,
+  "gift": 5
  },
- "long_term_members": 36,
+ "long_term_members": 56,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 5
   },
   {
    "months": 1,
@@ -24,41 +25,41 @@
   },
   {
    "months": 2,
-   "members": 2
+   "members": 5
   },
   {
    "months": 6,
-   "members": 2
+   "members": 4
   },
   {
    "months": 12,
-   "members": 3
+   "members": 5
   },
   {
    "months": 24,
-   "members": 33
+   "members": 51
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "蛇宵幸福教団",
    "price": 490,
-   "confirmed_members": 15,
-   "estimated_members": 43.0
+   "confirmed_members": 23,
+   "estimated_members": 66.0
   }
  ],
  "revenue": {
-  "monthly_low": 13408,
-  "monthly_est": 13408,
-  "gift_once": 0
+  "monthly_low": 20580,
+  "monthly_est": 20580,
+  "gift_once": 1559
  },
- "avg_member_chatters": 24.2,
+ "avg_member_chatters": 31.4,
  "partial": true,
  "finalized": false
 }

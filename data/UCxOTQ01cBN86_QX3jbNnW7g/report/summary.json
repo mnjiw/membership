@@ -2,43 +2,43 @@
  "channel": "Ume Ch. 狛犬うめ",
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
- "subscribers": 90900,
- "fetched_at": "2026-12-04 06:47",
- "generated_at": "2026-12-04 06:47",
+ "subscribers": 91000,
+ "fetched_at": "2026-12-05 06:42",
+ "generated_at": "2026-12-05 06:42",
  "period": {
-  "from": "2026-11-04 06:47",
-  "to": "2026-12-04 06:47",
+  "from": "2026-11-05 06:42",
+  "to": "2026-12-05 06:42",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 1,
- "unique_chatters": 1254,
- "members_confirmed": 398,
+ "streams_analyzed": 19,
+ "streams_missed": 2,
+ "unique_chatters": 1233,
+ "members_confirmed": 392,
  "member_classes": {
-  "unknown": 245,
-  "known": 18,
+  "unknown": 240,
+  "known": 17,
   "gift": 135
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 114
+   "members": 113
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 49
+   "members": 48
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 39
+   "members": 37
   },
   {
    "months": 12,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 107
+   "members": 106
   }
  ],
  "events": {
@@ -65,12 +65,12 @@
    "tier": "狛犬監獄（仔うめ)",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 18,
+   "confirmed_members": 17,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 245.0,
-   "estimated_members": 263.0,
-   "monthly_net_confirmed": 5613,
-   "monthly_net_estimated": 82008
+   "allocated_unknown": 240.0,
+   "estimated_members": 257.0,
+   "monthly_net_confirmed": 5301,
+   "monthly_net_estimated": 80137
   },
   {
    "tier": "狛犬監獄（おりこう仔うめ)",
@@ -107,12 +107,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 82008,
-  "monthly_est": 82008,
+  "monthly_low": 80137,
+  "monthly_est": 80137,
   "gift_once": 42407,
-  "total_low": 124415,
-  "total_est": 124415,
-  "paying_members": 263,
+  "total_low": 122545,
+  "total_est": 122545,
+  "paying_members": 257,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "0X_vGIlEc5k",
-   "start": "2026-11-04 16:00",
-   "title": "【タンポポは耐える。】つよく生きたい【狛犬うめ/Varium】",
-   "kind": "配信",
-   "chatters": 162,
-   "member_chatters": 86,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ZTbsnmOOILs",
    "start": "2026-11-05 21:00",
@@ -332,8 +322,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 71,
+   "like_count": 70,
    "view_count": null
+  },
+  {
+   "video_id": "qU8AjIwLd1I",
+   "start": "2026-12-04 00:00",
+   "title": "【DEATH STRANDING】#7￤完全初見プレイ！ふ、振り返りからしよう！！！！【狛犬うめ/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 478,
+   "view_count": 7333
   }
  ],
  "members_only_content": [
@@ -344,7 +346,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 71,
+   "like_count": 70,
    "view_count": null
   }
  ],
@@ -520,10 +522,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 105,
    "members_confirmed": 77,
    "member_classes": {

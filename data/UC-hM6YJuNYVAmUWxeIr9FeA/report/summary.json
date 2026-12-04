@@ -3,86 +3,86 @@
  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
  "handle": "@SakuraMiko",
  "subscribers": 2470000,
- "fetched_at": "2026-12-04 20:08",
- "generated_at": "2026-12-04 20:08",
+ "fetched_at": "2026-12-05 06:20",
+ "generated_at": "2026-12-05 06:23",
  "period": {
-  "from": "2026-11-04 20:08",
-  "to": "2026-12-04 20:08",
+  "from": "2026-11-05 06:20",
+  "to": "2026-12-05 06:20",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 37470,
- "members_confirmed": 11232,
+ "unique_chatters": 37233,
+ "members_confirmed": 11060,
  "member_classes": {
-  "unknown": 9836,
+  "unknown": 9779,
   "known": 371,
-  "gift": 1025
+  "gift": 910
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1378
+   "members": 1258
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 203
+   "members": 205
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 471
+   "members": 470
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 864
+   "members": 862
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2170
+   "members": 2148
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 2343
+   "members": 2330
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1329
+   "members": 1320
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1147
+   "members": 1132
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 912
+   "members": 915
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 366
+   "members": 370
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 49
+   "members": 50
   }
  ],
  "events": {
-  "new_members": 115,
-  "rejoins": 108,
+  "new_members": 114,
+  "rejoins": 111,
   "milestones": 0,
-  "gift_purchases": 179,
-  "gifted_total": 1087,
-  "gift_redemptions": 1025
+  "gift_purchases": 155,
+  "gifted_total": 1005,
+  "gift_redemptions": 910
  },
  "tiers_configured": true,
  "tiers": [
@@ -92,19 +92,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 371,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 9836.0,
-   "estimated_members": 10207.0,
+   "allocated_unknown": 9779.0,
+   "estimated_members": 10150.0,
    "monthly_net_confirmed": 115685,
-   "monthly_net_estimated": 3182728
+   "monthly_net_estimated": 3164955
   }
  ],
  "revenue": {
-  "monthly_low": 3182728,
-  "monthly_est": 3182728,
-  "gift_once": 338946,
-  "total_low": 3521675,
-  "total_est": 3521675,
-  "paying_members": 10207,
+  "monthly_low": 3164955,
+  "monthly_est": 3164955,
+  "gift_once": 313377,
+  "total_low": 3478332,
+  "total_est": 3478332,
+  "paying_members": 10150,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "vUFuPPevafo",
-   "start": "2026-11-04 22:10",
-   "title": "【 絶対 】厳守するにぇええええええええええええええ！！！クリアする！！！【ホロライブ/さくらみこ】",
-   "kind": "配信",
-   "chatters": 4136,
-   "member_chatters": 2885,
-   "new_members": 3,
-   "gifted_total": 132
-  },
   {
    "video_id": "Pbq8TtAPyMU",
    "start": "2026-11-06 20:02",
@@ -402,6 +392,16 @@
    "member_chatters": 2307,
    "new_members": 4,
    "gifted_total": 5
+  },
+  {
+   "video_id": "OlofyizRCfo",
+   "start": "2026-12-04 19:06",
+   "title": "【MIMESIS】大型アプデ⁉ 偽物かAIかなんて先輩なので余裕だにぇ―――😎【ホロライブ/さくらみこ】",
+   "kind": "配信",
+   "chatters": 3179,
+   "member_chatters": 1961,
+   "new_members": 2,
+   "gifted_total": 50
   }
  ],
  "missed_streams": [
@@ -414,7 +414,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 4478,
+   "like_count": 4481,
    "view_count": null
   }
  ],
@@ -426,7 +426,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 4478,
+   "like_count": 4481,
    "view_count": null
   }
  ],
@@ -692,84 +692,84 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 6784,
-   "members_confirmed": 3098,
+   "unique_chatters": 8062,
+   "members_confirmed": 3662,
    "member_classes": {
-    "unknown": 2980,
-    "known": 113,
-    "gift": 5
+    "unknown": 3515,
+    "known": 132,
+    "gift": 15
    },
-   "long_term_members": 2591,
+   "long_term_members": 3039,
    "badges": [
     {
      "months": 0,
-     "members": 81
+     "members": 104
     },
     {
      "months": 1,
-     "members": 45
+     "members": 59
     },
     {
      "months": 2,
-     "members": 135
+     "members": 159
     },
     {
      "months": 6,
-     "members": 246
+     "members": 301
     },
     {
      "months": 12,
-     "members": 625
+     "members": 731
     },
     {
      "months": 24,
-     "members": 693
+     "members": 834
     },
     {
      "months": 36,
-     "members": 417
+     "members": 478
     },
     {
      "months": 48,
-     "members": 386
+     "members": 453
     },
     {
      "months": 60,
-     "members": 307
+     "members": 354
     },
     {
      "months": 72,
-     "members": 139
+     "members": 163
     },
     {
      "months": 84,
-     "members": 24
+     "members": 26
     }
    ],
    "events": {
-    "new_members": 11,
-    "rejoins": 14,
+    "new_members": 13,
+    "rejoins": 18,
     "milestones": 0,
-    "gifted_total": 5
+    "gifted_total": 55
    },
    "tiers": [
     {
      "tier": "さくら組",
      "price": 490,
-     "confirmed_members": 113,
-     "estimated_members": 3093.0
+     "confirmed_members": 132,
+     "estimated_members": 3647.0
     }
    ],
    "revenue": {
-    "monthly_low": 964454,
-    "monthly_est": 964454,
-    "gift_once": 1559
+    "monthly_low": 1137201,
+    "monthly_est": 1137201,
+    "gift_once": 17150
    },
-   "avg_member_chatters": 2352.5,
+   "avg_member_chatters": 2222,
    "partial": true,
    "finalized": false
   }

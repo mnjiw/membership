@@ -3,20 +3,20 @@
  "channel_id": "UCdUpvKm_lTc9w9fy7HdrR9g",
  "handle": "@babuch.7133",
  "subscribers": 99600,
- "fetched_at": "2026-12-04 06:49",
- "generated_at": "2026-12-04 06:49",
+ "fetched_at": "2026-12-05 06:45",
+ "generated_at": "2026-12-05 06:45",
  "period": {
-  "from": "2026-11-04 06:49",
-  "to": "2026-12-04 06:49",
+  "from": "2026-11-05 06:45",
+  "to": "2026-12-05 06:45",
   "days": 30
  },
- "streams_analyzed": 12,
- "streams_missed": 2,
- "unique_chatters": 135,
+ "streams_analyzed": 13,
+ "streams_missed": 1,
+ "unique_chatters": 137,
  "members_confirmed": 62,
  "member_classes": {
-  "known": 5,
-  "unknown": 57
+  "known": 6,
+  "unknown": 56
  },
  "badges": [
   {
@@ -38,7 +38,7 @@
  "events": {
   "new_members": 0,
   "rejoins": 1,
-  "milestones": 1,
+  "milestones": 2,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -49,11 +49,11 @@
    "tier": "ベビーシッター",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 5,
+   "confirmed_members": 6,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 57.0,
+   "allocated_unknown": 56.0,
    "estimated_members": 62.0,
-   "monthly_net_confirmed": 1559,
+   "monthly_net_confirmed": 1871,
    "monthly_net_estimated": 19333
   }
  ],
@@ -191,21 +191,19 @@
    "member_chatters": 42,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-RN1PazHkOQ",
+   "start": "2026-12-04 21:00",
+   "title": "6万個のじゃがいもをとにかく剥きまくるゲーム【Potato Please】",
+   "kind": "配信",
+   "chatters": 48,
+   "member_chatters": 37,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "tYGTDvt9uxo",
-   "start": "2026-11-04 17:25",
-   "title": "Babu Ch. 羽渕やむ / へっぽこばぶ太郎 がライブ配信中！",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 28,
-   "view_count": null
-  },
   {
    "video_id": "w3fdIo4FO14",
    "start": "2026-11-20 21:01",
@@ -219,18 +217,7 @@
    "view_count": 2426
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "tYGTDvt9uxo",
-   "start": "2026-11-04 17:25",
-   "title": "Babu Ch. 羽渕やむ / へっぽこばぶ太郎 がライブ配信中！",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 28,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -383,47 +370,47 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 79,
-   "members_confirmed": 47,
+   "unique_chatters": 86,
+   "members_confirmed": 49,
    "member_classes": {
-    "known": 4,
-    "unknown": 43
+    "known": 5,
+    "unknown": 44
    },
-   "long_term_members": 47,
+   "long_term_members": 49,
    "badges": [
     {
      "months": 12,
-     "members": 1
+     "members": 2
     },
     {
      "months": 24,
-     "members": 46
+     "members": 47
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 0,
-    "milestones": 0,
+    "milestones": 1,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "ベビーシッター",
      "price": 490,
-     "confirmed_members": 4,
-     "estimated_members": 47.0
+     "confirmed_members": 5,
+     "estimated_members": 49.0
     }
    ],
    "revenue": {
-    "monthly_low": 14655,
-    "monthly_est": 14655,
+    "monthly_low": 15279,
+    "monthly_est": 15279,
     "gift_once": 0
    },
-   "avg_member_chatters": 38,
+   "avg_member_chatters": 37.7,
    "partial": true,
    "finalized": false
   }
