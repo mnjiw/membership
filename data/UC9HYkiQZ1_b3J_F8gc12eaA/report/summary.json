@@ -3,46 +3,45 @@
  "channel_id": "UC9HYkiQZ1_b3J_F8gc12eaA",
  "handle": "@TsukaharaDaichi_Y4T4",
  "subscribers": 126000,
- "fetched_at": "2026-12-04 20:06",
- "generated_at": "2026-12-04 20:06",
+ "fetched_at": "2026-12-05 05:30",
+ "generated_at": "2026-12-05 05:31",
  "period": {
-  "from": "2026-11-04 20:06",
-  "to": "2026-12-04 20:06",
+  "from": "2026-11-05 05:30",
+  "to": "2026-12-05 05:30",
   "days": 30
  },
  "streams_analyzed": 22,
  "streams_missed": 1,
- "unique_chatters": 1940,
- "members_confirmed": 381,
+ "unique_chatters": 1930,
+ "members_confirmed": 380,
  "member_classes": {
   "unknown": 328,
-  "known": 52,
-  "gift": 1
+  "known": 52
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 71
+   "members": 70
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 28
+   "members": 29
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 282
+   "members": 281
   }
  ],
  "events": {
-  "new_members": 29,
+  "new_members": 28,
   "rejoins": 4,
   "milestones": 0,
-  "gift_purchases": 1,
-  "gifted_total": 1,
-  "gift_redemptions": 1
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -61,9 +60,9 @@
  "revenue": {
   "monthly_low": 118491,
   "monthly_est": 118491,
-  "gift_once": 312,
-  "total_low": 118803,
-  "total_est": 118803,
+  "gift_once": 0,
+  "total_low": 118491,
+  "total_est": 118491,
   "paying_members": 380,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -73,16 +72,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "k24L8umKp5k",
-   "start": "2026-11-04 22:04",
-   "title": "【#にじイカ祭り2026 】プラベ→チーム練いくぜ。【塚原大地 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 151,
-   "member_chatters": 78,
-   "new_members": 1,
-   "gifted_total": 1
-  },
   {
    "video_id": "j7LAdmA-Jo0",
    "start": "2026-11-05 20:46",
@@ -292,6 +281,16 @@
    "member_chatters": 85,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "nUKjmnCpA7s",
+   "start": "2026-12-04 16:07",
+   "title": "【VALORANT】デバイス変えた。スタジオ生活【塚原大地 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 122,
+   "member_chatters": 71,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -484,29 +483,29 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 126,
-   "members_confirmed": 85,
+   "unique_chatters": 180,
+   "members_confirmed": 103,
    "member_classes": {
-    "unknown": 76,
-    "known": 9
+    "unknown": 90,
+    "known": 13
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 8
+     "members": 13
     },
     {
      "months": 1,
-     "members": 4
+     "members": 8
     },
     {
      "months": 2,
-     "members": 73
+     "members": 82
     }
    ],
    "events": {
@@ -519,16 +518,16 @@
     {
      "tier": "つかズ",
      "price": 490,
-     "confirmed_members": 9,
-     "estimated_members": 85.0
+     "confirmed_members": 13,
+     "estimated_members": 103.0
     }
    ],
    "revenue": {
-    "monthly_low": 26505,
-    "monthly_est": 26505,
+    "monthly_low": 32117,
+    "monthly_est": 32117,
     "gift_once": 0
    },
-   "avg_member_chatters": 85,
+   "avg_member_chatters": 78,
    "partial": true,
    "finalized": false
   }

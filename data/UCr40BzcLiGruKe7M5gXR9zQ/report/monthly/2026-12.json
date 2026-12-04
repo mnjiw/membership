@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 394,
- "members_confirmed": 185,
+ "unique_chatters": 502,
+ "members_confirmed": 233,
  "member_classes": {
-  "unknown": 167,
-  "known": 18
+  "unknown": 206,
+  "known": 22,
+  "gift": 5
  },
- "long_term_members": 122,
+ "long_term_members": 150,
  "badges": [
   {
    "months": 0,
-   "members": 12
+   "members": 21
   },
   {
    "months": 1,
@@ -24,37 +25,37 @@
   },
   {
    "months": 2,
-   "members": 16
+   "members": 21
   },
   {
    "months": 6,
-   "members": 29
+   "members": 35
   },
   {
    "months": 12,
-   "members": 122
+   "members": 150
   }
  ],
  "events": {
   "new_members": 4,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "Doremin Café",
    "price": 490,
-   "confirmed_members": 18,
-   "estimated_members": 185.0
+   "confirmed_members": 22,
+   "estimated_members": 228.0
   }
  ],
  "revenue": {
-  "monthly_low": 57686,
-  "monthly_est": 57686,
-  "gift_once": 0
+  "monthly_low": 71095,
+  "monthly_est": 71095,
+  "gift_once": 1559
  },
- "avg_member_chatters": 134.5,
+ "avg_member_chatters": 128.2,
  "partial": true,
  "finalized": false
 }

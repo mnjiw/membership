@@ -3,19 +3,19 @@
  "channel_id": "UCFimqykDM5g9a5KxlW_e7ZQ",
  "handle": "@Onotora_Y4T4",
  "subscribers": 132000,
- "fetched_at": "2026-12-04 20:06",
- "generated_at": "2026-12-04 20:06",
+ "fetched_at": "2026-12-05 05:30",
+ "generated_at": "2026-12-05 05:30",
  "period": {
-  "from": "2026-11-04 20:06",
-  "to": "2026-12-04 20:06",
+  "from": "2026-11-05 05:30",
+  "to": "2026-12-05 05:30",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 24,
  "streams_missed": 3,
- "unique_chatters": 2268,
- "members_confirmed": 364,
+ "unique_chatters": 2279,
+ "members_confirmed": 365,
  "member_classes": {
-  "unknown": 323,
+  "unknown": 324,
   "known": 41
  },
  "badges": [
@@ -33,6 +33,11 @@
    "months": 2,
    "label": "2ヶ月",
    "members": 278
+  },
+  {
+   "months": 6,
+   "label": "6ヶ月",
+   "members": 1
   }
  ],
  "events": {
@@ -51,19 +56,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 41,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 323.0,
-   "estimated_members": 364.0,
+   "allocated_unknown": 324.0,
+   "estimated_members": 365.0,
    "monthly_net_confirmed": 12785,
-   "monthly_net_estimated": 113502
+   "monthly_net_estimated": 113814
   }
  ],
  "revenue": {
-  "monthly_low": 113502,
-  "monthly_est": 113502,
+  "monthly_low": 113814,
+  "monthly_est": 113814,
   "gift_once": 0,
-  "total_low": 113502,
-  "total_est": 113502,
-  "paying_members": 364,
+  "total_low": 113814,
+  "total_est": 113814,
+  "paying_members": 365,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -289,6 +294,26 @@
    "kind": "配信",
    "chatters": 197,
    "member_chatters": 84,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "zjBG68DBQl4",
+   "start": "2026-12-04 18:10",
+   "title": "【LOL】にじクアドラ　TEAM KUZUHA練習最終日！【 男虎 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 92,
+   "member_chatters": 57,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "MhAdN4F2Xpc",
+   "start": "2026-12-04 22:10",
+   "title": "【LOL】にじクアドラ　TEAM KUZUHA練習最終日！スクリム！【 男虎 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 83,
+   "member_chatters": 62,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -529,14 +554,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 325,
-   "members_confirmed": 107,
+   "unique_chatters": 355,
+   "members_confirmed": 117,
    "member_classes": {
-    "unknown": 97,
+    "unknown": 107,
     "known": 10
    },
    "long_term_members": 0,
@@ -547,11 +572,15 @@
     },
     {
      "months": 1,
-     "members": 10
+     "members": 11
     },
     {
      "months": 2,
-     "members": 86
+     "members": 94
+    },
+    {
+     "months": 6,
+     "members": 1
     }
    ],
    "events": {
@@ -565,15 +594,15 @@
      "tier": "オノヘッズ",
      "price": 490,
      "confirmed_members": 10,
-     "estimated_members": 107.0
+     "estimated_members": 117.0
     }
    ],
    "revenue": {
-    "monthly_low": 33365,
-    "monthly_est": 33365,
+    "monthly_low": 36483,
+    "monthly_est": 36483,
     "gift_once": 0
    },
-   "avg_member_chatters": 84.5,
+   "avg_member_chatters": 72,
    "partial": true,
    "finalized": false
   }

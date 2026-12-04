@@ -2,55 +2,56 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 720,
- "members_confirmed": 287,
+ "unique_chatters": 9148,
+ "members_confirmed": 590,
  "member_classes": {
-  "unknown": 284,
-  "known": 3
+  "unknown": 559,
+  "known": 15,
+  "gift": 16
  },
  "long_term_members": 0,
  "badges": [
   {
    "months": 0,
-   "members": 13
+   "members": 69
   },
   {
    "months": 1,
-   "members": 1
+   "members": 11
   },
   {
    "months": 2,
-   "members": 12
+   "members": 25
   },
   {
    "months": 6,
-   "members": 261
+   "members": 485
   }
  ],
  "events": {
-  "new_members": 0,
-  "rejoins": 1,
+  "new_members": 5,
+  "rejoins": 7,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 41
  },
  "tiers": [
   {
    "tier": "麺バー",
    "price": 490,
-   "confirmed_members": 3,
-   "estimated_members": 287.0
+   "confirmed_members": 15,
+   "estimated_members": 574.0
   }
  ],
  "revenue": {
-  "monthly_low": 89492,
-  "monthly_est": 89492,
-  "gift_once": 0
+  "monthly_low": 178984,
+  "monthly_est": 178984,
+  "gift_once": 12785
  },
- "avg_member_chatters": 184,
+ "avg_member_chatters": 307.7,
  "partial": true,
  "finalized": false
 }

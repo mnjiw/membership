@@ -2,63 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-04"
+  "to": "2026-12-05"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 439,
- "members_confirmed": 176,
+ "unique_chatters": 1298,
+ "members_confirmed": 321,
  "member_classes": {
-  "unknown": 130,
-  "known": 46
+  "unknown": 250,
+  "known": 70,
+  "gift": 1
  },
- "long_term_members": 153,
+ "long_term_members": 280,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 7
   },
   {
    "months": 1,
-   "members": 3
+   "members": 4
   },
   {
    "months": 2,
-   "members": 9
+   "members": 13
   },
   {
    "months": 6,
-   "members": 9
+   "members": 17
   },
   {
    "months": 12,
-   "members": 14
+   "members": 32
   },
   {
    "months": 24,
-   "members": 139
+   "members": 248
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 1,
-  "milestones": 0,
-  "gifted_total": 0
+  "milestones": 2,
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "アンちゃん大好き倶楽部(仮)",
    "price": 490,
-   "confirmed_members": 46,
-   "estimated_members": 176.0
+   "confirmed_members": 70,
+   "estimated_members": 320.0
   }
  ],
  "revenue": {
-  "monthly_low": 54880,
-  "monthly_est": 54880,
-  "gift_once": 0
+  "monthly_low": 99782,
+  "monthly_est": 99782,
+  "gift_once": 312
  },
- "avg_member_chatters": 176,
+ "avg_member_chatters": 222.5,
  "partial": true,
  "finalized": false
 }

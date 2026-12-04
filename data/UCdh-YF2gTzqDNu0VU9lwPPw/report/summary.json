@@ -3,47 +3,47 @@
  "channel_id": "UCdh-YF2gTzqDNu0VU9lwPPw",
  "handle": "@ClaudeClawmark",
  "subscribers": 161000,
- "fetched_at": "2026-12-04 05:36",
- "generated_at": "2026-12-04 05:36",
+ "fetched_at": "2026-12-05 05:32",
+ "generated_at": "2026-12-05 05:32",
  "period": {
-  "from": "2026-11-04 05:36",
-  "to": "2026-12-04 05:36",
+  "from": "2026-11-05 05:32",
+  "to": "2026-12-05 05:32",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 1446,
- "members_confirmed": 577,
+ "unique_chatters": 1156,
+ "members_confirmed": 523,
  "member_classes": {
-  "known": 261,
-  "unknown": 216,
-  "gift": 100
+  "known": 240,
+  "unknown": 188,
+  "gift": 95
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 111
+   "members": 105
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 83
+   "members": 72
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 70
+   "members": 59
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 154
+   "members": 143
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 134
+   "members": 119
   },
   {
    "months": 36,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 7,
-  "rejoins": 5,
-  "milestones": 96,
-  "gift_purchases": 11,
-  "gifted_total": 104,
-  "gift_redemptions": 101
+  "new_members": 6,
+  "rejoins": 4,
+  "milestones": 78,
+  "gift_purchases": 9,
+  "gifted_total": 98,
+  "gift_redemptions": 95
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Outclaws",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 261,
+   "confirmed_members": 240,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 216.0,
-   "estimated_members": 477.0,
-   "monthly_net_confirmed": 114603,
-   "monthly_net_estimated": 209446
+   "allocated_unknown": 188.0,
+   "estimated_members": 428.0,
+   "monthly_net_confirmed": 105382,
+   "monthly_net_estimated": 187931
   }
  ],
  "revenue": {
-  "monthly_low": 209446,
-  "monthly_est": 209446,
-  "gift_once": 45665,
-  "total_low": 255112,
-  "total_est": 255112,
-  "paying_members": 477,
+  "monthly_low": 187931,
+  "monthly_est": 187931,
+  "gift_once": 43031,
+  "total_low": 230962,
+  "total_est": 230962,
+  "paying_members": 428,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,26 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "RQHKV58nT9s",
-   "start": "2026-11-04 08:06",
-   "title": "【#DistrictV2 | Day 1】Strangers Searching",
-   "kind": "配信",
-   "chatters": 633,
-   "member_chatters": 282,
-   "new_members": 1,
-   "gifted_total": 6
-  },
-  {
-   "video_id": "K-1QAle6xFs",
-   "start": "2026-11-04 17:28",
-   "title": "【DEADLOCK】idk when season ends",
-   "kind": "配信",
-   "chatters": 80,
-   "member_chatters": 54,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "mZhOwrU_zfg",
    "start": "2026-11-06 21:13",
@@ -289,7 +269,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 88,
+   "like_count": 89,
    "view_count": null
   }
  ],
@@ -301,7 +281,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 88,
+   "like_count": 89,
    "view_count": null
   }
  ],

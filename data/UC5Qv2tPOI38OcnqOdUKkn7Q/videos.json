@@ -2353,8 +2353,8 @@
    "checked_at": "2026-11-08 05:38",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796330067.133462,
-   "likes_checked_at": "2026-12-04 05:34"
+   "likes_checked_ts": 1796416240.5389972,
+   "likes_checked_at": "2026-12-05 05:30"
   },
   "EX53lV7XdtM": {
    "id": "EX53lV7XdtM",
@@ -2645,8 +2645,8 @@
    "checked_at": "2026-11-20 05:32",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796330067.133462,
-   "likes_checked_at": "2026-12-04 05:34"
+   "likes_checked_ts": 1796416240.5389972,
+   "likes_checked_at": "2026-12-05 05:30"
   },
   "yYUCvVBDzgo": {
    "id": "yYUCvVBDzgo",
@@ -2917,15 +2917,15 @@
    "start_jst": "2026-11-30 00:00",
    "duration_sec": 5764,
    "view_count": null,
-   "like_count": 56,
+   "like_count": 57,
    "live_status": "post_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-01 05:30",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796330067.133462,
-   "likes_checked_at": "2026-12-04 05:34"
+   "likes_checked_ts": 1796416240.5389972,
+   "likes_checked_at": "2026-12-05 05:30"
   },
   "R-nWHdDp99M": {
    "id": "R-nWHdDp99M",
@@ -3034,9 +3034,12 @@
   "EZElUhHeQ1o": {
    "id": "EZElUhHeQ1o",
    "title": "【 LOL 】苦悩も楽しさのひとつ。ラストチーム練習  #にじクアドラ 【にじさんじ / 千凛あゆむ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-04 20:06",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: [youtube] Private video. If the owner of this video has granted you access, please sign in. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://githu",
+   "unavailable": true,
+   "failed_since_ts": 1796416240.5389972
   },
   "2bP6ajuzMVA": {
    "id": "2bP6ajuzMVA",
@@ -3054,14 +3057,31 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "6dunkuloZjA": {
+   "id": "6dunkuloZjA",
+   "title": "【 LOL 】よっすエゴイスト姫、最後のスクリムだ #にじクアドラ【にじさんじ / 千凛あゆむ】",
+   "kind": "live",
+   "start_ts": 1796389139.003782,
+   "start_jst": "2026-12-04 21:58",
+   "duration_sec": 10976,
+   "view_count": 15719,
+   "like_count": 379,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-05 05:30",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "千凛あゆむ / Senri Ayumu【にじさんじ】",
  "channel_id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
  "handle": "@SenriAyumu_Y4T4",
- "subscribers": 124000,
- "fetched_at": "2026-12-04 20:06",
- "fetched_at_ts": 1796382398.6074336,
- "checked_from": "2026-11-27 20:06",
+ "subscribers": 125000,
+ "fetched_at": "2026-12-05 05:30",
+ "fetched_at_ts": 1796416240.5389972,
+ "checked_from": "2026-11-28 05:30",
  "initial_fetch_done": true
 }
