@@ -3,16 +3,16 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20400,
- "fetched_at": "2026-12-05 06:39",
- "generated_at": "2026-12-05 06:39",
+ "fetched_at": "2026-12-05 12:45",
+ "generated_at": "2026-12-05 12:46",
  "period": {
-  "from": "2026-11-05 06:39",
-  "to": "2026-12-05 06:39",
+  "from": "2026-11-05 12:45",
+  "to": "2026-12-05 12:45",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 4,
- "unique_chatters": 861,
+ "streams_analyzed": 26,
+ "streams_missed": 3,
+ "unique_chatters": 867,
  "members_confirmed": 196,
  "member_classes": {
   "unknown": 135,
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 15
+   "members": 14
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 23
+   "members": 24
   },
   {
    "months": 6,
@@ -332,6 +332,16 @@
    "member_chatters": 49,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ReGLz268Xlc",
+   "start": "2026-12-04 22:06",
+   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖残り6日！＃１５【 あいうらら / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 112,
+   "member_chatters": 57,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -370,18 +380,6 @@
    "members_level": "",
    "like_count": 457,
    "view_count": 14010
-  },
-  {
-   "video_id": "ReGLz268Xlc",
-   "start": "2026-12-04 00:00",
-   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖残り6日！＃１５【 あいうらら / すぺしゃりて 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 379,
-   "view_count": 9934
   }
  ],
  "members_only_content": [
@@ -587,35 +585,31 @@
     "from": "2026-12-01",
     "to": "2026-12-05"
    },
-   "streams_analyzed": 2,
-   "streams_missed": 1,
-   "unique_chatters": 158,
-   "members_confirmed": 65,
+   "streams_analyzed": 3,
+   "streams_missed": 0,
+   "unique_chatters": 194,
+   "members_confirmed": 77,
    "member_classes": {
-    "unknown": 42,
-    "known": 23
+    "unknown": 50,
+    "known": 27
    },
-   "long_term_members": 38,
+   "long_term_members": 45,
    "badges": [
     {
      "months": 0,
-     "members": 3
-    },
-    {
-     "months": 1,
-     "members": 1
+     "members": 5
     },
     {
      "months": 2,
-     "members": 7
+     "members": 10
     },
     {
      "months": 6,
-     "members": 16
+     "members": 17
     },
     {
      "months": 12,
-     "members": 38
+     "members": 45
     }
    ],
    "events": {
@@ -628,16 +622,16 @@
     {
      "tier": "うららの天界",
      "price": 490,
-     "confirmed_members": 23,
-     "estimated_members": 65.0
+     "confirmed_members": 27,
+     "estimated_members": 77.0
     }
    ],
    "revenue": {
-    "monthly_low": 20268,
-    "monthly_est": 20268,
+    "monthly_low": 24010,
+    "monthly_est": 24010,
     "gift_once": 0
    },
-   "avg_member_chatters": 50,
+   "avg_member_chatters": 52.3,
    "partial": true,
    "finalized": false
   }

@@ -3,61 +3,61 @@
  "channel_id": "UCdh-YF2gTzqDNu0VU9lwPPw",
  "handle": "@ClaudeClawmark",
  "subscribers": 161000,
- "fetched_at": "2026-12-05 05:32",
- "generated_at": "2026-12-05 05:32",
+ "fetched_at": "2026-12-05 12:41",
+ "generated_at": "2026-12-05 12:41",
  "period": {
-  "from": "2026-11-05 05:32",
-  "to": "2026-12-05 05:32",
+  "from": "2026-11-05 12:41",
+  "to": "2026-12-05 12:41",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 1156,
- "members_confirmed": 523,
+ "unique_chatters": 1220,
+ "members_confirmed": 545,
  "member_classes": {
-  "known": 240,
-  "unknown": 188,
-  "gift": 95
+  "known": 252,
+  "unknown": 194,
+  "gift": 99
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 105
+   "members": 109
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 72
+   "members": 77
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 59
+   "members": 58
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 143
+   "members": 148
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 119
+   "members": 123
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 25
+   "members": 30
   }
  ],
  "events": {
-  "new_members": 6,
-  "rejoins": 4,
-  "milestones": 78,
-  "gift_purchases": 9,
-  "gifted_total": 98,
-  "gift_redemptions": 95
+  "new_members": 8,
+  "rejoins": 5,
+  "milestones": 101,
+  "gift_purchases": 13,
+  "gifted_total": 102,
+  "gift_redemptions": 99
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Outclaws",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 240,
+   "confirmed_members": 252,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 188.0,
-   "estimated_members": 428.0,
-   "monthly_net_confirmed": 105382,
-   "monthly_net_estimated": 187931
+   "allocated_unknown": 194.0,
+   "estimated_members": 446.0,
+   "monthly_net_confirmed": 110651,
+   "monthly_net_estimated": 195835
   }
  ],
  "revenue": {
-  "monthly_low": 187931,
-  "monthly_est": 187931,
-  "gift_once": 43031,
-  "total_low": 230962,
-  "total_est": 230962,
-  "paying_members": 428,
+  "monthly_low": 195835,
+  "monthly_est": 195835,
+  "gift_once": 44787,
+  "total_low": 240622,
+  "total_est": 240622,
+  "paying_members": 446,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -257,6 +257,16 @@
    "member_chatters": 76,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "vqX2mI86pXU",
+   "start": "2026-12-05 08:56",
+   "title": "【雑談】cold",
+   "kind": "配信",
+   "chatters": 261,
+   "member_chatters": 156,
+   "new_members": 2,
+   "gifted_total": 4
   }
  ],
  "missed_streams": [
@@ -473,6 +483,71 @@
    },
    "avg_member_chatters": 111.7,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-05"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 261,
+   "members_confirmed": 156,
+   "member_classes": {
+    "known": 95,
+    "unknown": 57,
+    "gift": 4
+   },
+   "long_term_members": 108,
+   "badges": [
+    {
+     "months": 0,
+     "members": 8
+    },
+    {
+     "months": 1,
+     "members": 25
+    },
+    {
+     "months": 6,
+     "members": 15
+    },
+    {
+     "months": 12,
+     "members": 48
+    },
+    {
+     "months": 24,
+     "members": 43
+    },
+    {
+     "months": 36,
+     "members": 17
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 1,
+    "milestones": 23,
+    "gifted_total": 4
+   },
+   "tiers": [
+    {
+     "tier": "Outclaws",
+     "price": 690,
+     "confirmed_members": 95,
+     "estimated_members": 152.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 66742,
+    "monthly_est": 66742,
+    "gift_once": 1756
+   },
+   "avg_member_chatters": 156,
+   "partial": true,
    "finalized": false
   }
  ],
