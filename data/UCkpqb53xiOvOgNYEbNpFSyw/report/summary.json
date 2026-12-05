@@ -3,16 +3,16 @@
  "channel_id": "UCkpqb53xiOvOgNYEbNpFSyw",
  "handle": "@Canna_Akane",
  "subscribers": 54300,
- "fetched_at": "2026-12-05 06:33",
- "generated_at": "2026-12-05 06:33",
+ "fetched_at": "2026-12-06 06:36",
+ "generated_at": "2026-12-06 06:36",
  "period": {
-  "from": "2026-11-05 06:33",
-  "to": "2026-12-05 06:33",
+  "from": "2026-11-06 06:36",
+  "to": "2026-12-06 06:36",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 1,
- "unique_chatters": 335,
+ "unique_chatters": 338,
  "members_confirmed": 125,
  "member_classes": {
   "unknown": 91,
@@ -64,7 +64,7 @@
  "events": {
   "new_members": 2,
   "rejoins": 0,
-  "milestones": 15,
+  "milestones": 16,
   "gift_purchases": 3,
   "gifted_total": 3,
   "gift_redemptions": 3
@@ -225,6 +225,16 @@
    "kind": "配信",
    "chatters": 48,
    "member_chatters": 38,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "QeJbxATC5Ec",
+   "start": "2026-12-05 00:00",
+   "title": "【 雑談 】わんない！～定期お雑談配信～【茜音カンナ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 82,
+   "member_chatters": 51,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -470,21 +480,25 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 48,
-   "members_confirmed": 38,
+   "unique_chatters": 94,
+   "members_confirmed": 60,
    "member_classes": {
-    "known": 13,
-    "unknown": 25
+    "known": 19,
+    "unknown": 41
    },
-   "long_term_members": 32,
+   "long_term_members": 51,
    "badges": [
     {
      "months": 0,
      "members": 2
+    },
+    {
+     "months": 1,
+     "members": 1
     },
     {
      "months": 2,
@@ -492,45 +506,45 @@
     },
     {
      "months": 6,
-     "members": 3
+     "members": 5
     },
     {
      "months": 12,
-     "members": 1
+     "members": 4
     },
     {
      "months": 24,
-     "members": 2
+     "members": 6
     },
     {
      "months": 36,
-     "members": 12
+     "members": 17
     },
     {
      "months": 48,
-     "members": 17
+     "members": 24
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 0,
-    "milestones": 0,
+    "milestones": 1,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "茜音色の絆",
      "price": 490,
-     "confirmed_members": 13,
-     "estimated_members": 38.0
+     "confirmed_members": 19,
+     "estimated_members": 60.0
     }
    ],
    "revenue": {
-    "monthly_low": 11849,
-    "monthly_est": 11849,
+    "monthly_low": 18709,
+    "monthly_est": 18709,
     "gift_once": 0
    },
-   "avg_member_chatters": 38,
+   "avg_member_chatters": 44.5,
    "partial": true,
    "finalized": false
   }

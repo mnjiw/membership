@@ -3,20 +3,20 @@
  "channel_id": "UC6FprWVXuULaY9mZOcqTe4A",
  "handle": "@Amu_amane",
  "subscribers": 83100,
- "fetched_at": "2026-12-05 06:41",
- "generated_at": "2026-12-05 06:41",
+ "fetched_at": "2026-12-06 06:44",
+ "generated_at": "2026-12-06 06:44",
  "period": {
-  "from": "2026-11-05 06:41",
-  "to": "2026-12-05 06:41",
+  "from": "2026-11-06 06:44",
+  "to": "2026-12-06 06:44",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 0,
- "unique_chatters": 782,
- "members_confirmed": 214,
+ "unique_chatters": 769,
+ "members_confirmed": 213,
  "member_classes": {
+  "unknown": 83,
   "known": 99,
-  "unknown": 84,
   "gift": 31
  },
  "badges": [
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 41
+   "members": 40
   },
   {
    "months": 24,
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 16,
   "rejoins": 2,
-  "milestones": 42,
+  "milestones": 44,
   "gift_purchases": 4,
   "gifted_total": 31,
   "gift_redemptions": 31
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 99,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 84.0,
-   "estimated_members": 183.0,
+   "allocated_unknown": 83.0,
+   "estimated_members": 182.0,
    "monthly_net_confirmed": 30870,
-   "monthly_net_estimated": 57063
+   "monthly_net_estimated": 56751
   }
  ],
  "revenue": {
-  "monthly_low": 57063,
-  "monthly_est": 57063,
+  "monthly_low": 56751,
+  "monthly_est": 56751,
   "gift_once": 9666,
-  "total_low": 66729,
-  "total_est": 66729,
-  "paying_members": 183,
+  "total_low": 66417,
+  "total_est": 66417,
+  "paying_members": 182,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "gTCjoNVWcAc",
-   "start": "2026-11-05 14:35",
-   "title": "【APEX】新シーズンらしい！ソロランク！【甘音あむ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 77,
-   "member_chatters": 30,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "QnZMJS81qQM",
    "start": "2026-11-06 07:33",
@@ -266,6 +256,16 @@
    "chatters": 162,
    "member_chatters": 51,
    "new_members": 2,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "cM6VPGW9Ohs",
+   "start": "2026-12-05 00:00",
+   "title": "【APEX】お昼のソロえぺ🕺プラチナいきたいなあ【甘音あむ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 63,
+   "member_chatters": 30,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -461,17 +461,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 275,
-   "members_confirmed": 86,
+   "unique_chatters": 301,
+   "members_confirmed": 91,
    "member_classes": {
-    "known": 50,
-    "unknown": 36
+    "known": 53,
+    "unknown": 38
    },
-   "long_term_members": 43,
+   "long_term_members": 45,
    "badges": [
     {
      "months": 0,
@@ -487,37 +487,37 @@
     },
     {
      "months": 6,
-     "members": 16
-    },
-    {
-     "months": 12,
      "members": 19
     },
     {
+     "months": 12,
+     "members": 20
+    },
+    {
      "months": 24,
-     "members": 24
+     "members": 25
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
-    "milestones": 5,
+    "milestones": 7,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "あむ党",
      "price": 490,
-     "confirmed_members": 50,
-     "estimated_members": 86.0
+     "confirmed_members": 53,
+     "estimated_members": 91.0
     }
    ],
    "revenue": {
-    "monthly_low": 26816,
-    "monthly_est": 26816,
+    "monthly_low": 28375,
+    "monthly_est": 28375,
     "gift_once": 0
    },
-   "avg_member_chatters": 44,
+   "avg_member_chatters": 40.5,
    "partial": true,
    "finalized": false
   }

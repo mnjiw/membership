@@ -3,26 +3,26 @@
  "channel_id": "UCFsWaTQ7kT76jNNGeGIKNSA",
  "handle": "@Hikari_Hira",
  "subscribers": 118000,
- "fetched_at": "2026-12-05 12:43",
- "generated_at": "2026-12-05 12:43",
+ "fetched_at": "2026-12-06 06:35",
+ "generated_at": "2026-12-06 06:36",
  "period": {
-  "from": "2026-11-05 12:43",
-  "to": "2026-12-05 12:43",
+  "from": "2026-11-06 06:35",
+  "to": "2026-12-06 06:35",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 730,
- "members_confirmed": 79,
+ "unique_chatters": 789,
+ "members_confirmed": 80,
  "member_classes": {
   "unknown": 72,
-  "known": 7
+  "known": 8
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1
+   "members": 2
   },
   {
    "months": 1,
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 5
+   "members": 4
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 6
+   "members": 7
   },
   {
    "months": 36,
@@ -61,7 +61,7 @@
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 0,
@@ -74,21 +74,21 @@
    "tier": "かぶぬし",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 7,
+   "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 72.0,
-   "estimated_members": 79.0,
-   "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 24634
+   "estimated_members": 80.0,
+   "monthly_net_confirmed": 2495,
+   "monthly_net_estimated": 24945
   }
  ],
  "revenue": {
-  "monthly_low": 24634,
-  "monthly_est": 24634,
+  "monthly_low": 24945,
+  "monthly_est": 24945,
   "gift_once": 0,
-  "total_low": 24634,
-  "total_est": 24634,
-  "paying_members": 79,
+  "total_low": 24945,
+  "total_est": 24945,
+  "paying_members": 80,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -235,6 +235,16 @@
    "chatters": 109,
    "member_chatters": 27,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "5zbYJlC36Zo",
+   "start": "2026-12-05 00:00",
+   "title": "【Potato Please】どうして人は 𝑷𝒐𝒕𝒂𝒕𝒐 を剥くのか【飛良ひかり / ななしいんく】",
+   "kind": "配信",
+   "chatters": 160,
+   "member_chatters": 34,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -453,18 +463,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 173,
-   "members_confirmed": 33,
+   "unique_chatters": 282,
+   "members_confirmed": 46,
    "member_classes": {
-    "unknown": 31,
-    "known": 2
+    "unknown": 43,
+    "known": 3
    },
-   "long_term_members": 28,
+   "long_term_members": 40,
    "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
     {
      "months": 1,
      "members": 1
@@ -479,23 +493,23 @@
     },
     {
      "months": 12,
-     "members": 2
-    },
-    {
-     "months": 24,
      "members": 3
     },
     {
+     "months": 24,
+     "members": 5
+    },
+    {
      "months": 36,
-     "members": 2
+     "members": 3
     },
     {
      "months": 48,
-     "members": 21
+     "members": 29
     }
    ],
    "events": {
-    "new_members": 0,
+    "new_members": 1,
     "rejoins": 0,
     "milestones": 0,
     "gifted_total": 0
@@ -504,16 +518,16 @@
     {
      "tier": "かぶぬし",
      "price": 490,
-     "confirmed_members": 2,
-     "estimated_members": 33.0
+     "confirmed_members": 3,
+     "estimated_members": 46.0
     }
    ],
    "revenue": {
-    "monthly_low": 10290,
-    "monthly_est": 10290,
+    "monthly_low": 14344,
+    "monthly_est": 14344,
     "gift_once": 0
    },
-   "avg_member_chatters": 27.5,
+   "avg_member_chatters": 29.7,
    "partial": true,
    "finalized": false
   }

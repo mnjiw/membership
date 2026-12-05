@@ -3,71 +3,71 @@
  "channel_id": "UCP0BspO_AMEe3aQqqpo89Dg",
  "handle": "@MoonaHoshinova",
  "subscribers": 1420000,
- "fetched_at": "2026-12-05 06:31",
- "generated_at": "2026-12-05 06:31",
+ "fetched_at": "2026-12-06 06:32",
+ "generated_at": "2026-12-06 06:32",
  "period": {
-  "from": "2026-11-05 06:31",
-  "to": "2026-12-05 06:31",
+  "from": "2026-11-06 06:32",
+  "to": "2026-12-06 06:32",
   "days": 30
  },
  "streams_analyzed": 6,
  "streams_missed": 1,
- "unique_chatters": 1736,
- "members_confirmed": 241,
+ "unique_chatters": 1641,
+ "members_confirmed": 260,
  "member_classes": {
+  "unknown": 153,
   "known": 67,
-  "unknown": 154,
-  "gift": 20
+  "gift": 40
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 44
+   "members": 63
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 12
+   "members": 10
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 21
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 21
+   "members": 19
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 33
+   "members": 35
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 18
+   "members": 17
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 20
+   "members": 21
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 75
+   "members": 74
   }
  ],
  "events": {
-  "new_members": 5,
-  "rejoins": 7,
-  "milestones": 22,
-  "gift_purchases": 3,
-  "gifted_total": 20,
-  "gift_redemptions": 20
+  "new_members": 4,
+  "rejoins": 6,
+  "milestones": 20,
+  "gift_purchases": 5,
+  "gifted_total": 40,
+  "gift_redemptions": 40
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 248.2,
    "confirmed_members": 67,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 154.0,
-   "estimated_members": 221.0,
+   "allocated_unknown": 153.0,
+   "estimated_members": 220.0,
    "monthly_net_confirmed": 16628,
-   "monthly_net_estimated": 54848
+   "monthly_net_estimated": 54600
   }
  ],
  "revenue": {
-  "monthly_low": 54848,
-  "monthly_est": 54848,
-  "gift_once": 4964,
-  "total_low": 59812,
-  "total_est": 59812,
-  "paying_members": 221,
+  "monthly_low": 54600,
+  "monthly_est": 54600,
+  "gift_once": 9927,
+  "total_low": 64527,
+  "total_est": 64527,
+  "paying_members": 220,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "qT2RDWLRNJs",
-   "start": "2026-11-06 00:33",
-   "title": "【Graveyard Keeper】AAAUUURRGHHH【hololive | moona】",
-   "kind": "配信",
-   "chatters": 451,
-   "member_chatters": 86,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "bF5y4DFnXFI",
    "start": "2026-11-06 22:00",
@@ -157,6 +147,16 @@
    "member_chatters": 80,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "v3F7RkLea4s",
+   "start": "2026-12-05 00:00",
+   "title": "【Luma Island】I LIVE HERE NOW【hololive | moona】",
+   "kind": "配信",
+   "chatters": 295,
+   "member_chatters": 110,
+   "new_members": 0,
+   "gifted_total": 25
   }
  ],
  "missed_streams": [
@@ -169,7 +169,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 134,
+   "like_count": 135,
    "view_count": null
   }
  ],
@@ -181,7 +181,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 134,
+   "like_count": 135,
    "view_count": null
   }
  ],
@@ -405,6 +405,79 @@
    },
    "avg_member_chatters": 90.2,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 295,
+   "members_confirmed": 110,
+   "member_classes": {
+    "known": 25,
+    "unknown": 60,
+    "gift": 25
+   },
+   "long_term_members": 67,
+   "badges": [
+    {
+     "months": 0,
+     "members": 29
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 7
+    },
+    {
+     "months": 6,
+     "members": 5
+    },
+    {
+     "months": 12,
+     "members": 15
+    },
+    {
+     "months": 24,
+     "members": 5
+    },
+    {
+     "months": 36,
+     "members": 9
+    },
+    {
+     "months": 48,
+     "members": 38
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 25
+   },
+   "tiers": [
+    {
+     "tier": "Moonafic",
+     "price": 390,
+     "confirmed_members": 25,
+     "estimated_members": 85.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 21095,
+    "monthly_est": 21095,
+    "gift_once": 6205
+   },
+   "avg_member_chatters": 110,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,63 +3,63 @@
  "channel_id": "UC1iA6_NT4mtAcIII6ygrvCw",
  "handle": "@TodorokiHajime",
  "subscribers": 1260000,
- "fetched_at": "2026-12-05 06:27",
- "generated_at": "2026-12-05 06:27",
+ "fetched_at": "2026-12-06 06:29",
+ "generated_at": "2026-12-06 06:29",
  "period": {
-  "from": "2026-11-05 06:27",
-  "to": "2026-12-05 06:27",
+  "from": "2026-11-06 06:29",
+  "to": "2026-12-06 06:29",
   "days": 30
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 2,
- "unique_chatters": 4212,
- "members_confirmed": 1494,
+ "unique_chatters": 4309,
+ "members_confirmed": 1522,
  "member_classes": {
-  "unknown": 913,
-  "known": 374,
+  "unknown": 936,
+  "known": 379,
   "gift": 207
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 246
+   "members": 249
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 33
+   "members": 32
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 181
+   "members": 185
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 157
+   "members": 158
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 311
+   "members": 322
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 263
+   "members": 264
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 303
+   "members": 312
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 11,
   "rejoins": 8,
-  "milestones": 87,
+  "milestones": 88,
   "gift_purchases": 19,
   "gifted_total": 257,
   "gift_redemptions": 207
@@ -70,21 +70,21 @@
    "tier": "ぶんぶん部",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 374,
+   "confirmed_members": 379,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 913.0,
-   "estimated_members": 1287.0,
-   "monthly_net_confirmed": 116620,
-   "monthly_net_estimated": 401310
+   "allocated_unknown": 936.0,
+   "estimated_members": 1315.0,
+   "monthly_net_confirmed": 118179,
+   "monthly_net_estimated": 410041
   }
  ],
  "revenue": {
-  "monthly_low": 401310,
-  "monthly_est": 401310,
+  "monthly_low": 410041,
+  "monthly_est": 410041,
   "gift_once": 80137,
-  "total_low": 481447,
-  "total_est": 481447,
-  "paying_members": 1287,
+  "total_low": 490178,
+  "total_est": 490178,
+  "paying_members": 1315,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -182,6 +182,16 @@
    "member_chatters": 430,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Ff81fAtOqQ4",
+   "start": "2026-12-05 00:00",
+   "title": "【 #ホロ年末CUP2026 】コース練習！！【轟はじめ】",
+   "kind": "配信",
+   "chatters": 619,
+   "member_chatters": 357,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -206,7 +216,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ぶんぶん部",
-   "like_count": 677,
+   "like_count": 761,
    "view_count": null
   }
  ],
@@ -228,7 +238,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ぶんぶん部",
-   "like_count": 677,
+   "like_count": 761,
    "view_count": null
   }
  ],
@@ -436,6 +446,74 @@
    },
    "avg_member_chatters": 491.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 619,
+   "members_confirmed": 357,
+   "member_classes": {
+    "known": 149,
+    "unknown": 208
+   },
+   "long_term_members": 267,
+   "badges": [
+    {
+     "months": 0,
+     "members": 8
+    },
+    {
+     "months": 1,
+     "members": 7
+    },
+    {
+     "months": 2,
+     "members": 42
+    },
+    {
+     "months": 6,
+     "members": 33
+    },
+    {
+     "months": 12,
+     "members": 86
+    },
+    {
+     "months": 24,
+     "members": 71
+    },
+    {
+     "months": 36,
+     "members": 110
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ぶんぶん部",
+     "price": 490,
+     "confirmed_members": 149,
+     "estimated_members": 357.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 111319,
+    "monthly_est": 111319,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 357,
+   "partial": true,
    "finalized": false
   }
  ],

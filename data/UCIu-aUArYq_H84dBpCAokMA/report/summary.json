@@ -3,19 +3,19 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 425000,
- "fetched_at": "2026-12-05 12:46",
- "generated_at": "2026-12-05 12:46",
+ "fetched_at": "2026-12-06 06:43",
+ "generated_at": "2026-12-06 06:43",
  "period": {
-  "from": "2026-11-05 12:46",
-  "to": "2026-12-05 12:46",
+  "from": "2026-11-06 06:43",
+  "to": "2026-12-06 06:43",
   "days": 30
  },
- "streams_analyzed": 33,
- "streams_missed": 1,
- "unique_chatters": 3817,
- "members_confirmed": 361,
+ "streams_analyzed": 35,
+ "streams_missed": 0,
+ "unique_chatters": 3927,
+ "members_confirmed": 370,
  "member_classes": {
-  "unknown": 355,
+  "unknown": 364,
   "known": 6
  },
  "badges": [
@@ -47,12 +47,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 47
+   "members": 50
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 237
+   "members": 243
   }
  ],
  "events": {
@@ -71,19 +71,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 6,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 355.0,
-   "estimated_members": 361.0,
+   "allocated_unknown": 364.0,
+   "estimated_members": 370.0,
    "monthly_net_confirmed": 1871,
-   "monthly_net_estimated": 112566
+   "monthly_net_estimated": 115373
   }
  ],
  "revenue": {
-  "monthly_low": 112566,
-  "monthly_est": 112566,
+  "monthly_low": 115373,
+  "monthly_est": 115373,
   "gift_once": 0,
-  "total_low": 112566,
-  "total_est": 112566,
-  "paying_members": 361,
+  "total_low": 115373,
+  "total_est": 115373,
+  "paying_members": 370,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -421,22 +421,29 @@
    "member_chatters": 38,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
-   "video_id": "mnqghl2FM5w",
-   "start": "2026-12-04 00:00",
-   "title": "【APEX】主催者にデスボ上で踊られるレイードの渋ハルカスタム【白雪レイド/りんしゃんつかい/橘ひなの/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 329,
-   "view_count": 27710
+   "video_id": "7zTtztwTKiE",
+   "start": "2026-12-05 00:00",
+   "title": "【#ホロじゃん】昇段、そしてトップランカーへ。【白雪レイド】",
+   "kind": "配信",
+   "chatters": 320,
+   "member_chatters": 65,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "K3cbhv9aJbY",
+   "start": "2026-12-05 00:00",
+   "title": "【SF6】キズナアイ様１０周年企画 事務所対抗対戦会【白雪レイド 柊ツルギ 絲依とい vs アップランド＆upd8＆ぶいすぽ】",
+   "kind": "配信",
+   "chatters": 269,
+   "member_chatters": 98,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -639,17 +646,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 5,
-   "streams_missed": 1,
-   "unique_chatters": 1040,
-   "members_confirmed": 154,
+   "streams_analyzed": 7,
+   "streams_missed": 0,
+   "unique_chatters": 1311,
+   "members_confirmed": 194,
    "member_classes": {
-    "unknown": 152,
+    "unknown": 192,
     "known": 2
    },
-   "long_term_members": 139,
+   "long_term_members": 175,
    "badges": [
     {
      "months": 0,
@@ -661,23 +668,23 @@
     },
     {
      "months": 2,
-     "members": 4
+     "members": 7
     },
     {
      "months": 6,
-     "members": 8
+     "members": 9
     },
     {
      "months": 12,
-     "members": 20
+     "members": 23
     },
     {
      "months": 24,
-     "members": 27
+     "members": 32
     },
     {
      "months": 36,
-     "members": 92
+     "members": 120
     }
    ],
    "events": {
@@ -691,15 +698,15 @@
      "tier": "ホワ民",
      "price": 490,
      "confirmed_members": 2,
-     "estimated_members": 154.0
+     "estimated_members": 194.0
     }
    ],
    "revenue": {
-    "monthly_low": 48020,
-    "monthly_est": 48020,
+    "monthly_low": 60493,
+    "monthly_est": 60493,
     "gift_once": 0
    },
-   "avg_member_chatters": 58.8,
+   "avg_member_chatters": 65.3,
    "partial": true,
    "finalized": false
   }

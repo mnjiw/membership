@@ -3,16 +3,16 @@
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-12-05 06:40",
- "generated_at": "2026-12-05 06:41",
+ "fetched_at": "2026-12-06 06:43",
+ "generated_at": "2026-12-06 06:44",
  "period": {
-  "from": "2026-11-05 06:40",
-  "to": "2026-12-05 06:40",
+  "from": "2026-11-06 06:43",
+  "to": "2026-12-06 06:43",
   "days": 30
  },
- "streams_analyzed": 34,
- "streams_missed": 5,
- "unique_chatters": 1040,
+ "streams_analyzed": 35,
+ "streams_missed": 6,
+ "unique_chatters": 1051,
  "members_confirmed": 286,
  "member_classes": {
   "known": 75,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 120
+   "members": 119
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 23
+   "members": 24
   },
   {
    "months": 12,
@@ -59,7 +59,7 @@
  "events": {
   "new_members": 8,
   "rejoins": 4,
-  "milestones": 48,
+  "milestones": 49,
   "gift_purchases": 13,
   "gifted_total": 106,
   "gift_redemptions": 106
@@ -432,6 +432,16 @@
    "member_chatters": 50,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "o_wXyWXcSiI",
+   "start": "2026-12-05 00:00",
+   "title": "〖 Potato Please 〗 ひたすらじゃがいもと向き合う、剥くだけに 〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 110,
+   "member_chatters": 54,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -494,6 +504,18 @@
    "members_level": "心白糖 Member",
    "like_count": 35,
    "view_count": null
+  },
+  {
+   "video_id": "DP_j5v05OOo",
+   "start": "2026-12-05 00:00",
+   "title": "〖 メン限 〗 「新劇場版 銀魂 -吉原大炎上-」同時視聴配信〖 心白てと / ネオポルテ 〗",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 27,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -535,6 +557,16 @@
    "status": "members_only",
    "members_level": "心白糖 Member",
    "like_count": 35,
+   "view_count": null
+  },
+  {
+   "video_id": "DP_j5v05OOo",
+   "start": "2026-12-05 00:00",
+   "title": "〖 メン限 〗 「新劇場版 銀魂 -吉原大炎上-」同時視聴配信〖 心白てと / ネオポルテ 〗",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 27,
    "view_count": null
   }
  ],
@@ -741,17 +773,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 4,
-   "streams_missed": 0,
-   "unique_chatters": 319,
-   "members_confirmed": 101,
+   "streams_analyzed": 5,
+   "streams_missed": 1,
+   "unique_chatters": 356,
+   "members_confirmed": 109,
    "member_classes": {
-    "known": 52,
-    "unknown": 49
+    "known": 53,
+    "unknown": 56
    },
-   "long_term_members": 78,
+   "long_term_members": 82,
    "badges": [
     {
      "months": 0,
@@ -763,15 +795,15 @@
     },
     {
      "months": 2,
-     "members": 7
+     "members": 9
     },
     {
      "months": 6,
-     "members": 10
+     "members": 12
     },
     {
      "months": 12,
-     "members": 21
+     "members": 25
     },
     {
      "months": 24,
@@ -785,23 +817,23 @@
    "events": {
     "new_members": 1,
     "rejoins": 1,
-    "milestones": 2,
+    "milestones": 3,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "心白糖 Member",
      "price": 490,
-     "confirmed_members": 52,
-     "estimated_members": 101.0
+     "confirmed_members": 53,
+     "estimated_members": 109.0
     }
    ],
    "revenue": {
-    "monthly_low": 31494,
-    "monthly_est": 31494,
+    "monthly_low": 33988,
+    "monthly_est": 33988,
     "gift_once": 0
    },
-   "avg_member_chatters": 54.5,
+   "avg_member_chatters": 54.4,
    "partial": true,
    "finalized": false
   }

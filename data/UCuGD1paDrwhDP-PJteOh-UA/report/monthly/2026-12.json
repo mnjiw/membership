@@ -2,59 +2,60 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "streams_analyzed": 3,
- "streams_missed": 1,
- "unique_chatters": 198,
- "members_confirmed": 37,
+ "streams_analyzed": 5,
+ "streams_missed": 0,
+ "unique_chatters": 277,
+ "members_confirmed": 57,
  "member_classes": {
-  "unknown": 24,
-  "known": 13
+  "unknown": 34,
+  "known": 14,
+  "gift": 9
  },
- "long_term_members": 12,
+ "long_term_members": 17,
  "badges": [
   {
    "months": 0,
-   "members": 4
+   "members": 10
   },
   {
    "months": 1,
-   "members": 6
-  },
-  {
-   "months": 2,
    "members": 8
   },
   {
+   "months": 2,
+   "members": 11
+  },
+  {
    "months": 6,
-   "members": 7
+   "members": 11
   },
   {
    "months": 12,
-   "members": 12
+   "members": 17
   }
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 9
  },
  "tiers": [
   {
    "tier": "ひのぴ応援隊",
    "price": 490,
-   "confirmed_members": 13,
-   "estimated_members": 37.0
+   "confirmed_members": 14,
+   "estimated_members": 48.0
   }
  ],
  "revenue": {
-  "monthly_low": 11537,
-  "monthly_est": 11537,
-  "gift_once": 0
+  "monthly_low": 14967,
+  "monthly_est": 14967,
+  "gift_once": 2806
  },
- "avg_member_chatters": 23.3,
+ "avg_member_chatters": 26.8,
  "partial": true,
  "finalized": false
 }

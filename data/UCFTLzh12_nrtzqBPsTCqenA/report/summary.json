@@ -3,15 +3,15 @@
  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
  "handle": "@AkiRosenthal",
  "subscribers": 1040000,
- "fetched_at": "2026-12-05 12:41",
- "generated_at": "2026-12-05 12:41",
+ "fetched_at": "2026-12-06 06:18",
+ "generated_at": "2026-12-06 06:18",
  "period": {
-  "from": "2026-11-05 12:41",
-  "to": "2026-12-05 12:41",
+  "from": "2026-11-06 06:18",
+  "to": "2026-12-06 06:18",
   "days": 30
  },
  "streams_analyzed": 9,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2713,
  "members_confirmed": 915,
  "member_classes": {
@@ -184,7 +184,20 @@
    "gifted_total": 27
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "p5QP6zxhkB4",
+   "start": "2026-12-05 00:00",
+   "title": "【 ASA│Center 】１２時間で文明開化RTA🦕アキちょこARK挑戦企画！前編【ホロライブ/アキロゼ】",
+   "kind": "live",
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 6878,
+   "view_count": 222308
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -400,10 +413,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 462,
    "members_confirmed": 276,
    "member_classes": {
