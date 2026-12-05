@@ -3,20 +3,20 @@
  "channel_id": "UCRqBKoKuX30ruKAq05pCeRQ",
  "handle": "@KitakojiHisui",
  "subscribers": 332000,
- "fetched_at": "2026-12-05 05:24",
- "generated_at": "2026-12-05 05:24",
+ "fetched_at": "2026-12-06 05:28",
+ "generated_at": "2026-12-06 05:29",
  "period": {
-  "from": "2026-11-05 05:24",
-  "to": "2026-12-05 05:24",
+  "from": "2026-11-06 05:28",
+  "to": "2026-12-06 05:28",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 683,
- "members_confirmed": 172,
+ "unique_chatters": 765,
+ "members_confirmed": 186,
  "member_classes": {
-  "known": 20,
-  "unknown": 148,
+  "unknown": 161,
+  "known": 21,
   "gift": 4
  },
  "badges": [
@@ -38,11 +38,11 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 135
+   "members": 149
   }
  ],
  "events": {
-  "new_members": 3,
+  "new_members": 4,
   "rejoins": 1,
   "milestones": 7,
   "gift_purchases": 4,
@@ -55,23 +55,23 @@
    "tier": "ひみつの部屋🦈",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 19,
-   "share_of_confirmed_pct": 95.0,
-   "allocated_unknown": 140.6,
-   "estimated_members": 159.6,
-   "monthly_net_confirmed": 5925,
-   "monthly_net_estimated": 49766
+   "confirmed_members": 20,
+   "share_of_confirmed_pct": 95.2,
+   "allocated_unknown": 153.3,
+   "estimated_members": 173.3,
+   "monthly_net_confirmed": 6236,
+   "monthly_net_estimated": 54048
   },
   {
    "tier": "ひみつの部屋のクローゼット🦈",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 1,
-   "share_of_confirmed_pct": 5.0,
-   "allocated_unknown": 7.4,
-   "estimated_members": 8.4,
+   "share_of_confirmed_pct": 4.8,
+   "allocated_unknown": 7.7,
+   "estimated_members": 8.7,
    "monthly_net_confirmed": 2221,
-   "monthly_net_estimated": 18656
+   "monthly_net_estimated": 19248
   },
   {
    "tier": "わたしの部屋❇",
@@ -86,12 +86,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 54295,
-  "monthly_est": 68422,
+  "monthly_low": 58660,
+  "monthly_est": 73296,
   "gift_once": 1247,
-  "total_low": 55542,
-  "total_est": 69669,
-  "paying_members": 168,
+  "total_low": 59907,
+  "total_est": 74544,
+  "paying_members": 182,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -100,16 +100,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QCq597uQvrc",
-   "start": "2026-11-05 23:01",
-   "title": "【 スプラトゥーン3 】れんしう#にじイカ祭り2026【北小路ヒスイ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 34,
-   "member_chatters": 28,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "EVE2mxULRLM",
    "start": "2026-11-07 17:05",
@@ -229,6 +219,16 @@
    "member_chatters": 46,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Qh6Ufo0LQfk",
+   "start": "2026-12-05 18:04",
+   "title": "【 Potato Please 】じゃがいも全部剥くまでお披露目できないってよ【北小路ヒスイ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 197,
+   "member_chatters": 83,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -253,7 +253,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 37,
+   "like_count": 38,
    "view_count": null
   }
  ],
@@ -275,7 +275,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 37,
+   "like_count": 38,
    "view_count": null
   }
  ],
@@ -486,6 +486,74 @@
    },
    "avg_member_chatters": 41.9,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 197,
+   "members_confirmed": 83,
+   "member_classes": {
+    "unknown": 75,
+    "known": 8
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 77
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ひみつの部屋🦈",
+     "price": 490,
+     "confirmed_members": 7,
+     "estimated_members": 72.6
+    },
+    {
+     "tier": "ひみつの部屋のクローゼット🦈",
+     "price": 3490,
+     "confirmed_members": 1,
+     "estimated_members": 10.4
+    },
+    {
+     "tier": "わたしの部屋❇",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 27790,
+    "monthly_est": 45688,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 83,
+   "partial": true,
    "finalized": false
   }
  ],

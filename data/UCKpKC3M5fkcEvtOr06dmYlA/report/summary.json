@@ -3,66 +3,66 @@
  "channel_id": "UCKpKC3M5fkcEvtOr06dmYlA",
  "handle": "@YuQ.Wilson",
  "subscribers": 247000,
- "fetched_at": "2026-12-05 12:41",
- "generated_at": "2026-12-05 12:41",
+ "fetched_at": "2026-12-06 05:42",
+ "generated_at": "2026-12-06 05:43",
  "period": {
-  "from": "2026-11-05 12:41",
-  "to": "2026-12-05 12:41",
+  "from": "2026-11-06 05:42",
+  "to": "2026-12-06 05:42",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 2635,
- "members_confirmed": 697,
+ "unique_chatters": 2743,
+ "members_confirmed": 729,
  "member_classes": {
   "unknown": 286,
-  "known": 277,
-  "gift": 134
+  "known": 298,
+  "gift": 145
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 173
+   "members": 180
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 30
+   "members": 36
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 117
+   "members": 121
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 106
+   "members": 111
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 147
+   "members": 149
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 72
+   "members": 76
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 52
+   "members": 56
   }
  ],
  "events": {
-  "new_members": 15,
-  "rejoins": 20,
-  "milestones": 128,
-  "gift_purchases": 27,
-  "gifted_total": 187,
-  "gift_redemptions": 137
+  "new_members": 17,
+  "rejoins": 24,
+  "milestones": 170,
+  "gift_purchases": 30,
+  "gifted_total": 198,
+  "gift_redemptions": 148
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "Wilsoneers",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 277,
+   "confirmed_members": 298,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 286.0,
-   "estimated_members": 563.0,
-   "monthly_net_confirmed": 121628,
-   "monthly_net_estimated": 247208
+   "estimated_members": 584.0,
+   "monthly_net_confirmed": 130849,
+   "monthly_net_estimated": 256429
   }
  ],
  "revenue": {
-  "monthly_low": 247208,
-  "monthly_est": 247208,
-  "gift_once": 82110,
-  "total_low": 329318,
-  "total_est": 329318,
-  "paying_members": 563,
+  "monthly_low": 256429,
+  "monthly_est": 256429,
+  "gift_once": 86940,
+  "total_low": 343369,
+  "total_est": 343369,
+  "paying_members": 584,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -252,6 +252,16 @@
    "member_chatters": 311,
    "new_members": 2,
    "gifted_total": 1
+  },
+  {
+   "video_id": "7PJy8UYuqAQ",
+   "start": "2026-12-05 11:13",
+   "title": "【TREES HATE YOU】What are they going to do? Kill me?【NIJISANJI EN | Yu Q. Wilson】",
+   "kind": "配信",
+   "chatters": 512,
+   "member_chatters": 242,
+   "new_members": 2,
+   "gifted_total": 11
   }
  ],
  "missed_streams": [
@@ -488,6 +498,75 @@
    },
    "avg_member_chatters": 235.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 512,
+   "members_confirmed": 242,
+   "member_classes": {
+    "known": 155,
+    "unknown": 76,
+    "gift": 11
+   },
+   "long_term_members": 121,
+   "badges": [
+    {
+     "months": 0,
+     "members": 25
+    },
+    {
+     "months": 1,
+     "members": 16
+    },
+    {
+     "months": 2,
+     "members": 43
+    },
+    {
+     "months": 6,
+     "members": 37
+    },
+    {
+     "months": 12,
+     "members": 69
+    },
+    {
+     "months": 24,
+     "members": 26
+    },
+    {
+     "months": 36,
+     "members": 26
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 4,
+    "milestones": 42,
+    "gifted_total": 11
+   },
+   "tiers": [
+    {
+     "tier": "Wilsoneers",
+     "price": 690,
+     "confirmed_members": 155,
+     "estimated_members": 231.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 101430,
+    "monthly_est": 101430,
+    "gift_once": 4830
+   },
+   "avg_member_chatters": 242,
+   "partial": true,
    "finalized": false
   }
  ],

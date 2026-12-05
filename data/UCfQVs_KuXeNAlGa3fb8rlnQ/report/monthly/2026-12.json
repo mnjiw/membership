@@ -2,33 +2,37 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 115,
- "members_confirmed": 53,
+ "unique_chatters": 140,
+ "members_confirmed": 63,
  "member_classes": {
-  "unknown": 38,
-  "known": 15
+  "unknown": 46,
+  "known": 17
  },
- "long_term_members": 49,
+ "long_term_members": 55,
  "badges": [
   {
    "months": 0,
+   "members": 2
+  },
+  {
+   "months": 1,
    "members": 1
   },
   {
    "months": 2,
-   "members": 2
+   "members": 3
   },
   {
    "months": 6,
-   "members": 1
+   "members": 2
   },
   {
    "months": 12,
-   "members": 5
+   "members": 6
   },
   {
    "months": 24,
@@ -40,35 +44,35 @@
   },
   {
    "months": 48,
-   "members": 36
+   "members": 41
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 1,
+  "milestones": 2,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "桜ンボの箱舟",
    "price": 490,
-   "confirmed_members": 5,
-   "estimated_members": 17.7
+   "confirmed_members": 6,
+   "estimated_members": 22.2
   },
   {
    "tier": "桜SP",
    "price": 3490,
-   "confirmed_members": 10,
-   "estimated_members": 35.3
+   "confirmed_members": 11,
+   "estimated_members": 40.8
   }
  ],
  "revenue": {
-  "monthly_low": 35617,
-  "monthly_est": 83981,
+  "monthly_low": 40645,
+  "monthly_est": 97468,
   "gift_once": 0
  },
- "avg_member_chatters": 38.3,
+ "avg_member_chatters": 36.8,
  "partial": true,
  "finalized": false
 }

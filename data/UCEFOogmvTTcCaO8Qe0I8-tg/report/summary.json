@@ -3,19 +3,19 @@
  "channel_id": "UCEFOogmvTTcCaO8Qe0I8-tg",
  "handle": "@KaelixDebonair",
  "subscribers": 246000,
- "fetched_at": "2026-12-05 12:41",
- "generated_at": "2026-12-05 12:41",
+ "fetched_at": "2026-12-06 05:43",
+ "generated_at": "2026-12-06 05:44",
  "period": {
-  "from": "2026-11-05 12:41",
-  "to": "2026-12-05 12:41",
+  "from": "2026-11-06 05:43",
+  "to": "2026-12-06 05:43",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 2,
- "unique_chatters": 4821,
- "members_confirmed": 1189,
+ "unique_chatters": 4904,
+ "members_confirmed": 1184,
  "member_classes": {
-  "unknown": 1048,
+  "unknown": 1043,
   "known": 62,
   "gift": 79
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 522
+   "members": 517
   },
   {
    "months": 12,
@@ -47,19 +47,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 62,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1048.0,
-   "estimated_members": 1110.0,
+   "allocated_unknown": 1043.0,
+   "estimated_members": 1105.0,
    "monthly_net_confirmed": 27224,
-   "monthly_net_estimated": 487391
+   "monthly_net_estimated": 485195
   }
  ],
  "revenue": {
-  "monthly_low": 487391,
-  "monthly_est": 487391,
+  "monthly_low": 485195,
+  "monthly_est": 485195,
   "gift_once": 36884,
-  "total_low": 524275,
-  "total_est": 524275,
-  "paying_members": 1110,
+  "total_low": 522079,
+  "total_est": 522079,
+  "paying_members": 1105,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "OvqPKloI_Fg",
-   "start": "2026-11-05 21:56",
-   "title": "【TLOZ: OCARINA OF TIME (2026)】 i love my life 🌿 【NIJISANJI EN | Kaelix Debonair】",
-   "kind": "配信",
-   "chatters": 950,
-   "member_chatters": 456,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "BbhpBJUykM4",
    "start": "2026-11-06 10:27",
@@ -207,6 +197,26 @@
    "member_chatters": 297,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "l9aSA-1z0r4",
+   "start": "2026-12-05 11:28",
+   "title": "【Q&A】 ask me anything speedrun 【NIJISANJI EN | Kaelix Debonair】",
+   "kind": "配信",
+   "chatters": 731,
+   "member_chatters": 301,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "icWEB4sUYjM",
+   "start": "2026-12-05 18:05",
+   "title": "【GATEHOLT】 🐴 【NIJISANJI EN | Kaelix Debonair】",
+   "kind": "配信",
+   "chatters": 468,
+   "member_chatters": 242,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -219,7 +229,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 339,
+   "like_count": 340,
    "view_count": null
   },
   {
@@ -231,7 +241,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 364,
+   "like_count": 367,
    "view_count": null
   }
  ],
@@ -243,7 +253,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 339,
+   "like_count": 340,
    "view_count": null
   },
   {
@@ -253,7 +263,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 364,
+   "like_count": 367,
    "view_count": null
   }
  ],
@@ -405,6 +415,54 @@
    },
    "avg_member_chatters": 365.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 1,
+   "unique_chatters": 1019,
+   "members_confirmed": 412,
+   "member_classes": {
+    "unknown": 390,
+    "known": 22
+   },
+   "long_term_members": 259,
+   "badges": [
+    {
+     "months": 0,
+     "members": 153
+    },
+    {
+     "months": 12,
+     "members": 259
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "Debonheir Royale",
+     "price": 690,
+     "confirmed_members": 22,
+     "estimated_members": 412.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 180905,
+    "monthly_est": 180905,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 271.5,
+   "partial": true,
    "finalized": false
   }
  ],

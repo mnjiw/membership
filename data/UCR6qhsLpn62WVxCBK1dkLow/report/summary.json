@@ -3,26 +3,71 @@
  "channel_id": "UCR6qhsLpn62WVxCBK1dkLow",
  "handle": "@EnnaAlouette",
  "subscribers": 644000,
- "fetched_at": "2026-12-05 12:40",
- "generated_at": "2026-12-05 12:40",
+ "fetched_at": "2026-12-06 05:41",
+ "generated_at": "2026-12-06 05:41",
  "period": {
-  "from": "2026-11-05 12:40",
-  "to": "2026-12-05 12:40",
+  "from": "2026-11-06 05:41",
+  "to": "2026-12-06 05:41",
   "days": 30
  },
- "streams_analyzed": 0,
+ "streams_analyzed": 1,
  "streams_missed": 0,
- "unique_chatters": 0,
- "members_confirmed": 0,
- "member_classes": {},
- "badges": [],
+ "unique_chatters": 537,
+ "members_confirmed": 209,
+ "member_classes": {
+  "known": 93,
+  "unknown": 104,
+  "gift": 12
+ },
+ "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 12
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 2
+  },
+  {
+   "months": 2,
+   "label": "2ヶ月",
+   "members": 8
+  },
+  {
+   "months": 6,
+   "label": "6ヶ月",
+   "members": 11
+  },
+  {
+   "months": 12,
+   "label": "1年",
+   "members": 28
+  },
+  {
+   "months": 24,
+   "label": "2年",
+   "members": 32
+  },
+  {
+   "months": 36,
+   "label": "3年",
+   "members": 44
+  },
+  {
+   "months": 48,
+   "label": "4年",
+   "members": 72
+  }
+ ],
  "events": {
-  "new_members": 0,
-  "rejoins": 0,
-  "milestones": 0,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "new_members": 4,
+  "rejoins": 6,
+  "milestones": 42,
+  "gift_purchases": 5,
+  "gifted_total": 13,
+  "gift_redemptions": 13
  },
  "tiers_configured": true,
  "tiers": [
@@ -30,21 +75,21 @@
    "tier": "Aloupeeps ♡",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 0,
-   "share_of_confirmed_pct": "",
-   "allocated_unknown": 0.0,
-   "estimated_members": 0.0,
-   "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 0
+   "confirmed_members": 93,
+   "share_of_confirmed_pct": 100.0,
+   "allocated_unknown": 104.0,
+   "estimated_members": 197.0,
+   "monthly_net_confirmed": 40835,
+   "monthly_net_estimated": 86501
   }
  ],
  "revenue": {
-  "monthly_low": 0,
-  "monthly_est": 0,
-  "gift_once": 0,
-  "total_low": 0,
-  "total_est": 0,
-  "paying_members": 0,
+  "monthly_low": 86501,
+  "monthly_est": 86501,
+  "gift_once": 5708,
+  "total_low": 92209,
+  "total_est": 92209,
+  "paying_members": 197,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -52,7 +97,18 @@
   "currency": "JPY",
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
- "streams": [],
+ "streams": [
+  {
+   "video_id": "SeoNv-UjoU8",
+   "start": "2026-12-05 10:02",
+   "title": "♡ hi aloupeeps i missed everybody !! (short zatsu) ♡",
+   "kind": "配信",
+   "chatters": 537,
+   "member_chatters": 209,
+   "new_members": 4,
+   "gifted_total": 13
+  }
+ ],
  "missed_streams": [],
  "members_only_content": [],
  "history": [
@@ -203,9 +259,82 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-11-08 05:39"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 537,
+   "members_confirmed": 209,
+   "member_classes": {
+    "known": 93,
+    "unknown": 104,
+    "gift": 12
+   },
+   "long_term_members": 176,
+   "badges": [
+    {
+     "months": 0,
+     "members": 12
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 8
+    },
+    {
+     "months": 6,
+     "members": 11
+    },
+    {
+     "months": 12,
+     "members": 28
+    },
+    {
+     "months": 24,
+     "members": 32
+    },
+    {
+     "months": 36,
+     "members": 44
+    },
+    {
+     "months": 48,
+     "members": 72
+    }
+   ],
+   "events": {
+    "new_members": 4,
+    "rejoins": 6,
+    "milestones": 42,
+    "gifted_total": 13
+   },
+   "tiers": [
+    {
+     "tier": "Aloupeeps ♡",
+     "price": 690,
+     "confirmed_members": 93,
+     "estimated_members": 197.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 86501,
+    "monthly_est": 86501,
+    "gift_once": 5708
+   },
+   "avg_member_chatters": 209,
+   "partial": true,
+   "finalized": false
   }
  ],
- "no_streams": true,
+ "no_streams": false,
  "membership": true,
  "price_history": [
   {

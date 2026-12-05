@@ -1535,8 +1535,8 @@
    "was_public_when_live": false,
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796416361.0681963,
-   "likes_checked_at": "2026-12-05 05:32"
+   "likes_checked_ts": 1796503374.304381,
+   "likes_checked_at": "2026-12-06 05:42"
   },
   "DbCXo38gH0w": {
    "id": "DbCXo38gH0w",
@@ -1711,9 +1711,21 @@
   "9ukzGoYC9KM": {
    "id": "9ukzGoYC9KM",
    "title": "good morning",
-   "status": "live_now",
+   "kind": "live",
+   "start_ts": 1796439558.420883,
+   "start_jst": "2026-12-05 11:59",
+   "duration_sec": 7480,
+   "view_count": 6117,
+   "like_count": 488,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-06 05:43",
+   "info_limited": true,
    "seen_live_at": "2026-12-05 12:41",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "start_from_chat": true,
+   "status": "ok"
   },
   "AMwJMdb6Jqs": {
    "id": "AMwJMdb6Jqs",
@@ -1723,23 +1735,40 @@
    "start_jst": "2026-12-05 10:03",
    "duration_sec": 4188,
    "view_count": null,
-   "like_count": 164,
+   "like_count": 190,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-05 12:41",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796442068.8290913,
-   "likes_checked_at": "2026-12-05 12:41"
+   "likes_checked_ts": 1796503374.304381,
+   "likes_checked_at": "2026-12-06 05:42"
+  },
+  "GtmUJr1KLYE": {
+   "id": "GtmUJr1KLYE",
+   "title": "【GATEHOLT】 ft. BY THE BEAT 【NIJISANJI EN | Zeal Ginjoka】",
+   "kind": "live",
+   "start_ts": 1796461331.4695451,
+   "start_jst": "2026-12-05 18:02",
+   "duration_sec": 11940,
+   "view_count": 10248,
+   "like_count": 679,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-06 05:42",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Zeal Ginjoka【NIJISANJI EN】",
  "channel_id": "UClMYGvekJOb51eBOCK-d4Dw",
  "handle": "@ZealGinjoka",
  "subscribers": 192000,
- "fetched_at": "2026-12-05 12:41",
- "fetched_at_ts": 1796442068.8290913,
- "checked_from": "2026-11-28 12:41",
+ "fetched_at": "2026-12-06 05:42",
+ "fetched_at_ts": 1796503374.304381,
+ "checked_from": "2026-11-29 05:42",
  "initial_fetch_done": true
 }

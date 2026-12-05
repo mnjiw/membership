@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 513,
- "members_confirmed": 166,
+ "unique_chatters": 596,
+ "members_confirmed": 189,
  "member_classes": {
-  "unknown": 147,
-  "known": 19
+  "unknown": 164,
+  "known": 20,
+  "gift": 5
  },
- "long_term_members": 127,
+ "long_term_members": 141,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 10
   },
   {
    "months": 1,
@@ -28,41 +29,41 @@
   },
   {
    "months": 6,
-   "members": 13
+   "members": 17
   },
   {
    "months": 12,
-   "members": 45
+   "members": 53
   },
   {
    "months": 24,
-   "members": 36
+   "members": 38
   },
   {
    "months": 36,
-   "members": 46
+   "members": 50
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 2,
   "milestones": 1,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "ブリーダー(仮)",
    "price": 490,
-   "confirmed_members": 19,
-   "estimated_members": 166.0
+   "confirmed_members": 20,
+   "estimated_members": 184.0
   }
  ],
  "revenue": {
-  "monthly_low": 51762,
-  "monthly_est": 51762,
-  "gift_once": 0
+  "monthly_low": 57375,
+  "monthly_est": 57375,
+  "gift_once": 1559
  },
- "avg_member_chatters": 97,
+ "avg_member_chatters": 103.4,
  "partial": true,
  "finalized": false
 }

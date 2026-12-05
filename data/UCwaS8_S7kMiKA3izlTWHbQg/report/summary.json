@@ -3,21 +3,21 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 480000,
- "fetched_at": "2026-12-05 05:31",
- "generated_at": "2026-12-05 05:32",
+ "fetched_at": "2026-12-06 05:42",
+ "generated_at": "2026-12-06 05:42",
  "period": {
-  "from": "2026-11-05 05:31",
-  "to": "2026-12-05 05:31",
+  "from": "2026-11-06 05:42",
+  "to": "2026-12-06 05:42",
   "days": 30
  },
- "streams_analyzed": 22,
- "streams_missed": 3,
- "unique_chatters": 1413,
- "members_confirmed": 293,
+ "streams_analyzed": 23,
+ "streams_missed": 2,
+ "unique_chatters": 1485,
+ "members_confirmed": 294,
  "member_classes": {
   "known": 62,
   "unknown": 97,
-  "gift": 134
+  "gift": 135
  },
  "badges": [
   {
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 7
+   "members": 8
   },
   {
    "months": 2,
@@ -54,10 +54,10 @@
  "events": {
   "new_members": 5,
   "rejoins": 6,
-  "milestones": 34,
-  "gift_purchases": 20,
-  "gifted_total": 134,
-  "gift_redemptions": 134
+  "milestones": 35,
+  "gift_purchases": 21,
+  "gifted_total": 135,
+  "gift_redemptions": 135
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 49579,
   "monthly_est": 49579,
-  "gift_once": 41784,
-  "total_low": 91363,
-  "total_est": 91363,
+  "gift_once": 42095,
+  "total_low": 91675,
+  "total_est": 91675,
   "paying_members": 159,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -307,21 +307,19 @@
    "member_chatters": 18,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "VNb3zskDHp8",
+   "start": "2026-12-05 16:02",
+   "title": "The Legend of Zelda: Breath of the Wild - FIRST PLAYTHROUGH【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 177,
+   "member_chatters": 38,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "7V2UXGOUXqM",
-   "start": "2026-11-05 21:04",
-   "title": "Membaship strim!! This Gamers Got Work To Do【Maria Marionette | NIJISANJI EN】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 17,
-   "view_count": null
-  },
   {
    "video_id": "4Q8m--2NpIE",
    "start": "2026-11-11 21:02",
@@ -348,16 +346,6 @@
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "7V2UXGOUXqM",
-   "start": "2026-11-05 21:04",
-   "title": "Membaship strim!! This Gamers Got Work To Do【Maria Marionette | NIJISANJI EN】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 17,
-   "view_count": null
-  },
   {
    "video_id": "4Q8m--2NpIE",
    "start": "2026-11-11 21:02",
@@ -581,64 +569,64 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 237,
-   "members_confirmed": 64,
+   "unique_chatters": 349,
+   "members_confirmed": 78,
    "member_classes": {
-    "unknown": 26,
-    "known": 27,
-    "gift": 11
+    "unknown": 34,
+    "known": 32,
+    "gift": 12
    },
-   "long_term_members": 39,
+   "long_term_members": 49,
    "badges": [
     {
      "months": 0,
-     "members": 17
+     "members": 18
     },
     {
      "months": 1,
-     "members": 1
-    },
-    {
-     "months": 2,
-     "members": 5
-    },
-    {
-     "months": 6,
      "members": 2
     },
     {
+     "months": 2,
+     "members": 6
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
      "months": 12,
-     "members": 12
+     "members": 15
     },
     {
      "months": 24,
-     "members": 27
+     "members": 34
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 2,
-    "milestones": 4,
-    "gifted_total": 11
+    "milestones": 5,
+    "gifted_total": 12
    },
    "tiers": [
     {
      "tier": "The Dollhouse",
      "price": 490,
-     "confirmed_members": 27,
-     "estimated_members": 53.0
+     "confirmed_members": 32,
+     "estimated_members": 66.0
     }
    ],
    "revenue": {
-    "monthly_low": 16526,
-    "monthly_est": 16526,
-    "gift_once": 3430
+    "monthly_low": 20580,
+    "monthly_est": 20580,
+    "gift_once": 3742
    },
-   "avg_member_chatters": 29.7,
+   "avg_member_chatters": 31.8,
    "partial": true,
    "finalized": false
   }

@@ -3,56 +3,56 @@
  "channel_id": "UCv1fFr156jc65EMiLbaLImw",
  "handle": "@KenmochiToya",
  "subscribers": 1260000,
- "fetched_at": "2026-12-05 05:18",
- "generated_at": "2026-12-05 05:18",
+ "fetched_at": "2026-12-06 05:18",
+ "generated_at": "2026-12-06 05:20",
  "period": {
-  "from": "2026-11-05 05:18",
-  "to": "2026-12-05 05:18",
+  "from": "2026-11-06 05:18",
+  "to": "2026-12-06 05:18",
   "days": 30
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 7,
  "streams_missed": 0,
- "unique_chatters": 9744,
- "members_confirmed": 3507,
+ "unique_chatters": 10752,
+ "members_confirmed": 3665,
  "member_classes": {
-  "unknown": 3413,
+  "unknown": 3570,
   "known": 87,
-  "gift": 7
+  "gift": 8
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 184
+   "members": 183
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 65
+   "members": 72
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 339
+   "members": 352
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 400
+   "members": 411
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2519
+   "members": 2647
   }
  ],
  "events": {
   "new_members": 39,
   "rejoins": 20,
   "milestones": 0,
-  "gift_purchases": 3,
-  "gifted_total": 7,
-  "gift_redemptions": 7
+  "gift_purchases": 4,
+  "gifted_total": 8,
+  "gift_redemptions": 8
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 87,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3413.0,
-   "estimated_members": 3500.0,
+   "allocated_unknown": 3570.0,
+   "estimated_members": 3657.0,
    "monthly_net_confirmed": 27128,
-   "monthly_net_estimated": 1091364
+   "monthly_net_estimated": 1140319
   }
  ],
  "revenue": {
-  "monthly_low": 1091364,
-  "monthly_est": 1091364,
-  "gift_once": 2183,
-  "total_low": 1093546,
-  "total_est": 1093546,
-  "paying_members": 3500,
+  "monthly_low": 1140319,
+  "monthly_est": 1140319,
+  "gift_once": 2495,
+  "total_low": 1142814,
+  "total_est": 1142814,
+  "paying_members": 3657,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -142,6 +142,16 @@
    "member_chatters": 1331,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "93wJTw837GI",
+   "start": "2026-12-05 22:01",
+   "title": "剣持 vs 周央サンゴ",
+   "kind": "配信",
+   "chatters": 2701,
+   "member_chatters": 1131,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [],
@@ -335,59 +345,60 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 2964,
-   "members_confirmed": 1331,
+   "unique_chatters": 4669,
+   "members_confirmed": 1832,
    "member_classes": {
-    "unknown": 1308,
-    "known": 23
+    "unknown": 1803,
+    "known": 28,
+    "gift": 1
    },
-   "long_term_members": 943,
+   "long_term_members": 1332,
    "badges": [
     {
      "months": 0,
-     "members": 70
+     "members": 81
     },
     {
      "months": 1,
-     "members": 30
+     "members": 43
     },
     {
      "months": 2,
-     "members": 119
+     "members": 159
     },
     {
      "months": 6,
-     "members": 169
+     "members": 217
     },
     {
      "months": 12,
-     "members": 943
+     "members": 1332
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 0
+    "gifted_total": 1
    },
    "tiers": [
     {
      "tier": "虚空教",
      "price": 490,
-     "confirmed_members": 23,
-     "estimated_members": 1331.0
+     "confirmed_members": 28,
+     "estimated_members": 1831.0
     }
    ],
    "revenue": {
-    "monthly_low": 415030,
-    "monthly_est": 415030,
-    "gift_once": 0
+    "monthly_low": 570939,
+    "monthly_est": 570939,
+    "gift_once": 312
    },
-   "avg_member_chatters": 1331,
+   "avg_member_chatters": 1231,
    "partial": true,
    "finalized": false
   }

@@ -2,59 +2,67 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 155,
- "members_confirmed": 74,
+ "unique_chatters": 404,
+ "members_confirmed": 179,
  "member_classes": {
-  "unknown": 65,
-  "known": 9
+  "unknown": 161,
+  "known": 18
  },
- "long_term_members": 71,
+ "long_term_members": 162,
  "badges": [
   {
-   "months": 6,
-   "members": 3
+   "months": 0,
+   "members": 2
   },
   {
-   "months": 12,
-   "members": 6
-  },
-  {
-   "months": 24,
+   "months": 2,
    "members": 5
   },
   {
+   "months": 6,
+   "members": 10
+  },
+  {
+   "months": 12,
+   "members": 27
+  },
+  {
+   "months": 24,
+   "members": 15
+  },
+  {
    "months": 36,
-   "members": 18
+   "members": 39
   },
   {
    "months": 48,
-   "members": 42
+   "members": 81
   }
  ],
  "events": {
-  "new_members": 0,
-  "rejoins": 0,
-  "milestones": 0,
+  "new_members": 2,
+  "rejoins": 2,
+  "milestones": 1,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "かるたっこ",
    "price": 490,
-   "confirmed_members": 9,
-   "estimated_members": 74.0
+   "confirmed_members": 18,
+   "estimated_members": 179.0
   }
  ],
  "revenue": {
-  "monthly_low": 23075,
-  "monthly_est": 23075,
+  "monthly_low": 55815,
+  "monthly_est": 55815,
   "gift_once": 0
  },
- "avg_member_chatters": 74,
+ "avg_member_chatters": 118,
  "partial": true,
  "finalized": false
 }

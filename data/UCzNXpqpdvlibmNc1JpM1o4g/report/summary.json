@@ -3,19 +3,19 @@
  "channel_id": "UCzNXpqpdvlibmNc1JpM1o4g",
  "handle": "@Lunlun_nijisanji",
  "subscribers": 930000,
- "fetched_at": "2026-12-05 05:28",
- "generated_at": "2026-12-05 05:28",
+ "fetched_at": "2026-12-06 05:37",
+ "generated_at": "2026-12-06 05:37",
  "period": {
-  "from": "2026-11-05 05:28",
-  "to": "2026-12-05 05:28",
+  "from": "2026-11-06 05:37",
+  "to": "2026-12-06 05:37",
   "days": 30
  },
  "streams_analyzed": 25,
  "streams_missed": 1,
- "unique_chatters": 8071,
- "members_confirmed": 1604,
+ "unique_chatters": 8094,
+ "members_confirmed": 1607,
  "member_classes": {
-  "unknown": 1205,
+  "unknown": 1208,
   "known": 384,
   "gift": 15
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 164
+   "members": 163
   },
   {
    "months": 6,
@@ -43,18 +43,18 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 525
+   "members": 524
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 628
+   "members": 633
   }
  ],
  "events": {
   "new_members": 12,
   "rejoins": 8,
-  "milestones": 119,
+  "milestones": 120,
   "gift_purchases": 2,
   "gifted_total": 15,
   "gift_redemptions": 15
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 384,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1205.0,
-   "estimated_members": 1589.0,
+   "allocated_unknown": 1208.0,
+   "estimated_members": 1592.0,
    "monthly_net_confirmed": 119738,
-   "monthly_net_estimated": 495479
+   "monthly_net_estimated": 496415
   }
  ],
  "revenue": {
-  "monthly_low": 495479,
-  "monthly_est": 495479,
+  "monthly_low": 496415,
+  "monthly_est": 496415,
   "gift_once": 4677,
-  "total_low": 500156,
-  "total_est": 500156,
-  "paying_members": 1589,
+  "total_low": 501092,
+  "total_est": 501092,
+  "paying_members": 1592,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Qm3XAyMWy7Y",
-   "start": "2026-11-05 22:59",
-   "title": "【スプラトゥーン３】#獣量級WIN ライドオン【ルンルン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 433,
-   "member_chatters": 257,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "751rruoqFrY",
    "start": "2026-11-07 17:04",
@@ -337,6 +327,16 @@
    "member_chatters": 382,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "PuHFDTdxEJg",
+   "start": "2026-12-05 13:02",
+   "title": "【REPO】大秘宝を集めます！！！！【でびでび・でびる　黒井しば　ルンルン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 428,
+   "member_chatters": 219,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -349,7 +349,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 566,
+   "like_count": 567,
    "view_count": null
   }
  ],
@@ -361,7 +361,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 566,
+   "like_count": 567,
    "view_count": null
   }
  ],
@@ -563,21 +563,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 1974,
-   "members_confirmed": 714,
+   "unique_chatters": 2189,
+   "members_confirmed": 779,
    "member_classes": {
-    "known": 198,
-    "unknown": 516
+    "known": 217,
+    "unknown": 562
    },
-   "long_term_members": 525,
+   "long_term_members": 578,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 15
     },
     {
      "months": 1,
@@ -585,41 +585,41 @@
     },
     {
      "months": 2,
-     "members": 63
+     "members": 69
     },
     {
      "months": 6,
-     "members": 104
+     "members": 108
     },
     {
      "months": 12,
-     "members": 232
+     "members": 254
     },
     {
      "months": 24,
-     "members": 293
+     "members": 324
     }
    ],
    "events": {
     "new_members": 5,
     "rejoins": 0,
-    "milestones": 19,
+    "milestones": 20,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "おちょまだち",
      "price": 490,
-     "confirmed_members": 198,
-     "estimated_members": 714.0
+     "confirmed_members": 217,
+     "estimated_members": 779.0
     }
    ],
    "revenue": {
-    "monthly_low": 222638,
-    "monthly_est": 222638,
+    "monthly_low": 242906,
+    "monthly_est": 242906,
     "gift_once": 0
    },
-   "avg_member_chatters": 446.5,
+   "avg_member_chatters": 370.7,
    "partial": true,
    "finalized": false
   }

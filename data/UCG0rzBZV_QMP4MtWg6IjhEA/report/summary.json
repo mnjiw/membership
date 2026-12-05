@@ -3,71 +3,71 @@
  "channel_id": "UCG0rzBZV_QMP4MtWg6IjhEA",
  "handle": "@ShuYamino",
  "subscribers": 985000,
- "fetched_at": "2026-12-05 05:31",
- "generated_at": "2026-12-05 05:31",
+ "fetched_at": "2026-12-06 05:41",
+ "generated_at": "2026-12-06 05:42",
  "period": {
-  "from": "2026-11-05 05:31",
-  "to": "2026-12-05 05:31",
+  "from": "2026-11-06 05:41",
+  "to": "2026-12-06 05:41",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 4085,
- "members_confirmed": 1299,
+ "unique_chatters": 2546,
+ "members_confirmed": 919,
  "member_classes": {
-  "unknown": 623,
-  "known": 376,
-  "gift": 300
+  "known": 306,
+  "unknown": 466,
+  "gift": 147
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 339
+   "members": 189
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 25
+   "members": 22
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 60
+   "members": 46
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 63
+   "members": 52
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 114
+   "members": 85
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 129
+   "members": 90
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 156
+   "members": 120
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 413
+   "members": 315
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 17,
-  "milestones": 245,
-  "gift_purchases": 35,
-  "gifted_total": 303,
-  "gift_redemptions": 302
+  "new_members": 15,
+  "rejoins": 14,
+  "milestones": 92,
+  "gift_purchases": 27,
+  "gifted_total": 148,
+  "gift_redemptions": 147
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,21 +75,21 @@
    "tier": "Yaminions",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 376,
+   "confirmed_members": 306,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 623.0,
-   "estimated_members": 999.0,
-   "monthly_net_confirmed": 117244,
-   "monthly_net_estimated": 311506
+   "allocated_unknown": 466.0,
+   "estimated_members": 772.0,
+   "monthly_net_confirmed": 95416,
+   "monthly_net_estimated": 240724
   }
  ],
  "revenue": {
-  "monthly_low": 311506,
-  "monthly_est": 311506,
-  "gift_once": 94481,
-  "total_low": 405987,
-  "total_est": 405987,
-  "paying_members": 999,
+  "monthly_low": 240724,
+  "monthly_est": 240724,
+  "gift_once": 46149,
+  "total_low": 286873,
+  "total_est": 286873,
+  "paying_members": 772,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,26 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "xydjuEKQiWs",
-   "start": "2026-11-05 20:59",
-   "title": "NEW OUTFIT #ShuYaminoClothingPieces",
-   "kind": "配信",
-   "chatters": 2388,
-   "member_chatters": 814,
-   "new_members": 2,
-   "gifted_total": 160
-  },
-  {
-   "video_id": "M9bKUN3x7yY",
-   "start": "2026-11-05 22:15",
-   "title": "【#にじイカ祭り2026】きょうも！！！！！！！！【闇ノシュウ | NIJISANJI EN】",
-   "kind": "配信",
-   "chatters": 337,
-   "member_chatters": 208,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "aHP74aD47Lc",
    "start": "2026-11-06 14:10",
@@ -287,6 +267,16 @@
    "member_chatters": 196,
    "new_members": 2,
    "gifted_total": 20
+  },
+  {
+   "video_id": "ZI3DHsvMbg8",
+   "start": "2026-12-05 18:03",
+   "title": "【#5】MOTHER3、なぞの仮面がきになるので【NIJISANJI EN | 闇ノシュウ】",
+   "kind": "配信",
+   "chatters": 201,
+   "member_chatters": 142,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -299,7 +289,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 347,
+   "like_count": 348,
    "view_count": null
   }
  ],
@@ -311,7 +301,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 347,
+   "like_count": 348,
    "view_count": null
   }
  ],
@@ -535,6 +525,79 @@
    },
    "avg_member_chatters": 232.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 201,
+   "members_confirmed": 142,
+   "member_classes": {
+    "unknown": 75,
+    "known": 62,
+    "gift": 5
+   },
+   "long_term_members": 112,
+   "badges": [
+    {
+     "months": 0,
+     "members": 10
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 10
+    },
+    {
+     "months": 6,
+     "members": 7
+    },
+    {
+     "months": 12,
+     "members": 20
+    },
+    {
+     "months": 24,
+     "members": 17
+    },
+    {
+     "months": 36,
+     "members": 12
+    },
+    {
+     "months": 48,
+     "members": 63
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 4,
+    "gifted_total": 5
+   },
+   "tiers": [
+    {
+     "tier": "Yaminions",
+     "price": 490,
+     "confirmed_members": 62,
+     "estimated_members": 137.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 42719,
+    "monthly_est": 42719,
+    "gift_once": 1559
+   },
+   "avg_member_chatters": 142,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,37 +3,37 @@
  "channel_id": "UC9V3Y3_uzU5e-usObb6IE1w",
  "handle": "@HoshikawaSara",
  "subscribers": 1220000,
- "fetched_at": "2026-12-05 05:23",
- "generated_at": "2026-12-05 05:23",
+ "fetched_at": "2026-12-06 05:26",
+ "generated_at": "2026-12-06 05:28",
  "period": {
-  "from": "2026-11-05 05:23",
-  "to": "2026-12-05 05:23",
+  "from": "2026-11-06 05:26",
+  "to": "2026-12-06 05:26",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 9758,
- "members_confirmed": 1816,
+ "unique_chatters": 9955,
+ "members_confirmed": 1828,
  "member_classes": {
-  "known": 240,
-  "unknown": 1546,
+  "known": 245,
+  "unknown": 1553,
   "gift": 30
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 96
+   "members": 97
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 26
+   "members": 28
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 141
+   "members": 144
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 875
+   "members": 880
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 115
+   "members": 116
   },
   {
    "months": 36,
@@ -72,9 +72,9 @@
   }
  ],
  "events": {
-  "new_members": 32,
-  "rejoins": 39,
-  "milestones": 63,
+  "new_members": 35,
+  "rejoins": 40,
+  "milestones": 64,
   "gift_purchases": 8,
   "gifted_total": 31,
   "gift_redemptions": 30
@@ -85,21 +85,21 @@
    "tier": "星くずたち",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 240,
+   "confirmed_members": 245,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1546.0,
-   "estimated_members": 1786.0,
-   "monthly_net_confirmed": 74836,
-   "monthly_net_estimated": 556907
+   "allocated_unknown": 1553.0,
+   "estimated_members": 1798.0,
+   "monthly_net_confirmed": 76395,
+   "monthly_net_estimated": 560649
   }
  ],
  "revenue": {
-  "monthly_low": 556907,
-  "monthly_est": 556907,
+  "monthly_low": 560649,
+  "monthly_est": 560649,
   "gift_once": 9666,
-  "total_low": 566574,
-  "total_est": 566574,
-  "paying_members": 1786,
+  "total_low": 570315,
+  "total_est": 570315,
+  "paying_members": 1798,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -297,6 +297,16 @@
    "member_chatters": 658,
    "new_members": 2,
    "gifted_total": 3
+  },
+  {
+   "video_id": "cEFYz5JYDvE",
+   "start": "2026-12-05 13:01",
+   "title": "【魔法少女ノ魔女裁判】完全初見！まのさばやるぞおおおおおおおおおおおおおおお！#6【星川サラ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 977,
+   "member_chatters": 225,
+   "new_members": 3,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -569,6 +579,86 @@
    },
    "avg_member_chatters": 381.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-06"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 977,
+   "members_confirmed": 225,
+   "member_classes": {
+    "unknown": 179,
+    "known": 46
+   },
+   "long_term_members": 179,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 1,
+     "members": 5
+    },
+    {
+     "months": 2,
+     "members": 16
+    },
+    {
+     "months": 6,
+     "members": 21
+    },
+    {
+     "months": 12,
+     "members": 101
+    },
+    {
+     "months": 24,
+     "members": 29
+    },
+    {
+     "months": 36,
+     "members": 14
+    },
+    {
+     "months": 48,
+     "members": 3
+    },
+    {
+     "months": 60,
+     "members": 16
+    },
+    {
+     "months": 72,
+     "members": 16
+    }
+   ],
+   "events": {
+    "new_members": 3,
+    "rejoins": 1,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "星くずたち",
+     "price": 490,
+     "confirmed_members": 46,
+     "estimated_members": 225.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 70159,
+    "monthly_est": 70159,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 225,
+   "partial": true,
    "finalized": false
   }
  ],

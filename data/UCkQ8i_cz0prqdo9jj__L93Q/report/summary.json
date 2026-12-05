@@ -3,27 +3,27 @@
  "channel_id": "UCkQ8i_cz0prqdo9jj__L93Q",
  "handle": "@SakayoriSoma",
  "subscribers": 296000,
- "fetched_at": "2026-12-05 05:29",
- "generated_at": "2026-12-05 05:29",
+ "fetched_at": "2026-12-06 05:38",
+ "generated_at": "2026-12-06 05:39",
  "period": {
-  "from": "2026-11-05 05:29",
-  "to": "2026-12-05 05:29",
+  "from": "2026-11-06 05:38",
+  "to": "2026-12-06 05:38",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 2784,
- "members_confirmed": 600,
+ "unique_chatters": 2841,
+ "members_confirmed": 604,
  "member_classes": {
-  "known": 44,
-  "unknown": 551,
+  "unknown": 556,
+  "known": 43,
   "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 44
+   "members": 46
   },
   {
    "months": 1,
@@ -33,22 +33,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 120
+   "members": 119
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 103
+   "members": 104
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 303
+   "members": 305
   }
  ],
  "events": {
-  "new_members": 18,
-  "rejoins": 13,
+  "new_members": 17,
+  "rejoins": 12,
   "milestones": 0,
   "gift_purchases": 1,
   "gifted_total": 5,
@@ -60,21 +60,21 @@
    "tier": "酒寄颯馬のメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 44,
+   "confirmed_members": 43,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 551.0,
-   "estimated_members": 595.0,
-   "monthly_net_confirmed": 13720,
-   "monthly_net_estimated": 185532
+   "allocated_unknown": 556.0,
+   "estimated_members": 599.0,
+   "monthly_net_confirmed": 13408,
+   "monthly_net_estimated": 186779
   }
  ],
  "revenue": {
-  "monthly_low": 185532,
-  "monthly_est": 185532,
+  "monthly_low": 186779,
+  "monthly_est": 186779,
   "gift_once": 1559,
-  "total_low": 187091,
-  "total_est": 187091,
-  "paying_members": 595,
+  "total_low": 188338,
+  "total_est": 188338,
+  "paying_members": 599,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "DupD2bk-yBU",
-   "start": "2026-11-05 19:18",
-   "title": "【LTK】不安は対処すべきではない【酒寄颯馬/にじさんじ】",
-   "kind": "配信",
-   "chatters": 327,
-   "member_chatters": 141,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "TXQy2OIaCLc",
    "start": "2026-11-06 17:09",
@@ -290,6 +280,16 @@
    "kind": "配信",
    "chatters": 383,
    "member_chatters": 160,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Zgk86jTIgxQ",
+   "start": "2026-12-05 14:06",
+   "title": "【LOL】にじクアドラ本番です【酒寄颯馬/にじさんじ】",
+   "kind": "配信",
+   "chatters": 636,
+   "member_chatters": 244,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -510,21 +510,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 1316,
-   "members_confirmed": 362,
+   "unique_chatters": 1475,
+   "members_confirmed": 396,
    "member_classes": {
-    "unknown": 341,
+    "unknown": 375,
     "known": 21
    },
-   "long_term_members": 202,
+   "long_term_members": 220,
    "badges": [
     {
      "months": 0,
-     "members": 18
+     "members": 23
     },
     {
      "months": 1,
@@ -532,15 +532,15 @@
     },
     {
      "months": 2,
-     "members": 71
+     "members": 75
     },
     {
      "months": 6,
-     "members": 60
+     "members": 67
     },
     {
      "months": 12,
-     "members": 202
+     "members": 220
     }
    ],
    "events": {
@@ -554,15 +554,15 @@
      "tier": "酒寄颯馬のメンバーシップ",
      "price": 490,
      "confirmed_members": 21,
-     "estimated_members": 362.0
+     "estimated_members": 396.0
     }
    ],
    "revenue": {
-    "monthly_low": 112878,
-    "monthly_est": 112878,
+    "monthly_low": 123480,
+    "monthly_est": 123480,
     "gift_once": 0
    },
-   "avg_member_chatters": 180.4,
+   "avg_member_chatters": 191,
    "partial": true,
    "finalized": false
   }

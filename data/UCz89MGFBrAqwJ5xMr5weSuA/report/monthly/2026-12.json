@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 1931,
- "members_confirmed": 1172,
+ "unique_chatters": 5564,
+ "members_confirmed": 2341,
  "member_classes": {
-  "unknown": 876,
-  "known": 296
+  "unknown": 1476,
+  "known": 749,
+  "gift": 116
  },
- "long_term_members": 709,
+ "long_term_members": 1299,
  "badges": [
   {
    "months": 0,
-   "members": 22
+   "members": 188
   },
   {
    "months": 1,
-   "members": 88
+   "members": 203
   },
   {
    "months": 2,
-   "members": 121
+   "members": 233
   },
   {
    "months": 6,
-   "members": 232
+   "members": 418
   },
   {
    "months": 12,
-   "members": 446
+   "members": 817
   },
   {
    "months": 24,
-   "members": 167
+   "members": 292
   },
   {
    "months": 36,
-   "members": 96
+   "members": 190
   }
  ],
  "events": {
-  "new_members": 5,
-  "rejoins": 1,
-  "milestones": 7,
-  "gifted_total": 0
+  "new_members": 20,
+  "rejoins": 6,
+  "milestones": 475,
+  "gifted_total": 163
  },
  "tiers": [
   {
    "tier": "伊波すたじお",
    "price": 490,
-   "confirmed_members": 296,
-   "estimated_members": 1172.0
+   "confirmed_members": 749,
+   "estimated_members": 2225.0
   }
  ],
  "revenue": {
-  "monthly_low": 365451,
-  "monthly_est": 365451,
-  "gift_once": 0
+  "monthly_low": 693795,
+  "monthly_est": 693795,
+  "gift_once": 50826
  },
- "avg_member_chatters": 627.7,
+ "avg_member_chatters": 984.8,
  "partial": true,
  "finalized": false
 }
