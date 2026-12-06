@@ -3,19 +3,19 @@
  "channel_id": "UC3vzVK_N_SUVKqbX69L_X4g",
  "handle": "@tomoshikahikasa",
  "subscribers": 170000,
- "fetched_at": "2026-12-06 06:48",
- "generated_at": "2026-12-06 06:48",
+ "fetched_at": "2026-12-07 06:47",
+ "generated_at": "2026-12-07 06:48",
  "period": {
-  "from": "2026-11-06 06:48",
-  "to": "2026-12-06 06:48",
+  "from": "2026-11-07 06:47",
+  "to": "2026-12-07 06:47",
   "days": 30
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 9,
  "streams_missed": 2,
- "unique_chatters": 103,
- "members_confirmed": 37,
+ "unique_chatters": 110,
+ "members_confirmed": 40,
  "member_classes": {
-  "unknown": 29,
+  "unknown": 32,
   "known": 7,
   "gift": 1
  },
@@ -28,7 +28,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 2
+   "members": 3
   },
   {
    "months": 24,
@@ -38,12 +38,12 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 6
+   "members": 7
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 22
+   "members": 23
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 29.0,
-   "estimated_members": 36.0,
+   "allocated_unknown": 32.0,
+   "estimated_members": 39.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 11225
+   "monthly_net_estimated": 12161
   },
   {
    "tier": "特異点",
@@ -80,12 +80,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 11225,
-  "monthly_est": 11225,
+  "monthly_low": 12161,
+  "monthly_est": 12161,
   "gift_once": 312,
-  "total_low": 11537,
-  "total_est": 11537,
-  "paying_members": 36,
+  "total_low": 12473,
+  "total_est": 12473,
+  "paying_members": 39,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -171,6 +171,16 @@
    "kind": "配信",
    "chatters": 18,
    "member_chatters": 13,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "cO5Te_elLLY",
+   "start": "2026-12-06 20:00",
+   "title": "【Japanese Ramen Simulator】ギャンブルに狂った女たちのラーメン屋経営【VOMS】",
+   "kind": "配信",
+   "chatters": 29,
+   "member_chatters": 17,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -421,25 +431,33 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 18,
-   "members_confirmed": 13,
+   "unique_chatters": 37,
+   "members_confirmed": 21,
    "member_classes": {
-    "unknown": 10,
+    "unknown": 18,
     "known": 3
    },
-   "long_term_members": 13,
+   "long_term_members": 21,
    "badges": [
     {
+     "months": 12,
+     "members": 1
+    },
+    {
      "months": 24,
-     "members": 2
+     "members": 4
+    },
+    {
+     "months": 36,
+     "members": 1
     },
     {
      "months": 48,
-     "members": 11
+     "members": 15
     }
    ],
    "events": {
@@ -453,7 +471,7 @@
      "tier": "シカ友",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 13.0
+     "estimated_members": 21.0
     },
     {
      "tier": "特異点",
@@ -463,11 +481,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 4054,
-    "monthly_est": 4054,
+    "monthly_low": 6548,
+    "monthly_est": 6548,
     "gift_once": 0
    },
-   "avg_member_chatters": 13,
+   "avg_member_chatters": 15,
    "partial": true,
    "finalized": false
   }

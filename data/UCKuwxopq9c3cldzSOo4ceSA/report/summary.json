@@ -3,22 +3,27 @@
  "channel_id": "UCKuwxopq9c3cldzSOo4ceSA",
  "handle": "@tsukumo_yagami",
  "subscribers": 46400,
- "fetched_at": "2026-12-06 12:18",
- "generated_at": "2026-12-06 12:18",
+ "fetched_at": "2026-12-07 06:44",
+ "generated_at": "2026-12-07 06:44",
  "period": {
-  "from": "2026-11-06 12:18",
-  "to": "2026-12-06 12:18",
+  "from": "2026-11-07 06:44",
+  "to": "2026-12-07 06:44",
   "days": 30
  },
  "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 123,
- "members_confirmed": 52,
+ "unique_chatters": 121,
+ "members_confirmed": 49,
  "member_classes": {
-  "known": 12,
-  "unknown": 40
+  "unknown": 37,
+  "known": 12
  },
  "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 1
+  },
   {
    "months": 1,
    "label": "1ヶ月",
@@ -27,17 +32,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 6
+   "members": 5
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 12
+   "members": 11
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 15
+   "members": 13
   },
   {
    "months": 24,
@@ -61,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 40.0,
-   "estimated_members": 52.0,
+   "allocated_unknown": 37.0,
+   "estimated_members": 49.0,
    "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 16215
+   "monthly_net_estimated": 15279
   }
  ],
  "revenue": {
-  "monthly_low": 16215,
-  "monthly_est": 16215,
+  "monthly_low": 15279,
+  "monthly_est": 15279,
   "gift_once": 0,
-  "total_low": 16215,
-  "total_est": 16215,
-  "paying_members": 52,
+  "total_low": 15279,
+  "total_est": 15279,
+  "paying_members": 49,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -82,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "nlWUGO4ziAs",
-   "start": "2026-11-07 03:31",
-   "title": "音テストも兼ねて深夜うた【八神ツクモ/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 21,
-   "member_chatters": 16,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ZSIHvIPk9tU",
    "start": "2026-11-10 00:00",
@@ -199,6 +194,16 @@
    "kind": "配信",
    "chatters": 15,
    "member_chatters": 9,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "_yNPME5ZuBI",
+   "start": "2026-12-06 08:41",
+   "title": "【VALORANT】　ニチアサコンペ　【八神ツクモ／ネオポルテ】→ｗこや",
+   "kind": "配信",
+   "chatters": 30,
+   "member_chatters": 23,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -394,29 +399,41 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 15,
-   "members_confirmed": 9,
+   "unique_chatters": 38,
+   "members_confirmed": 26,
    "member_classes": {
-    "known": 3,
-    "unknown": 6
+    "known": 8,
+    "unknown": 18
    },
-   "long_term_members": 6,
+   "long_term_members": 15,
    "badges": [
     {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 2
+    },
+    {
      "months": 6,
-     "members": 3
+     "members": 7
     },
     {
      "months": 12,
-     "members": 3
+     "members": 7
     },
     {
      "months": 24,
-     "members": 3
+     "members": 8
     }
    ],
    "events": {
@@ -429,16 +446,16 @@
     {
      "tier": "ちみもうりょう",
      "price": 490,
-     "confirmed_members": 3,
-     "estimated_members": 9.0
+     "confirmed_members": 8,
+     "estimated_members": 26.0
     }
    ],
    "revenue": {
-    "monthly_low": 2806,
-    "monthly_est": 2806,
+    "monthly_low": 8107,
+    "monthly_est": 8107,
     "gift_once": 0
    },
-   "avg_member_chatters": 9,
+   "avg_member_chatters": 16,
    "partial": true,
    "finalized": false
   }

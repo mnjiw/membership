@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 2509,
- "members_confirmed": 1339,
+ "unique_chatters": 3370,
+ "members_confirmed": 1597,
  "member_classes": {
-  "unknown": 1296,
-  "known": 43
+  "unknown": 1544,
+  "known": 50,
+  "gift": 3
  },
- "long_term_members": 1103,
+ "long_term_members": 1315,
  "badges": [
   {
    "months": 0,
-   "members": 32
+   "members": 41
   },
   {
    "months": 1,
@@ -24,29 +25,29 @@
   },
   {
    "months": 2,
-   "members": 60
+   "members": 71
   },
   {
    "months": 6,
-   "members": 125
+   "members": 151
   },
   {
    "months": 12,
-   "members": 1103
+   "members": 1315
   }
  ],
  "events": {
-  "new_members": 1,
-  "rejoins": 8,
+  "new_members": 2,
+  "rejoins": 9,
   "milestones": 0,
-  "gifted_total": 10
+  "gifted_total": 13
  },
  "tiers": [
   {
    "tier": "コールをする！Lv1",
    "price": 390,
-   "confirmed_members": 41,
-   "estimated_members": 1276.7
+   "confirmed_members": 48,
+   "estimated_members": 1530.2
   },
   {
    "tier": "サイリウムをふる！Lv2",
@@ -58,15 +59,15 @@
    "tier": "フラスタをおくる！Lv3",
    "price": 3490,
    "confirmed_members": 2,
-   "estimated_members": 62.3
+   "estimated_members": 63.8
   }
  ],
  "revenue": {
-  "monthly_low": 336261,
-  "monthly_est": 455175,
-  "gift_once": 2482
+  "monthly_low": 399547,
+  "monthly_est": 521383,
+  "gift_once": 3226
  },
- "avg_member_chatters": 1339,
+ "avg_member_chatters": 922.5,
  "partial": true,
  "finalized": false
 }

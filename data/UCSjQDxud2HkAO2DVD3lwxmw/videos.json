@@ -1192,15 +1192,15 @@
    "start_jst": "2026-11-06 21:59",
    "duration_sec": 7736,
    "view_count": null,
-   "like_count": 733,
+   "like_count": 735,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-07 06:26",
    "members_level": "百灯派出所 // Chembership",
    "status": "members_only",
-   "likes_checked_ts": 1796506299.7451391,
-   "likes_checked_at": "2026-12-06 06:31"
+   "likes_checked_ts": 1796592747.403076,
+   "likes_checked_at": "2026-12-07 06:32"
   },
   "6bsOynF13wE": {
    "id": "6bsOynF13wE",
@@ -1626,7 +1626,7 @@
    "start_jst": "2026-11-18 11:59",
    "duration_sec": 4830,
    "view_count": null,
-   "like_count": 823,
+   "like_count": 826,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
@@ -1635,8 +1635,8 @@
    "was_public_when_live": false,
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796506299.7451391,
-   "likes_checked_at": "2026-12-06 06:31"
+   "likes_checked_ts": 1796592747.403076,
+   "likes_checked_at": "2026-12-07 06:32"
   },
   "E_NlOzdU9Lg": {
    "id": "E_NlOzdU9Lg",
@@ -1899,8 +1899,9 @@
    "checked_at": "2026-12-01 06:32",
    "info_limited": true,
    "settled_while_limited": true,
-   "rechecked_ts": 1796074368.8987024,
-   "status": "no_chat"
+   "rechecked_ts": 1796592747.403076,
+   "status": "no_chat",
+   "rechecked_at": "2026-12-07 06:32"
   },
   "ulUrblhTvSA": {
    "id": "ulUrblhTvSA",
@@ -2160,17 +2161,46 @@
   "CS-t2qxugNA": {
    "id": "CS-t2qxugNA",
    "title": "【EN】#2 I'm ready to take some spooky pictures!! | FATAL FRAME *Spoiler Alert【Hyakuto Kyoko/Hololive】",
-   "status": "live_now",
+   "kind": "live",
+   "start_ts": 1796526043.4470398,
+   "start_jst": "2026-12-06 12:00",
+   "duration_sec": 10960,
+   "view_count": 60007,
+   "like_count": 3555,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-07 06:32",
+   "info_limited": true,
    "seen_live_at": "2026-12-06 12:16",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "M2oxlILgwsU": {
+   "id": "M2oxlILgwsU",
+   "title": "【#HoloLuckyLab】Testing our luck in Minecraft!? Gonna enjoy the event invitation to the fullest to...",
+   "kind": "live",
+   "start_ts": 1796554849.289571,
+   "start_jst": "2026-12-06 20:00",
+   "duration_sec": 4161,
+   "view_count": 60718,
+   "like_count": 3596,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-07 06:32",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Kyoko Ch. 百灯キョーコ ‐ アソビ★まわり隊!",
  "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
  "handle": "@HyakutoKyoko",
  "subscribers": 361000,
- "fetched_at": "2026-12-06 12:16",
- "fetched_at_ts": 1796526965.5603466,
- "checked_from": "2026-11-29 12:16",
+ "fetched_at": "2026-12-07 06:32",
+ "fetched_at_ts": 1796592747.403076,
+ "checked_from": "2026-11-30 06:32",
  "initial_fetch_done": true
 }

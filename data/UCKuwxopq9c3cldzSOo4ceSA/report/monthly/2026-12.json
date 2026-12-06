@@ -2,29 +2,41 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 15,
- "members_confirmed": 9,
+ "unique_chatters": 38,
+ "members_confirmed": 26,
  "member_classes": {
-  "known": 3,
-  "unknown": 6
+  "known": 8,
+  "unknown": 18
  },
- "long_term_members": 6,
+ "long_term_members": 15,
  "badges": [
   {
+   "months": 0,
+   "members": 1
+  },
+  {
+   "months": 1,
+   "members": 1
+  },
+  {
+   "months": 2,
+   "members": 2
+  },
+  {
    "months": 6,
-   "members": 3
+   "members": 7
   },
   {
    "months": 12,
-   "members": 3
+   "members": 7
   },
   {
    "months": 24,
-   "members": 3
+   "members": 8
   }
  ],
  "events": {
@@ -37,16 +49,16 @@
   {
    "tier": "ちみもうりょう",
    "price": 490,
-   "confirmed_members": 3,
-   "estimated_members": 9.0
+   "confirmed_members": 8,
+   "estimated_members": 26.0
   }
  ],
  "revenue": {
-  "monthly_low": 2806,
-  "monthly_est": 2806,
+  "monthly_low": 8107,
+  "monthly_est": 8107,
   "gift_once": 0
  },
- "avg_member_chatters": 9,
+ "avg_member_chatters": 16,
  "partial": true,
  "finalized": false
 }

@@ -3,11 +3,11 @@
  "channel_id": "UCt7_srJeiw55kTcK7M9ID6g",
  "handle": "@tamako0212",
  "subscribers": 536000,
- "fetched_at": "2026-12-06 06:39",
- "generated_at": "2026-12-06 06:41",
+ "fetched_at": "2026-12-07 06:39",
+ "generated_at": "2026-12-07 06:40",
  "period": {
-  "from": "2026-11-06 06:39",
-  "to": "2026-12-06 06:39",
+  "from": "2026-11-07 06:39",
+  "to": "2026-12-07 06:39",
   "days": 30
  },
  "streams_analyzed": 14,
@@ -229,16 +229,6 @@
    "gifted_total": 0
   },
   {
-   "video_id": "E2n-4vUPQdw",
-   "start": "2026-12-05 00:00",
-   "title": "【Minecraft】優しい仲間がいました…💜【あおぎり高校/音霊魂子/エトラ】",
-   "kind": "配信",
-   "chatters": 169,
-   "member_chatters": 84,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
    "video_id": "C0tiNSVnPGk",
    "start": "2026-12-05 00:00",
    "title": "【深夜雑談】眠りに来てもいいしお話したっていい【あおぎり高校/音霊魂子】",
@@ -247,21 +237,19 @@
    "member_chatters": 114,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "E2n-4vUPQdw",
+   "start": "2026-12-05 00:00",
+   "title": "【Minecraft】優しい仲間がいました…💜【あおぎり高校/音霊魂子/エトラ】",
+   "kind": "配信",
+   "chatters": 169,
+   "member_chatters": 84,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "xYDK6V8x5dc",
-   "start": "2026-11-06 20:37",
-   "title": "スケジュールと喋りっ",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 168,
-   "view_count": null
-  },
   {
    "video_id": "TYxVNnFXRwE",
    "start": "2026-11-13 21:30",
@@ -271,7 +259,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 121,
+   "like_count": 122,
    "view_count": null
   },
   {
@@ -283,7 +271,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 162,
+   "like_count": 163,
    "view_count": null
   },
   {
@@ -295,29 +283,31 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 136,
+   "like_count": 137,
+   "view_count": null
+  },
+  {
+   "video_id": "q36c9m40yEw",
+   "start": "2026-12-06 22:00",
+   "title": "作業が思ったより終わらないくてぇぇぇえ",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 143,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "xYDK6V8x5dc",
-   "start": "2026-11-06 20:37",
-   "title": "スケジュールと喋りっ",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 168,
-   "view_count": null
-  },
-  {
    "video_id": "TYxVNnFXRwE",
    "start": "2026-11-13 21:30",
    "title": "【実写カメラ】華金たまっことお酒を飲もう～っ",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 121,
+   "like_count": 122,
    "view_count": null
   },
   {
@@ -327,7 +317,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 162,
+   "like_count": 163,
    "view_count": null
   },
   {
@@ -337,7 +327,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 136,
+   "like_count": 137,
+   "view_count": null
+  },
+  {
+   "video_id": "q36c9m40yEw",
+   "start": "2026-12-06 22:00",
+   "title": "作業が思ったより終わらないくてぇぇぇえ",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 143,
    "view_count": null
   }
  ],
@@ -580,10 +580,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
    "streams_analyzed": 4,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 582,
    "members_confirmed": 211,
    "member_classes": {

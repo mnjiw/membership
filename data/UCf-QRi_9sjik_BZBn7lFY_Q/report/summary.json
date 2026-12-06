@@ -3,19 +3,19 @@
  "channel_id": "UCf-QRi_9sjik_BZBn7lFY_Q",
  "handle": "@neruko_kamitaba",
  "subscribers": 22000,
- "fetched_at": "2026-12-06 06:42",
- "generated_at": "2026-12-06 06:43",
+ "fetched_at": "2026-12-07 06:42",
+ "generated_at": "2026-12-07 06:43",
  "period": {
-  "from": "2026-11-06 06:42",
-  "to": "2026-12-06 06:42",
+  "from": "2026-11-07 06:42",
+  "to": "2026-12-07 06:42",
   "days": 30
  },
  "streams_analyzed": 37,
- "streams_missed": 9,
- "unique_chatters": 1467,
- "members_confirmed": 729,
+ "streams_missed": 10,
+ "unique_chatters": 1445,
+ "members_confirmed": 728,
  "member_classes": {
-  "unknown": 382,
+  "unknown": 381,
   "known": 36,
   "gift": 311
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 424
+   "members": 422
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 51
+   "members": 52
   },
   {
    "months": 2,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 61
+   "members": 60
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 125
+   "members": 126
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 382.0,
-   "estimated_members": 418.0,
+   "allocated_unknown": 381.0,
+   "estimated_members": 417.0,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 130340
+   "monthly_net_estimated": 130028
   }
  ],
  "revenue": {
-  "monthly_low": 130340,
-  "monthly_est": 130340,
+  "monthly_low": 130028,
+  "monthly_est": 130028,
   "gift_once": 162457,
-  "total_low": 292797,
-  "total_est": 292797,
-  "paying_members": 418,
+  "total_low": 292485,
+  "total_est": 292485,
+  "paying_members": 417,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "BgFTR7qlm-8",
-   "start": "2026-11-06 18:59",
-   "title": "【ポケモンチャンピオンズ】大会用のスカウトポケモン縛りでマスボ級目指す！23時からはロロ先生のコーチング！【紙束ねるこ/すぺしゃりて】#ポケチャン #ポケモンチャンピオンズ",
-   "kind": "配信",
-   "chatters": 211,
-   "member_chatters": 107,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "NfQRd3rBGKs",
    "start": "2026-11-07 16:59",
@@ -452,6 +442,16 @@
    "member_chatters": 54,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "GiQMiwgIAc0",
+   "start": "2026-12-06 23:30",
+   "title": "【Cozy Game Restoration】レトロゲームをお掃除！大切なものを、ゆっくりきれいにしていく。【紙束ねるこ/すぺしゃりて】",
+   "kind": "配信",
+   "chatters": 149,
+   "member_chatters": 107,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -488,7 +488,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 69,
+   "like_count": 70,
    "view_count": null
   },
   {
@@ -548,7 +548,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 90,
+   "like_count": 92,
    "view_count": null
   },
   {
@@ -560,7 +560,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 105,
+   "like_count": 106,
+   "view_count": null
+  },
+  {
+   "video_id": "47wl0QQLxhQ",
+   "start": "2026-12-06 17:39",
+   "title": "【メン限】作業メインの作業雑談【紙束ねるこ/すぺしゃりて】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 107,
    "view_count": null
   }
  ],
@@ -592,7 +604,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 69,
+   "like_count": 70,
    "view_count": null
   },
   {
@@ -642,7 +654,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 90,
+   "like_count": 92,
    "view_count": null
   },
   {
@@ -652,7 +664,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 105,
+   "like_count": 106,
+   "view_count": null
+  },
+  {
+   "video_id": "47wl0QQLxhQ",
+   "start": "2026-12-06 17:39",
+   "title": "【メン限】作業メインの作業雑談【紙束ねるこ/すぺしゃりて】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 107,
    "view_count": null
   }
  ],
@@ -831,18 +853,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 7,
-   "streams_missed": 0,
-   "unique_chatters": 477,
-   "members_confirmed": 272,
+   "streams_analyzed": 8,
+   "streams_missed": 1,
+   "unique_chatters": 493,
+   "members_confirmed": 281,
    "member_classes": {
-    "unknown": 228,
-    "known": 20,
+    "unknown": 236,
+    "known": 21,
     "gift": 24
    },
-   "long_term_members": 87,
+   "long_term_members": 90,
    "badges": [
     {
      "months": 0,
@@ -850,19 +872,19 @@
     },
     {
      "months": 1,
-     "members": 25
+     "members": 28
     },
     {
      "months": 2,
-     "members": 41
+     "members": 43
     },
     {
      "months": 6,
-     "members": 39
+     "members": 40
     },
     {
      "months": 12,
-     "members": 87
+     "members": 90
     }
    ],
    "events": {
@@ -875,16 +897,16 @@
     {
      "tier": "かーどねる",
      "price": 490,
-     "confirmed_members": 20,
-     "estimated_members": 248.0
+     "confirmed_members": 21,
+     "estimated_members": 257.0
     }
    ],
    "revenue": {
-    "monthly_low": 77331,
-    "monthly_est": 77331,
+    "monthly_low": 80137,
+    "monthly_est": 80137,
     "gift_once": 7484
    },
-   "avg_member_chatters": 106.4,
+   "avg_member_chatters": 106.5,
    "partial": true,
    "finalized": false
   }

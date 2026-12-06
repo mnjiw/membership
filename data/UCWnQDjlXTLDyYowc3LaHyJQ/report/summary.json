@@ -3,15 +3,15 @@
  "channel_id": "UCWnQDjlXTLDyYowc3LaHyJQ",
  "handle": "@HiiragiTsurugi",
  "subscribers": 512000,
- "fetched_at": "2026-12-06 06:44",
- "generated_at": "2026-12-06 06:44",
+ "fetched_at": "2026-12-07 06:44",
+ "generated_at": "2026-12-07 06:44",
  "period": {
-  "from": "2026-11-06 06:44",
-  "to": "2026-12-06 06:44",
+  "from": "2026-11-07 06:44",
+  "to": "2026-12-07 06:44",
   "days": 30
  },
  "streams_analyzed": 0,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 0,
  "members_confirmed": 0,
  "member_classes": {},
@@ -75,7 +75,20 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "y7heUfF8_XM",
+   "start": "2026-12-06 00:00",
+   "title": "Tsurugi reflects on the Hyper Game Tournament FINAL and reveals the truth about why he went after...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1157,
+   "view_count": 109066
+  }
+ ],
  "members_only_content": [],
  "history": [
   {

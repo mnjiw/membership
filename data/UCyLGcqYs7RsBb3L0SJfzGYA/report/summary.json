@@ -3,15 +3,15 @@
  "channel_id": "UCyLGcqYs7RsBb3L0SJfzGYA",
  "handle": "@KagaSumire",
  "subscribers": 755000,
- "fetched_at": "2026-12-06 06:37",
- "generated_at": "2026-12-06 06:37",
+ "fetched_at": "2026-12-07 06:36",
+ "generated_at": "2026-12-07 06:37",
  "period": {
-  "from": "2026-11-06 06:37",
-  "to": "2026-12-06 06:37",
+  "from": "2026-11-07 06:36",
+  "to": "2026-12-07 06:36",
   "days": 30
  },
  "streams_analyzed": 12,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2933,
  "members_confirmed": 1101,
  "member_classes": {
@@ -214,7 +214,20 @@
    "gifted_total": 2
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "_rwWgySNVyE",
+   "start": "2026-12-06 00:00",
+   "title": "【ゼルダの伝説 時のオカリナ リメイク #4】はじめてゼルダするだ【ぶいすぽっ！/花芽すみれ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1405,
+   "view_count": 61572
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -419,10 +432,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1063,
    "members_confirmed": 586,
    "member_classes": {

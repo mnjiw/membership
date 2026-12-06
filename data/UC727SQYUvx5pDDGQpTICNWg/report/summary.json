@@ -3,52 +3,52 @@
  "channel_id": "UC727SQYUvx5pDDGQpTICNWg",
  "handle": "@AnyaMelfissa",
  "subscribers": 807000,
- "fetched_at": "2026-12-06 06:33",
- "generated_at": "2026-12-06 06:34",
+ "fetched_at": "2026-12-07 06:33",
+ "generated_at": "2026-12-07 06:33",
  "period": {
-  "from": "2026-11-06 06:33",
-  "to": "2026-12-06 06:33",
+  "from": "2026-11-07 06:33",
+  "to": "2026-12-07 06:33",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 4451,
- "members_confirmed": 600,
+ "unique_chatters": 4503,
+ "members_confirmed": 610,
  "member_classes": {
-  "unknown": 251,
   "known": 133,
-  "gift": 216
+  "unknown": 251,
+  "gift": 226
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 242
+   "members": 252
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 27
+   "members": 25
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 38
+   "members": 39
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 50
+   "members": 51
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 72
+   "members": 71
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 42
+   "members": 43
   },
   {
    "months": 36,
@@ -57,12 +57,12 @@
   }
  ],
  "events": {
-  "new_members": 16,
+  "new_members": 15,
   "rejoins": 11,
   "milestones": 91,
-  "gift_purchases": 47,
-  "gifted_total": 228,
-  "gift_redemptions": 218
+  "gift_purchases": 49,
+  "gifted_total": 238,
+  "gift_redemptions": 228
  },
  "tiers_configured": true,
  "tiers": [
@@ -81,9 +81,9 @@
  "revenue": {
   "monthly_low": 119738,
   "monthly_est": 119738,
-  "gift_once": 71095,
-  "total_low": 190833,
-  "total_est": 190833,
+  "gift_once": 74213,
+  "total_low": 193951,
+  "total_est": 193951,
   "paying_members": 384,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ftVpJ8YB_NA",
-   "start": "2026-11-06 10:05",
-   "title": "【BanG Dream! Our Notes】Doloris Please Come Home in Ten Pulls. Please.【hololive holoro | Anya】",
-   "kind": "配信",
-   "chatters": 185,
-   "member_chatters": 61,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "M296NaCnCWw",
    "start": "2026-11-07 11:00",
@@ -302,6 +292,16 @@
    "member_chatters": 149,
    "new_members": 3,
    "gifted_total": 16
+  },
+  {
+   "video_id": "0nLJmJudvR0",
+   "start": "2026-12-06 20:01",
+   "title": "【Minecraft #ホロ幸運研究所】Thank You for The Luck, Guys🍽️ ま、まぁ、幸運なんで任せて🤚【hololive holoro | Anya Melfissa】",
+   "kind": "配信",
+   "chatters": 426,
+   "member_chatters": 121,
+   "new_members": 0,
+   "gifted_total": 15
   }
  ],
  "missed_streams": [
@@ -544,22 +544,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 2888,
-   "members_confirmed": 420,
+   "unique_chatters": 3046,
+   "members_confirmed": 445,
    "member_classes": {
     "known": 116,
-    "unknown": 188,
-    "gift": 116
+    "unknown": 198,
+    "gift": 131
    },
-   "long_term_members": 201,
+   "long_term_members": 207,
    "badges": [
     {
      "months": 0,
-     "members": 129
+     "members": 145
     },
     {
      "months": 1,
@@ -567,45 +567,45 @@
     },
     {
      "months": 2,
-     "members": 31
+     "members": 32
     },
     {
      "months": 6,
-     "members": 42
+     "members": 44
     },
     {
      "months": 12,
-     "members": 58
+     "members": 60
     },
     {
      "months": 24,
-     "members": 36
+     "members": 37
     },
     {
      "months": 36,
-     "members": 107
+     "members": 110
     }
    ],
    "events": {
     "new_members": 11,
     "rejoins": 6,
     "milestones": 65,
-    "gifted_total": 118
+    "gifted_total": 133
    },
    "tiers": [
     {
      "tier": "Melhomies Den",
      "price": 490,
      "confirmed_members": 116,
-     "estimated_members": 304.0
+     "estimated_members": 314.0
     }
    ],
    "revenue": {
-    "monthly_low": 94793,
-    "monthly_est": 94793,
-    "gift_once": 36795
+    "monthly_low": 97911,
+    "monthly_est": 97911,
+    "gift_once": 41472
    },
-   "avg_member_chatters": 184,
+   "avg_member_chatters": 171.4,
    "partial": true,
    "finalized": false
   }

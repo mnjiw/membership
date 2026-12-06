@@ -2,59 +2,63 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 51,
- "members_confirmed": 27,
+ "unique_chatters": 149,
+ "members_confirmed": 51,
  "member_classes": {
-  "unknown": 23,
-  "known": 4
+  "unknown": 44,
+  "known": 7
  },
- "long_term_members": 25,
+ "long_term_members": 44,
  "badges": [
   {
    "months": 1,
-   "members": 1
+   "members": 2
   },
   {
    "months": 2,
    "members": 1
   },
   {
+   "months": 6,
+   "members": 4
+  },
+  {
    "months": 12,
-   "members": 6
+   "members": 9
   },
   {
    "months": 24,
-   "members": 2
+   "members": 7
   },
   {
    "months": 36,
-   "members": 17
+   "members": 28
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 0,
+  "milestones": 1,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "ポポパーク",
    "price": 490,
-   "confirmed_members": 4,
-   "estimated_members": 27.0
+   "confirmed_members": 7,
+   "estimated_members": 51.0
   }
  ],
  "revenue": {
-  "monthly_low": 8419,
-  "monthly_est": 8419,
+  "monthly_low": 15903,
+  "monthly_est": 15903,
   "gift_once": 0
  },
- "avg_member_chatters": 18,
+ "avg_member_chatters": 25,
  "partial": true,
  "finalized": false
 }
