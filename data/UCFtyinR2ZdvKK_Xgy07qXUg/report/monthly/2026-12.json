@@ -2,59 +2,60 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 783,
- "members_confirmed": 472,
+ "unique_chatters": 973,
+ "members_confirmed": 548,
  "member_classes": {
-  "unknown": 442,
-  "known": 30
+  "unknown": 509,
+  "known": 35,
+  "gift": 4
  },
- "long_term_members": 249,
+ "long_term_members": 281,
  "badges": [
   {
    "months": 0,
-   "members": 26
+   "members": 36
   },
   {
    "months": 1,
-   "members": 16
+   "members": 19
   },
   {
    "months": 2,
-   "members": 62
+   "members": 70
   },
   {
    "months": 6,
-   "members": 119
+   "members": 142
   },
   {
    "months": 12,
-   "members": 249
+   "members": 281
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 6,
   "rejoins": 3,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "魔道の入門書",
    "price": 490,
-   "confirmed_members": 30,
-   "estimated_members": 472.0
+   "confirmed_members": 35,
+   "estimated_members": 544.0
   }
  ],
  "revenue": {
-  "monthly_low": 147178,
-  "monthly_est": 147178,
-  "gift_once": 0
+  "monthly_low": 169629,
+  "monthly_est": 169629,
+  "gift_once": 1559
  },
- "avg_member_chatters": 252.8,
+ "avg_member_chatters": 260.2,
  "partial": true,
  "finalized": false
 }

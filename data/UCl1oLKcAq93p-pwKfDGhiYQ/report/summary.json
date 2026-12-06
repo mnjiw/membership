@@ -3,26 +3,26 @@
  "channel_id": "UCl1oLKcAq93p-pwKfDGhiYQ",
  "handle": "@EmmaAugust",
  "subscribers": 240000,
- "fetched_at": "2026-12-06 05:26",
- "generated_at": "2026-12-06 05:26",
+ "fetched_at": "2026-12-07 05:23",
+ "generated_at": "2026-12-07 05:23",
  "period": {
-  "from": "2026-11-06 05:26",
-  "to": "2026-12-06 05:26",
+  "from": "2026-11-07 05:23",
+  "to": "2026-12-07 05:23",
   "days": 30
  },
  "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 246,
- "members_confirmed": 70,
+ "unique_chatters": 348,
+ "members_confirmed": 90,
  "member_classes": {
-  "unknown": 59,
-  "known": 11
+  "unknown": 76,
+  "known": 14
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1
+   "members": 2
   },
   {
    "months": 1,
@@ -37,7 +37,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 63
+   "members": 82
   }
  ],
  "events": {
@@ -54,23 +54,23 @@
    "tier": "おたすけ下僕",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 9,
-   "share_of_confirmed_pct": 81.8,
-   "allocated_unknown": 48.3,
-   "estimated_members": 57.3,
-   "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 17859
+   "confirmed_members": 12,
+   "share_of_confirmed_pct": 85.7,
+   "allocated_unknown": 65.1,
+   "estimated_members": 77.1,
+   "monthly_net_confirmed": 3742,
+   "monthly_net_estimated": 24055
   },
   {
    "tier": "Mサイズ",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 2,
-   "share_of_confirmed_pct": 18.2,
-   "allocated_unknown": 10.7,
-   "estimated_members": 12.7,
+   "share_of_confirmed_pct": 14.3,
+   "allocated_unknown": 10.9,
+   "estimated_members": 12.9,
    "monthly_net_confirmed": 4442,
-   "monthly_net_estimated": 28266
+   "monthly_net_estimated": 28555
   },
   {
    "tier": "もはや仕送り",
@@ -85,12 +85,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 25645,
-  "monthly_est": 46125,
+  "monthly_low": 31882,
+  "monthly_est": 52609,
   "gift_once": 0,
-  "total_low": 25645,
-  "total_est": 46125,
-  "paying_members": 70,
+  "total_low": 31882,
+  "total_est": 52609,
+  "paying_members": 90,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "V1_xnL0RdV0",
-   "start": "2026-11-06 20:02",
-   "title": "【#にじイカ祭り2026】本番前日！ チーム名が新しくなった……⁉【えま★おうがすと・東堂コハク・山神カルタ・舞元啓介/にじさんじ所属】",
-   "kind": "配信",
-   "chatters": 24,
-   "member_chatters": 18,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "h5Ce8jrCUQ4",
    "start": "2026-11-07 17:51",
@@ -136,6 +126,16 @@
    "kind": "配信",
    "chatters": 95,
    "member_chatters": 44,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "WoQqBqrPZUc",
+   "start": "2026-12-06 23:02",
+   "title": "【隙自語】長いあいだ言えなかったことについて詫びたい。【えま★おうがすと/にじさんじ所属】",
+   "kind": "配信",
+   "chatters": 161,
+   "member_chatters": 60,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -347,6 +347,70 @@
    },
    "avg_member_chatters": 28,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-07"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 161,
+   "members_confirmed": 60,
+   "member_classes": {
+    "unknown": 52,
+    "known": 8
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 56
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "おたすけ下僕",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 45.0
+    },
+    {
+     "tier": "Mサイズ",
+     "price": 3490,
+     "confirmed_members": 2,
+     "estimated_members": 15.0
+    },
+    {
+     "tier": "もはや仕送り",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 22527,
+    "monthly_est": 47345,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 60,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,16 +3,16 @@
  "channel_id": "UCwrjITPwG4q71HzihV2C7Nw",
  "handle": "@Fumi",
  "subscribers": 280000,
- "fetched_at": "2026-12-06 12:13",
- "generated_at": "2026-12-06 12:13",
+ "fetched_at": "2026-12-07 05:23",
+ "generated_at": "2026-12-07 05:23",
  "period": {
-  "from": "2026-11-06 12:13",
-  "to": "2026-12-06 12:13",
+  "from": "2026-11-07 05:23",
+  "to": "2026-12-07 05:23",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 2,
- "unique_chatters": 3195,
+ "streams_missed": 1,
+ "unique_chatters": 3226,
  "members_confirmed": 254,
  "member_classes": {
   "unknown": 169,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "geqWgvO5CJo",
-   "start": "2026-11-06 22:07",
-   "title": "【#にじイカ祭り2026】チーム１💡練習3日目✨【 にじさんじフミ 】",
-   "kind": "配信",
-   "chatters": 133,
-   "member_chatters": 41,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "d6pT5AzgKCk",
    "start": "2026-11-07 15:03",
@@ -330,6 +320,16 @@
    "member_chatters": 44,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "cWSLBgVHXbs",
+   "start": "2026-12-05 20:03",
+   "title": "【鏡のマジョリティア】自分だけが用語を知らないカードゲームに挑戦【 にじさんじフミ 】※ネタバレ注意",
+   "kind": "配信",
+   "chatters": 228,
+   "member_chatters": 49,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -344,18 +344,6 @@
    "members_level": "ツクヨミ",
    "like_count": 79,
    "view_count": null
-  },
-  {
-   "video_id": "cWSLBgVHXbs",
-   "start": "2026-12-05 00:00",
-   "title": "【鏡のマジョリティア】自分だけが用語を知らないカードゲームに挑戦【 にじさんじフミ 】※ネタバレ注意",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 531,
-   "view_count": 24657
   }
  ],
  "members_only_content": [
@@ -626,21 +614,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 3,
-   "streams_missed": 1,
-   "unique_chatters": 436,
-   "members_confirmed": 68,
+   "streams_analyzed": 4,
+   "streams_missed": 0,
+   "unique_chatters": 577,
+   "members_confirmed": 74,
    "member_classes": {
-    "unknown": 65,
+    "unknown": 71,
     "known": 3
    },
-   "long_term_members": 55,
+   "long_term_members": 58,
    "badges": [
     {
      "months": 0,
-     "members": 4
+     "members": 5
     },
     {
      "months": 1,
@@ -648,19 +636,19 @@
     },
     {
      "months": 2,
-     "members": 2
+     "members": 3
     },
     {
      "months": 6,
-     "members": 4
+     "members": 5
     },
     {
      "months": 12,
-     "members": 12
+     "members": 13
     },
     {
      "months": 24,
-     "members": 43
+     "members": 45
     }
    ],
    "events": {
@@ -674,7 +662,7 @@
      "tier": "スサノオ",
      "price": 290,
      "confirmed_members": 1,
-     "estimated_members": 22.7
+     "estimated_members": 24.7
     },
     {
      "tier": "ツクヨミ",
@@ -686,21 +674,21 @@
      "tier": "ワダツミ",
      "price": 490,
      "confirmed_members": 1,
-     "estimated_members": 22.7
+     "estimated_members": 24.7
     },
     {
      "tier": "アマテラス",
      "price": 690,
      "confirmed_members": 1,
-     "estimated_members": 22.7
+     "estimated_members": 24.7
     }
    ],
    "revenue": {
-    "monthly_low": 12931,
-    "monthly_est": 21204,
+    "monthly_low": 14038,
+    "monthly_est": 23075,
     "gift_once": 0
    },
-   "avg_member_chatters": 39.3,
+   "avg_member_chatters": 41.8,
    "partial": true,
    "finalized": false
   }

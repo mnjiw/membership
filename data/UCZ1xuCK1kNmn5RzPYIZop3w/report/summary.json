@@ -3,15 +3,15 @@
  "channel_id": "UCZ1xuCK1kNmn5RzPYIZop3w",
  "handle": "@LizeHelesta",
  "subscribers": 1030000,
- "fetched_at": "2026-12-06 05:24",
- "generated_at": "2026-12-06 05:24",
+ "fetched_at": "2026-12-07 05:22",
+ "generated_at": "2026-12-07 05:22",
  "period": {
-  "from": "2026-11-06 05:24",
-  "to": "2026-12-06 05:24",
+  "from": "2026-11-07 05:22",
+  "to": "2026-12-07 05:22",
   "days": 30
  },
  "streams_analyzed": 7,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 4118,
  "members_confirmed": 843,
  "member_classes": {
@@ -169,8 +169,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "xOxMysdPJ0A",
+   "start": "2026-12-06 16:51",
+   "title": "test",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 585,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "xOxMysdPJ0A",
+   "start": "2026-12-06 16:51",
+   "title": "test",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 585,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -397,10 +421,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1620,
    "members_confirmed": 514,
    "member_classes": {

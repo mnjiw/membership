@@ -3,20 +3,20 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-06 12:12",
- "generated_at": "2026-12-06 12:12",
+ "fetched_at": "2026-12-07 05:18",
+ "generated_at": "2026-12-07 05:19",
  "period": {
-  "from": "2026-11-06 12:12",
-  "to": "2026-12-06 12:12",
+  "from": "2026-11-07 05:18",
+  "to": "2026-12-07 05:18",
   "days": 30
  },
  "streams_analyzed": 36,
- "streams_missed": 5,
- "unique_chatters": 824,
- "members_confirmed": 252,
+ "streams_missed": 6,
+ "unique_chatters": 785,
+ "members_confirmed": 250,
  "member_classes": {
   "known": 36,
-  "unknown": 193,
+  "unknown": 191,
   "gift": 23
  },
  "badges": [
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 16
+   "members": 15
   },
   {
    "months": 36,
@@ -58,13 +58,13 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 138
+   "members": 137
   }
  ],
  "events": {
   "new_members": 3,
-  "rejoins": 2,
-  "milestones": 9,
+  "rejoins": 1,
+  "milestones": 8,
   "gift_purchases": 7,
   "gifted_total": 23,
   "gift_redemptions": 23
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 193.0,
-   "estimated_members": 229.0,
+   "allocated_unknown": 191.0,
+   "estimated_members": 227.0,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 71406
+   "monthly_net_estimated": 70783
   }
  ],
  "revenue": {
-  "monthly_low": 71406,
-  "monthly_est": 71406,
+  "monthly_low": 70783,
+  "monthly_est": 70783,
   "gift_once": 7172,
-  "total_low": 78578,
-  "total_est": 78578,
-  "paying_members": 229,
+  "total_low": 77955,
+  "total_est": 77955,
+  "paying_members": 227,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Ebm96nZmuD8",
-   "start": "2026-11-07 02:42",
-   "title": "Probably Stolen | 経営者【静凛/にじさんじ】",
-   "kind": "配信",
-   "chatters": 231,
-   "member_chatters": 83,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "DHVMWyj88Yo",
    "start": "2026-11-08 01:57",
@@ -457,6 +447,16 @@
    "member_chatters": 109,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "3PVqNE6VFe4",
+   "start": "2026-12-06 13:49",
+   "title": "⚽ | 同時視聴 | サンフレvsヴィッセル💜 | J1リーグ2026:第18節【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 64,
+   "member_chatters": 34,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -493,7 +493,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 133,
+   "like_count": 134,
    "view_count": null
   },
   {
@@ -517,7 +517,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 87,
+   "like_count": 88,
+   "view_count": null
+  },
+  {
+   "video_id": "H3qCne12Hds",
+   "start": "2026-12-06 21:27",
+   "title": "スパッ",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 76,
    "view_count": null
   }
  ],
@@ -549,7 +561,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 133,
+   "like_count": 134,
    "view_count": null
   },
   {
@@ -569,7 +581,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 87,
+   "like_count": 88,
+   "view_count": null
+  },
+  {
+   "video_id": "H3qCne12Hds",
+   "start": "2026-12-06 21:27",
+   "title": "スパッ",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 76,
    "view_count": null
   }
  ],
@@ -799,17 +821,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 3,
-   "streams_missed": 2,
-   "unique_chatters": 244,
-   "members_confirmed": 132,
+   "streams_analyzed": 4,
+   "streams_missed": 3,
+   "unique_chatters": 275,
+   "members_confirmed": 140,
    "member_classes": {
-    "unknown": 108,
-    "known": 24
+    "unknown": 115,
+    "known": 25
    },
-   "long_term_members": 119,
+   "long_term_members": 125,
    "badges": [
     {
      "months": 0,
@@ -825,11 +847,11 @@
     },
     {
      "months": 6,
-     "members": 6
+     "members": 8
     },
     {
      "months": 12,
-     "members": 11
+     "members": 12
     },
     {
      "months": 24,
@@ -837,11 +859,11 @@
     },
     {
      "months": 36,
-     "members": 4
+     "members": 7
     },
     {
      "months": 48,
-     "members": 95
+     "members": 97
     }
    ],
    "events": {
@@ -854,16 +876,16 @@
     {
      "tier": "しずりんのメンバーシップだよ！",
      "price": 490,
-     "confirmed_members": 24,
-     "estimated_members": 132.0
+     "confirmed_members": 25,
+     "estimated_members": 140.0
     }
    ],
    "revenue": {
-    "monthly_low": 41160,
-    "monthly_est": 41160,
+    "monthly_low": 43655,
+    "monthly_est": 43655,
     "gift_once": 0
    },
-   "avg_member_chatters": 78,
+   "avg_member_chatters": 67,
    "partial": true,
    "finalized": false
   }

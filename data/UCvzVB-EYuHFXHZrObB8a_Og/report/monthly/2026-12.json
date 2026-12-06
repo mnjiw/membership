@@ -2,18 +2,18 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 278,
- "members_confirmed": 69,
+ "unique_chatters": 445,
+ "members_confirmed": 87,
  "member_classes": {
-  "known": 4,
-  "unknown": 64,
+  "known": 6,
+  "unknown": 80,
   "gift": 1
  },
- "long_term_members": 52,
+ "long_term_members": 65,
  "badges": [
   {
    "months": 0,
@@ -21,27 +21,27 @@
   },
   {
    "months": 2,
-   "members": 7
-  },
-  {
-   "months": 6,
-   "members": 9
-  },
-  {
-   "months": 12,
-   "members": 21
-  },
-  {
-   "months": 24,
    "members": 8
   },
   {
+   "months": 6,
+   "members": 13
+  },
+  {
+   "months": 12,
+   "members": 28
+  },
+  {
+   "months": 24,
+   "members": 11
+  },
+  {
    "months": 36,
-   "members": 9
+   "members": 10
   },
   {
    "months": 48,
-   "members": 3
+   "members": 4
   },
   {
    "months": 60,
@@ -53,7 +53,7 @@
   },
   {
    "months": 84,
-   "members": 7
+   "members": 8
   }
  ],
  "events": {
@@ -66,16 +66,16 @@
   {
    "tier": "たんぽぽぽ",
    "price": 490,
-   "confirmed_members": 4,
-   "estimated_members": 68.0
+   "confirmed_members": 6,
+   "estimated_members": 86.0
   }
  ],
  "revenue": {
-  "monthly_low": 21204,
-  "monthly_est": 21204,
+  "monthly_low": 26816,
+  "monthly_est": 26816,
   "gift_once": 312
  },
- "avg_member_chatters": 69,
+ "avg_member_chatters": 65.5,
  "partial": true,
  "finalized": false
 }

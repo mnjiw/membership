@@ -3,19 +3,19 @@
  "channel_id": "UCb6ObE-XGCctO3WrjRZC-cw",
  "handle": "@LuisCammy",
  "subscribers": 258000,
- "fetched_at": "2026-12-06 12:13",
- "generated_at": "2026-12-06 12:13",
+ "fetched_at": "2026-12-07 05:23",
+ "generated_at": "2026-12-07 05:24",
  "period": {
-  "from": "2026-11-06 12:13",
-  "to": "2026-12-06 12:13",
+  "from": "2026-11-07 05:23",
+  "to": "2026-12-07 05:23",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 3,
- "unique_chatters": 1802,
- "members_confirmed": 105,
+ "unique_chatters": 1859,
+ "members_confirmed": 106,
  "member_classes": {
-  "unknown": 96,
+  "unknown": 97,
   "known": 9
  },
  "badges": [
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 79
+   "members": 80
   }
  ],
  "events": {
@@ -66,10 +66,10 @@
    "net_per_member": 439.1,
    "confirmed_members": 4,
    "share_of_confirmed_pct": 44.4,
-   "allocated_unknown": 42.7,
-   "estimated_members": 46.7,
+   "allocated_unknown": 43.1,
+   "estimated_members": 47.1,
    "monthly_net_confirmed": 1756,
-   "monthly_net_estimated": 20491
+   "monthly_net_estimated": 20686
   },
   {
    "tier": "ルイスの相棒",
@@ -77,19 +77,19 @@
    "net_per_member": 1266.4,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 55.6,
-   "allocated_unknown": 53.3,
-   "estimated_members": 58.3,
+   "allocated_unknown": 53.9,
+   "estimated_members": 58.9,
    "monthly_net_confirmed": 6332,
-   "monthly_net_estimated": 73871
+   "monthly_net_estimated": 74575
   }
  ],
  "revenue": {
-  "monthly_low": 50241,
-  "monthly_est": 94362,
+  "monthly_low": 50680,
+  "monthly_est": 95261,
   "gift_once": 0,
-  "total_low": 50241,
-  "total_est": 94362,
-  "paying_members": 105,
+  "total_low": 50680,
+  "total_est": 95261,
+  "paying_members": 106,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -217,6 +217,16 @@
    "member_chatters": 29,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "RNrQZ7afpR8",
+   "start": "2026-12-06 11:00",
+   "title": "借金返済！？貯金箱壊してどうにかするぞ！【Bills Must Be Paid/ルイス・キャミー/にじさんじ】",
+   "kind": "配信",
+   "chatters": 172,
+   "member_chatters": 32,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -253,8 +263,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 163,
-   "view_count": 7707
+   "like_count": 170,
+   "view_count": 8569
   }
  ],
  "members_only_content": [
@@ -497,20 +507,24 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 1,
-   "unique_chatters": 171,
-   "members_confirmed": 29,
+   "unique_chatters": 310,
+   "members_confirmed": 47,
    "member_classes": {
-    "unknown": 25,
+    "unknown": 43,
     "known": 4
    },
-   "long_term_members": 26,
+   "long_term_members": 43,
    "badges": [
     {
      "months": 0,
+     "members": 1
+    },
+    {
+     "months": 2,
      "members": 1
     },
     {
@@ -523,7 +537,7 @@
     },
     {
      "months": 24,
-     "members": 23
+     "members": 40
     }
    ],
    "events": {
@@ -537,21 +551,21 @@
      "tier": "怪盗団",
      "price": 690,
      "confirmed_members": 2,
-     "estimated_members": 14.5
+     "estimated_members": 23.5
     },
     {
      "tier": "ルイスの相棒",
      "price": 1990,
      "confirmed_members": 2,
-     "estimated_members": 14.5
+     "estimated_members": 23.5
     }
    ],
    "revenue": {
-    "monthly_low": 14388,
-    "monthly_est": 24729,
+    "monthly_low": 22292,
+    "monthly_est": 40078,
     "gift_once": 0
    },
-   "avg_member_chatters": 29,
+   "avg_member_chatters": 30.5,
    "partial": true,
    "finalized": false
   }

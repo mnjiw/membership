@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 5,
  "streams_missed": 1,
- "unique_chatters": 464,
- "members_confirmed": 149,
+ "unique_chatters": 1378,
+ "members_confirmed": 404,
  "member_classes": {
-  "unknown": 132,
-  "known": 17
+  "unknown": 340,
+  "known": 34,
+  "gift": 30
  },
- "long_term_members": 116,
+ "long_term_members": 282,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 47
   },
   {
    "months": 1,
-   "members": 2
+   "members": 6
   },
   {
    "months": 2,
-   "members": 10
-  },
-  {
-   "months": 6,
-   "members": 16
-  },
-  {
-   "months": 12,
-   "members": 30
-  },
-  {
-   "months": 24,
    "members": 27
   },
   {
+   "months": 6,
+   "members": 42
+  },
+  {
+   "months": 12,
+   "members": 82
+  },
+  {
+   "months": 24,
+   "members": 58
+  },
+  {
    "months": 36,
-   "members": 59
+   "members": 142
   }
  ],
  "events": {
-  "new_members": 4,
-  "rejoins": 0,
+  "new_members": 12,
+  "rejoins": 5,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 30
  },
  "tiers": [
   {
    "tier": "SOPHIAGENT",
    "price": 490,
-   "confirmed_members": 17,
-   "estimated_members": 149.0
+   "confirmed_members": 34,
+   "estimated_members": 374.0
   }
  ],
  "revenue": {
-  "monthly_low": 46461,
-  "monthly_est": 46461,
-  "gift_once": 0
+  "monthly_low": 116620,
+  "monthly_est": 116620,
+  "gift_once": 9355
  },
- "avg_member_chatters": 97.3,
+ "avg_member_chatters": 165.6,
  "partial": true,
  "finalized": false
 }

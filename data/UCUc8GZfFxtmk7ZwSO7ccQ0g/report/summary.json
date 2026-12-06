@@ -3,32 +3,32 @@
  "channel_id": "UCUc8GZfFxtmk7ZwSO7ccQ0g",
  "handle": "@NuiSociere",
  "subscribers": 716000,
- "fetched_at": "2026-12-06 05:24",
- "generated_at": "2026-12-06 05:26",
+ "fetched_at": "2026-12-07 05:22",
+ "generated_at": "2026-12-07 05:22",
  "period": {
-  "from": "2026-11-06 05:24",
-  "to": "2026-12-06 05:24",
+  "from": "2026-11-07 05:22",
+  "to": "2026-12-07 05:22",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 6059,
- "members_confirmed": 922,
+ "unique_chatters": 6182,
+ "members_confirmed": 941,
  "member_classes": {
-  "known": 95,
-  "unknown": 812,
+  "known": 96,
+  "unknown": 830,
   "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 30
+   "members": 31
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 7
+   "members": 8
   },
   {
    "months": 2,
@@ -38,23 +38,23 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 36
+   "members": 38
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 68
+   "members": 69
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 760
+   "members": 774
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 6,
   "rejoins": 6,
-  "milestones": 12,
+  "milestones": 14,
   "gift_purchases": 2,
   "gifted_total": 15,
   "gift_redemptions": 15
@@ -65,21 +65,21 @@
    "tier": "めんばーしっぷ！",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 95,
+   "confirmed_members": 96,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 812.0,
-   "estimated_members": 907.0,
-   "monthly_net_confirmed": 29623,
-   "monthly_net_estimated": 282819
+   "allocated_unknown": 830.0,
+   "estimated_members": 926.0,
+   "monthly_net_confirmed": 29935,
+   "monthly_net_estimated": 288744
   }
  ],
  "revenue": {
-  "monthly_low": 282819,
-  "monthly_est": 282819,
+  "monthly_low": 288744,
+  "monthly_est": 288744,
   "gift_once": 4677,
-  "total_low": 287496,
-  "total_est": 287496,
-  "paying_members": 907,
+  "total_low": 293421,
+  "total_est": 293421,
+  "paying_members": 926,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -266,6 +266,16 @@
    "chatters": 1037,
    "member_chatters": 265,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "PMPsA5mzXAo",
+   "start": "2026-12-06 14:34",
+   "title": "【競馬同時視聴】2026年 チャンピオンズカップ 同時視聴【ニュイ・ソシエール/にじさんじ】",
+   "kind": "配信",
+   "chatters": 689,
+   "member_chatters": 245,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -497,22 +507,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 1569,
-   "members_confirmed": 374,
+   "unique_chatters": 2053,
+   "members_confirmed": 504,
    "member_classes": {
-    "unknown": 314,
-    "known": 55,
+    "unknown": 428,
+    "known": 71,
     "gift": 5
    },
-   "long_term_members": 342,
+   "long_term_members": 462,
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 10
+    },
+    {
+     "months": 1,
+     "members": 1
     },
     {
      "months": 2,
@@ -520,37 +534,37 @@
     },
     {
      "months": 6,
-     "members": 20
-    },
-    {
-     "months": 12,
      "members": 26
     },
     {
+     "months": 12,
+     "members": 37
+    },
+    {
      "months": 24,
-     "members": 316
+     "members": 425
     }
    ],
    "events": {
-    "new_members": 0,
+    "new_members": 1,
     "rejoins": 1,
-    "milestones": 2,
+    "milestones": 4,
     "gifted_total": 5
    },
    "tiers": [
     {
      "tier": "めんばーしっぷ！",
      "price": 490,
-     "confirmed_members": 55,
-     "estimated_members": 369.0
+     "confirmed_members": 71,
+     "estimated_members": 499.0
     }
    ],
    "revenue": {
-    "monthly_low": 115061,
-    "monthly_est": 115061,
+    "monthly_low": 155597,
+    "monthly_est": 155597,
     "gift_once": 1559
    },
-   "avg_member_chatters": 189,
+   "avg_member_chatters": 203,
    "partial": true,
    "finalized": false
   }

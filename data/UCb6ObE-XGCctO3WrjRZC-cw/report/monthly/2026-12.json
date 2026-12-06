@@ -2,20 +2,24 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-06"
+  "to": "2026-12-07"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 1,
- "unique_chatters": 171,
- "members_confirmed": 29,
+ "unique_chatters": 310,
+ "members_confirmed": 47,
  "member_classes": {
-  "unknown": 25,
+  "unknown": 43,
   "known": 4
  },
- "long_term_members": 26,
+ "long_term_members": 43,
  "badges": [
   {
    "months": 0,
+   "members": 1
+  },
+  {
+   "months": 2,
    "members": 1
   },
   {
@@ -28,7 +32,7 @@
   },
   {
    "months": 24,
-   "members": 23
+   "members": 40
   }
  ],
  "events": {
@@ -42,21 +46,21 @@
    "tier": "怪盗団",
    "price": 690,
    "confirmed_members": 2,
-   "estimated_members": 14.5
+   "estimated_members": 23.5
   },
   {
    "tier": "ルイスの相棒",
    "price": 1990,
    "confirmed_members": 2,
-   "estimated_members": 14.5
+   "estimated_members": 23.5
   }
  ],
  "revenue": {
-  "monthly_low": 14388,
-  "monthly_est": 24729,
+  "monthly_low": 22292,
+  "monthly_est": 40078,
   "gift_once": 0
  },
- "avg_member_chatters": 29,
+ "avg_member_chatters": 30.5,
  "partial": true,
  "finalized": false
 }

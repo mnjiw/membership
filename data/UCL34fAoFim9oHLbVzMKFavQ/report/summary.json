@@ -3,19 +3,19 @@
  "channel_id": "UCL34fAoFim9oHLbVzMKFavQ",
  "handle": "@YorumiRena",
  "subscribers": 606000,
- "fetched_at": "2026-12-06 05:25",
- "generated_at": "2026-12-06 05:25",
+ "fetched_at": "2026-12-07 05:22",
+ "generated_at": "2026-12-07 05:23",
  "period": {
-  "from": "2026-11-06 05:25",
-  "to": "2026-12-06 05:25",
+  "from": "2026-11-07 05:22",
+  "to": "2026-12-07 05:22",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 0,
- "unique_chatters": 2697,
- "members_confirmed": 234,
+ "unique_chatters": 2767,
+ "members_confirmed": 245,
  "member_classes": {
-  "unknown": 223,
+  "unknown": 234,
   "known": 11
  },
  "badges": [
@@ -27,7 +27,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 15
+   "members": 16
   },
   {
    "months": 12,
@@ -42,17 +42,17 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 27
+   "members": 28
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 21
+   "members": 23
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 124
+   "members": 131
   }
  ],
  "events": {
@@ -71,19 +71,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 223.0,
-   "estimated_members": 234.0,
+   "allocated_unknown": 234.0,
+   "estimated_members": 245.0,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 72965
+   "monthly_net_estimated": 76395
   }
  ],
  "revenue": {
-  "monthly_low": 72965,
-  "monthly_est": 72965,
+  "monthly_low": 76395,
+  "monthly_est": 76395,
   "gift_once": 0,
-  "total_low": 72965,
-  "total_est": 72965,
-  "paying_members": 234,
+  "total_low": 76395,
+  "total_est": 76395,
+  "paying_members": 245,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -219,6 +219,16 @@
    "kind": "配信",
    "chatters": 415,
    "member_chatters": 108,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "8Y_4dY76NH4",
+   "start": "2026-12-07 00:01",
+   "title": "【 ステップシアター 】 夜見ステップで物語を進めていくよ☆【 にじさんじ / 夜見れな 】",
+   "kind": "配信",
+   "chatters": 261,
+   "member_chatters": 96,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -456,45 +466,45 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 415,
-   "members_confirmed": 108,
+   "unique_chatters": 554,
+   "members_confirmed": 136,
    "member_classes": {
     "known": 8,
-    "unknown": 100
+    "unknown": 128
    },
-   "long_term_members": 102,
+   "long_term_members": 127,
    "badges": [
     {
      "months": 2,
-     "members": 2
+     "members": 3
     },
     {
      "months": 6,
-     "members": 4
-    },
-    {
-     "months": 12,
-     "members": 9
-    },
-    {
-     "months": 24,
      "members": 6
     },
     {
-     "months": 36,
-     "members": 14
-    },
-    {
-     "months": 48,
+     "months": 12,
      "members": 13
     },
     {
+     "months": 24,
+     "members": 7
+    },
+    {
+     "months": 36,
+     "members": 15
+    },
+    {
+     "months": 48,
+     "members": 16
+    },
+    {
      "months": 60,
-     "members": 60
+     "members": 76
     }
    ],
    "events": {
@@ -508,15 +518,15 @@
      "tier": "夜見のひよこプラン",
      "price": 490,
      "confirmed_members": 8,
-     "estimated_members": 108.0
+     "estimated_members": 136.0
     }
    ],
    "revenue": {
-    "monthly_low": 33676,
-    "monthly_est": 33676,
+    "monthly_low": 42407,
+    "monthly_est": 42407,
     "gift_once": 0
    },
-   "avg_member_chatters": 108,
+   "avg_member_chatters": 102,
    "partial": true,
    "finalized": false
   }
