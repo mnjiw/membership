@@ -3,15 +3,15 @@
  "channel_id": "UCZYyhgoV314CM14zBD6vd4A",
  "handle": "@tenkaitsukasa",
  "subscribers": 367000,
- "fetched_at": "2026-12-06 06:48",
- "generated_at": "2026-12-06 06:48",
+ "fetched_at": "2026-12-06 12:19",
+ "generated_at": "2026-12-06 12:19",
  "period": {
-  "from": "2026-11-06 06:48",
-  "to": "2026-12-06 06:48",
+  "from": "2026-11-06 12:19",
+  "to": "2026-12-06 12:19",
   "days": 30
  },
  "streams_analyzed": 24,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2686,
  "members_confirmed": 167,
  "member_classes": {
@@ -327,7 +327,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "w4elJ3zktWo",
+   "start": "2026-12-06 00:00",
+   "title": "【切り抜き/雀魂】フリーレンコラボの特殊ルール麻雀で役満の嵐に巻き込まれる天開司【Vtuber】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 36,
+   "view_count": 285
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -517,7 +530,7 @@
     "to": "2026-12-06"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 434,
    "members_confirmed": 61,
    "member_classes": {

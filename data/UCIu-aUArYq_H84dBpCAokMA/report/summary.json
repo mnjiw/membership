@@ -3,15 +3,15 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 425000,
- "fetched_at": "2026-12-06 06:43",
- "generated_at": "2026-12-06 06:43",
+ "fetched_at": "2026-12-06 12:18",
+ "generated_at": "2026-12-06 12:18",
  "period": {
-  "from": "2026-11-06 06:43",
-  "to": "2026-12-06 06:43",
+  "from": "2026-11-06 12:18",
+  "to": "2026-12-06 12:18",
   "days": 30
  },
  "streams_analyzed": 35,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3927,
  "members_confirmed": 370,
  "member_classes": {
@@ -423,16 +423,6 @@
    "gifted_total": 0
   },
   {
-   "video_id": "7zTtztwTKiE",
-   "start": "2026-12-05 00:00",
-   "title": "【#ホロじゃん】昇段、そしてトップランカーへ。【白雪レイド】",
-   "kind": "配信",
-   "chatters": 320,
-   "member_chatters": 65,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
    "video_id": "K3cbhv9aJbY",
    "start": "2026-12-05 00:00",
    "title": "【SF6】キズナアイ様１０周年企画 事務所対抗対戦会【白雪レイド 柊ツルギ 絲依とい vs アップランド＆upd8＆ぶいすぽ】",
@@ -441,9 +431,32 @@
    "member_chatters": 98,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "7zTtztwTKiE",
+   "start": "2026-12-05 00:00",
+   "title": "【#ホロじゃん】昇段、そしてトップランカーへ。【白雪レイド】",
+   "kind": "配信",
+   "chatters": 320,
+   "member_chatters": 65,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "M4u3iF29VkM",
+   "start": "2026-12-06 00:00",
+   "title": "【SF6】大先輩キズナアイとの白熱する大舌戦を繰り広げるレイード【白雪レイド/柊ツルギ/絲依とい/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 46,
+   "view_count": 918
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -649,7 +662,7 @@
     "to": "2026-12-06"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1311,
    "members_confirmed": 194,
    "member_classes": {

@@ -1539,12 +1539,12 @@
   "FEbHRth3-1k": {
    "id": "FEbHRth3-1k",
    "title": "【UNARCHIVED KARAOKE】a bit of singing before i sleep",
-   "status": "error",
+   "status": "skip_not_stream",
    "seen_live_at": "2026-12-03 03:01",
    "was_public_when_live": true,
-   "error": "ERROR: [youtube] FEbHRth3-1k: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
    "unavailable": true,
-   "failed_since_ts": 1796246343.2161007
+   "note": "非公開・削除 (2026-12-06 に確認)",
+   "checked_at": "2026-12-06 12:16"
   },
   "CG1hr5RcPUo": {
    "id": "CG1hr5RcPUo",
@@ -1599,24 +1599,33 @@
    "id": "2XnGjQfMzP0",
    "title": "【FORTNITE】GOLDEN BIBOO THE FINALE",
    "kind": "live",
-   "start_ts": 1796396400.0,
-   "start_jst": "2026-12-05 00:00",
+   "start_ts": 1796486161.892785,
+   "start_jst": "2026-12-06 00:56",
    "duration_sec": 16730,
-   "view_count": 155025,
-   "like_count": 6679,
-   "live_status": "post_live",
+   "view_count": 197747,
+   "like_count": 6916,
+   "live_status": null,
    "members_only": false,
-   "has_chat": false,
-   "checked_at": "2026-12-06 06:34",
-   "status": "processing"
+   "has_chat": true,
+   "checked_at": "2026-12-06 12:16",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "xI2uSxjQMTo": {
+   "id": "xI2uSxjQMTo",
+   "title": "【Grand Theft Auto VI】(small) rock in a (big) city (we know)",
+   "status": "live_now",
+   "seen_live_at": "2026-12-06 12:16",
+   "was_public_when_live": true
   }
  },
  "channel": "Koseki Bijou Ch. hololive",
  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
  "handle": "@KosekiBijou",
  "subscribers": 1010000,
- "fetched_at": "2026-12-06 06:34",
- "fetched_at_ts": 1796506460.5683572,
- "checked_from": "2026-11-29 06:34",
+ "fetched_at": "2026-12-06 12:16",
+ "fetched_at_ts": 1796526981.7704384,
+ "checked_from": "2026-11-29 12:16",
  "initial_fetch_done": true
 }

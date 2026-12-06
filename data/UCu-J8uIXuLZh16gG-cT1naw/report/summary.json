@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-12-06 05:41",
- "generated_at": "2026-12-06 05:41",
+ "fetched_at": "2026-12-06 12:14",
+ "generated_at": "2026-12-06 12:15",
  "period": {
-  "from": "2026-11-06 05:41",
-  "to": "2026-12-06 05:41",
+  "from": "2026-11-06 12:14",
+  "to": "2026-12-06 12:14",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 2,
- "unique_chatters": 725,
- "members_confirmed": 155,
+ "streams_analyzed": 22,
+ "streams_missed": 3,
+ "unique_chatters": 693,
+ "members_confirmed": 151,
  "member_classes": {
-  "unknown": 71,
+  "unknown": 69,
   "known": 28,
-  "gift": 56
+  "gift": 54
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 64
+   "members": 62
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 56
+   "members": 54
   }
  ],
  "events": {
   "new_members": 5,
   "rejoins": 2,
   "milestones": 14,
-  "gift_purchases": 28,
-  "gifted_total": 56,
-  "gift_redemptions": 56
+  "gift_purchases": 26,
+  "gifted_total": 54,
+  "gift_redemptions": 54
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 28,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 71.0,
-   "estimated_members": 99.0,
+   "allocated_unknown": 69.0,
+   "estimated_members": 97.0,
    "monthly_net_confirmed": 12295,
-   "monthly_net_estimated": 43470
+   "monthly_net_estimated": 42592
   }
  ],
  "revenue": {
-  "monthly_low": 43470,
-  "monthly_est": 43470,
-  "gift_once": 24589,
-  "total_low": 68059,
-  "total_est": 68059,
-  "paying_members": 99,
+  "monthly_low": 42592,
+  "monthly_est": 42592,
+  "gift_once": 23711,
+  "total_low": 66303,
+  "total_est": 66303,
+  "paying_members": 97,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "n7vn3G-_ON0",
-   "start": "2026-11-06 07:58",
-   "title": "【#DistrictV2 GTA V RP】praying for that promotion soon !! 🚓✨",
-   "kind": "配信",
-   "chatters": 138,
-   "member_chatters": 40,
-   "new_members": 0,
-   "gifted_total": 2
-  },
   {
    "video_id": "o8xE_7emYB4",
    "start": "2026-11-07 08:00",
@@ -343,6 +333,18 @@
    "members_level": "",
    "like_count": 23,
    "view_count": null
+  },
+  {
+   "video_id": "8D2i85cTzWQ",
+   "start": "2026-12-06 06:00",
+   "title": "【3:10 to Yuma Watchalong】 yeehaw",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 23,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -360,6 +362,16 @@
    "video_id": "7Xr4aDrdkPU",
    "start": "2026-11-29 08:01",
    "title": "【Cloverfield Movie Watchalong】 IT'S ME",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 23,
+   "view_count": null
+  },
+  {
+   "video_id": "8D2i85cTzWQ",
+   "start": "2026-12-06 06:00",
+   "title": "【3:10 to Yuma Watchalong】 yeehaw",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
@@ -572,7 +584,7 @@
     "to": "2026-12-06"
    },
    "streams_analyzed": 5,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 217,
    "members_confirmed": 66,
    "member_classes": {

@@ -3,27 +3,27 @@
  "channel_id": "UCnn1Pb_JtyHbiDTELf7mgSA",
  "handle": "@YubariRei",
  "subscribers": 381000,
- "fetched_at": "2026-12-06 06:47",
- "generated_at": "2026-12-06 06:48",
+ "fetched_at": "2026-12-06 12:18",
+ "generated_at": "2026-12-06 12:19",
  "period": {
-  "from": "2026-11-06 06:47",
-  "to": "2026-12-06 06:47",
+  "from": "2026-11-06 12:18",
+  "to": "2026-12-06 12:18",
   "days": 30
  },
- "streams_analyzed": 12,
- "streams_missed": 2,
- "unique_chatters": 2597,
- "members_confirmed": 569,
+ "streams_analyzed": 11,
+ "streams_missed": 3,
+ "unique_chatters": 2544,
+ "members_confirmed": 561,
  "member_classes": {
-  "unknown": 401,
+  "unknown": 398,
   "known": 12,
-  "gift": 156
+  "gift": 151
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 162
+   "members": 157
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 22
+   "members": 21
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 345
+   "members": 343
   }
  ],
  "events": {
   "new_members": 4,
   "rejoins": 6,
   "milestones": 0,
-  "gift_purchases": 33,
-  "gifted_total": 177,
-  "gift_redemptions": 156
+  "gift_purchases": 31,
+  "gifted_total": 167,
+  "gift_redemptions": 151
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,10 +62,10 @@
    "net_per_member": 248.2,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 41.7,
-   "allocated_unknown": 167.1,
-   "estimated_members": 172.1,
+   "allocated_unknown": 165.8,
+   "estimated_members": 170.8,
    "monthly_net_confirmed": 1241,
-   "monthly_net_estimated": 42708
+   "monthly_net_estimated": 42398
   },
   {
    "tier": "ゆうばりブレンド",
@@ -73,10 +73,10 @@
    "net_per_member": 439.1,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 41.7,
-   "allocated_unknown": 167.1,
-   "estimated_members": 172.1,
+   "allocated_unknown": 165.8,
+   "estimated_members": 170.8,
    "monthly_net_confirmed": 2195,
-   "monthly_net_estimated": 75560
+   "monthly_net_estimated": 75011
   },
   {
    "tier": "ゆうばりご支援ブレンド",
@@ -84,10 +84,10 @@
    "net_per_member": 820.9,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 8.3,
-   "allocated_unknown": 33.4,
-   "estimated_members": 34.4,
+   "allocated_unknown": 33.2,
+   "estimated_members": 34.2,
    "monthly_net_confirmed": 821,
-   "monthly_net_estimated": 28253
+   "monthly_net_estimated": 28048
   },
   {
    "tier": "プレミアムご支援ブレンド",
@@ -95,19 +95,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 8.3,
-   "allocated_unknown": 33.4,
-   "estimated_members": 34.4,
+   "allocated_unknown": 33.2,
+   "estimated_members": 34.2,
    "monthly_net_confirmed": 2221,
-   "monthly_net_estimated": 76436
+   "monthly_net_estimated": 75881
   }
  ],
  "revenue": {
-  "monthly_low": 105999,
-  "monthly_est": 222957,
-  "gift_once": 43928,
-  "total_low": 149927,
-  "total_est": 266886,
-  "paying_members": 413,
+  "monthly_low": 105255,
+  "monthly_est": 221338,
+  "gift_once": 41446,
+  "total_low": 146701,
+  "total_est": 262784,
+  "paying_members": 410,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2qdSIQX40Co",
-   "start": "2026-11-06 12:02",
-   "title": "[Advice Cafe] Talking about the struggles of being an indie VTuber! [Manager Edition] New VTuber ...",
-   "kind": "配信",
-   "chatters": 220,
-   "member_chatters": 91,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "HSTRXTLW050",
    "start": "2026-11-10 12:09",
@@ -261,6 +251,18 @@
    "members_level": "ゆうばりブレンド",
    "like_count": 161,
    "view_count": null
+  },
+  {
+   "video_id": "RE2g43_nJiE",
+   "start": "2026-12-06 00:00",
+   "title": "【3D Debut】 Heart-Throb Drip / Yuubari Rei LIVE ver.【Original Song / Independent VTuber】 #YuubariV...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 145,
+   "view_count": 241
   }
  ],
  "members_only_content": [
@@ -503,7 +505,7 @@
     "to": "2026-12-06"
    },
    "streams_analyzed": 1,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 264,
    "members_confirmed": 98,
    "member_classes": {
