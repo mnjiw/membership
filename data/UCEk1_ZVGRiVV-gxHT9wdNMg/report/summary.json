@@ -3,16 +3,16 @@
  "channel_id": "UCEk1_ZVGRiVV-gxHT9wdNMg",
  "handle": "@Kasukano_Utsuro",
  "subscribers": 73600,
- "fetched_at": "2026-12-07 12:31",
- "generated_at": "2026-12-07 12:31",
+ "fetched_at": "2026-12-08 06:33",
+ "generated_at": "2026-12-08 06:34",
  "period": {
-  "from": "2026-11-07 12:31",
-  "to": "2026-12-07 12:31",
+  "from": "2026-11-08 06:33",
+  "to": "2026-12-08 06:33",
   "days": 30
  },
  "streams_analyzed": 28,
- "streams_missed": 6,
- "unique_chatters": 449,
+ "streams_missed": 5,
+ "unique_chatters": 460,
  "members_confirmed": 181,
  "member_classes": {
   "unknown": 103,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "WDfkKfmwhl4",
-   "start": "2026-11-07 23:01",
-   "title": "#16【 ほの暮しの庭 】クリア後のんびり暮し【 幽乃うつろ / ネオポルテ 】",
-   "kind": "配信",
-   "chatters": 44,
-   "member_chatters": 25,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Wep5I3FgEDo",
    "start": "2026-11-08 22:33",
@@ -364,6 +354,16 @@
    "gifted_total": 5
   },
   {
+   "video_id": "0aJVuZJvS2E",
+   "start": "2026-12-06 11:30",
+   "title": "【 APEX 】こんにちはソロランク【 幽乃うつろ / ネオポルテ 】",
+   "kind": "配信",
+   "chatters": 69,
+   "member_chatters": 32,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
    "video_id": "d5D4jMpfuh8",
    "start": "2026-12-06 21:28",
    "title": "本日２度目のAPEX ⳼ てとち,テンくん⇒シノくん【 幽乃うつろ / ネオポルテ 】",
@@ -434,18 +434,6 @@
    "members_level": "",
    "like_count": 53,
    "view_count": null
-  },
-  {
-   "video_id": "0aJVuZJvS2E",
-   "start": "2026-12-06 00:00",
-   "title": "【 APEX 】こんにちはソロランク【 幽乃うつろ / ネオポルテ 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 240,
-   "view_count": 8333
   }
  ],
  "members_only_content": [
@@ -696,28 +684,29 @@
    },
    "avg_member_chatters": 37.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:34"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 6,
-   "streams_missed": 2,
-   "unique_chatters": 200,
-   "members_confirmed": 88,
+   "streams_analyzed": 7,
+   "streams_missed": 1,
+   "unique_chatters": 226,
+   "members_confirmed": 95,
    "member_classes": {
-    "unknown": 62,
-    "known": 21,
+    "unknown": 68,
+    "known": 22,
     "gift": 5
    },
-   "long_term_members": 56,
+   "long_term_members": 59,
    "badges": [
     {
      "months": 0,
-     "members": 10
+     "members": 12
     },
     {
      "months": 1,
@@ -729,11 +718,11 @@
     },
     {
      "months": 6,
-     "members": 12
+     "members": 14
     },
     {
      "months": 12,
-     "members": 17
+     "members": 18
     },
     {
      "months": 24,
@@ -741,7 +730,7 @@
     },
     {
      "months": 36,
-     "members": 29
+     "members": 31
     }
    ],
    "events": {
@@ -754,16 +743,16 @@
     {
      "tier": "ひょういたいしょう",
      "price": 490,
-     "confirmed_members": 21,
-     "estimated_members": 83.0
+     "confirmed_members": 22,
+     "estimated_members": 90.0
     }
    ],
    "revenue": {
-    "monthly_low": 25881,
-    "monthly_est": 25881,
+    "monthly_low": 28064,
+    "monthly_est": 28064,
     "gift_once": 1559
    },
-   "avg_member_chatters": 35.7,
+   "avg_member_chatters": 35.1,
    "partial": true,
    "finalized": false
   }

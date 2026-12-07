@@ -3,20 +3,20 @@
  "channel_id": "UCtQwleVyBMjBGNuUQ7a-KYg",
  "handle": "@Amayo_liz",
  "subscribers": 242000,
- "fetched_at": "2026-12-07 06:45",
- "generated_at": "2026-12-07 06:45",
+ "fetched_at": "2026-12-08 06:34",
+ "generated_at": "2026-12-08 06:34",
  "period": {
-  "from": "2026-11-07 06:45",
-  "to": "2026-12-07 06:45",
+  "from": "2026-11-08 06:34",
+  "to": "2026-12-08 06:34",
   "days": 30
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 563,
- "members_confirmed": 78,
+ "unique_chatters": 436,
+ "members_confirmed": 69,
  "member_classes": {
-  "unknown": 52,
-  "known": 26
+  "unknown": 45,
+  "known": 24
  },
  "badges": [
   {
@@ -27,28 +27,28 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 4
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 31
+   "members": 29
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 15
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 22
+   "members": 19
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 1,
-  "milestones": 10,
+  "milestones": 8,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -59,21 +59,21 @@
    "tier": "雨夜騎士団",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 26,
+   "confirmed_members": 24,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 52.0,
-   "estimated_members": 78.0,
-   "monthly_net_confirmed": 8107,
-   "monthly_net_estimated": 24322
+   "allocated_unknown": 45.0,
+   "estimated_members": 69.0,
+   "monthly_net_confirmed": 7484,
+   "monthly_net_estimated": 21515
   }
  ],
  "revenue": {
-  "monthly_low": 24322,
-  "monthly_est": 24322,
+  "monthly_low": 21515,
+  "monthly_est": 21515,
   "gift_once": 0,
-  "total_low": 24322,
-  "total_est": 24322,
-  "paying_members": 78,
+  "total_low": 21515,
+  "total_est": 21515,
+  "paying_members": 69,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -82,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Tka1c4DXly4",
-   "start": "2026-11-07 20:01",
-   "title": "【歌枠】久々の３D雨夜さんですよ🌂【雨夜リズ/ミリプロ】",
-   "kind": "配信",
-   "chatters": 207,
-   "member_chatters": 43,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "dJoLignQRJI",
    "start": "2026-11-15 20:02",
@@ -306,7 +296,8 @@
    },
    "avg_member_chatters": 40,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:34"
   }
  ],
  "no_streams": false,

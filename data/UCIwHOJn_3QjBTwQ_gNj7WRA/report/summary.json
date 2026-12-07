@@ -3,27 +3,27 @@
  "channel_id": "UCIwHOJn_3QjBTwQ_gNj7WRA",
  "handle": "@Moemi_chan",
  "subscribers": 139000,
- "fetched_at": "2026-12-07 06:40",
- "generated_at": "2026-12-07 06:40",
+ "fetched_at": "2026-12-08 06:31",
+ "generated_at": "2026-12-08 06:31",
  "period": {
-  "from": "2026-11-07 06:40",
-  "to": "2026-12-07 06:40",
+  "from": "2026-11-08 06:31",
+  "to": "2026-12-08 06:31",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 11,
  "streams_missed": 1,
- "unique_chatters": 765,
- "members_confirmed": 267,
+ "unique_chatters": 747,
+ "members_confirmed": 264,
  "member_classes": {
-  "unknown": 185,
   "known": 63,
-  "gift": 19
+  "unknown": 183,
+  "gift": 18
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 22
+   "members": 21
   },
   {
    "months": 1,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 107
+   "members": 106
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 75
+   "members": 74
   },
   {
    "months": 36,
@@ -65,9 +65,9 @@
   "new_members": 1,
   "rejoins": 1,
   "milestones": 32,
-  "gift_purchases": 6,
-  "gifted_total": 19,
-  "gift_redemptions": 19
+  "gift_purchases": 5,
+  "gifted_total": 18,
+  "gift_redemptions": 18
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 63,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 185.0,
-   "estimated_members": 248.0,
+   "allocated_unknown": 183.0,
+   "estimated_members": 246.0,
    "monthly_net_confirmed": 19645,
-   "monthly_net_estimated": 77331
+   "monthly_net_estimated": 76707
   }
  ],
  "revenue": {
-  "monthly_low": 77331,
-  "monthly_est": 77331,
-  "gift_once": 5925,
-  "total_low": 83255,
-  "total_est": 83255,
-  "paying_members": 248,
+  "monthly_low": 76707,
+  "monthly_est": 76707,
+  "gift_once": 5613,
+  "total_low": 82320,
+  "total_est": 82320,
+  "paying_members": 246,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "aJq-4U5OPuA",
-   "start": "2026-11-07 22:30",
-   "title": "【大神】もふもふシリーズはまだまだ続く！名作行ってみよう！！【 #萌実game #あおぎり高校  】",
-   "kind": "配信",
-   "chatters": 117,
-   "member_chatters": 81,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "tvb3oCk7vpE",
    "start": "2026-11-09 22:02",
@@ -454,13 +444,14 @@
    },
    "avg_member_chatters": 111.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:31"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 2,
    "streams_missed": 0,

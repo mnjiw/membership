@@ -3,16 +3,16 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91000,
- "fetched_at": "2026-12-07 06:45",
- "generated_at": "2026-12-07 06:45",
+ "fetched_at": "2026-12-08 06:34",
+ "generated_at": "2026-12-08 06:35",
  "period": {
-  "from": "2026-11-07 06:45",
-  "to": "2026-12-07 06:45",
+  "from": "2026-11-08 06:34",
+  "to": "2026-12-08 06:34",
   "days": 30
  },
  "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 1253,
+ "unique_chatters": 1239,
  "members_confirmed": 387,
  "member_classes": {
   "unknown": 238,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 111
+   "members": 110
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 46
+   "members": 47
   },
   {
    "months": 6,
@@ -52,8 +52,8 @@
   }
  ],
  "events": {
-  "new_members": 4,
-  "rejoins": 2,
+  "new_members": 3,
+  "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 7,
   "gifted_total": 136,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2qEnjRx0vB8",
-   "start": "2026-11-07 21:03",
-   "title": "【リングフィットアドベンチャー】明日の激辛に備えて命を燃やす。【狛犬うめ/Varium】",
-   "kind": "配信",
-   "chatters": 179,
-   "member_chatters": 94,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "f90OC4Gn4Bw",
    "start": "2026-11-08 21:01",
@@ -318,6 +308,16 @@
    "kind": "配信",
    "chatters": 207,
    "member_chatters": 101,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "RcZo7HoN42U",
+   "start": "2026-12-07 21:03",
+   "title": "【スパちお礼雑談】続！３DLIVE❁たくさんありがとう～✨【狛犬うめ/Varium】",
+   "kind": "配信",
+   "chatters": 113,
+   "member_chatters": 82,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -514,27 +514,28 @@
    },
    "avg_member_chatters": 109.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:35"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 308,
-   "members_confirmed": 145,
+   "unique_chatters": 335,
+   "members_confirmed": 158,
    "member_classes": {
-    "unknown": 139,
-    "known": 6
+    "unknown": 150,
+    "known": 8
    },
-   "long_term_members": 95,
+   "long_term_members": 103,
    "badges": [
     {
      "months": 0,
-     "members": 15
+     "members": 16
     },
     {
      "months": 1,
@@ -542,7 +543,7 @@
     },
     {
      "months": 2,
-     "members": 12
+     "members": 16
     },
     {
      "months": 6,
@@ -550,16 +551,16 @@
     },
     {
      "months": 12,
-     "members": 32
+     "members": 34
     },
     {
      "months": 24,
-     "members": 63
+     "members": 69
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 0,
+    "rejoins": 1,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -567,8 +568,8 @@
     {
      "tier": "狛犬監獄（仔うめ)",
      "price": 490,
-     "confirmed_members": 6,
-     "estimated_members": 145.0
+     "confirmed_members": 8,
+     "estimated_members": 158.0
     },
     {
      "tier": "狛犬監獄（おりこう仔うめ)",
@@ -590,11 +591,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 45214,
-    "monthly_est": 45214,
+    "monthly_low": 49267,
+    "monthly_est": 49267,
     "gift_once": 0
    },
-   "avg_member_chatters": 89,
+   "avg_member_chatters": 87.2,
    "partial": true,
    "finalized": false
   }

@@ -3,27 +3,27 @@
  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
  "handle": "@ayundarisu",
  "subscribers": 1020000,
- "fetched_at": "2026-12-07 06:32",
- "generated_at": "2026-12-07 06:33",
+ "fetched_at": "2026-12-08 06:24",
+ "generated_at": "2026-12-08 06:25",
  "period": {
-  "from": "2026-11-07 06:32",
-  "to": "2026-12-07 06:32",
+  "from": "2026-11-08 06:24",
+  "to": "2026-12-08 06:24",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 4,
- "unique_chatters": 3395,
- "members_confirmed": 684,
+ "unique_chatters": 3810,
+ "members_confirmed": 815,
  "member_classes": {
-  "known": 189,
-  "unknown": 313,
-  "gift": 182
+  "known": 197,
+  "unknown": 325,
+  "gift": 293
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 271
+   "members": 384
   },
   {
    "months": 1,
@@ -33,27 +33,27 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 63
+   "members": 67
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 58
+   "members": 61
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 114
+   "members": 121
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 57
+   "members": 58
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 34
+   "members": 35
   },
   {
    "months": 48,
@@ -63,21 +63,21 @@
   {
    "months": 60,
    "label": "5年",
-   "members": 16
+   "members": 17
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 14
+   "members": 15
   }
  ],
  "events": {
-  "new_members": 15,
-  "rejoins": 18,
-  "milestones": 80,
-  "gift_purchases": 35,
-  "gifted_total": 182,
-  "gift_redemptions": 182
+  "new_members": 18,
+  "rejoins": 24,
+  "milestones": 87,
+  "gift_purchases": 40,
+  "gifted_total": 293,
+  "gift_redemptions": 293
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,21 +85,21 @@
    "tier": "Prisuners",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 189,
+   "confirmed_members": 197,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 313.0,
-   "estimated_members": 502.0,
-   "monthly_net_confirmed": 58934,
-   "monthly_net_estimated": 156533
+   "allocated_unknown": 325.0,
+   "estimated_members": 522.0,
+   "monthly_net_confirmed": 61428,
+   "monthly_net_estimated": 162769
   }
  ],
  "revenue": {
-  "monthly_low": 156533,
-  "monthly_est": 156533,
-  "gift_once": 56751,
-  "total_low": 213284,
-  "total_est": 213284,
-  "paying_members": 502,
+  "monthly_low": 162769,
+  "monthly_est": 162769,
+  "gift_once": 91363,
+  "total_low": 254132,
+  "total_est": 254132,
+  "paying_members": 522,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -217,6 +217,16 @@
    "member_chatters": 142,
    "new_members": 0,
    "gifted_total": 16
+  },
+  {
+   "video_id": "iNKOqFvuzLo",
+   "start": "2026-12-07 16:59",
+   "title": "MMMMmmmmmm........ MALAS.",
+   "kind": "配信",
+   "chatters": 937,
+   "member_chatters": 287,
+   "new_members": 3,
+   "gifted_total": 111
   }
  ],
  "missed_streams": [
@@ -265,7 +275,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 172,
+   "like_count": 174,
    "view_count": null
   }
  ],
@@ -297,7 +307,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 172,
+   "like_count": 174,
    "view_count": null
   }
  ],
@@ -545,86 +555,87 @@
    },
    "avg_member_chatters": 181.9,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:25"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 1,
-   "unique_chatters": 555,
-   "members_confirmed": 142,
+   "unique_chatters": 1287,
+   "members_confirmed": 347,
    "member_classes": {
-    "known": 63,
-    "unknown": 63,
-    "gift": 16
+    "known": 104,
+    "unknown": 116,
+    "gift": 127
    },
-   "long_term_members": 86,
+   "long_term_members": 133,
    "badges": [
     {
      "months": 0,
-     "members": 24
+     "members": 147
     },
     {
      "months": 1,
-     "members": 5
-    },
-    {
-     "months": 2,
-     "members": 14
-    },
-    {
-     "months": 6,
-     "members": 13
-    },
-    {
-     "months": 12,
-     "members": 35
-    },
-    {
-     "months": 24,
-     "members": 19
-    },
-    {
-     "months": 36,
-     "members": 9
-    },
-    {
-     "months": 48,
-     "members": 7
-    },
-    {
-     "months": 60,
      "members": 10
     },
     {
+     "months": 2,
+     "members": 32
+    },
+    {
+     "months": 6,
+     "members": 25
+    },
+    {
+     "months": 12,
+     "members": 57
+    },
+    {
+     "months": 24,
+     "members": 30
+    },
+    {
+     "months": 36,
+     "members": 18
+    },
+    {
+     "months": 48,
+     "members": 9
+    },
+    {
+     "months": 60,
+     "members": 12
+    },
+    {
      "months": 72,
-     "members": 6
+     "members": 7
     }
    ],
    "events": {
-    "new_members": 0,
-    "rejoins": 2,
-    "milestones": 10,
-    "gifted_total": 16
+    "new_members": 3,
+    "rejoins": 8,
+    "milestones": 17,
+    "gifted_total": 127
    },
    "tiers": [
     {
      "tier": "Prisuners",
      "price": 490,
-     "confirmed_members": 63,
-     "estimated_members": 126.0
+     "confirmed_members": 104,
+     "estimated_members": 220.0
     }
    ],
    "revenue": {
-    "monthly_low": 39289,
-    "monthly_est": 39289,
-    "gift_once": 4989
+    "monthly_low": 68600,
+    "monthly_est": 68600,
+    "gift_once": 39601
    },
-   "avg_member_chatters": 142,
+   "avg_member_chatters": 214.5,
    "partial": true,
    "finalized": false
   }

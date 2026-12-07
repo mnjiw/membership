@@ -3,19 +3,19 @@
  "channel_id": "UCDh2bWI5EDu7PavqwICkVpA",
  "handle": "@Mico_Sekishiro",
  "subscribers": 112000,
- "fetched_at": "2026-12-07 06:35",
- "generated_at": "2026-12-07 06:35",
+ "fetched_at": "2026-12-08 06:27",
+ "generated_at": "2026-12-08 06:28",
  "period": {
-  "from": "2026-11-07 06:35",
-  "to": "2026-12-07 06:35",
+  "from": "2026-11-08 06:27",
+  "to": "2026-12-08 06:27",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 499,
- "members_confirmed": 144,
+ "unique_chatters": 517,
+ "members_confirmed": 145,
  "member_classes": {
-  "unknown": 133,
+  "unknown": 134,
   "known": 11
  },
  "badges": [
@@ -52,7 +52,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 90
+   "members": 91
   }
  ],
  "events": {
@@ -71,19 +71,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 133.0,
-   "estimated_members": 144.0,
+   "allocated_unknown": 134.0,
+   "estimated_members": 145.0,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 44902
+   "monthly_net_estimated": 45214
   }
  ],
  "revenue": {
-  "monthly_low": 44902,
-  "monthly_est": 44902,
+  "monthly_low": 45214,
+  "monthly_est": 45214,
   "gift_once": 0,
-  "total_low": 44902,
-  "total_est": 44902,
-  "paying_members": 144,
+  "total_low": 45214,
+  "total_est": 45214,
+  "paying_members": 145,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -251,6 +251,16 @@
    "member_chatters": 63,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "kGB19DcZSAw",
+   "start": "2026-12-07 18:01",
+   "title": "【 魔法少女ノ魔女裁判┆#15 】失敗はできない、次はない....ッ！【 堰代ミコ / ななしいんく 】",
+   "kind": "配信",
+   "chatters": 180,
+   "member_chatters": 74,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -263,7 +273,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
-   "like_count": 117,
+   "like_count": 118,
    "view_count": null
   }
  ],
@@ -275,7 +285,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
-   "like_count": 117,
+   "like_count": 118,
    "view_count": null
   }
  ],
@@ -475,26 +485,31 @@
    },
    "avg_member_chatters": 71.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:28"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 226,
-   "members_confirmed": 84,
+   "unique_chatters": 269,
+   "members_confirmed": 94,
    "member_classes": {
-    "unknown": 74,
-    "known": 10
+    "unknown": 83,
+    "known": 11
    },
-   "long_term_members": 80,
+   "long_term_members": 89,
    "badges": [
     {
      "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
      "members": 1
     },
     {
@@ -507,7 +522,7 @@
     },
     {
      "months": 24,
-     "members": 12
+     "members": 14
     },
     {
      "months": 36,
@@ -515,7 +530,7 @@
     },
     {
      "months": 48,
-     "members": 51
+     "members": 58
     }
    ],
    "events": {
@@ -528,16 +543,16 @@
     {
      "tier": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
      "price": 490,
-     "confirmed_members": 10,
-     "estimated_members": 84.0
+     "confirmed_members": 11,
+     "estimated_members": 94.0
     }
    ],
    "revenue": {
-    "monthly_low": 26193,
-    "monthly_est": 26193,
+    "monthly_low": 29311,
+    "monthly_est": 29311,
     "gift_once": 0
    },
-   "avg_member_chatters": 66,
+   "avg_member_chatters": 68,
    "partial": true,
    "finalized": false
   }

@@ -3,20 +3,20 @@
  "channel_id": "UCRJV_1aV4aZjFAEUn6o5arw",
  "handle": "@JunoUmezono",
  "subscribers": 45000,
- "fetched_at": "2026-12-07 06:39",
- "generated_at": "2026-12-07 06:40",
+ "fetched_at": "2026-12-08 06:30",
+ "generated_at": "2026-12-08 06:30",
  "period": {
-  "from": "2026-11-07 06:39",
-  "to": "2026-12-07 06:39",
+  "from": "2026-11-08 06:30",
+  "to": "2026-12-08 06:30",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 1859,
- "members_confirmed": 655,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 1835,
+ "members_confirmed": 653,
  "member_classes": {
-  "known": 132,
-  "unknown": 114,
+  "known": 131,
+  "unknown": 113,
   "gift": 409
  },
  "badges": [
@@ -33,18 +33,18 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 102
+   "members": 101
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 101
+   "members": 100
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 9,
   "rejoins": 14,
-  "milestones": 78,
+  "milestones": 77,
   "gift_purchases": 53,
   "gifted_total": 413,
   "gift_redemptions": 411
@@ -55,21 +55,21 @@
    "tier": "nyomies",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 132,
+   "confirmed_members": 131,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 114.0,
-   "estimated_members": 246.0,
-   "monthly_net_confirmed": 41160,
-   "monthly_net_estimated": 76707
+   "allocated_unknown": 113.0,
+   "estimated_members": 244.0,
+   "monthly_net_confirmed": 40848,
+   "monthly_net_estimated": 76084
   }
  ],
  "revenue": {
-  "monthly_low": 76707,
-  "monthly_est": 76707,
+  "monthly_low": 76084,
+  "monthly_est": 76084,
   "gift_once": 128781,
-  "total_low": 205488,
-  "total_est": 205488,
-  "paying_members": 246,
+  "total_low": 204865,
+  "total_est": 204865,
+  "paying_members": 244,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "LwmdNTSE8Ok",
-   "start": "2026-11-07 11:03",
-   "title": "◤#DistrictV2 | Day 4◢ TIME TO MAKE SOME $$$ | #JunoUmezono #VSPOEN",
-   "kind": "配信",
-   "chatters": 250,
-   "member_chatters": 88,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "5feTmB0pN44",
    "start": "2026-11-08 23:01",
@@ -281,6 +271,18 @@
    "members_level": "",
    "like_count": 458,
    "view_count": 10384
+  },
+  {
+   "video_id": "ZkmlMEy9rPM",
+   "start": "2026-12-07 00:00",
+   "title": "◤Apex Legends/Deadlock◢ playing with friends and thinking of dtto | #JunoUmezono #VSPOEN",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 832,
+   "view_count": 26133
   }
  ],
  "members_only_content": [],
@@ -441,16 +443,17 @@
    },
    "avg_member_chatters": 98.8,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:30"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 894,
    "members_confirmed": 281,
    "member_classes": {

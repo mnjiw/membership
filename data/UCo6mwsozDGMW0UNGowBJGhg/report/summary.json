@@ -3,61 +3,61 @@
  "channel_id": "UCo6mwsozDGMW0UNGowBJGhg",
  "handle": "@KonkonAria",
  "subscribers": 163000,
- "fetched_at": "2026-12-07 06:44",
- "generated_at": "2026-12-07 06:44",
+ "fetched_at": "2026-12-08 06:33",
+ "generated_at": "2026-12-08 06:33",
  "period": {
-  "from": "2026-11-07 06:44",
-  "to": "2026-12-07 06:44",
+  "from": "2026-11-08 06:33",
+  "to": "2026-12-08 06:33",
   "days": 30
  },
- "streams_analyzed": 28,
+ "streams_analyzed": 27,
  "streams_missed": 0,
- "unique_chatters": 5507,
- "members_confirmed": 1131,
+ "unique_chatters": 5339,
+ "members_confirmed": 1109,
  "member_classes": {
-  "known": 212,
-  "unknown": 425,
-  "gift": 494
+  "unknown": 429,
+  "known": 204,
+  "gift": 476
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 596
+   "members": 580
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 57
+   "members": 55
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 92
+   "members": 91
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 101
+   "members": 100
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 153
+   "members": 152
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 132
+   "members": 131
   }
  ],
  "events": {
-  "new_members": 63,
-  "rejoins": 18,
+  "new_members": 53,
+  "rejoins": 17,
   "milestones": 87,
-  "gift_purchases": 84,
-  "gifted_total": 512,
-  "gift_redemptions": 494
+  "gift_purchases": 79,
+  "gifted_total": 494,
+  "gift_redemptions": 476
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 212,
+   "confirmed_members": 204,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 425.0,
-   "estimated_members": 637.0,
-   "monthly_net_confirmed": 66105,
-   "monthly_net_estimated": 198628
+   "allocated_unknown": 429.0,
+   "estimated_members": 633.0,
+   "monthly_net_confirmed": 63611,
+   "monthly_net_estimated": 197381
   }
  ],
  "revenue": {
-  "monthly_low": 198628,
-  "monthly_est": 198628,
-  "gift_once": 159651,
-  "total_low": 358279,
-  "total_est": 358279,
-  "paying_members": 637,
+  "monthly_low": 197381,
+  "monthly_est": 197381,
+  "gift_once": 154038,
+  "total_low": 351419,
+  "total_est": 351419,
+  "paying_members": 633,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "hkgaXJE-hl4",
-   "start": "2026-11-07 17:01",
-   "title": "【 #LTK 】CC Mastersスクリムで学ぶ #CCWIN【昏昏アリア/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 1304,
-   "member_chatters": 242,
-   "new_members": 10,
-   "gifted_total": 18
-  },
   {
    "video_id": "yUSb0JPl9TA",
    "start": "2026-11-08 17:11",
@@ -556,13 +546,14 @@
    },
    "avg_member_chatters": 210.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:33"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 8,
    "streams_missed": 0,

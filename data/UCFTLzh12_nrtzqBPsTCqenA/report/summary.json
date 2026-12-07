@@ -3,27 +3,27 @@
  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
  "handle": "@AkiRosenthal",
  "subscribers": 1040000,
- "fetched_at": "2026-12-07 06:18",
- "generated_at": "2026-12-07 06:18",
+ "fetched_at": "2026-12-08 06:18",
+ "generated_at": "2026-12-08 06:18",
  "period": {
-  "from": "2026-11-07 06:18",
-  "to": "2026-12-07 06:18",
+  "from": "2026-11-08 06:18",
+  "to": "2026-12-08 06:18",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 3044,
- "members_confirmed": 1028,
+ "unique_chatters": 3101,
+ "members_confirmed": 1042,
  "member_classes": {
-  "unknown": 730,
+  "unknown": 734,
   "known": 70,
-  "gift": 228
+  "gift": 238
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 234
+   "members": 243
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 36
+   "members": 38
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 60
+   "members": 58
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 138
+   "members": 140
   },
   {
    "months": 24,
@@ -53,16 +53,16 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 354
+   "members": 357
   }
  ],
  "events": {
   "new_members": 7,
   "rejoins": 6,
   "milestones": 27,
-  "gift_purchases": 63,
-  "gifted_total": 241,
-  "gift_redemptions": 229
+  "gift_purchases": 65,
+  "gifted_total": 251,
+  "gift_redemptions": 239
  },
  "tiers_configured": true,
  "tiers": [
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 70,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 730.0,
-   "estimated_members": 800.0,
+   "allocated_unknown": 734.0,
+   "estimated_members": 804.0,
    "monthly_net_confirmed": 21827,
-   "monthly_net_estimated": 249455
+   "monthly_net_estimated": 250702
   }
  ],
  "revenue": {
-  "monthly_low": 249455,
-  "monthly_est": 249455,
-  "gift_once": 75148,
-  "total_low": 324603,
-  "total_est": 324603,
-  "paying_members": 800,
+  "monthly_low": 250702,
+  "monthly_est": 250702,
+  "gift_once": 78266,
+  "total_low": 328968,
+  "total_est": 328968,
+  "paying_members": 804,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -202,6 +202,16 @@
    "member_chatters": 333,
    "new_members": 1,
    "gifted_total": 30
+  },
+  {
+   "video_id": "pC30dYX6D0k",
+   "start": "2026-12-07 23:40",
+   "title": "【#AkiChocoNightParade | Ep. 63】Do You Want Your Yakiniku Grilled for You vs. Grilling It Yourself...",
+   "kind": "配信",
+   "chatters": 322,
+   "member_chatters": 173,
+   "new_members": 0,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [],
@@ -414,28 +424,29 @@
    },
    "avg_member_chatters": 269.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:18"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 1311,
-   "members_confirmed": 577,
+   "unique_chatters": 1459,
+   "members_confirmed": 620,
    "member_classes": {
-    "unknown": 443,
-    "known": 50,
-    "gift": 84
+    "unknown": 473,
+    "known": 53,
+    "gift": 94
    },
-   "long_term_members": 430,
+   "long_term_members": 457,
    "badges": [
     {
      "months": 0,
-     "members": 91
+     "members": 100
     },
     {
      "months": 1,
@@ -443,45 +454,45 @@
     },
     {
      "months": 2,
-     "members": 16
+     "members": 21
     },
     {
      "months": 6,
-     "members": 35
+     "members": 37
     },
     {
      "months": 12,
-     "members": 81
+     "members": 85
     },
     {
      "months": 24,
-     "members": 125
+     "members": 128
     },
     {
      "months": 36,
-     "members": 224
+     "members": 244
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 1,
     "milestones": 8,
-    "gifted_total": 94
+    "gifted_total": 104
    },
    "tiers": [
     {
      "tier": "ロゼ隊の宿付き酒場",
      "price": 490,
-     "confirmed_members": 50,
-     "estimated_members": 493.0
+     "confirmed_members": 53,
+     "estimated_members": 526.0
     }
    ],
    "revenue": {
-    "monthly_low": 153726,
-    "monthly_est": 153726,
-    "gift_once": 29311
+    "monthly_low": 164016,
+    "monthly_est": 164016,
+    "gift_once": 32429
    },
-   "avg_member_chatters": 325.7,
+   "avg_member_chatters": 287.5,
    "partial": true,
    "finalized": false
   }

@@ -3,52 +3,52 @@
  "channel_id": "UCdyqAaZDKHXg4Ahi7VENThQ",
  "handle": "@ShiroganeNoel",
  "subscribers": 2060000,
- "fetched_at": "2026-12-07 06:23",
- "generated_at": "2026-12-07 06:27",
+ "fetched_at": "2026-12-08 06:19",
+ "generated_at": "2026-12-08 06:19",
  "period": {
-  "from": "2026-11-07 06:23",
-  "to": "2026-12-07 06:23",
+  "from": "2026-11-08 06:19",
+  "to": "2026-12-08 06:19",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 14151,
- "members_confirmed": 2870,
+ "unique_chatters": 13376,
+ "members_confirmed": 2829,
  "member_classes": {
-  "known": 814,
-  "unknown": 1828,
-  "gift": 228
+  "known": 803,
+  "unknown": 1800,
+  "gift": 226
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 335
+   "members": 327
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 43
+   "members": 42
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 159
+   "members": 155
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 229
+   "members": 226
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 483
+   "members": 473
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 465
+   "members": 458
   },
   {
    "months": 36,
@@ -58,21 +58,21 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 272
+   "members": 270
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 476
+   "members": 470
   }
  ],
  "events": {
-  "new_members": 60,
-  "rejoins": 39,
-  "milestones": 626,
-  "gift_purchases": 50,
-  "gifted_total": 239,
-  "gift_redemptions": 229
+  "new_members": 56,
+  "rejoins": 33,
+  "milestones": 622,
+  "gift_purchases": 48,
+  "gifted_total": 237,
+  "gift_redemptions": 227
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "白銀愛好会",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 814,
+   "confirmed_members": 803,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1828.0,
-   "estimated_members": 2642.0,
-   "monthly_net_confirmed": 253820,
-   "monthly_net_estimated": 823824
+   "allocated_unknown": 1800.0,
+   "estimated_members": 2603.0,
+   "monthly_net_confirmed": 250390,
+   "monthly_net_estimated": 811663
   }
  ],
  "revenue": {
-  "monthly_low": 823824,
-  "monthly_est": 823824,
-  "gift_once": 74525,
-  "total_low": 898348,
-  "total_est": 898348,
-  "paying_members": 2642,
+  "monthly_low": 811663,
+  "monthly_est": 811663,
+  "gift_once": 73901,
+  "total_low": 885564,
+  "total_est": 885564,
+  "paying_members": 2603,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "aIVKhx2ufTo",
-   "start": "2026-11-07 14:01",
-   "title": "【ホロ鯖ARK】カワウソ先生！試練の洞窟(天帝)や海賊船バトル！なにやら新人ちゃんの香りも...？！【白銀ノエル/ホロライブ】",
-   "kind": "配信",
-   "chatters": 2609,
-   "member_chatters": 664,
-   "new_members": 4,
-   "gifted_total": 2
-  },
   {
    "video_id": "MXQsHh2c76Q",
    "start": "2026-11-08 20:32",
@@ -508,13 +498,14 @@
    },
    "avg_member_chatters": 717,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:19"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

@@ -3,32 +3,32 @@
  "channel_id": "UCZLZ8Jjx_RN2CXloOmgTHVg",
  "handle": "@KaelaKovalskia",
  "subscribers": 929000,
- "fetched_at": "2026-12-07 06:33",
- "generated_at": "2026-12-07 06:33",
+ "fetched_at": "2026-12-08 06:25",
+ "generated_at": "2026-12-08 06:26",
  "period": {
-  "from": "2026-11-07 06:33",
-  "to": "2026-12-07 06:33",
+  "from": "2026-11-08 06:25",
+  "to": "2026-12-08 06:25",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 0,
- "unique_chatters": 9740,
- "members_confirmed": 1281,
+ "unique_chatters": 9953,
+ "members_confirmed": 1282,
  "member_classes": {
-  "known": 399,
-  "unknown": 681,
-  "gift": 201
+  "unknown": 675,
+  "known": 401,
+  "gift": 206
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 362
+   "members": 367
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 51
+   "members": 48
   },
   {
    "months": 2,
@@ -38,17 +38,17 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 80
+   "members": 78
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 196
+   "members": 195
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 155
+   "members": 154
   },
   {
    "months": 36,
@@ -58,16 +58,16 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 159
+   "members": 162
   }
  ],
  "events": {
-  "new_members": 16,
-  "rejoins": 29,
-  "milestones": 247,
-  "gift_purchases": 25,
-  "gifted_total": 204,
-  "gift_redemptions": 204
+  "new_members": 18,
+  "rejoins": 31,
+  "milestones": 261,
+  "gift_purchases": 26,
+  "gifted_total": 209,
+  "gift_redemptions": 209
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,21 +75,21 @@
    "tier": "KAELUARGA",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 399,
+   "confirmed_members": 401,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 681.0,
-   "estimated_members": 1080.0,
-   "monthly_net_confirmed": 175197,
-   "monthly_net_estimated": 474218
+   "allocated_unknown": 675.0,
+   "estimated_members": 1076.0,
+   "monthly_net_confirmed": 176075,
+   "monthly_net_estimated": 472462
   }
  ],
  "revenue": {
-  "monthly_low": 474218,
-  "monthly_est": 474218,
-  "gift_once": 89575,
-  "total_low": 563793,
-  "total_est": 563793,
-  "paying_members": 1080,
+  "monthly_low": 472462,
+  "monthly_est": 472462,
+  "gift_once": 91770,
+  "total_low": 564232,
+  "total_est": 564232,
+  "paying_members": 1076,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "jA1eet-fBAs",
-   "start": "2026-11-07 14:32",
-   "title": "【Sunset Summit】Kaela and Kaeluarga are the incredible boomers who will reach the peak!",
-   "kind": "配信",
-   "chatters": 917,
-   "member_chatters": 243,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ir957srO__w",
    "start": "2026-11-08 17:59",
@@ -327,6 +317,16 @@
    "member_chatters": 317,
    "new_members": 1,
    "gifted_total": 10
+  },
+  {
+   "video_id": "FsUSDUzzF70",
+   "start": "2026-12-07 21:59",
+   "title": "【Find The Needle】IT IS NOT ABOUT THE NEEDLE. THE FACTORY MUST GROW",
+   "kind": "配信",
+   "chatters": 1447,
+   "member_chatters": 328,
+   "new_members": 2,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [],
@@ -540,78 +540,79 @@
    },
    "avg_member_chatters": 289.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:26"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 0,
-   "unique_chatters": 1932,
-   "members_confirmed": 398,
+   "unique_chatters": 2767,
+   "members_confirmed": 510,
    "member_classes": {
-    "unknown": 191,
-    "known": 192,
-    "gift": 15
+    "unknown": 247,
+    "known": 243,
+    "gift": 20
    },
-   "long_term_members": 267,
+   "long_term_members": 341,
    "badges": [
     {
      "months": 0,
-     "members": 42
-    },
-    {
-     "months": 1,
-     "members": 15
-    },
-    {
-     "months": 2,
-     "members": 39
-    },
-    {
-     "months": 6,
-     "members": 35
-    },
-    {
-     "months": 12,
-     "members": 77
-    },
-    {
-     "months": 24,
      "members": 55
     },
     {
+     "months": 1,
+     "members": 20
+    },
+    {
+     "months": 2,
+     "members": 53
+    },
+    {
+     "months": 6,
+     "members": 41
+    },
+    {
+     "months": 12,
+     "members": 99
+    },
+    {
+     "months": 24,
+     "members": 75
+    },
+    {
      "months": 36,
-     "members": 74
+     "members": 86
     },
     {
      "months": 48,
-     "members": 61
+     "members": 81
     }
    ],
    "events": {
-    "new_members": 1,
-    "rejoins": 2,
-    "milestones": 34,
-    "gifted_total": 15
+    "new_members": 3,
+    "rejoins": 7,
+    "milestones": 57,
+    "gifted_total": 20
    },
    "tiers": [
     {
      "tier": "KAELUARGA",
      "price": 690,
-     "confirmed_members": 192,
-     "estimated_members": 383.0
+     "confirmed_members": 243,
+     "estimated_members": 490.0
     }
    ],
    "revenue": {
-    "monthly_low": 168172,
-    "monthly_est": 168172,
-    "gift_once": 6586
+    "monthly_low": 215155,
+    "monthly_est": 215155,
+    "gift_once": 8782
    },
-   "avg_member_chatters": 266,
+   "avg_member_chatters": 286.7,
    "partial": true,
    "finalized": false
   }

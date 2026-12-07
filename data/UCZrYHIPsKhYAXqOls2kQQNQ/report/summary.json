@@ -3,27 +3,27 @@
  "channel_id": "UCZrYHIPsKhYAXqOls2kQQNQ",
  "handle": "@itoitoi_Q",
  "subscribers": 174000,
- "fetched_at": "2026-12-07 06:43",
- "generated_at": "2026-12-07 06:44",
+ "fetched_at": "2026-12-08 06:33",
+ "generated_at": "2026-12-08 06:33",
  "period": {
-  "from": "2026-11-07 06:43",
-  "to": "2026-12-07 06:43",
+  "from": "2026-11-08 06:33",
+  "to": "2026-12-08 06:33",
   "days": 30
  },
- "streams_analyzed": 31,
+ "streams_analyzed": 29,
  "streams_missed": 2,
- "unique_chatters": 1485,
- "members_confirmed": 294,
+ "unique_chatters": 1312,
+ "members_confirmed": 259,
  "member_classes": {
-  "known": 62,
-  "unknown": 207,
-  "gift": 25
+  "unknown": 197,
+  "known": 57,
+  "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 35
+   "members": 13
   },
   {
    "months": 1,
@@ -33,36 +33,36 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 29
+   "members": 28
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 40
+   "members": 38
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 68
+   "members": 65
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 50
+   "members": 49
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 62
+   "members": 56
   }
  ],
  "events": {
-  "new_members": 8,
-  "rejoins": 14,
-  "milestones": 14,
-  "gift_purchases": 2,
-  "gifted_total": 25,
-  "gift_redemptions": 25
+  "new_members": 6,
+  "rejoins": 11,
+  "milestones": 10,
+  "gift_purchases": 1,
+  "gifted_total": 5,
+  "gift_redemptions": 5
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "といあみ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 62,
+   "confirmed_members": 57,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 207.0,
-   "estimated_members": 269.0,
-   "monthly_net_confirmed": 19333,
-   "monthly_net_estimated": 83879
+   "allocated_unknown": 197.0,
+   "estimated_members": 254.0,
+   "monthly_net_confirmed": 17774,
+   "monthly_net_estimated": 79202
   }
  ],
  "revenue": {
-  "monthly_low": 83879,
-  "monthly_est": 83879,
-  "gift_once": 7795,
-  "total_low": 91675,
-  "total_est": 91675,
-  "paying_members": 269,
+  "monthly_low": 79202,
+  "monthly_est": 79202,
+  "gift_once": 1559,
+  "total_low": 80761,
+  "total_est": 80761,
+  "paying_members": 254,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,26 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "9IQd1wjZRLQ",
-   "start": "2026-11-07 07:00",
-   "title": "【 雑談 】朝っていいよね【 絲依とい / ネオポルテ 】",
-   "kind": "配信",
-   "chatters": 357,
-   "member_chatters": 102,
-   "new_members": 2,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "etmL7-wwtbY",
-   "start": "2026-11-07 12:30",
-   "title": "【 ゼルダの伝説 ブレス オブ ザ ワイルド 】#12 完全初見！最終回？ハイラル城いってきます…！【 絲依とい / ネオポルテ 】",
-   "kind": "配信",
-   "chatters": 141,
-   "member_chatters": 73,
-   "new_members": 0,
-   "gifted_total": 20
-  },
   {
    "video_id": "xvQDtOZQT9o",
    "start": "2026-11-08 10:30",
@@ -649,13 +629,14 @@
    },
    "avg_member_chatters": 52.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:33"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
    "streams_missed": 0,

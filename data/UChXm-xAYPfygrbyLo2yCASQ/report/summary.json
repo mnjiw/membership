@@ -3,27 +3,27 @@
  "channel_id": "UChXm-xAYPfygrbyLo2yCASQ",
  "handle": "@Anko_Kisaki",
  "subscribers": 48000,
- "fetched_at": "2026-12-07 06:35",
- "generated_at": "2026-12-07 06:35",
+ "fetched_at": "2026-12-08 06:27",
+ "generated_at": "2026-12-08 06:27",
  "period": {
-  "from": "2026-11-07 06:35",
-  "to": "2026-12-07 06:35",
+  "from": "2026-11-08 06:27",
+  "to": "2026-12-08 06:27",
   "days": 30
  },
- "streams_analyzed": 21,
+ "streams_analyzed": 20,
  "streams_missed": 0,
- "unique_chatters": 254,
- "members_confirmed": 118,
+ "unique_chatters": 250,
+ "members_confirmed": 117,
  "member_classes": {
   "known": 28,
   "unknown": 58,
-  "gift": 32
+  "gift": 31
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 32
+   "members": 31
   },
   {
    "months": 1,
@@ -55,9 +55,9 @@
   "new_members": 0,
   "rejoins": 1,
   "milestones": 8,
-  "gift_purchases": 23,
-  "gifted_total": 32,
-  "gift_redemptions": 32
+  "gift_purchases": 22,
+  "gifted_total": 31,
+  "gift_redemptions": 31
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 26816,
   "monthly_est": 26816,
-  "gift_once": 9978,
-  "total_low": 36795,
-  "total_est": 36795,
+  "gift_once": 9666,
+  "total_low": 36483,
+  "total_est": 36483,
   "paying_members": 86,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "CQEHxkL2AMc",
-   "start": "2026-11-07 21:01",
-   "title": "【 ガチグラvol.2 】新しい街どんな出来事があるの～～！【 季咲あんこ / ななしいんく 】",
-   "kind": "配信",
-   "chatters": 61,
-   "member_chatters": 39,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "_jzpIPN9WMs",
    "start": "2026-11-08 20:01",
@@ -486,13 +476,14 @@
    },
    "avg_member_chatters": 34.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:27"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

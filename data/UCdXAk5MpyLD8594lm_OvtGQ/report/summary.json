@@ -3,66 +3,66 @@
  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
  "handle": "@JuufuuteiRaden",
  "subscribers": 1280000,
- "fetched_at": "2026-12-07 06:28",
- "generated_at": "2026-12-07 06:28",
+ "fetched_at": "2026-12-08 06:23",
+ "generated_at": "2026-12-08 06:23",
  "period": {
-  "from": "2026-11-07 06:28",
-  "to": "2026-12-07 06:28",
+  "from": "2026-11-08 06:23",
+  "to": "2026-12-08 06:23",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 9995,
- "members_confirmed": 3059,
+ "unique_chatters": 9512,
+ "members_confirmed": 3012,
  "member_classes": {
-  "known": 397,
-  "unknown": 2345,
-  "gift": 317
+  "known": 394,
+  "unknown": 2306,
+  "gift": 312
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 391
+   "members": 385
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 46
+   "members": 44
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 130
+   "members": 129
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 306
+   "members": 296
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 574
+   "members": 565
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 739
+   "members": 731
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 873
+   "members": 862
   }
  ],
  "events": {
   "new_members": 19,
   "rejoins": 23,
-  "milestones": 89,
-  "gift_purchases": 51,
-  "gifted_total": 378,
-  "gift_redemptions": 317
+  "milestones": 88,
+  "gift_purchases": 50,
+  "gifted_total": 373,
+  "gift_redemptions": 312
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "超でん同士",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 397,
+   "confirmed_members": 394,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2345.0,
-   "estimated_members": 2742.0,
-   "monthly_net_confirmed": 123792,
-   "monthly_net_estimated": 855005
+   "allocated_unknown": 2306.0,
+   "estimated_members": 2700.0,
+   "monthly_net_confirmed": 122856,
+   "monthly_net_estimated": 841909
   }
  ],
  "revenue": {
-  "monthly_low": 855005,
-  "monthly_est": 855005,
-  "gift_once": 117867,
-  "total_low": 972873,
-  "total_est": 972873,
-  "paying_members": 2742,
+  "monthly_low": 841909,
+  "monthly_est": 841909,
+  "gift_once": 116308,
+  "total_low": 958217,
+  "total_est": 958217,
+  "paying_members": 2700,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2g8h37-ztTE",
-   "start": "2026-11-07 18:58",
-   "title": "【#サンリオパーティランド】みんななかよく！○○○○○○○結成!?【夏色まつり/儒烏風亭らでん/水宮枢】",
-   "kind": "配信",
-   "chatters": 1111,
-   "member_chatters": 440,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "UgBhb0UpOrQ",
    "start": "2026-11-12 22:05",
@@ -256,7 +246,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1101,
+   "like_count": 1107,
    "view_count": null
   }
  ],
@@ -278,7 +268,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1101,
+   "like_count": 1107,
    "view_count": null
   }
  ],
@@ -486,13 +476,14 @@
    },
    "avg_member_chatters": 763,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

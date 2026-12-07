@@ -3,15 +3,15 @@
  "channel_id": "UCCra1t-eIlO3ULyXQQMD9Xw",
  "handle": "@RemiaAotsuki",
  "subscribers": 81700,
- "fetched_at": "2026-12-07 12:30",
- "generated_at": "2026-12-07 12:30",
+ "fetched_at": "2026-12-08 06:30",
+ "generated_at": "2026-12-08 06:30",
  "period": {
-  "from": "2026-11-07 12:30",
-  "to": "2026-12-07 12:30",
+  "from": "2026-11-08 06:30",
+  "to": "2026-12-08 06:30",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 2,
+ "streams_missed": 3,
  "unique_chatters": 537,
  "members_confirmed": 127,
  "member_classes": {
@@ -343,6 +343,18 @@
    "members_level": "",
    "like_count": 22,
    "view_count": null
+  },
+  {
+   "video_id": "CFCO8wPYXg8",
+   "start": "2026-12-07 00:00",
+   "title": "【Counter-Strike 2】 my last CS2 stream (before my break) 【#VSPOEN #RemiaAotsuki】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 350,
+   "view_count": 5457
   }
  ],
  "members_only_content": [
@@ -552,16 +564,17 @@
    },
    "avg_member_chatters": 33.3,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:30"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 221,
    "members_confirmed": 60,
    "member_classes": {

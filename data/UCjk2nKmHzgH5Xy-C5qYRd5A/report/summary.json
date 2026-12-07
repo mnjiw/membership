@@ -3,27 +3,27 @@
  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
  "handle": "@MizumiyaSu",
  "subscribers": 766000,
- "fetched_at": "2026-12-07 12:28",
- "generated_at": "2026-12-07 12:28",
+ "fetched_at": "2026-12-08 06:23",
+ "generated_at": "2026-12-08 06:23",
  "period": {
-  "from": "2026-11-07 12:28",
-  "to": "2026-12-07 12:28",
+  "from": "2026-11-08 06:23",
+  "to": "2026-12-08 06:23",
   "days": 30
  },
- "streams_analyzed": 33,
- "streams_missed": 2,
- "unique_chatters": 17261,
- "members_confirmed": 3933,
+ "streams_analyzed": 32,
+ "streams_missed": 3,
+ "unique_chatters": 16790,
+ "members_confirmed": 3880,
  "member_classes": {
-  "known": 864,
-  "unknown": 2101,
-  "gift": 968
+  "unknown": 2096,
+  "known": 858,
+  "gift": 926
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1318
+   "members": 1274
   },
   {
    "months": 1,
@@ -33,26 +33,26 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 459
+   "members": 457
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 681
+   "members": 679
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1320
+   "members": 1315
   }
  ],
  "events": {
-  "new_members": 259,
-  "rejoins": 116,
-  "milestones": 383,
-  "gift_purchases": 164,
-  "gifted_total": 1019,
-  "gift_redemptions": 973
+  "new_members": 252,
+  "rejoins": 114,
+  "milestones": 382,
+  "gift_purchases": 156,
+  "gifted_total": 977,
+  "gift_redemptions": 931
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "しゅぴ通信",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 864,
+   "confirmed_members": 858,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2101.0,
-   "estimated_members": 2965.0,
-   "monthly_net_confirmed": 269411,
-   "monthly_net_estimated": 924541
+   "allocated_unknown": 2096.0,
+   "estimated_members": 2954.0,
+   "monthly_net_confirmed": 267540,
+   "monthly_net_estimated": 921111
   }
  ],
  "revenue": {
-  "monthly_low": 924541,
-  "monthly_est": 924541,
-  "gift_once": 317743,
-  "total_low": 1242284,
-  "total_est": 1242284,
-  "paying_members": 2965,
+  "monthly_low": 921111,
+  "monthly_est": 921111,
+  "gift_once": 304646,
+  "total_low": 1225757,
+  "total_est": 1225757,
+  "paying_members": 2954,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "BXafvmQoFZQ",
-   "start": "2026-11-07 22:55",
-   "title": "【 #ホロARK 】初心者がいく🔰列車と冒険すうのArk最終日！【水宮枢／ホロライブ】",
-   "kind": "配信",
-   "chatters": 1642,
-   "member_chatters": 542,
-   "new_members": 7,
-   "gifted_total": 42
-  },
   {
    "video_id": "sm56j6A9qrY",
    "start": "2026-11-08 18:00",
@@ -424,7 +414,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 938,
+   "like_count": 939,
    "view_count": null
   },
   {
@@ -436,8 +426,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1471,
+   "like_count": 1488,
    "view_count": null
+  },
+  {
+   "video_id": "6X3yRXlVJaA",
+   "start": "2026-12-07 00:00",
+   "title": "【鳴潮】完全初見🔰新たな旅…第1章5幕【水宮枢／ホロライブ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 6081,
+   "view_count": 173489
   }
  ],
  "members_only_content": [
@@ -448,7 +450,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 938,
+   "like_count": 939,
    "view_count": null
   },
   {
@@ -458,7 +460,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1471,
+   "like_count": 1488,
    "view_count": null
   }
  ],
@@ -646,16 +648,17 @@
    },
    "avg_member_chatters": 550.9,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 6832,
    "members_confirmed": 1714,
    "member_classes": {

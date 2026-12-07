@@ -3,86 +3,86 @@
  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
  "handle": "@ShirakamiFubuki",
  "subscribers": 2690000,
- "fetched_at": "2026-12-07 06:18",
- "generated_at": "2026-12-07 06:21",
+ "fetched_at": "2026-12-08 06:18",
+ "generated_at": "2026-12-08 06:18",
  "period": {
-  "from": "2026-11-07 06:18",
-  "to": "2026-12-07 06:18",
+  "from": "2026-11-08 06:18",
+  "to": "2026-12-08 06:18",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 20198,
- "members_confirmed": 5239,
+ "unique_chatters": 19819,
+ "members_confirmed": 5161,
  "member_classes": {
-  "known": 2027,
-  "unknown": 3065,
-  "gift": 147
+  "known": 2002,
+  "unknown": 3013,
+  "gift": 146
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 327
+   "members": 320
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 161
+   "members": 155
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 429
+   "members": 422
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 470
+   "members": 461
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 977
+   "members": 965
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 954
+   "members": 940
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 618
+   "members": 613
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 535
+   "members": 529
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 393
+   "members": 387
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 247
+   "members": 245
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 128
+   "members": 124
   }
  ],
  "events": {
-  "new_members": 55,
-  "rejoins": 79,
-  "milestones": 275,
-  "gift_purchases": 32,
-  "gifted_total": 257,
-  "gift_redemptions": 147
+  "new_members": 48,
+  "rejoins": 73,
+  "milestones": 264,
+  "gift_purchases": 31,
+  "gifted_total": 256,
+  "gift_redemptions": 146
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "フブキングダム総会への参加を確認致しました👑",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 2027,
+   "confirmed_members": 2002,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3065.0,
-   "estimated_members": 5092.0,
-   "monthly_net_confirmed": 632055,
-   "monthly_net_estimated": 1587778
+   "allocated_unknown": 3013.0,
+   "estimated_members": 5015.0,
+   "monthly_net_confirmed": 624260,
+   "monthly_net_estimated": 1563768
   }
  ],
  "revenue": {
-  "monthly_low": 1587778,
-  "monthly_est": 1587778,
-  "gift_once": 80137,
-  "total_low": 1667915,
-  "total_est": 1667915,
-  "paying_members": 5092,
+  "monthly_low": 1563768,
+  "monthly_est": 1563768,
+  "gift_once": 79825,
+  "total_low": 1643594,
+  "total_est": 1643594,
+  "paying_members": 5015,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "60AaXlKlG64",
-   "start": "2026-11-07 20:02",
-   "title": "【#ホロ鯖ARK】ラグナロクで生きるARKその９【ホロライブ/白上フブキ】",
-   "kind": "配信",
-   "chatters": 2064,
-   "member_chatters": 1185,
-   "new_members": 7,
-   "gifted_total": 1
-  },
   {
    "video_id": "MgPlox_h_Oo",
    "start": "2026-11-08 18:04",
@@ -364,7 +354,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2259,
+   "like_count": 2264,
    "view_count": null
   }
  ],
@@ -376,7 +366,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2259,
+   "like_count": 2264,
    "view_count": null
   }
  ],
@@ -636,13 +626,14 @@
    },
    "avg_member_chatters": 1182.3,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:18"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 7,
    "streams_missed": 0,

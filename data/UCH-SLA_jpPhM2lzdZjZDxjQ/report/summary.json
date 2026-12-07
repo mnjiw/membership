@@ -3,47 +3,47 @@
  "channel_id": "UCH-SLA_jpPhM2lzdZjZDxjQ",
  "handle": "@OtonoseRaco",
  "subscribers": 473000,
- "fetched_at": "2026-12-07 06:44",
- "generated_at": "2026-12-07 06:45",
+ "fetched_at": "2026-12-08 06:34",
+ "generated_at": "2026-12-08 06:34",
  "period": {
-  "from": "2026-11-07 06:44",
-  "to": "2026-12-07 06:44",
+  "from": "2026-11-08 06:34",
+  "to": "2026-12-08 06:34",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 12,
  "streams_missed": 3,
- "unique_chatters": 4136,
- "members_confirmed": 557,
+ "unique_chatters": 3857,
+ "members_confirmed": 532,
  "member_classes": {
-  "unknown": 364,
-  "known": 181,
+  "known": 171,
+  "unknown": 349,
   "gift": 12
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 78
+   "members": 69
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 35
+   "members": 32
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 135
+   "members": 131
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 134
+   "members": 128
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 131
+   "members": 128
   },
   {
    "months": 24,
@@ -52,9 +52,9 @@
   }
  ],
  "events": {
-  "new_members": 23,
+  "new_members": 19,
   "rejoins": 5,
-  "milestones": 84,
+  "milestones": 77,
   "gift_purchases": 3,
   "gifted_total": 12,
   "gift_redemptions": 12
@@ -65,21 +65,21 @@
    "tier": "らこの飼育員",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 181,
+   "confirmed_members": 171,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 364.0,
-   "estimated_members": 545.0,
-   "monthly_net_confirmed": 56439,
-   "monthly_net_estimated": 169941
+   "allocated_unknown": 349.0,
+   "estimated_members": 520.0,
+   "monthly_net_confirmed": 53321,
+   "monthly_net_estimated": 162145
   }
  ],
  "revenue": {
-  "monthly_low": 169941,
-  "monthly_est": 169941,
+  "monthly_low": 162145,
+  "monthly_est": 162145,
   "gift_once": 3742,
-  "total_low": 173683,
-  "total_est": 173683,
-  "paying_members": 545,
+  "total_low": 165887,
+  "total_est": 165887,
+  "paying_members": 520,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "sb2k1uNdMNg",
-   "start": "2026-11-07 22:01",
-   "title": "【歌枠】リクエストタイム祭りをしようじゃないか！【音ノ瀬らこ /ミリプロ】",
-   "kind": "配信",
-   "chatters": 807,
-   "member_chatters": 216,
-   "new_members": 4,
-   "gifted_total": 0
-  },
   {
    "video_id": "HsgRGzmzNrs",
    "start": "2026-11-11 19:59",
@@ -241,7 +231,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 136,
+   "like_count": 137,
    "view_count": null
   },
   {
@@ -253,7 +243,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 218,
+   "like_count": 220,
    "view_count": null
   }
  ],
@@ -275,7 +265,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 136,
+   "like_count": 137,
    "view_count": null
   },
   {
@@ -285,7 +275,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 218,
+   "like_count": 220,
    "view_count": null
   }
  ],
@@ -474,13 +464,14 @@
    },
    "avg_member_chatters": 168.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:34"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 3,
    "streams_missed": 0,

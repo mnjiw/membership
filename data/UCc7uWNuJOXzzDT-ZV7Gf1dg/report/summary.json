@@ -3,19 +3,19 @@
  "channel_id": "UCc7uWNuJOXzzDT-ZV7Gf1dg",
  "handle": "@rc_ラクシャーナ",
  "subscribers": 90600,
- "fetched_at": "2026-12-07 06:46",
- "generated_at": "2026-12-07 06:46",
+ "fetched_at": "2026-12-08 06:36",
+ "generated_at": "2026-12-08 06:36",
  "period": {
-  "from": "2026-11-07 06:46",
-  "to": "2026-12-07 06:46",
+  "from": "2026-11-08 06:36",
+  "to": "2026-12-08 06:36",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 1187,
- "members_confirmed": 243,
+ "streams_analyzed": 14,
+ "streams_missed": 2,
+ "unique_chatters": 1146,
+ "members_confirmed": 240,
  "member_classes": {
-  "unknown": 187,
+  "unknown": 184,
   "known": 56
  },
  "badges": [
@@ -32,7 +32,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 73
+   "members": 70
   },
   {
    "months": 6,
@@ -56,10 +56,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 14,
    "share_of_confirmed_pct": 25.0,
-   "allocated_unknown": 46.8,
-   "estimated_members": 60.8,
+   "allocated_unknown": 46.0,
+   "estimated_members": 60.0,
    "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 18943
+   "monthly_net_estimated": 18709
   },
   {
    "tier": "†ラクシャーナの側近†",
@@ -78,19 +78,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 42,
    "share_of_confirmed_pct": 75.0,
-   "allocated_unknown": 140.2,
-   "estimated_members": 182.2,
+   "allocated_unknown": 138.0,
+   "estimated_members": 180.0,
    "monthly_net_confirmed": 93278,
-   "monthly_net_estimated": 404761
+   "monthly_net_estimated": 399764
   }
  ],
  "revenue": {
-  "monthly_low": 155954,
-  "monthly_est": 423704,
+  "monthly_low": 155018,
+  "monthly_est": 418473,
   "gift_once": 0,
-  "total_low": 155954,
-  "total_est": 423704,
-  "paying_members": 243,
+  "total_low": 155018,
+  "total_est": 418473,
+  "paying_members": 240,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "u4aial0S4NI",
-   "start": "2026-11-07 18:31",
-   "title": "【 餓狼伝説 City of the Wolves 】大会本番❕賞金二億に日和ってる奴いる？WIN",
-   "kind": "配信",
-   "chatters": 101,
-   "member_chatters": 48,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "FhGaJx-ptBk",
    "start": "2026-11-12 07:07",
@@ -260,8 +250,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ラクシャーナの右腕👑🌹",
-   "like_count": 151,
+   "like_count": 160,
    "view_count": null
+  },
+  {
+   "video_id": "YP0KrI2wziM",
+   "start": "2026-12-07 00:00",
+   "title": "My Manager Has Become Invincible, Relaxing ASMR Rules and Boosting Rakushana’s Motivation",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1296,
+   "view_count": 60795
   }
  ],
  "members_only_content": [
@@ -272,7 +274,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ラクシャーナの右腕👑🌹",
-   "like_count": 151,
+   "like_count": 160,
    "view_count": null
   }
  ],
@@ -450,16 +452,17 @@
    },
    "avg_member_chatters": 50.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:36"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 3,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 306,
    "members_confirmed": 143,
    "member_classes": {

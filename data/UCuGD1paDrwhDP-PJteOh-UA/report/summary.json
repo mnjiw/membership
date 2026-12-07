@@ -3,16 +3,16 @@
  "channel_id": "UCuGD1paDrwhDP-PJteOh-UA",
  "handle": "@hinori_natsukawa",
  "subscribers": 18500,
- "fetched_at": "2026-12-07 12:30",
- "generated_at": "2026-12-07 12:30",
+ "fetched_at": "2026-12-08 06:32",
+ "generated_at": "2026-12-08 06:32",
  "period": {
-  "from": "2026-11-07 12:30",
-  "to": "2026-12-07 12:30",
+  "from": "2026-11-08 06:32",
+  "to": "2026-12-08 06:32",
   "days": 30
  },
- "streams_analyzed": 24,
- "streams_missed": 2,
- "unique_chatters": 519,
+ "streams_analyzed": 23,
+ "streams_missed": 3,
+ "unique_chatters": 514,
  "members_confirmed": 104,
  "member_classes": {
   "unknown": 77,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "x0lC37vcKlc",
-   "start": "2026-11-07 16:58",
-   "title": "〖 #ポケモンチャンピオンズ 〗#すぺしゃりてポケチャン大会 #あやぴかWIN✨果たして輝けるのか…!?🔥 #すぺしゃりて #夏河ひのり #ポケモン",
-   "kind": "配信",
-   "chatters": 40,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Fzm7JumMJ3c",
    "start": "2026-11-08 22:00",
@@ -348,6 +338,18 @@
    "members_level": "",
    "like_count": 18,
    "view_count": null
+  },
+  {
+   "video_id": "wtHSpm5R2Bk",
+   "start": "2026-12-07 23:00",
+   "title": "〖 メン限 〗会議します!!! #すぺしゃりて #夏河ひのり",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 28,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -369,6 +371,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 18,
+   "view_count": null
+  },
+  {
+   "video_id": "wtHSpm5R2Bk",
+   "start": "2026-12-07 23:00",
+   "title": "〖 メン限 〗会議します!!! #すぺしゃりて #夏河ひのり",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 28,
    "view_count": null
   }
  ],
@@ -545,16 +557,17 @@
    },
    "avg_member_chatters": 26,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:32"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 297,
    "members_confirmed": 58,
    "member_classes": {

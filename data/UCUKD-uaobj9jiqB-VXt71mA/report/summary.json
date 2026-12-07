@@ -3,76 +3,76 @@
  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
  "handle": "@ShishiroBotan",
  "subscribers": 1590000,
- "fetched_at": "2026-12-07 06:26",
- "generated_at": "2026-12-07 06:26",
+ "fetched_at": "2026-12-08 06:20",
+ "generated_at": "2026-12-08 06:20",
  "period": {
-  "from": "2026-11-07 06:26",
-  "to": "2026-12-07 06:26",
+  "from": "2026-11-08 06:20",
+  "to": "2026-12-08 06:20",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 11,
  "streams_missed": 0,
- "unique_chatters": 7304,
- "members_confirmed": 1507,
+ "unique_chatters": 6656,
+ "members_confirmed": 1353,
  "member_classes": {
-  "unknown": 1337,
-  "known": 118,
-  "gift": 52
+  "unknown": 1237,
+  "known": 92,
+  "gift": 24
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 102
+   "members": 62
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 32
+   "members": 25
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 87
+   "members": 77
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 99
+   "members": 81
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 217
+   "members": 194
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 156
+   "members": 145
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 203
+   "members": 183
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 237
+   "members": 225
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 374
+   "members": 361
   }
  ],
  "events": {
-  "new_members": 50,
-  "rejoins": 30,
+  "new_members": 30,
+  "rejoins": 16,
   "milestones": 0,
-  "gift_purchases": 16,
-  "gifted_total": 52,
-  "gift_redemptions": 52
+  "gift_purchases": 8,
+  "gifted_total": 24,
+  "gift_redemptions": 24
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "ししろぼ団【SSRB】",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 118,
+   "confirmed_members": 92,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1337.0,
-   "estimated_members": 1455.0,
-   "monthly_net_confirmed": 36795,
-   "monthly_net_estimated": 453695
+   "allocated_unknown": 1237.0,
+   "estimated_members": 1329.0,
+   "monthly_net_confirmed": 28687,
+   "monthly_net_estimated": 414406
   }
  ],
  "revenue": {
-  "monthly_low": 453695,
-  "monthly_est": 453695,
-  "gift_once": 16215,
-  "total_low": 469910,
-  "total_est": 469910,
-  "paying_members": 1455,
+  "monthly_low": 414406,
+  "monthly_est": 414406,
+  "gift_once": 7484,
+  "total_low": 421890,
+  "total_est": 421890,
+  "paying_members": 1329,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "bPq2mIZYmNo",
-   "start": "2026-11-07 20:01",
-   "title": "【企画告知】#ししろんとオールナイ闘2026 開催！【獅白ぼたん/ホロライブ】",
-   "kind": "配信",
-   "chatters": 1505,
-   "member_chatters": 665,
-   "new_members": 20,
-   "gifted_total": 28
-  },
   {
    "video_id": "W7meQ6PrDpo",
    "start": "2026-11-08 18:00",
@@ -458,13 +448,14 @@
    },
    "avg_member_chatters": 472.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:20"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 1,
    "streams_missed": 0,

@@ -3,16 +3,16 @@
  "channel_id": "UCBhfuPYgo5ALbn6WmTXwHwg",
  "handle": "@Mashu_Hinata",
  "subscribers": 26600,
- "fetched_at": "2026-12-07 06:36",
- "generated_at": "2026-12-07 06:36",
+ "fetched_at": "2026-12-08 06:28",
+ "generated_at": "2026-12-08 06:28",
  "period": {
-  "from": "2026-11-07 06:36",
-  "to": "2026-12-07 06:36",
+  "from": "2026-11-08 06:28",
+  "to": "2026-12-08 06:28",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 416,
+ "unique_chatters": 424,
  "members_confirmed": 77,
  "member_classes": {
   "unknown": 66,
@@ -222,6 +222,16 @@
    "member_chatters": 21,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "nrsdvjj2_dc",
+   "start": "2026-12-07 21:04",
+   "title": "【 雑談 】いっぱいねたひと【 日向ましゅ / ななしいんく 】",
+   "kind": "配信",
+   "chatters": 92,
+   "member_chatters": 36,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -386,23 +396,24 @@
    },
    "avg_member_chatters": 30,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:28"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 159,
-   "members_confirmed": 44,
+   "unique_chatters": 206,
+   "members_confirmed": 52,
    "member_classes": {
-    "unknown": 39,
+    "unknown": 47,
     "known": 5
    },
-   "long_term_members": 38,
+   "long_term_members": 46,
    "badges": [
     {
      "months": 0,
@@ -418,7 +429,7 @@
     },
     {
      "months": 12,
-     "members": 38
+     "members": 46
     }
    ],
    "events": {
@@ -432,15 +443,15 @@
      "tier": "大神友",
      "price": 490,
      "confirmed_members": 5,
-     "estimated_members": 44.0
+     "estimated_members": 52.0
     }
    ],
    "revenue": {
-    "monthly_low": 13720,
-    "monthly_est": 13720,
+    "monthly_low": 16215,
+    "monthly_est": 16215,
     "gift_once": 0
    },
-   "avg_member_chatters": 27.2,
+   "avg_member_chatters": 29,
    "partial": true,
    "finalized": false
   }

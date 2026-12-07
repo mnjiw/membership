@@ -3,27 +3,27 @@
  "channel_id": "UC8vKBjGY2HVfbW9GAmgikWw",
  "handle": "@Moka_Amayui",
  "subscribers": 300000,
- "fetched_at": "2026-12-07 06:39",
- "generated_at": "2026-12-07 06:39",
+ "fetched_at": "2026-12-08 06:29",
+ "generated_at": "2026-12-08 06:29",
  "period": {
-  "from": "2026-11-07 06:39",
-  "to": "2026-12-07 06:39",
+  "from": "2026-11-08 06:29",
+  "to": "2026-12-08 06:29",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 12,
  "streams_missed": 1,
- "unique_chatters": 3126,
- "members_confirmed": 965,
+ "unique_chatters": 2988,
+ "members_confirmed": 942,
  "member_classes": {
-  "unknown": 840,
-  "known": 69,
+  "unknown": 819,
+  "known": 67,
   "gift": 56
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 136
+   "members": 135
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 73
+   "members": 71
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 134
+   "members": 130
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 344
+   "members": 328
   },
   {
    "months": 24,
@@ -52,7 +52,7 @@
   }
  ],
  "events": {
-  "new_members": 12,
+  "new_members": 11,
   "rejoins": 5,
   "milestones": 0,
   "gift_purchases": 7,
@@ -65,21 +65,21 @@
    "tier": "もかサンド",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 69,
+   "confirmed_members": 67,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 840.0,
-   "estimated_members": 909.0,
-   "monthly_net_confirmed": 21515,
-   "monthly_net_estimated": 283443
+   "allocated_unknown": 819.0,
+   "estimated_members": 886.0,
+   "monthly_net_confirmed": 20892,
+   "monthly_net_estimated": 276271
   }
  ],
  "revenue": {
-  "monthly_low": 283443,
-  "monthly_est": 283443,
+  "monthly_low": 276271,
+  "monthly_est": 276271,
   "gift_once": 17462,
-  "total_low": 300905,
-  "total_est": 300905,
-  "paying_members": 909,
+  "total_low": 293733,
+  "total_est": 293733,
+  "paying_members": 886,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zTOohK4aZTs",
-   "start": "2026-11-07 22:30",
-   "title": "【起こして】雑談→スト６　本当に一日中寝れそう【 ぶいすぽっ！甘結もか 】",
-   "kind": "配信",
-   "chatters": 521,
-   "member_chatters": 252,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "mzH6UC6IANs",
    "start": "2026-11-08 22:28",
@@ -229,7 +219,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 307,
+   "like_count": 308,
    "view_count": null
   }
  ],
@@ -241,7 +231,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 307,
+   "like_count": 308,
    "view_count": null
   }
  ],
@@ -422,7 +412,8 @@
    },
    "avg_member_chatters": 271.3,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:29"
   }
  ],
  "no_streams": false,

@@ -3,15 +3,15 @@
  "channel_id": "UCCzUftO8KOVkV4wQG1vkUvg",
  "handle": "@HoushouMarine",
  "subscribers": 4450000,
- "fetched_at": "2026-12-07 06:24",
- "generated_at": "2026-12-07 06:24",
+ "fetched_at": "2026-12-08 06:20",
+ "generated_at": "2026-12-08 06:20",
  "period": {
-  "from": "2026-11-07 06:24",
-  "to": "2026-12-07 06:24",
+  "from": "2026-11-08 06:20",
+  "to": "2026-12-08 06:20",
   "days": 30
  },
  "streams_analyzed": 1,
- "streams_missed": 2,
+ "streams_missed": 1,
  "unique_chatters": 5048,
  "members_confirmed": 1926,
  "member_classes": {
@@ -116,18 +116,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "a8PQ2VAohXg",
-   "start": "2026-11-07 20:59",
-   "title": "【メン限】ちょっと落ち込み、なにやるかは一緒に考える！【ホロライブ/宝鐘マリン】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 3634,
-   "view_count": null
-  },
-  {
    "video_id": "0n61tPkGuFI",
    "start": "2026-12-06 21:58",
    "title": "自由形でキミたちとすごす夜！！！【ホロライブ/宝鐘マリン】",
@@ -136,29 +124,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 3470,
+   "like_count": 3643,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "a8PQ2VAohXg",
-   "start": "2026-11-07 20:59",
-   "title": "【メン限】ちょっと落ち込み、なにやるかは一緒に考える！【ホロライブ/宝鐘マリン】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 3634,
-   "view_count": null
-  },
-  {
    "video_id": "0n61tPkGuFI",
    "start": "2026-12-06 21:58",
    "title": "自由形でキミたちとすごす夜！！！【ホロライブ/宝鐘マリン】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 3470,
+   "like_count": 3643,
    "view_count": null
   }
  ],
@@ -394,7 +372,8 @@
    },
    "avg_member_chatters": 2047,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:20"
   }
  ],
  "no_streams": false,

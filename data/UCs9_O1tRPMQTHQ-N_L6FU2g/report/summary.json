@@ -3,19 +3,19 @@
  "channel_id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
  "handle": "@TakaneLui",
  "subscribers": 1130000,
- "fetched_at": "2026-12-07 06:27",
- "generated_at": "2026-12-07 06:28",
+ "fetched_at": "2026-12-08 06:21",
+ "generated_at": "2026-12-08 06:21",
  "period": {
-  "from": "2026-11-07 06:27",
-  "to": "2026-12-07 06:27",
+  "from": "2026-11-08 06:21",
+  "to": "2026-12-08 06:21",
   "days": 30
  },
- "streams_analyzed": 34,
+ "streams_analyzed": 33,
  "streams_missed": 1,
- "unique_chatters": 16279,
- "members_confirmed": 1865,
+ "unique_chatters": 16145,
+ "members_confirmed": 1862,
  "member_classes": {
-  "unknown": 1167,
+  "unknown": 1164,
   "known": 341,
   "gift": 357
  },
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 280
+   "members": 279
   },
   {
    "months": 36,
@@ -58,13 +58,13 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 469
+   "members": 467
   }
  ],
  "events": {
   "new_members": 15,
-  "rejoins": 20,
-  "milestones": 240,
+  "rejoins": 19,
+  "milestones": 239,
   "gift_purchases": 59,
   "gifted_total": 432,
   "gift_redemptions": 357
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 341,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1167.0,
-   "estimated_members": 1508.0,
+   "allocated_unknown": 1164.0,
+   "estimated_members": 1505.0,
    "monthly_net_confirmed": 106330,
-   "monthly_net_estimated": 470222
+   "monthly_net_estimated": 469286
   }
  ],
  "revenue": {
-  "monthly_low": 470222,
-  "monthly_est": 470222,
+  "monthly_low": 469286,
+  "monthly_est": 469286,
   "gift_once": 134705,
-  "total_low": 604927,
-  "total_est": 604927,
-  "paying_members": 1508,
+  "total_low": 603992,
+  "total_est": 603992,
+  "paying_members": 1505,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Mw73q8dKFcI",
-   "start": "2026-11-07 12:02",
-   "title": "【 ドラゴンクエスト ビルダーズ2 】完全初見！神ゲーと噂のビルダーズ2をスタート！！【鷹嶺ルイ/ホロライブ】ネタバレあり",
-   "kind": "配信",
-   "chatters": 1051,
-   "member_chatters": 193,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "YnpgOMIHGsU",
    "start": "2026-11-08 10:06",
@@ -695,13 +685,14 @@
    },
    "avg_member_chatters": 287.9,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:21"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 7,
    "streams_missed": 0,

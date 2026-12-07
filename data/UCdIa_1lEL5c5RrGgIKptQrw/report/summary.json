@@ -2,33 +2,33 @@
  "channel": "Linon ch. 天籠りのん",
  "channel_id": "UCdIa_1lEL5c5RrGgIKptQrw",
  "handle": "@LinonAmakomo",
- "subscribers": 89400,
- "fetched_at": "2026-12-07 06:43",
- "generated_at": "2026-12-07 06:43",
+ "subscribers": 89500,
+ "fetched_at": "2026-12-08 06:32",
+ "generated_at": "2026-12-08 06:33",
  "period": {
-  "from": "2026-11-07 06:43",
-  "to": "2026-12-07 06:43",
+  "from": "2026-11-08 06:32",
+  "to": "2026-12-08 06:32",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 18,
  "streams_missed": 5,
- "unique_chatters": 1111,
- "members_confirmed": 323,
+ "unique_chatters": 1091,
+ "members_confirmed": 317,
  "member_classes": {
-  "known": 112,
-  "unknown": 185,
+  "unknown": 183,
+  "known": 108,
   "gift": 26
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 95
+   "members": 92
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 65
+   "members": 63
   },
   {
    "months": 2,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 19
+   "members": 18
   },
   {
    "months": 24,
@@ -52,9 +52,9 @@
   }
  ],
  "events": {
-  "new_members": 18,
+  "new_members": 15,
   "rejoins": 1,
-  "milestones": 32,
+  "milestones": 31,
   "gift_purchases": 10,
   "gifted_total": 27,
   "gift_redemptions": 26
@@ -65,32 +65,32 @@
    "tier": "あまこも超親衛隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 101,
-   "share_of_confirmed_pct": 90.2,
-   "allocated_unknown": 166.8,
-   "estimated_members": 267.8,
-   "monthly_net_confirmed": 31494,
-   "monthly_net_estimated": 83514
+   "confirmed_members": 97,
+   "share_of_confirmed_pct": 89.8,
+   "allocated_unknown": 164.4,
+   "estimated_members": 261.4,
+   "monthly_net_confirmed": 30246,
+   "monthly_net_estimated": 81497
   },
   {
    "tier": "あまこも超絶親衛隊",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 11,
-   "share_of_confirmed_pct": 9.8,
-   "allocated_unknown": 18.2,
-   "estimated_members": 29.2,
+   "share_of_confirmed_pct": 10.2,
+   "allocated_unknown": 18.6,
+   "estimated_members": 29.6,
    "monthly_net_confirmed": 24430,
-   "monthly_net_estimated": 64783
+   "monthly_net_estimated": 65825
   }
  ],
  "revenue": {
-  "monthly_low": 113610,
-  "monthly_est": 148297,
+  "monthly_low": 111739,
+  "monthly_est": 147322,
   "gift_once": 8419,
-  "total_low": 122029,
-  "total_est": 156717,
-  "paying_members": 297,
+  "total_low": 120158,
+  "total_est": 155742,
+  "paying_members": 291,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "SFJJ6Ncf-wM",
-   "start": "2026-11-07 17:00",
-   "title": "【 ポケモンチャンピオンズ 】大会本番。確率が収束する日。【 天籠りのん/すぺしゃりて 】#すぺしゃりてポケチャン大会",
-   "kind": "配信",
-   "chatters": 162,
-   "member_chatters": 105,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "47Jdt5Zu0Gg",
    "start": "2026-11-08 16:59",
@@ -312,7 +302,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 184,
+   "like_count": 185,
    "view_count": null
   },
   {
@@ -370,7 +360,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 184,
+   "like_count": 185,
    "view_count": null
   },
   {
@@ -591,13 +581,14 @@
    },
    "avg_member_chatters": 106.3,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:33"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 3,
    "streams_missed": 2,

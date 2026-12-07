@@ -3,61 +3,61 @@
  "channel_id": "UCDHABijvPBnJm7F-KlNME3w",
  "handle": "@holoen_gigimurin",
  "subscribers": 621000,
- "fetched_at": "2026-12-07 06:35",
- "generated_at": "2026-12-07 06:35",
+ "fetched_at": "2026-12-08 06:27",
+ "generated_at": "2026-12-08 06:27",
  "period": {
-  "from": "2026-11-07 06:35",
-  "to": "2026-12-07 06:35",
+  "from": "2026-11-08 06:27",
+  "to": "2026-12-08 06:27",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 13001,
- "members_confirmed": 1932,
+ "unique_chatters": 11583,
+ "members_confirmed": 1848,
  "member_classes": {
-  "unknown": 1321,
-  "known": 595,
-  "gift": 16
+  "known": 580,
+  "unknown": 1253,
+  "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 104
+   "members": 99
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 82
+   "members": 77
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 196
+   "members": 186
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 188
+   "members": 179
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 754
+   "members": 725
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 608
+   "members": 582
   }
  ],
  "events": {
-  "new_members": 21,
-  "rejoins": 12,
-  "milestones": 154,
+  "new_members": 18,
+  "rejoins": 10,
+  "milestones": 146,
   "gift_purchases": 3,
   "gifted_total": 15,
-  "gift_redemptions": 16
+  "gift_redemptions": 15
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,43 +65,43 @@
    "tier": "gregg",
    "price": 390,
    "net_per_member": 248.2,
-   "confirmed_members": 77,
-   "share_of_confirmed_pct": 12.9,
-   "allocated_unknown": 171.0,
-   "estimated_members": 248.0,
-   "monthly_net_confirmed": 19110,
-   "monthly_net_estimated": 61537
+   "confirmed_members": 71,
+   "share_of_confirmed_pct": 12.2,
+   "allocated_unknown": 153.4,
+   "estimated_members": 224.4,
+   "monthly_net_confirmed": 17621,
+   "monthly_net_estimated": 55688
   },
   {
    "tier": "grem",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 497,
-   "share_of_confirmed_pct": 83.5,
-   "allocated_unknown": 1103.4,
-   "estimated_members": 1600.4,
-   "monthly_net_confirmed": 218228,
-   "monthly_net_estimated": 702731
+   "confirmed_members": 489,
+   "share_of_confirmed_pct": 84.3,
+   "allocated_unknown": 1056.4,
+   "estimated_members": 1545.4,
+   "monthly_net_confirmed": 214715,
+   "monthly_net_estimated": 678575
   },
   {
    "tier": "gigremurins",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 21,
-   "share_of_confirmed_pct": 3.5,
-   "allocated_unknown": 46.6,
-   "estimated_members": 67.6,
-   "monthly_net_confirmed": 26594,
-   "monthly_net_estimated": 85636
+   "confirmed_members": 20,
+   "share_of_confirmed_pct": 3.4,
+   "allocated_unknown": 43.2,
+   "estimated_members": 63.2,
+   "monthly_net_confirmed": 25327,
+   "monthly_net_estimated": 80043
   }
  ],
  "revenue": {
-  "monthly_low": 591780,
-  "monthly_est": 849905,
+  "monthly_low": 568635,
+  "monthly_est": 814306,
   "gift_once": 3723,
-  "total_low": 595503,
-  "total_est": 853628,
-  "paying_members": 1916,
+  "total_low": 572358,
+  "total_est": 818029,
+  "paying_members": 1833,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ZEAKH1cHPzk",
-   "start": "2026-11-07 06:57",
-   "title": "【#WORLDS2026】FAKER DEMON KING",
-   "kind": "配信",
-   "chatters": 3468,
-   "member_chatters": 617,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "D4hu48ehy3c",
    "start": "2026-11-09 07:00",
@@ -486,7 +476,8 @@
    },
    "avg_member_chatters": 479.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:27"
   }
  ],
  "no_streams": false,

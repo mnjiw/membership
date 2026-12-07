@@ -3,53 +3,53 @@
  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
  "handle": "@IsakiRiona",
  "subscribers": 549000,
- "fetched_at": "2026-12-07 06:28",
- "generated_at": "2026-12-07 06:30",
+ "fetched_at": "2026-12-08 06:23",
+ "generated_at": "2026-12-08 06:24",
  "period": {
-  "from": "2026-11-07 06:28",
-  "to": "2026-12-07 06:28",
+  "from": "2026-11-08 06:23",
+  "to": "2026-12-08 06:23",
   "days": 30
  },
- "streams_analyzed": 23,
+ "streams_analyzed": 24,
  "streams_missed": 2,
- "unique_chatters": 12602,
- "members_confirmed": 2819,
+ "unique_chatters": 12756,
+ "members_confirmed": 2841,
  "member_classes": {
-  "known": 459,
-  "unknown": 1958,
+  "known": 463,
+  "unknown": 1976,
   "gift": 402
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 589
+   "members": 595
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 82
+   "members": 84
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 326
+   "members": 327
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 749
+   "members": 747
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1073
+   "members": 1088
   }
  ],
  "events": {
-  "new_members": 73,
+  "new_members": 75,
   "rejoins": 23,
-  "milestones": 281,
+  "milestones": 284,
   "gift_purchases": 77,
   "gifted_total": 735,
   "gift_redemptions": 402
@@ -60,21 +60,21 @@
    "tier": "響咲連合の溜まり場",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 459,
+   "confirmed_members": 463,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1958.0,
-   "estimated_members": 2417.0,
-   "monthly_net_confirmed": 143125,
-   "monthly_net_estimated": 753665
+   "allocated_unknown": 1976.0,
+   "estimated_members": 2439.0,
+   "monthly_net_confirmed": 144372,
+   "monthly_net_estimated": 760525
   }
  ],
  "revenue": {
-  "monthly_low": 753665,
-  "monthly_est": 753665,
+  "monthly_low": 760525,
+  "monthly_est": 760525,
   "gift_once": 229186,
-  "total_low": 982851,
-  "total_est": 982851,
-  "paying_members": 2417,
+  "total_low": 989711,
+  "total_est": 989711,
+  "paying_members": 2439,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -312,6 +312,16 @@
    "member_chatters": 452,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ArDKTXzVAv0",
+   "start": "2026-12-07 21:30",
+   "title": "【Find the Needle】480万本の藁から24本の針を探せ！！！【響咲リオナ/ホロライブ】",
+   "kind": "配信",
+   "chatters": 1204,
+   "member_chatters": 673,
+   "new_members": 2,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -525,66 +535,67 @@
    },
    "avg_member_chatters": 640.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:24"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 1,
-   "unique_chatters": 4767,
-   "members_confirmed": 1442,
+   "unique_chatters": 5075,
+   "members_confirmed": 1511,
    "member_classes": {
-    "unknown": 1111,
-    "known": 291,
+    "unknown": 1166,
+    "known": 305,
     "gift": 40
    },
-   "long_term_members": 700,
+   "long_term_members": 737,
    "badges": [
     {
      "months": 0,
-     "members": 146
+     "members": 158
     },
     {
      "months": 1,
-     "members": 45
+     "members": 49
     },
     {
      "months": 2,
-     "members": 133
+     "members": 138
     },
     {
      "months": 6,
-     "members": 418
+     "members": 429
     },
     {
      "months": 12,
-     "members": 700
+     "members": 737
     }
    ],
    "events": {
-    "new_members": 12,
+    "new_members": 14,
     "rejoins": 9,
-    "milestones": 22,
+    "milestones": 25,
     "gifted_total": 40
    },
    "tiers": [
     {
      "tier": "響咲連合の溜まり場",
      "price": 490,
-     "confirmed_members": 291,
-     "estimated_members": 1402.0
+     "confirmed_members": 305,
+     "estimated_members": 1471.0
     }
    ],
    "revenue": {
-    "monthly_low": 437169,
-    "monthly_est": 437169,
+    "monthly_low": 458685,
+    "monthly_est": 458685,
     "gift_once": 12473
    },
-   "avg_member_chatters": 614.5,
+   "avg_member_chatters": 622.9,
    "partial": true,
    "finalized": false
   }

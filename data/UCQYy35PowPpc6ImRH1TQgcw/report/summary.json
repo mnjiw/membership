@@ -3,15 +3,15 @@
  "channel_id": "UCQYy35PowPpc6ImRH1TQgcw",
  "handle": "@nora_shitagai",
  "subscribers": 181000,
- "fetched_at": "2026-12-07 06:49",
- "generated_at": "2026-12-07 06:49",
+ "fetched_at": "2026-12-08 06:37",
+ "generated_at": "2026-12-08 06:38",
  "period": {
-  "from": "2026-11-07 06:49",
-  "to": "2026-12-07 06:49",
+  "from": "2026-11-08 06:37",
+  "to": "2026-12-08 06:37",
   "days": 30
  },
  "streams_analyzed": 5,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 591,
  "members_confirmed": 120,
  "member_classes": {
@@ -136,9 +136,32 @@
    "members_level": "",
    "like_count": 306,
    "view_count": 6689
+  },
+  {
+   "video_id": "glnpAbOECYk",
+   "start": "2026-12-07 20:01",
+   "title": "【メン限】コロナでもブラックフライデー駆け込みたい【従井ノラ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 68,
+   "view_count": null
   }
  ],
- "members_only_content": [],
+ "members_only_content": [
+  {
+   "video_id": "glnpAbOECYk",
+   "start": "2026-12-07 20:01",
+   "title": "【メン限】コロナでもブラックフライデー駆け込みたい【従井ノラ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 68,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -283,16 +306,17 @@
    },
    "avg_member_chatters": 49,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:38"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 233,
    "members_confirmed": 64,
    "member_classes": {

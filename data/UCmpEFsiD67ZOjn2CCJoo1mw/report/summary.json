@@ -3,20 +3,20 @@
  "channel_id": "UCmpEFsiD67ZOjn2CCJoo1mw",
  "handle": "@kugaleo_Q",
  "subscribers": 92600,
- "fetched_at": "2026-12-07 06:43",
- "generated_at": "2026-12-07 06:43",
+ "fetched_at": "2026-12-08 06:33",
+ "generated_at": "2026-12-08 06:33",
  "period": {
-  "from": "2026-11-07 06:43",
-  "to": "2026-12-07 06:43",
+  "from": "2026-11-08 06:33",
+  "to": "2026-12-08 06:33",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 17,
  "streams_missed": 0,
- "unique_chatters": 1186,
+ "unique_chatters": 1156,
  "members_confirmed": 280,
  "member_classes": {
-  "unknown": 92,
   "known": 79,
+  "unknown": 92,
   "gift": 109
  },
  "badges": [
@@ -57,7 +57,7 @@
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 3,
   "rejoins": 6,
   "milestones": 42,
   "gift_purchases": 19,
@@ -104,16 +104,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "0jKYxT1hut0",
-   "start": "2026-11-07 07:44",
-   "title": "【#DistrictV2】 #4 | GRAND OPENING OF THE VANILLA UNICORN!🌹 【Leo Kuga / Neo-Porte】",
-   "kind": "配信",
-   "chatters": 206,
-   "member_chatters": 68,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "tK2_G38Yl-s",
    "start": "2026-11-08 08:06",
@@ -496,13 +486,14 @@
    },
    "avg_member_chatters": 68.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:33"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 2,
    "streams_missed": 0,

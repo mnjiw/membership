@@ -3,19 +3,19 @@
  "channel_id": "UCTbEua7o1f8I7EMBQlLjTpQ",
  "handle": "@Shino_Kasukane",
  "subscribers": 30700,
- "fetched_at": "2026-12-07 06:36",
- "generated_at": "2026-12-07 06:36",
+ "fetched_at": "2026-12-08 06:28",
+ "generated_at": "2026-12-08 06:28",
  "period": {
-  "from": "2026-11-07 06:36",
-  "to": "2026-12-07 06:36",
+  "from": "2026-11-08 06:28",
+  "to": "2026-12-08 06:28",
   "days": 30
  },
  "streams_analyzed": 20,
  "streams_missed": 0,
- "unique_chatters": 543,
- "members_confirmed": 207,
+ "unique_chatters": 503,
+ "members_confirmed": 205,
  "member_classes": {
-  "unknown": 116,
+  "unknown": 114,
   "known": 54,
   "gift": 37
  },
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 103
+   "members": 101
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 54,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 116.0,
-   "estimated_members": 170.0,
+   "allocated_unknown": 114.0,
+   "estimated_members": 168.0,
    "monthly_net_confirmed": 16838,
-   "monthly_net_estimated": 53009
+   "monthly_net_estimated": 52385
   }
  ],
  "revenue": {
-  "monthly_low": 53009,
-  "monthly_est": 53009,
+  "monthly_low": 52385,
+  "monthly_est": 52385,
   "gift_once": 8419,
-  "total_low": 61428,
-  "total_est": 61428,
-  "paying_members": 170,
+  "total_low": 60805,
+  "total_est": 60805,
+  "paying_members": 168,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "NNgq8RtCyK0",
-   "start": "2026-11-07 07:39",
-   "title": "【#雑談】お嬢様朝活！朝からみかんをたべますわ！【幽音しの / ななしいんく】#shorts",
-   "kind": "配信",
-   "chatters": 118,
-   "member_chatters": 51,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "xBGZNXXcogo",
    "start": "2026-11-08 19:00",
@@ -282,6 +272,16 @@
    "member_chatters": 38,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "MGmMtguFKYc",
+   "start": "2026-12-07 22:03",
+   "title": "【#apexlegends 】プラチナにいきたいんです、、、にこつんの力をかりて！！！【幽音しの:ななしいんく】",
+   "kind": "配信",
+   "chatters": 41,
+   "member_chatters": 35,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -459,23 +459,24 @@
    },
    "avg_member_chatters": 54.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 06:28"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 137,
-   "members_confirmed": 75,
+   "unique_chatters": 141,
+   "members_confirmed": 78,
    "member_classes": {
     "known": 31,
-    "unknown": 44
+    "unknown": 47
    },
-   "long_term_members": 48,
+   "long_term_members": 50,
    "badges": [
     {
      "months": 1,
@@ -487,11 +488,11 @@
     },
     {
      "months": 6,
-     "members": 16
+     "members": 17
     },
     {
      "months": 12,
-     "members": 48
+     "members": 50
     }
    ],
    "events": {
@@ -505,15 +506,15 @@
      "tier": "しののヒトダマ",
      "price": 490,
      "confirmed_members": 31,
-     "estimated_members": 75.0
+     "estimated_members": 78.0
     }
    ],
    "revenue": {
-    "monthly_low": 23386,
-    "monthly_est": 23386,
+    "monthly_low": 24322,
+    "monthly_est": 24322,
     "gift_once": 0
    },
-   "avg_member_chatters": 45,
+   "avg_member_chatters": 42.5,
    "partial": true,
    "finalized": false
   }
