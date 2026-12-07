@@ -3,46 +3,41 @@
  "channel_id": "UCebT4Aq-3XWb5je1S1FvR_A",
  "handle": "@TodoKohaku",
  "subscribers": 210000,
- "fetched_at": "2026-12-07 12:26",
- "generated_at": "2026-12-07 12:26",
+ "fetched_at": "2026-12-08 05:27",
+ "generated_at": "2026-12-08 05:27",
  "period": {
-  "from": "2026-11-07 12:26",
-  "to": "2026-12-07 12:26",
+  "from": "2026-11-08 05:27",
+  "to": "2026-12-08 05:27",
   "days": 30
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 1,
  "streams_missed": 2,
- "unique_chatters": 171,
- "members_confirmed": 71,
+ "unique_chatters": 113,
+ "members_confirmed": 52,
  "member_classes": {
-  "unknown": 66,
-  "known": 5
+  "unknown": 49,
+  "known": 3
  },
  "badges": [
   {
-   "months": 0,
-   "label": "新規(1ヶ月未満)",
-   "members": 1
-  },
-  {
    "months": 1,
    "label": "1ヶ月",
-   "members": 7
+   "members": 5
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 5
+   "members": 2
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 7
+   "members": 6
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 6
+   "members": 3
   },
   {
    "months": 24,
@@ -57,7 +52,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 32
+   "members": 23
   }
  ],
  "events": {
@@ -74,32 +69,32 @@
    "tier": "甘口♡コハク党🍯",
    "price": 290,
    "net_per_member": 184.5,
-   "confirmed_members": 3,
-   "share_of_confirmed_pct": 60.0,
-   "allocated_unknown": 39.6,
-   "estimated_members": 42.6,
-   "monthly_net_confirmed": 554,
-   "monthly_net_estimated": 7862
+   "confirmed_members": 1,
+   "share_of_confirmed_pct": 33.3,
+   "allocated_unknown": 16.3,
+   "estimated_members": 17.3,
+   "monthly_net_confirmed": 185,
+   "monthly_net_estimated": 3199
   },
   {
    "tier": "激あま♡コハク党🍯",
    "price": 490,
    "net_per_member": 311.8,
    "confirmed_members": 2,
-   "share_of_confirmed_pct": 40.0,
-   "allocated_unknown": 26.4,
-   "estimated_members": 28.4,
+   "share_of_confirmed_pct": 66.7,
+   "allocated_unknown": 32.7,
+   "estimated_members": 34.7,
    "monthly_net_confirmed": 624,
-   "monthly_net_estimated": 8856
+   "monthly_net_estimated": 10810
   }
  ],
  "revenue": {
-  "monthly_low": 13357,
-  "monthly_est": 16717,
+  "monthly_low": 9851,
+  "monthly_est": 14008,
   "gift_once": 0,
-  "total_low": 13357,
-  "total_est": 16717,
-  "paying_members": 71,
+  "total_low": 9851,
+  "total_est": 14008,
+  "paying_members": 52,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "876BddPSlkA",
-   "start": "2026-11-07 17:48",
-   "title": "【#にじイカ祭り2026】大会Day１！予選Bリーグ！ #舞ドリWIN 【にじさんじ/東堂コハク】",
-   "kind": "配信",
-   "chatters": 100,
-   "member_chatters": 51,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "P8JxtwKMBgE",
    "start": "2026-11-19 21:04",
@@ -403,7 +388,8 @@
    },
    "avg_member_chatters": 51.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:27"
   }
  ],
  "no_streams": false,

@@ -3,19 +3,19 @@
  "channel_id": "UC53UDnhAAYwvNO7j_2Ju1cQ",
  "handle": "@Dola",
  "subscribers": 362000,
- "fetched_at": "2026-12-07 05:19",
- "generated_at": "2026-12-07 05:19",
+ "fetched_at": "2026-12-08 05:20",
+ "generated_at": "2026-12-08 05:20",
  "period": {
-  "from": "2026-11-07 05:19",
-  "to": "2026-12-07 05:19",
+  "from": "2026-11-08 05:20",
+  "to": "2026-12-08 05:20",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 8,
  "streams_missed": 1,
- "unique_chatters": 1264,
- "members_confirmed": 213,
+ "unique_chatters": 1216,
+ "members_confirmed": 203,
  "member_classes": {
-  "unknown": 204,
+  "unknown": 194,
   "known": 9
  },
  "badges": [
@@ -32,7 +32,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 4
+   "members": 3
   },
   {
    "months": 12,
@@ -42,7 +42,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 15
+   "members": 14
   },
   {
    "months": 36,
@@ -52,17 +52,17 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 17
+   "members": 15
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 135
+   "members": 129
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 4,
+  "rejoins": 2,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -76,10 +76,10 @@
    "net_per_member": 184.5,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 33.3,
-   "allocated_unknown": 68.0,
-   "estimated_members": 71.0,
+   "allocated_unknown": 64.7,
+   "estimated_members": 67.7,
    "monthly_net_confirmed": 554,
-   "monthly_net_estimated": 13103
+   "monthly_net_estimated": 12488
   },
   {
    "tier": "どらとも🔥中火",
@@ -87,10 +87,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 22.2,
-   "allocated_unknown": 45.3,
-   "estimated_members": 47.3,
+   "allocated_unknown": 43.1,
+   "estimated_members": 45.1,
    "monthly_net_confirmed": 624,
-   "monthly_net_estimated": 14759
+   "monthly_net_estimated": 14066
   },
   {
    "tier": "どらとも🔥強火",
@@ -98,19 +98,19 @@
    "net_per_member": 630.0,
    "confirmed_members": 4,
    "share_of_confirmed_pct": 44.4,
-   "allocated_unknown": 90.7,
-   "estimated_members": 94.7,
+   "allocated_unknown": 86.2,
+   "estimated_members": 90.2,
    "monthly_net_confirmed": 2520,
-   "monthly_net_estimated": 59640
+   "monthly_net_estimated": 56840
   }
  ],
  "revenue": {
-  "monthly_low": 41345,
-  "monthly_est": 87502,
+  "monthly_low": 39499,
+  "monthly_est": 83394,
   "gift_once": 0,
-  "total_low": 41345,
-  "total_est": 87502,
-  "paying_members": 213,
+  "total_low": 39499,
+  "total_est": 83394,
+  "paying_members": 203,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -119,26 +119,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "vcoqdXmTOEM",
-   "start": "2026-11-07 18:01",
-   "title": "【 #にじイカ祭り2026 】本番DAY1！！At高マイハウス🏚️WIN【にじさんじ/ドーラ】",
-   "kind": "配信",
-   "chatters": 118,
-   "member_chatters": 76,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "84x3MwCobgQ",
-   "start": "2026-11-07 23:01",
-   "title": "【アークナイツ：エンドフィールド】   ver.1.6「丹青渡」後半！  ミンホ実装！だーーー🐴#18【にじさんじ/ドーラ】",
-   "kind": "配信",
-   "chatters": 110,
-   "member_chatters": 47,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "X_j7xW65KrI",
    "start": "2026-11-08 15:54",
@@ -230,7 +210,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "どらとも🔥強火",
-   "like_count": 74,
+   "like_count": 75,
    "view_count": null
   }
  ],
@@ -242,7 +222,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "どらとも🔥強火",
-   "like_count": 74,
+   "like_count": 75,
    "view_count": null
   }
  ],
@@ -507,13 +487,14 @@
    },
    "avg_member_chatters": 76.9,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:20"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 1,
    "streams_missed": 0,

@@ -2,37 +2,41 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-07"
+  "to": "2026-12-08"
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 7,
  "streams_missed": 0,
- "unique_chatters": 761,
- "members_confirmed": 104,
+ "unique_chatters": 967,
+ "members_confirmed": 137,
  "member_classes": {
-  "unknown": 86,
-  "known": 18
+  "unknown": 113,
+  "known": 24
  },
- "long_term_members": 87,
+ "long_term_members": 109,
  "badges": [
   {
    "months": 0,
-   "members": 4
+   "members": 7
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
-   "members": 4
+   "members": 8
   },
   {
    "months": 6,
-   "members": 9
-  },
-  {
-   "months": 12,
    "members": 12
   },
   {
-   "months": 24,
+   "months": 12,
    "members": 14
+  },
+  {
+   "months": 24,
+   "members": 20
   },
   {
    "months": 36,
@@ -40,49 +44,49 @@
   },
   {
    "months": 48,
-   "members": 4
+   "members": 5
   },
   {
    "months": 60,
-   "members": 13
+   "members": 14
   },
   {
    "months": 72,
-   "members": 32
+   "members": 44
   }
  ],
  "events": {
-  "new_members": 1,
+  "new_members": 2,
   "rejoins": 3,
-  "milestones": 3,
+  "milestones": 4,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "帝華学生",
    "price": 490,
-   "confirmed_members": 16,
-   "estimated_members": 92.4
+   "confirmed_members": 21,
+   "estimated_members": 119.9
   },
   {
    "tier": "なんか真ん中らへんのメンバーでこれはガム代になる",
    "price": 1190,
-   "confirmed_members": 0,
-   "estimated_members": 0.0
+   "confirmed_members": 1,
+   "estimated_members": 5.7
   },
   {
    "tier": "鰻コース　鰻食べるだけ",
    "price": 5600,
    "confirmed_members": 2,
-   "estimated_members": 11.6
+   "estimated_members": 11.4
   }
  ],
  "revenue": {
-  "monthly_low": 38933,
-  "monthly_est": 70006,
+  "monthly_low": 49668,
+  "monthly_est": 82387,
   "gift_once": 0
  },
- "avg_member_chatters": 53,
+ "avg_member_chatters": 58.3,
  "partial": true,
  "finalized": false
 }

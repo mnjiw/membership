@@ -3,20 +3,20 @@
  "channel_id": "UCtnO2N4kPTXmyvedjGWdx3Q",
  "handle": "@LeviElipha",
  "subscribers": 375000,
- "fetched_at": "2026-12-07 12:25",
- "generated_at": "2026-12-07 12:25",
+ "fetched_at": "2026-12-08 05:23",
+ "generated_at": "2026-12-08 05:23",
  "period": {
-  "from": "2026-11-07 12:25",
-  "to": "2026-12-07 12:25",
+  "from": "2026-11-08 05:23",
+  "to": "2026-12-08 05:23",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 17,
  "streams_missed": 0,
- "unique_chatters": 598,
- "members_confirmed": 102,
+ "unique_chatters": 579,
+ "members_confirmed": 100,
  "member_classes": {
-  "unknown": 57,
   "known": 16,
+  "unknown": 55,
   "gift": 29
  },
  "badges": [
@@ -43,13 +43,13 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 58
+   "members": 56
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 0,
-  "milestones": 4,
+  "milestones": 1,
   "gift_purchases": 5,
   "gifted_total": 30,
   "gift_redemptions": 29
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 56.2,
-   "allocated_unknown": 32.1,
-   "estimated_members": 41.1,
+   "allocated_unknown": 30.9,
+   "estimated_members": 39.9,
    "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 12804
+   "monthly_net_estimated": 12453
   },
   {
    "tier": "チク",
@@ -73,10 +73,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 31.2,
-   "allocated_unknown": 17.8,
-   "estimated_members": 22.8,
+   "allocated_unknown": 17.2,
+   "estimated_members": 22.2,
    "monthly_net_confirmed": 3786,
-   "monthly_net_estimated": 17275
+   "monthly_net_estimated": 16802
   },
   {
    "tier": "ショー",
@@ -84,19 +84,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 12.5,
-   "allocated_unknown": 7.1,
-   "estimated_members": 9.1,
+   "allocated_unknown": 6.9,
+   "estimated_members": 8.9,
    "monthly_net_confirmed": 4442,
-   "monthly_net_estimated": 20266
+   "monthly_net_estimated": 19711
   }
  ],
  "revenue": {
-  "monthly_low": 28808,
-  "monthly_est": 50345,
+  "monthly_low": 28185,
+  "monthly_est": 48966,
   "gift_once": 9355,
-  "total_low": 38163,
-  "total_est": 59700,
-  "paying_members": 73,
+  "total_low": 37539,
+  "total_est": 58320,
+  "paying_members": 71,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -105,16 +105,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "w4PyVOcXqcU",
-   "start": "2026-11-07 18:27",
-   "title": "【#にじイカ祭り2026】いよいよ本番‼‼ｲ夢WIN✨【にじさんじ/レヴィ・エリファ】",
-   "kind": "配信",
-   "chatters": 63,
-   "member_chatters": 31,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Y0iT2ARQNRs",
    "start": "2026-11-09 22:08",
@@ -508,13 +498,14 @@
    },
    "avg_member_chatters": 26.8,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 1,
    "streams_missed": 0,

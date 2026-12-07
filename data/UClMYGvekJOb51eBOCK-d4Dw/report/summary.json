@@ -3,11 +3,11 @@
  "channel_id": "UClMYGvekJOb51eBOCK-d4Dw",
  "handle": "@ZealGinjoka",
  "subscribers": 193000,
- "fetched_at": "2026-12-07 05:37",
- "generated_at": "2026-12-07 05:38",
+ "fetched_at": "2026-12-08 05:40",
+ "generated_at": "2026-12-08 05:40",
  "period": {
-  "from": "2026-11-07 05:37",
-  "to": "2026-12-07 05:37",
+  "from": "2026-11-08 05:40",
+  "to": "2026-12-08 05:40",
   "days": 30
  },
  "streams_analyzed": 36,
@@ -104,16 +104,6 @@
    "gifted_total": 5
   },
   {
-   "video_id": "h17hKrOLUEU",
-   "start": "2026-11-10 00:00",
-   "title": "Good Day",
-   "kind": "配信",
-   "chatters": 197,
-   "member_chatters": 159,
-   "new_members": 1,
-   "gifted_total": 18
-  },
-  {
    "video_id": "lb_Go97IOsI",
    "start": "2026-11-10 00:00",
    "title": "【Ocarina of Time】 Hup! (2)【NIJISANJI EN | Zeal Ginjoka】",
@@ -122,6 +112,16 @@
    "member_chatters": 124,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "h17hKrOLUEU",
+   "start": "2026-11-10 00:00",
+   "title": "Good Day",
+   "kind": "配信",
+   "chatters": 197,
+   "member_chatters": 159,
+   "new_members": 1,
+   "gifted_total": 18
   },
   {
    "video_id": "eoEdqJcine4",
@@ -466,7 +466,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 205,
+   "like_count": 210,
    "view_count": null
   }
  ],
@@ -488,7 +488,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 205,
+   "like_count": 210,
    "view_count": null
   }
  ],
@@ -676,13 +676,14 @@
    },
    "avg_member_chatters": 165.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:40"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 12,
    "streams_missed": 1,

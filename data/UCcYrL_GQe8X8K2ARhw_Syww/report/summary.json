@@ -3,19 +3,19 @@
  "channel_id": "UCcYrL_GQe8X8K2ARhw_Syww",
  "handle": "@SumeragiReo",
  "subscribers": 143000,
- "fetched_at": "2026-12-07 12:27",
- "generated_at": "2026-12-07 12:27",
+ "fetched_at": "2026-12-08 05:37",
+ "generated_at": "2026-12-08 05:37",
  "period": {
-  "from": "2026-11-07 12:27",
-  "to": "2026-12-07 12:27",
+  "from": "2026-11-08 05:37",
+  "to": "2026-12-08 05:37",
   "days": 30
  },
  "streams_analyzed": 38,
  "streams_missed": 1,
- "unique_chatters": 3304,
- "members_confirmed": 568,
+ "unique_chatters": 3303,
+ "members_confirmed": 561,
  "member_classes": {
-  "unknown": 439,
+  "unknown": 432,
   "known": 94,
   "gift": 35
  },
@@ -28,22 +28,22 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 37
+   "members": 36
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 173
+   "members": 169
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 151
+   "members": 150
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 141
+   "members": 140
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 94,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 439.0,
-   "estimated_members": 533.0,
+   "allocated_unknown": 432.0,
+   "estimated_members": 526.0,
    "monthly_net_confirmed": 29311,
-   "monthly_net_estimated": 166199
+   "monthly_net_estimated": 164016
   }
  ],
  "revenue": {
-  "monthly_low": 166199,
-  "monthly_est": 166199,
+  "monthly_low": 164016,
+  "monthly_est": 164016,
   "gift_once": 10914,
-  "total_low": 177113,
-  "total_est": 177113,
-  "paying_members": 533,
+  "total_low": 174930,
+  "total_est": 174930,
+  "paying_members": 526,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "dPr9kyhKyA0",
-   "start": "2026-11-07 14:45",
-   "title": "【 スプラトゥーン3 】大会本番！決勝目指してすめらぎぐんかんWIN！ #にじイカ祭り2026【 皇れお  / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 179,
-   "member_chatters": 138,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "9W6UPi9cZKY",
    "start": "2026-11-09 06:31",
@@ -462,6 +452,16 @@
    "member_chatters": 120,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "YUR1SJsbLDo",
+   "start": "2026-12-07 21:01",
+   "title": "【 ハイシン 】配信者がハイシンを配信してみた【 皇れお  / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 186,
+   "member_chatters": 119,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -670,24 +670,25 @@
    },
    "avg_member_chatters": 116.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:37"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 0,
-   "unique_chatters": 1843,
-   "members_confirmed": 335,
+   "unique_chatters": 1884,
+   "members_confirmed": 344,
    "member_classes": {
-    "unknown": 274,
-    "known": 56,
+    "unknown": 282,
+    "known": 57,
     "gift": 5
    },
-   "long_term_members": 95,
+   "long_term_members": 98,
    "badges": [
     {
      "months": 0,
@@ -699,15 +700,15 @@
     },
     {
      "months": 2,
-     "members": 102
+     "members": 106
     },
     {
      "months": 6,
-     "members": 93
+     "members": 95
     },
     {
      "months": 12,
-     "members": 95
+     "members": 98
     }
    ],
    "events": {
@@ -720,16 +721,16 @@
     {
      "tier": "れおとらいぶ",
      "price": 490,
-     "confirmed_members": 56,
-     "estimated_members": 330.0
+     "confirmed_members": 57,
+     "estimated_members": 339.0
     }
    ],
    "revenue": {
-    "monthly_low": 102900,
-    "monthly_est": 102900,
+    "monthly_low": 105706,
+    "monthly_est": 105706,
     "gift_once": 1559
    },
-   "avg_member_chatters": 120,
+   "avg_member_chatters": 119.9,
    "partial": true,
    "finalized": false
   }

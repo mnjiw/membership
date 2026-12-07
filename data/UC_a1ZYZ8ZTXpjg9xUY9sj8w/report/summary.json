@@ -3,21 +3,21 @@
  "channel_id": "UC_a1ZYZ8ZTXpjg9xUY9sj8w",
  "handle": "@LuluSuzuhara",
  "subscribers": 779000,
- "fetched_at": "2026-12-07 05:22",
- "generated_at": "2026-12-07 05:22",
+ "fetched_at": "2026-12-08 05:23",
+ "generated_at": "2026-12-08 05:23",
  "period": {
-  "from": "2026-11-07 05:22",
-  "to": "2026-12-07 05:22",
+  "from": "2026-11-08 05:23",
+  "to": "2026-12-08 05:23",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 5240,
- "members_confirmed": 746,
+ "unique_chatters": 4818,
+ "members_confirmed": 718,
  "member_classes": {
-  "unknown": 700,
+  "unknown": 673,
   "known": 28,
-  "gift": 18
+  "gift": 17
  },
  "badges": [
   {
@@ -33,31 +33,31 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 41
+   "members": 39
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 417
+   "members": 397
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 97
+   "members": 94
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 136
+   "members": 133
   }
  ],
  "events": {
-  "new_members": 11,
+  "new_members": 10,
   "rejoins": 5,
   "milestones": 0,
-  "gift_purchases": 19,
-  "gifted_total": 19,
-  "gift_redemptions": 18
+  "gift_purchases": 18,
+  "gifted_total": 18,
+  "gift_redemptions": 17
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 28,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 700.0,
-   "estimated_members": 728.0,
+   "allocated_unknown": 673.0,
+   "estimated_members": 701.0,
    "monthly_net_confirmed": 8731,
-   "monthly_net_estimated": 227004
+   "monthly_net_estimated": 218585
   }
  ],
  "revenue": {
-  "monthly_low": 227004,
-  "monthly_est": 227004,
-  "gift_once": 5925,
-  "total_low": 232928,
-  "total_est": 232928,
-  "paying_members": 728,
+  "monthly_low": 218585,
+  "monthly_est": 218585,
+  "gift_once": 5613,
+  "total_low": 224197,
+  "total_est": 224197,
+  "paying_members": 701,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "XTRVR0bJ63Y",
-   "start": "2026-11-07 23:30",
-   "title": "【ゼルダの伝説　時のオカリナ】#01　最新作！！完全初見プレイ！あそんでみるッ！！！！！【にじさんじ/鈴原るる】",
-   "kind": "配信",
-   "chatters": 1236,
-   "member_chatters": 334,
-   "new_members": 1,
-   "gifted_total": 1
-  },
   {
    "video_id": "Yb-MctUVDcc",
    "start": "2026-11-09 21:01",
@@ -311,7 +301,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 451,
+   "like_count": 453,
    "view_count": null
   }
  ],
@@ -323,7 +313,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 451,
+   "like_count": 453,
    "view_count": null
   }
  ],
@@ -523,13 +513,14 @@
    },
    "avg_member_chatters": 225.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
    "streams_missed": 0,

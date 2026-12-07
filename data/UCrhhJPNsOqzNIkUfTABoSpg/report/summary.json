@@ -3,20 +3,20 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-07 12:26",
- "generated_at": "2026-12-07 12:26",
+ "fetched_at": "2026-12-08 05:30",
+ "generated_at": "2026-12-08 05:30",
  "period": {
-  "from": "2026-11-07 12:26",
-  "to": "2026-12-07 12:26",
+  "from": "2026-11-08 05:30",
+  "to": "2026-12-08 05:30",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 0,
- "unique_chatters": 4295,
+ "streams_analyzed": 13,
+ "streams_missed": 1,
+ "unique_chatters": 4292,
  "members_confirmed": 269,
  "member_classes": {
-  "known": 50,
   "unknown": 144,
+  "known": 50,
   "gift": 75
  },
  "badges": [
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 4,
-  "milestones": 23,
+  "milestones": 22,
   "gift_purchases": 15,
   "gifted_total": 165,
   "gift_redemptions": 75
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "jNNcgHhbpWI",
-   "start": "2026-11-07 17:04",
-   "title": "【#にじイカ祭り2026】 올リーダーWIN！  【ハユン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 65,
-   "member_chatters": 46,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "f8fsPyeOsr8",
    "start": "2026-11-08 14:31",
@@ -229,7 +219,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "i8Va-OLIGk8",
+   "start": "2026-12-07 00:00",
+   "title": "【APEX】 プラスに向かって  W/ハセシン, ロウ【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 278,
+   "view_count": 7989
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -423,16 +426,17 @@
    },
    "avg_member_chatters": 60.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:30"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 5,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 88,
    "members_confirmed": 80,
    "member_classes": {

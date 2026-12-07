@@ -3,19 +3,19 @@
  "channel_id": "UCmovZ2th3Sqpd00F5RdeigQ",
  "handle": "@KagamiHayato",
  "subscribers": 970000,
- "fetched_at": "2026-12-07 05:22",
- "generated_at": "2026-12-07 05:25",
+ "fetched_at": "2026-12-08 05:23",
+ "generated_at": "2026-12-08 05:25",
  "period": {
-  "from": "2026-11-07 05:22",
-  "to": "2026-12-07 05:22",
+  "from": "2026-11-08 05:23",
+  "to": "2026-12-08 05:23",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 12242,
- "members_confirmed": 3974,
+ "unique_chatters": 12318,
+ "members_confirmed": 3990,
  "member_classes": {
-  "unknown": 3790,
+  "unknown": 3806,
   "known": 104,
   "gift": 80
  },
@@ -23,32 +23,32 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 206
+   "members": 207
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 59
+   "members": 58
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 263
+   "members": 265
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 561
+   "members": 560
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 845
+   "members": 847
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 2040
+   "members": 2053
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 104,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3790.0,
-   "estimated_members": 3894.0,
+   "allocated_unknown": 3806.0,
+   "estimated_members": 3910.0,
    "monthly_net_confirmed": 32429,
-   "monthly_net_estimated": 1214220
+   "monthly_net_estimated": 1219209
   }
  ],
  "revenue": {
-  "monthly_low": 1214220,
-  "monthly_est": 1214220,
+  "monthly_low": 1219209,
+  "monthly_est": 1219209,
   "gift_once": 25257,
-  "total_low": 1239477,
-  "total_est": 1239477,
-  "paying_members": 3894,
+  "total_low": 1244466,
+  "total_est": 1244466,
+  "paying_members": 3910,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -286,6 +286,16 @@
    "chatters": 2510,
    "member_chatters": 959,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "unoydESpcV0",
+   "start": "2026-12-07 19:59",
+   "title": "【プチプラネット】　スローライフ　加賀美　【にじさんじ/加賀美ハヤト視点/赤城ウェン】",
+   "kind": "配信",
+   "chatters": 1028,
+   "member_chatters": 755,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -511,28 +521,29 @@
    },
    "avg_member_chatters": 906.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:25"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 7994,
-   "members_confirmed": 3428,
+   "unique_chatters": 8126,
+   "members_confirmed": 3465,
    "member_classes": {
-    "unknown": 3264,
+    "unknown": 3301,
     "known": 88,
     "gift": 76
    },
-   "long_term_members": 2482,
+   "long_term_members": 2509,
    "badges": [
     {
      "months": 0,
-     "members": 186
+     "members": 188
     },
     {
      "months": 1,
@@ -540,19 +551,19 @@
     },
     {
      "months": 2,
-     "members": 228
+     "members": 232
     },
     {
      "months": 6,
-     "members": 485
+     "members": 489
     },
     {
      "months": 12,
-     "members": 740
+     "members": 748
     },
     {
      "months": 24,
-     "members": 1742
+     "members": 1761
     }
    ],
    "events": {
@@ -566,15 +577,15 @@
      "tier": "加賀美ハヤトのメンバーシップ",
      "price": 490,
      "confirmed_members": 88,
-     "estimated_members": 3352.0
+     "estimated_members": 3389.0
     }
    ],
    "revenue": {
-    "monthly_low": 1045215,
-    "monthly_est": 1045215,
+    "monthly_low": 1056752,
+    "monthly_est": 1056752,
     "gift_once": 24010
    },
-   "avg_member_chatters": 1267.2,
+   "avg_member_chatters": 1194,
    "partial": true,
    "finalized": false
   }

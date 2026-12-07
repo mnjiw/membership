@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-07"
+  "to": "2026-12-08"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 1321,
- "members_confirmed": 983,
+ "unique_chatters": 1446,
+ "members_confirmed": 1091,
  "member_classes": {
-  "unknown": 860,
-  "known": 123
+  "unknown": 943,
+  "known": 138,
+  "gift": 10
  },
- "long_term_members": 669,
+ "long_term_members": 730,
  "badges": [
   {
    "months": 0,
-   "members": 50
+   "members": 60
   },
   {
    "months": 1,
-   "members": 19
+   "members": 24
   },
   {
    "months": 2,
-   "members": 90
+   "members": 100
   },
   {
    "months": 6,
-   "members": 155
+   "members": 177
   },
   {
    "months": 12,
-   "members": 215
+   "members": 234
   },
   {
    "months": 24,
-   "members": 175
+   "members": 198
   },
   {
    "months": 36,
-   "members": 279
+   "members": 298
   }
  ],
  "events": {
   "new_members": 6,
-  "rejoins": 6,
-  "milestones": 11,
-  "gifted_total": 0
+  "rejoins": 10,
+  "milestones": 13,
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "Diner",
    "price": 490,
-   "confirmed_members": 123,
-   "estimated_members": 983.0
+   "confirmed_members": 138,
+   "estimated_members": 1081.0
   }
  ],
  "revenue": {
-  "monthly_low": 306517,
-  "monthly_est": 306517,
-  "gift_once": 0
+  "monthly_low": 337075,
+  "monthly_est": 337075,
+  "gift_once": 3118
  },
- "avg_member_chatters": 533.5,
+ "avg_member_chatters": 543.6,
  "partial": true,
  "finalized": false
 }

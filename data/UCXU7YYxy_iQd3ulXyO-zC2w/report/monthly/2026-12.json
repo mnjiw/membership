@@ -2,65 +2,66 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-07"
+  "to": "2026-12-08"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 579,
- "members_confirmed": 441,
+ "unique_chatters": 2171,
+ "members_confirmed": 644,
  "member_classes": {
-  "unknown": 431,
-  "known": 10
+  "unknown": 587,
+  "known": 17,
+  "gift": 40
  },
- "long_term_members": 371,
+ "long_term_members": 502,
  "badges": [
   {
    "months": 0,
-   "members": 3
+   "members": 42
   },
   {
    "months": 1,
-   "members": 7
+   "members": 8
   },
   {
    "months": 2,
-   "members": 21
+   "members": 35
   },
   {
    "months": 6,
-   "members": 39
+   "members": 57
   },
   {
    "months": 12,
-   "members": 371
+   "members": 502
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 40
  },
  "tiers": [
   {
    "tier": "食卓",
    "price": 140,
-   "confirmed_members": 1,
-   "estimated_members": 44.1
+   "confirmed_members": 3,
+   "estimated_members": 106.6
   },
   {
    "tier": "食卓！",
    "price": 490,
-   "confirmed_members": 9,
-   "estimated_members": 396.9
+   "confirmed_members": 14,
+   "estimated_members": 497.4
   }
  ],
  "revenue": {
-  "monthly_low": 41294,
-  "monthly_est": 127690,
-  "gift_once": 0
+  "monthly_low": 56929,
+  "monthly_est": 164598,
+  "gift_once": 3564
  },
- "avg_member_chatters": 337.5,
+ "avg_member_chatters": 368.3,
  "partial": true,
  "finalized": false
 }

@@ -3,21 +3,21 @@
  "channel_id": "UCN68LoM3khS4gdBMiWJO8WA",
  "handle": "@AiaAmare",
  "subscribers": 283000,
- "fetched_at": "2026-12-07 12:27",
- "generated_at": "2026-12-07 12:27",
+ "fetched_at": "2026-12-08 05:39",
+ "generated_at": "2026-12-08 05:40",
  "period": {
-  "from": "2026-11-07 12:27",
-  "to": "2026-12-07 12:27",
+  "from": "2026-11-08 05:39",
+  "to": "2026-12-08 05:39",
   "days": 30
  },
- "streams_analyzed": 26,
+ "streams_analyzed": 27,
  "streams_missed": 2,
- "unique_chatters": 1186,
- "members_confirmed": 298,
+ "unique_chatters": 1214,
+ "members_confirmed": 301,
  "member_classes": {
   "known": 146,
-  "unknown": 70,
-  "gift": 82
+  "unknown": 72,
+  "gift": 83
  },
  "badges": [
   {
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 40
+   "members": 41
   },
   {
    "months": 24,
@@ -53,21 +53,21 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 60
+   "members": 61
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 31
+   "members": 32
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 7,
-  "milestones": 106,
-  "gift_purchases": 34,
-  "gifted_total": 84,
-  "gift_redemptions": 84
+  "milestones": 108,
+  "gift_purchases": 35,
+  "gifted_total": 85,
+  "gift_redemptions": 85
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 146,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 70.0,
-   "estimated_members": 216.0,
+   "allocated_unknown": 72.0,
+   "estimated_members": 218.0,
    "monthly_net_confirmed": 64107,
-   "monthly_net_estimated": 94844
+   "monthly_net_estimated": 95722
   }
  ],
  "revenue": {
-  "monthly_low": 94844,
-  "monthly_est": 94844,
-  "gift_once": 36884,
-  "total_low": 131727,
-  "total_est": 131727,
-  "paying_members": 216,
+  "monthly_low": 95722,
+  "monthly_est": 95722,
+  "gift_once": 37323,
+  "total_low": 133045,
+  "total_est": 133045,
+  "paying_members": 218,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -357,6 +357,16 @@
    "member_chatters": 48,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ay7CDdJ9tA4",
+   "start": "2026-12-07 09:33",
+   "title": "【BLOODSTAINED: RITUAL OF THE NIGHT】 First time playing! A gothic metroidvania with a pretty lady!!!",
+   "kind": "配信",
+   "chatters": 128,
+   "member_chatters": 53,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -627,24 +637,25 @@
    },
    "avg_member_chatters": 54.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:40"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 458,
-   "members_confirmed": 134,
+   "unique_chatters": 503,
+   "members_confirmed": 140,
    "member_classes": {
-    "known": 92,
-    "unknown": 26,
-    "gift": 16
+    "known": 95,
+    "unknown": 28,
+    "gift": 17
    },
-   "long_term_members": 103,
+   "long_term_members": 109,
    "badges": [
     {
      "months": 0,
@@ -664,41 +675,41 @@
     },
     {
      "months": 12,
-     "members": 20
+     "members": 21
     },
     {
      "months": 24,
-     "members": 24
+     "members": 26
     },
     {
      "months": 36,
-     "members": 39
+     "members": 40
     },
     {
      "months": 48,
-     "members": 20
+     "members": 22
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 1,
-    "milestones": 26,
-    "gifted_total": 16
+    "milestones": 28,
+    "gifted_total": 17
    },
    "tiers": [
     {
      "tier": "Maidenship",
      "price": 690,
-     "confirmed_members": 92,
-     "estimated_members": 118.0
+     "confirmed_members": 95,
+     "estimated_members": 123.0
     }
    ],
    "revenue": {
-    "monthly_low": 51813,
-    "monthly_est": 51813,
-    "gift_once": 7025
+    "monthly_low": 54008,
+    "monthly_est": 54008,
+    "gift_once": 7465
    },
-   "avg_member_chatters": 51.3,
+   "avg_member_chatters": 51.6,
    "partial": true,
    "finalized": false
   }

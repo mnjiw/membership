@@ -3,20 +3,20 @@
  "channel_id": "UCqjTqdVlvIipZXIKeCkHKUA",
  "handle": "@OliverEvans",
  "subscribers": 358000,
- "fetched_at": "2026-12-07 05:26",
- "generated_at": "2026-12-07 05:26",
+ "fetched_at": "2026-12-08 05:28",
+ "generated_at": "2026-12-08 05:28",
  "period": {
-  "from": "2026-11-07 05:26",
-  "to": "2026-12-07 05:26",
+  "from": "2026-11-08 05:28",
+  "to": "2026-12-08 05:28",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 14,
  "streams_missed": 3,
- "unique_chatters": 2433,
- "members_confirmed": 418,
+ "unique_chatters": 2411,
+ "members_confirmed": 411,
  "member_classes": {
-  "known": 61,
-  "unknown": 357
+  "unknown": 350,
+  "known": 61
  },
  "badges": [
   {
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 325
+   "members": 318
   }
  ],
  "events": {
@@ -66,10 +66,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 25,
    "share_of_confirmed_pct": 41.0,
-   "allocated_unknown": 146.3,
-   "estimated_members": 171.3,
+   "allocated_unknown": 143.4,
+   "estimated_members": 168.4,
    "monthly_net_confirmed": 7795,
-   "monthly_net_estimated": 53418
+   "monthly_net_estimated": 52523
   },
   {
    "tier": "ゼミアルバム",
@@ -77,19 +77,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 59.0,
-   "allocated_unknown": 210.7,
-   "estimated_members": 246.7,
+   "allocated_unknown": 206.6,
+   "estimated_members": 242.6,
    "monthly_net_confirmed": 27262,
-   "monthly_net_estimated": 186810
+   "monthly_net_estimated": 183682
   }
  ],
  "revenue": {
-  "monthly_low": 146376,
-  "monthly_est": 240229,
+  "monthly_low": 144194,
+  "monthly_est": 236206,
   "gift_once": 0,
-  "total_low": 146376,
-  "total_est": 240229,
-  "paying_members": 418,
+  "total_low": 144194,
+  "total_est": 236206,
+  "paying_members": 411,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "6qhaKb91cqE",
-   "start": "2026-11-07 16:02",
-   "title": "【#にじイカ祭り2026 】Day1優勝候補（笑）出動【 オリバー・エバンス/にじさんじ】",
-   "kind": "配信",
-   "chatters": 223,
-   "member_chatters": 163,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "RWSZjIegKH0",
    "start": "2026-11-08 12:56",
@@ -283,7 +273,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ゼミ打ち上げ",
-   "like_count": 100,
+   "like_count": 101,
    "view_count": null
   }
  ],
@@ -315,7 +305,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ゼミ打ち上げ",
-   "like_count": 100,
+   "like_count": 101,
    "view_count": null
   }
  ],
@@ -531,13 +521,14 @@
    },
    "avg_member_chatters": 139.7,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:28"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

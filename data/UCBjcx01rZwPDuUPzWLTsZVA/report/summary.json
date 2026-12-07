@@ -2,20 +2,20 @@
  "channel": "夜牛詩乃 / Yagyu Shino【にじさんじ】",
  "channel_id": "UCBjcx01rZwPDuUPzWLTsZVA",
  "handle": "@YagyuShino",
- "subscribers": 97800,
- "fetched_at": "2026-12-07 05:33",
- "generated_at": "2026-12-07 05:34",
+ "subscribers": 98000,
+ "fetched_at": "2026-12-08 05:37",
+ "generated_at": "2026-12-08 05:37",
  "period": {
-  "from": "2026-11-07 05:33",
-  "to": "2026-12-07 05:33",
+  "from": "2026-11-08 05:37",
+  "to": "2026-12-08 05:37",
   "days": 30
  },
- "streams_analyzed": 26,
+ "streams_analyzed": 25,
  "streams_missed": 2,
- "unique_chatters": 3693,
- "members_confirmed": 306,
+ "unique_chatters": 3560,
+ "members_confirmed": 305,
  "member_classes": {
-  "unknown": 225,
+  "unknown": 224,
   "known": 31,
   "gift": 50
  },
@@ -43,11 +43,11 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 92
+   "members": 91
   }
  ],
  "events": {
-  "new_members": 18,
+  "new_members": 17,
   "rejoins": 2,
   "milestones": 0,
   "gift_purchases": 5,
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 31,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 225.0,
-   "estimated_members": 256.0,
+   "allocated_unknown": 224.0,
+   "estimated_members": 255.0,
    "monthly_net_confirmed": 9666,
-   "monthly_net_estimated": 79825
+   "monthly_net_estimated": 79514
   }
  ],
  "revenue": {
-  "monthly_low": 79825,
-  "monthly_est": 79825,
+  "monthly_low": 79514,
+  "monthly_est": 79514,
   "gift_once": 15591,
-  "total_low": 95416,
-  "total_est": 95416,
-  "paying_members": 256,
+  "total_low": 95105,
+  "total_est": 95105,
+  "paying_members": 255,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "VhF42vK_pxE",
-   "start": "2026-11-07 11:01",
-   "title": "〖 勉強 〗季節とは🍁なんで気温が変わるの？〖 にじさんじ / 夜牛詩乃 〗",
-   "kind": "配信",
-   "chatters": 504,
-   "member_chatters": 90,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "kwrU08IpAYA",
    "start": "2026-11-08 11:30",
@@ -380,6 +370,16 @@
    "members_level": "",
    "like_count": null,
    "view_count": null
+  },
+  {
+   "video_id": "xInRUN8ePG0",
+   "start": "2026-12-05 17:28",
+   "title": "〖 おいしーの学園 〗🌱草遠足2025～そこに草があるから～〖 🏫VTAアーカイブ 〗",
+   "kind": "video",
+   "status": "members_only_video",
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
   }
  ],
  "history": [
@@ -566,13 +566,14 @@
    },
    "avg_member_chatters": 72.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:37"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 3,
    "streams_missed": 1,

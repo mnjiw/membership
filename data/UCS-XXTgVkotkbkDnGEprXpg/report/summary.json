@@ -3,19 +3,19 @@
  "channel_id": "UCS-XXTgVkotkbkDnGEprXpg",
  "handle": "@MashiroMeme",
  "subscribers": 628000,
- "fetched_at": "2026-12-07 05:24",
- "generated_at": "2026-12-07 05:24",
+ "fetched_at": "2026-12-08 05:25",
+ "generated_at": "2026-12-08 05:26",
  "period": {
-  "from": "2026-11-07 05:24",
-  "to": "2026-12-07 05:24",
+  "from": "2026-11-08 05:25",
+  "to": "2026-12-08 05:25",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 2358,
- "members_confirmed": 445,
+ "unique_chatters": 2250,
+ "members_confirmed": 438,
  "member_classes": {
-  "unknown": 429,
+  "unknown": 422,
   "known": 16
  },
  "badges": [
@@ -32,17 +32,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 46
+   "members": 45
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 71
+   "members": 70
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 281
+   "members": 276
   }
  ],
  "events": {
@@ -61,10 +61,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 429.0,
-   "estimated_members": 445.0,
+   "allocated_unknown": 422.0,
+   "estimated_members": 438.0,
    "monthly_net_confirmed": 4989,
-   "monthly_net_estimated": 138759
+   "monthly_net_estimated": 136576
   },
   {
    "tier": "××",
@@ -79,12 +79,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 138759,
-  "monthly_est": 138759,
+  "monthly_low": 136576,
+  "monthly_est": 136576,
   "gift_once": 0,
-  "total_low": 138759,
-  "total_est": 138759,
-  "paying_members": 445,
+  "total_low": 136576,
+  "total_est": 136576,
+  "paying_members": 438,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "L8ZNUDWfJmw",
-   "start": "2026-11-08 00:05",
-   "title": "【閲覧注意】  あなたの推しライバーが残酷な〇に方をする恐れがあります 【Lobotomy Corporation】25",
-   "kind": "配信",
-   "chatters": 347,
-   "member_chatters": 109,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "XNm-03-_1gM",
    "start": "2026-11-09 00:34",
@@ -482,13 +472,14 @@
    },
    "avg_member_chatters": 121.4,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:26"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 3,
    "streams_missed": 1,

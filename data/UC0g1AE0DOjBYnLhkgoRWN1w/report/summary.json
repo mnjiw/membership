@@ -3,20 +3,20 @@
  "channel_id": "UC0g1AE0DOjBYnLhkgoRWN1w",
  "handle": "@HonmaHimawari",
  "subscribers": 786000,
- "fetched_at": "2026-12-07 05:19",
- "generated_at": "2026-12-07 05:19",
+ "fetched_at": "2026-12-08 05:19",
+ "generated_at": "2026-12-08 05:20",
  "period": {
-  "from": "2026-11-07 05:19",
-  "to": "2026-12-07 05:19",
+  "from": "2026-11-08 05:19",
+  "to": "2026-12-08 05:19",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 3511,
- "members_confirmed": 289,
+ "unique_chatters": 3520,
+ "members_confirmed": 288,
  "member_classes": {
-  "unknown": 250,
-  "known": 13,
+  "unknown": 248,
+  "known": 14,
   "gift": 26
  },
  "badges": [
@@ -43,22 +43,22 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 22
+   "members": 21
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 20
+   "members": 21
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 188
+   "members": 187
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 3,
+  "rejoins": 4,
   "milestones": 1,
   "gift_purchases": 3,
   "gifted_total": 26,
@@ -70,21 +70,21 @@
    "tier": "ひまぐま",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 13,
+   "confirmed_members": 14,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 250.0,
-   "estimated_members": 263.0,
-   "monthly_net_confirmed": 4054,
-   "monthly_net_estimated": 82008
+   "allocated_unknown": 248.0,
+   "estimated_members": 262.0,
+   "monthly_net_confirmed": 4365,
+   "monthly_net_estimated": 81696
   }
  ],
  "revenue": {
-  "monthly_low": 82008,
-  "monthly_est": 82008,
+  "monthly_low": 81696,
+  "monthly_est": 81696,
   "gift_once": 8107,
-  "total_low": 90115,
-  "total_est": 90115,
-  "paying_members": 263,
+  "total_low": 89804,
+  "total_est": 89804,
+  "paying_members": 262,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "XzK2TeOxSLU",
-   "start": "2026-11-07 17:04",
-   "title": "꒰スプラトゥーン3꒱　#にじイカ祭り2026　本番当日⚡🦑　全力でたのしもうっっ❕　　˹ 本間ひまわり にじさんじのみなさん ˼",
-   "kind": "配信",
-   "chatters": 195,
-   "member_chatters": 96,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "dAN8OKZEYMQ",
    "start": "2026-11-09 20:31",
@@ -319,6 +309,16 @@
    "title": "꒰ スト６ ꒱　Cのキャラ探し。　ルーク編　˹ 本間ひまわり にじさんじ ˼",
    "kind": "配信",
    "chatters": 593,
+   "member_chatters": 115,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "uLWw6CN6CGk",
+   "start": "2026-12-07 19:10",
+   "title": "꒰VALORANT꒱　ばぶ老兵　˹ 本間ひまわり にじさんじのみなさん ˼",
+   "kind": "配信",
+   "chatters": 255,
    "member_chatters": 115,
    "new_members": 0,
    "gifted_total": 0
@@ -591,24 +591,25 @@
    },
    "avg_member_chatters": 80.3,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:20"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 9,
+   "streams_analyzed": 10,
    "streams_missed": 0,
-   "unique_chatters": 2529,
-   "members_confirmed": 219,
+   "unique_chatters": 2588,
+   "members_confirmed": 224,
    "member_classes": {
-    "unknown": 187,
-    "known": 12,
+    "unknown": 191,
+    "known": 13,
     "gift": 20
    },
-   "long_term_members": 188,
+   "long_term_members": 193,
    "badges": [
     {
      "months": 0,
@@ -632,16 +633,16 @@
     },
     {
      "months": 36,
-     "members": 16
+     "members": 17
     },
     {
      "months": 48,
-     "members": 143
+     "members": 147
     }
    ],
    "events": {
     "new_members": 2,
-    "rejoins": 3,
+    "rejoins": 4,
     "milestones": 0,
     "gifted_total": 20
    },
@@ -649,16 +650,16 @@
     {
      "tier": "ひまぐま",
      "price": 490,
-     "confirmed_members": 12,
-     "estimated_members": 199.0
+     "confirmed_members": 13,
+     "estimated_members": 204.0
     }
    ],
    "revenue": {
-    "monthly_low": 62052,
-    "monthly_est": 62052,
+    "monthly_low": 63611,
+    "monthly_est": 63611,
     "gift_once": 6236
    },
-   "avg_member_chatters": 82.1,
+   "avg_member_chatters": 85.4,
    "partial": true,
    "finalized": false
   }

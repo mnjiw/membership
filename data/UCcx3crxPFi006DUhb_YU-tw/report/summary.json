@@ -3,53 +3,53 @@
  "channel_id": "UCcx3crxPFi006DUhb_YU-tw",
  "handle": "@KitamiYusei",
  "subscribers": 298000,
- "fetched_at": "2026-12-07 05:32",
- "generated_at": "2026-12-07 05:32",
+ "fetched_at": "2026-12-08 05:35",
+ "generated_at": "2026-12-08 05:35",
  "period": {
-  "from": "2026-11-07 05:32",
-  "to": "2026-12-07 05:32",
+  "from": "2026-11-08 05:35",
+  "to": "2026-12-08 05:35",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 2185,
- "members_confirmed": 1110,
+ "unique_chatters": 2038,
+ "members_confirmed": 1068,
  "member_classes": {
-  "known": 108,
-  "unknown": 957,
+  "unknown": 920,
+  "known": 103,
   "gift": 45
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 76
+   "members": 74
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 157
+   "members": 152
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 194
+   "members": 189
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 295
+   "members": 282
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 388
+   "members": 371
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 6,
-  "milestones": 56,
+  "new_members": 10,
+  "rejoins": 5,
+  "milestones": 50,
   "gift_purchases": 5,
   "gifted_total": 45,
   "gift_redemptions": 45
@@ -60,21 +60,21 @@
    "tier": "きたみんシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 108,
+   "confirmed_members": 103,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 957.0,
-   "estimated_members": 1065.0,
-   "monthly_net_confirmed": 33676,
-   "monthly_net_estimated": 332086
+   "allocated_unknown": 920.0,
+   "estimated_members": 1023.0,
+   "monthly_net_confirmed": 32117,
+   "monthly_net_estimated": 318990
   }
  ],
  "revenue": {
-  "monthly_low": 332086,
-  "monthly_est": 332086,
+  "monthly_low": 318990,
+  "monthly_est": 318990,
   "gift_once": 14032,
-  "total_low": 346118,
-  "total_est": 346118,
-  "paying_members": 1065,
+  "total_low": 333022,
+  "total_est": 333022,
+  "paying_members": 1023,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "A7wVaErjsj8",
-   "start": "2026-11-07 18:19",
-   "title": "【#にじイカ祭り2026 : スプラトゥーン3】♡アース2434♡予選Bリーグいくぜぇ！！【北見遊征/にじさんじ】",
-   "kind": "配信",
-   "chatters": 634,
-   "member_chatters": 443,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "H-3EQLIxwXM",
    "start": "2026-11-09 22:30",
@@ -254,7 +244,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "きたみんシップ",
-   "like_count": 382,
+   "like_count": 388,
    "view_count": null
   }
  ],
@@ -266,7 +256,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "きたみんシップ",
-   "like_count": 382,
+   "like_count": 388,
    "view_count": null
   }
  ],
@@ -454,13 +444,14 @@
    },
    "avg_member_chatters": 338.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:35"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

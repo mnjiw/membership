@@ -3,20 +3,20 @@
  "channel_id": "UCb6ObE-XGCctO3WrjRZC-cw",
  "handle": "@LuisCammy",
  "subscribers": 258000,
- "fetched_at": "2026-12-07 12:26",
- "generated_at": "2026-12-07 12:26",
+ "fetched_at": "2026-12-08 05:25",
+ "generated_at": "2026-12-08 05:25",
  "period": {
-  "from": "2026-11-07 12:26",
-  "to": "2026-12-07 12:26",
+  "from": "2026-11-08 05:25",
+  "to": "2026-12-08 05:25",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 3,
- "unique_chatters": 1859,
- "members_confirmed": 106,
+ "streams_missed": 2,
+ "unique_chatters": 1980,
+ "members_confirmed": 105,
  "member_classes": {
   "unknown": 97,
-  "known": 9
+  "known": 8
  },
  "badges": [
   {
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 12
+   "members": 10
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 80
+   "members": 81
   }
  ],
  "events": {
@@ -65,31 +65,31 @@
    "price": 690,
    "net_per_member": 439.1,
    "confirmed_members": 4,
-   "share_of_confirmed_pct": 44.4,
-   "allocated_unknown": 43.1,
-   "estimated_members": 47.1,
+   "share_of_confirmed_pct": 50.0,
+   "allocated_unknown": 48.5,
+   "estimated_members": 52.5,
    "monthly_net_confirmed": 1756,
-   "monthly_net_estimated": 20686
+   "monthly_net_estimated": 23052
   },
   {
    "tier": "ルイスの相棒",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 5,
-   "share_of_confirmed_pct": 55.6,
-   "allocated_unknown": 53.9,
-   "estimated_members": 58.9,
-   "monthly_net_confirmed": 6332,
-   "monthly_net_estimated": 74575
+   "confirmed_members": 4,
+   "share_of_confirmed_pct": 50.0,
+   "allocated_unknown": 48.5,
+   "estimated_members": 52.5,
+   "monthly_net_confirmed": 5065,
+   "monthly_net_estimated": 66484
   }
  ],
  "revenue": {
-  "monthly_low": 50680,
-  "monthly_est": 95261,
+  "monthly_low": 49414,
+  "monthly_est": 89536,
   "gift_once": 0,
-  "total_low": 50680,
-  "total_est": 95261,
-  "paying_members": 106,
+  "total_low": 49414,
+  "total_est": 89536,
+  "paying_members": 105,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "5cSx-IrByNE",
-   "start": "2026-11-07 14:45",
-   "title": "本番！ルイス視点くコ:彡！【#にじイカ祭り2026/ルイス・キャミー/にじさんじ】",
-   "kind": "配信",
-   "chatters": 57,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ghU3ZPt-khQ",
    "start": "2026-11-09 11:01",
@@ -227,6 +217,16 @@
    "member_chatters": 32,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "BYIP8v3_NgU",
+   "start": "2026-12-07 11:02",
+   "title": "ゴルフミリしら人間の球拾い【BALL PICKER - Clean Up the Golf Yard/ルイス・キャミー/にじさんじ】",
+   "kind": "配信",
+   "chatters": 326,
+   "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -253,18 +253,6 @@
    "members_level": "ルイスの相棒",
    "like_count": 21,
    "view_count": null
-  },
-  {
-   "video_id": "9cIBSj95fOY",
-   "start": "2026-12-04 00:00",
-   "title": "箱下から奇跡の復活！？【ルイス・キャミー/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 173,
-   "view_count": 8658
   }
  ],
  "members_only_content": [
@@ -501,26 +489,31 @@
    },
    "avg_member_chatters": 30.7,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:25"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 2,
-   "streams_missed": 1,
-   "unique_chatters": 310,
-   "members_confirmed": 47,
+   "streams_analyzed": 3,
+   "streams_missed": 0,
+   "unique_chatters": 547,
+   "members_confirmed": 63,
    "member_classes": {
-    "unknown": 43,
-    "known": 4
+    "unknown": 58,
+    "known": 5
    },
-   "long_term_members": 43,
+   "long_term_members": 58,
    "badges": [
     {
      "months": 0,
+     "members": 1
+    },
+    {
+     "months": 1,
      "members": 1
     },
     {
@@ -533,11 +526,11 @@
     },
     {
      "months": 12,
-     "members": 3
+     "members": 6
     },
     {
      "months": 24,
-     "members": 40
+     "members": 52
     }
    ],
    "events": {
@@ -550,22 +543,22 @@
     {
      "tier": "怪盗団",
      "price": 690,
-     "confirmed_members": 2,
-     "estimated_members": 23.5
+     "confirmed_members": 3,
+     "estimated_members": 37.8
     },
     {
      "tier": "ルイスの相棒",
      "price": 1990,
      "confirmed_members": 2,
-     "estimated_members": 23.5
+     "estimated_members": 25.2
     }
    ],
    "revenue": {
-    "monthly_low": 22292,
-    "monthly_est": 40078,
+    "monthly_low": 29317,
+    "monthly_est": 48510,
     "gift_once": 0
    },
-   "avg_member_chatters": 30.5,
+   "avg_member_chatters": 33.7,
    "partial": true,
    "finalized": false
   }

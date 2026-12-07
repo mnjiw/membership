@@ -3,42 +3,42 @@
  "channel_id": "UCpjypWF_wNRs9_TrjjWngpQ",
  "handle": "@NagisaTrout",
  "subscribers": 332000,
- "fetched_at": "2026-12-07 12:27",
- "generated_at": "2026-12-07 12:27",
+ "fetched_at": "2026-12-08 05:36",
+ "generated_at": "2026-12-08 05:36",
  "period": {
-  "from": "2026-11-07 12:27",
-  "to": "2026-12-07 12:27",
+  "from": "2026-11-08 05:36",
+  "to": "2026-12-08 05:36",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 21,
  "streams_missed": 0,
- "unique_chatters": 4235,
- "members_confirmed": 663,
+ "unique_chatters": 4176,
+ "members_confirmed": 649,
  "member_classes": {
-  "unknown": 628,
-  "known": 29,
+  "unknown": 616,
+  "known": 27,
   "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 39
+   "members": 37
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 147
+   "members": 145
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 144
+   "members": 142
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 329
+   "members": 321
   },
   {
    "months": 24,
@@ -47,7 +47,7 @@
   }
  ],
  "events": {
-  "new_members": 14,
+  "new_members": 11,
   "rejoins": 7,
   "milestones": 0,
   "gift_purchases": 2,
@@ -60,21 +60,21 @@
    "tier": "とれたていくラ～",
    "price": 390,
    "net_per_member": 248.2,
-   "confirmed_members": 29,
+   "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 628.0,
-   "estimated_members": 657.0,
-   "monthly_net_confirmed": 7197,
-   "monthly_net_estimated": 163055
+   "allocated_unknown": 616.0,
+   "estimated_members": 643.0,
+   "monthly_net_confirmed": 6701,
+   "monthly_net_estimated": 159581
   }
  ],
  "revenue": {
-  "monthly_low": 163055,
-  "monthly_est": 163055,
+  "monthly_low": 159581,
+  "monthly_est": 159581,
   "gift_once": 1489,
-  "total_low": 164545,
-  "total_est": 164545,
-  "paying_members": 657,
+  "total_low": 161070,
+  "total_est": 161070,
+  "paying_members": 643,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "xvBRrcgNH_M",
-   "start": "2026-11-07 14:54",
-   "title": "【#にじイカ祭り2026】Day1！ちるきる神髄麻辣湯って感じ #ちきぎゃるWIN【渚トラウト/にじさんじ】",
-   "kind": "配信",
-   "chatters": 410,
-   "member_chatters": 221,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "eqvc7BBrZSg",
    "start": "2026-11-08 14:02",
@@ -485,13 +475,14 @@
    },
    "avg_member_chatters": 173,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:36"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 6,
    "streams_missed": 0,

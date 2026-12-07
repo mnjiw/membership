@@ -3,16 +3,16 @@
  "channel_id": "UC8Snw5i4eOJXEQqURAK17hQ",
  "handle": "@RaiGalilei",
  "subscribers": 57900,
- "fetched_at": "2026-12-07 05:28",
- "generated_at": "2026-12-07 05:28",
+ "fetched_at": "2026-12-08 05:29",
+ "generated_at": "2026-12-08 05:29",
  "period": {
-  "from": "2026-11-07 05:28",
-  "to": "2026-12-07 05:28",
+  "from": "2026-11-08 05:29",
+  "to": "2026-12-08 05:29",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 13,
  "streams_missed": 0,
- "unique_chatters": 134,
+ "unique_chatters": 125,
  "members_confirmed": 30,
  "member_classes": {
   "unknown": 12,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "7OX5E7pl3og",
-   "start": "2026-11-07 08:41",
-   "title": "【GTAV #DistrictV2】 The OZ: \"Good magician, bad magician\" #4【NIJISANJI】",
-   "kind": "配信",
-   "chatters": 35,
-   "member_chatters": 6,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "tQeXBk2Wof4",
-   "start": "2026-11-07 15:57",
-   "title": "【GTAV #DistrictV2】 The OZ: \"Good magician, bad magician\" (2) #4【NIJISANJI】",
-   "kind": "配信",
-   "chatters": 32,
-   "member_chatters": 6,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "lzJJvnrCrsY",
    "start": "2026-11-08 09:22",
@@ -428,7 +408,8 @@
    },
    "avg_member_chatters": 7.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:29"
   }
  ],
  "no_streams": false,

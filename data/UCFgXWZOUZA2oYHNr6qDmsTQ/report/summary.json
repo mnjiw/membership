@@ -3,20 +3,20 @@
  "channel_id": "UCFgXWZOUZA2oYHNr6qDmsTQ",
  "handle": "@ScarleYonaguni",
  "subscribers": 355000,
- "fetched_at": "2026-12-07 12:27",
- "generated_at": "2026-12-07 12:27",
+ "fetched_at": "2026-12-08 05:39",
+ "generated_at": "2026-12-08 05:40",
  "period": {
-  "from": "2026-11-07 12:27",
-  "to": "2026-12-07 12:27",
+  "from": "2026-11-08 05:39",
+  "to": "2026-12-08 05:39",
   "days": 30
  },
  "streams_analyzed": 38,
  "streams_missed": 2,
- "unique_chatters": 1957,
+ "unique_chatters": 1983,
  "members_confirmed": 419,
  "member_classes": {
-  "unknown": 76,
   "known": 229,
+  "unknown": 76,
   "gift": 114
  },
  "badges": [
@@ -64,7 +64,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 10,
-  "milestones": 162,
+  "milestones": 163,
   "gift_purchases": 37,
   "gifted_total": 128,
   "gift_redemptions": 116
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "62er9WjdNos",
-   "start": "2026-11-07 17:22",
-   "title": "Let's Play Persona 5 Royal❤️✨ Part 30",
-   "kind": "配信",
-   "chatters": 70,
-   "member_chatters": 29,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "8iBJevFDxoI",
    "start": "2026-11-08 12:10",
@@ -477,6 +467,16 @@
    "member_chatters": 41,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "85jAEVitA0s",
+   "start": "2026-12-07 12:13",
+   "title": "Gunpla Handcam: MG MSN-06S Sinanju ❤️🖤",
+   "kind": "配信",
+   "chatters": 244,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -747,28 +747,29 @@
    },
    "avg_member_chatters": 78.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:40"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 0,
-   "unique_chatters": 760,
-   "members_confirmed": 199,
+   "unique_chatters": 821,
+   "members_confirmed": 207,
    "member_classes": {
-    "known": 154,
-    "unknown": 36,
+    "known": 159,
+    "unknown": 39,
     "gift": 9
    },
-   "long_term_members": 163,
+   "long_term_members": 166,
    "badges": [
     {
      "months": 0,
-     "members": 14
+     "members": 15
     },
     {
      "months": 1,
@@ -776,11 +777,11 @@
     },
     {
      "months": 2,
-     "members": 10
+     "members": 12
     },
     {
      "months": 6,
-     "members": 11
+     "members": 13
     },
     {
      "months": 12,
@@ -792,33 +793,33 @@
     },
     {
      "months": 36,
-     "members": 72
+     "members": 74
     },
     {
      "months": 48,
-     "members": 32
+     "members": 33
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 2,
-    "milestones": 30,
+    "milestones": 32,
     "gifted_total": 9
    },
    "tiers": [
     {
      "tier": "✨Apprenticeship✨",
      "price": 690,
-     "confirmed_members": 154,
-     "estimated_members": 190.0
+     "confirmed_members": 159,
+     "estimated_members": 198.0
     }
    ],
    "revenue": {
-    "monthly_low": 83427,
-    "monthly_est": 83427,
+    "monthly_low": 86940,
+    "monthly_est": 86940,
     "gift_once": 3952
    },
-   "avg_member_chatters": 76.6,
+   "avg_member_chatters": 78.1,
    "partial": true,
    "finalized": false
   }

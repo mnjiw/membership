@@ -3,52 +3,52 @@
  "channel_id": "UCqXxS-9x9Ha_UiH6hG4kh5Q",
  "handle": "@HibachiMana",
  "subscribers": 434000,
- "fetched_at": "2026-12-07 05:30",
- "generated_at": "2026-12-07 05:30",
+ "fetched_at": "2026-12-08 05:32",
+ "generated_at": "2026-12-08 05:32",
  "period": {
-  "from": "2026-11-07 05:30",
-  "to": "2026-12-07 05:30",
+  "from": "2026-11-08 05:32",
+  "to": "2026-12-08 05:32",
   "days": 30
  },
- "streams_analyzed": 26,
+ "streams_analyzed": 25,
  "streams_missed": 1,
- "unique_chatters": 6546,
- "members_confirmed": 1952,
+ "unique_chatters": 6467,
+ "members_confirmed": 1927,
  "member_classes": {
-  "unknown": 1615,
-  "known": 297,
+  "unknown": 1593,
+  "known": 294,
   "gift": 40
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 213
+   "members": 209
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 138
+   "members": 136
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 292
+   "members": 290
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 371
+   "members": 366
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 564
+   "members": 558
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 236
+   "members": 230
   },
   {
    "months": 36,
@@ -57,7 +57,7 @@
   }
  ],
  "events": {
-  "new_members": 36,
+  "new_members": 34,
   "rejoins": 16,
   "milestones": 141,
   "gift_purchases": 4,
@@ -70,21 +70,21 @@
    "tier": "第マナ世代",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 297,
+   "confirmed_members": 294,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1615.0,
-   "estimated_members": 1912.0,
-   "monthly_net_confirmed": 92610,
-   "monthly_net_estimated": 596196
+   "allocated_unknown": 1593.0,
+   "estimated_members": 1887.0,
+   "monthly_net_confirmed": 91675,
+   "monthly_net_estimated": 588401
   }
  ],
  "revenue": {
-  "monthly_low": 596196,
-  "monthly_est": 596196,
+  "monthly_low": 588401,
+  "monthly_est": 588401,
   "gift_once": 12473,
-  "total_low": 608669,
-  "total_est": 608669,
-  "paying_members": 1912,
+  "total_low": 600874,
+  "total_est": 600874,
+  "paying_members": 1887,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "fRCPg45p8Xg",
-   "start": "2026-11-07 18:07",
-   "title": "【スプラトゥーン3】本番！勝とう！【にじさんじ / 緋八マナ】#ただイカWIN",
-   "kind": "配信",
-   "chatters": 796,
-   "member_chatters": 535,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "6IqHh0pDRp0",
    "start": "2026-11-08 07:00",
@@ -364,7 +354,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 695,
+   "like_count": 697,
    "view_count": null
   }
  ],
@@ -376,7 +366,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 695,
+   "like_count": 697,
    "view_count": null
   }
  ],
@@ -588,13 +578,14 @@
    },
    "avg_member_chatters": 422.7,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:32"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

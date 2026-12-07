@@ -2,38 +2,38 @@
  "channel": "ニュイ・ソシエール //[Nui Sociere]",
  "channel_id": "UCUc8GZfFxtmk7ZwSO7ccQ0g",
  "handle": "@NuiSociere",
- "subscribers": 716000,
- "fetched_at": "2026-12-07 05:22",
- "generated_at": "2026-12-07 05:22",
+ "subscribers": 717000,
+ "fetched_at": "2026-12-08 05:23",
+ "generated_at": "2026-12-08 05:23",
  "period": {
-  "from": "2026-11-07 05:22",
-  "to": "2026-12-07 05:22",
+  "from": "2026-11-08 05:23",
+  "to": "2026-12-08 05:23",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 6182,
- "members_confirmed": 941,
+ "unique_chatters": 5959,
+ "members_confirmed": 929,
  "member_classes": {
-  "known": 96,
-  "unknown": 830,
+  "known": 93,
+  "unknown": 821,
   "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 31
+   "members": 30
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 69
+   "members": 68
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 774
+   "members": 766
   }
  ],
  "events": {
-  "new_members": 6,
+  "new_members": 5,
   "rejoins": 6,
   "milestones": 14,
   "gift_purchases": 2,
@@ -65,21 +65,21 @@
    "tier": "めんばーしっぷ！",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 96,
+   "confirmed_members": 93,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 830.0,
-   "estimated_members": 926.0,
-   "monthly_net_confirmed": 29935,
-   "monthly_net_estimated": 288744
+   "allocated_unknown": 821.0,
+   "estimated_members": 914.0,
+   "monthly_net_confirmed": 28999,
+   "monthly_net_estimated": 285002
   }
  ],
  "revenue": {
-  "monthly_low": 288744,
-  "monthly_est": 288744,
+  "monthly_low": 285002,
+  "monthly_est": 285002,
   "gift_once": 4677,
-  "total_low": 293421,
-  "total_est": 293421,
-  "paying_members": 926,
+  "total_low": 289679,
+  "total_est": 289679,
+  "paying_members": 914,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "JDTXiTuoIBs",
-   "start": "2026-11-07 12:02",
-   "title": "【#15 空の軌跡 the 2nd】ふたりはいつかまた逢える。※ネタバレ注意【ニュイ・ソシエール / にじさんじ】",
-   "kind": "配信",
-   "chatters": 1042,
-   "member_chatters": 193,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "UTVbuqPgrNI",
    "start": "2026-11-08 12:01",
@@ -501,13 +491,14 @@
    },
    "avg_member_chatters": 221.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

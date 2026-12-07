@@ -3,19 +3,19 @@
  "channel_id": "UCZ1xuCK1kNmn5RzPYIZop3w",
  "handle": "@LizeHelesta",
  "subscribers": 1030000,
- "fetched_at": "2026-12-07 05:22",
- "generated_at": "2026-12-07 05:22",
+ "fetched_at": "2026-12-08 05:23",
+ "generated_at": "2026-12-08 05:23",
  "period": {
-  "from": "2026-11-07 05:22",
-  "to": "2026-12-07 05:22",
+  "from": "2026-11-08 05:23",
+  "to": "2026-12-08 05:23",
   "days": 30
  },
- "streams_analyzed": 7,
+ "streams_analyzed": 6,
  "streams_missed": 1,
- "unique_chatters": 4118,
- "members_confirmed": 843,
+ "unique_chatters": 3862,
+ "members_confirmed": 821,
  "member_classes": {
-  "unknown": 818,
+  "unknown": 796,
   "known": 14,
   "gift": 11
  },
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 2,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 70
+   "members": 67
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 67
+   "members": 66
   },
   {
    "months": 36,
@@ -58,11 +58,11 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 529
+   "members": 512
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 4,
   "rejoins": 1,
   "milestones": 0,
   "gift_purchases": 3,
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 14,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 818.0,
-   "estimated_members": 832.0,
+   "allocated_unknown": 796.0,
+   "estimated_members": 810.0,
    "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 259433
+   "monthly_net_estimated": 252573
   }
  ],
  "revenue": {
-  "monthly_low": 259433,
-  "monthly_est": 259433,
+  "monthly_low": 252573,
+  "monthly_est": 252573,
   "gift_once": 3430,
-  "total_low": 262863,
-  "total_est": 262863,
-  "paying_members": 832,
+  "total_low": 256003,
+  "total_est": 256003,
+  "paying_members": 810,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "pdis0i686mg",
-   "start": "2026-11-07 20:00",
-   "title": "【P5R/ペルソナ5 ザ・ロイヤル】奪え、その意志で。【にじさんじ/リゼ・ヘルエスタ】※ネタバレ注意",
-   "kind": "配信",
-   "chatters": 1276,
-   "member_chatters": 406,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "Liia8J5VGd4",
    "start": "2026-11-12 20:01",
@@ -179,7 +169,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 585,
+   "like_count": 614,
    "view_count": null
   }
  ],
@@ -191,7 +181,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 585,
+   "like_count": 614,
    "view_count": null
   }
  ],
@@ -415,13 +405,14 @@
    },
    "avg_member_chatters": 388.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:23"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 2,
    "streams_missed": 1,

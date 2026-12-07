@@ -3,32 +3,32 @@
  "channel_id": "UCIzZDiilcPv0wim_MbuizFA",
  "handle": "@RyomaBarrenwort",
  "subscribers": 81300,
- "fetched_at": "2026-12-07 05:37",
- "generated_at": "2026-12-07 05:37",
+ "fetched_at": "2026-12-08 05:40",
+ "generated_at": "2026-12-08 05:40",
  "period": {
-  "from": "2026-11-07 05:37",
-  "to": "2026-12-07 05:37",
+  "from": "2026-11-08 05:40",
+  "to": "2026-12-08 05:40",
   "days": 30
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 180,
- "members_confirmed": 53,
+ "unique_chatters": 170,
+ "members_confirmed": 46,
  "member_classes": {
-  "known": 16,
-  "unknown": 21,
-  "gift": 16
+  "unknown": 20,
+  "known": 15,
+  "gift": 11
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 15
+   "members": 10
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 3
+   "members": 2
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 12
+   "members": 11
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 11,
-  "gift_purchases": 8,
-  "gifted_total": 16,
-  "gift_redemptions": 16
+  "milestones": 10,
+  "gift_purchases": 7,
+  "gifted_total": 11,
+  "gift_redemptions": 11
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "Ryonins",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 16,
+   "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 21.0,
-   "estimated_members": 37.0,
-   "monthly_net_confirmed": 7025,
-   "monthly_net_estimated": 16246
+   "allocated_unknown": 20.0,
+   "estimated_members": 35.0,
+   "monthly_net_confirmed": 6586,
+   "monthly_net_estimated": 15368
   }
  ],
  "revenue": {
-  "monthly_low": 16246,
-  "monthly_est": 16246,
-  "gift_once": 7025,
-  "total_low": 23272,
-  "total_est": 23272,
-  "paying_members": 37,
+  "monthly_low": 15368,
+  "monthly_est": 15368,
+  "gift_once": 4830,
+  "total_low": 20198,
+  "total_est": 20198,
+  "paying_members": 35,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "UxFN3TyV-7s",
-   "start": "2026-11-07 09:02",
-   "title": "PMOF Ranked [ 日本語字幕 ] | APEX Legends",
-   "kind": "配信",
-   "chatters": 25,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "bmmmwxZ2bbg",
    "start": "2026-11-11 12:17",
@@ -342,13 +332,14 @@
    },
    "avg_member_chatters": 19.2,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:40"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 1,
    "streams_missed": 0,

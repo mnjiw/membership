@@ -3,62 +3,62 @@
  "channel_id": "UCuep1JCrMvSxOGgGhBfJuYw",
  "handle": "@FurenELustario",
  "subscribers": 842000,
- "fetched_at": "2026-12-07 05:24",
- "generated_at": "2026-12-07 05:25",
+ "fetched_at": "2026-12-08 05:26",
+ "generated_at": "2026-12-08 05:27",
  "period": {
-  "from": "2026-11-07 05:24",
-  "to": "2026-12-07 05:24",
+  "from": "2026-11-08 05:26",
+  "to": "2026-12-08 05:26",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 1,
- "unique_chatters": 6804,
- "members_confirmed": 1095,
+ "unique_chatters": 6859,
+ "members_confirmed": 1073,
  "member_classes": {
-  "unknown": 1059,
-  "known": 31,
+  "unknown": 1038,
+  "known": 30,
   "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 27
+   "members": 26
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 96
+   "members": 92
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 105
+   "members": 102
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 147
+   "members": 145
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 173
+   "members": 167
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 142
+   "members": 140
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 387
+   "members": 384
   }
  ],
  "events": {
@@ -75,21 +75,21 @@
    "tier": "フレン親衛隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 31,
+   "confirmed_members": 30,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1059.0,
-   "estimated_members": 1090.0,
-   "monthly_net_confirmed": 9666,
-   "monthly_net_estimated": 339882
+   "allocated_unknown": 1038.0,
+   "estimated_members": 1068.0,
+   "monthly_net_confirmed": 9355,
+   "monthly_net_estimated": 333022
   }
  ],
  "revenue": {
-  "monthly_low": 339882,
-  "monthly_est": 339882,
+  "monthly_low": 333022,
+  "monthly_est": 333022,
   "gift_once": 1559,
-  "total_low": 341441,
-  "total_est": 341441,
-  "paying_members": 1090,
+  "total_low": 334581,
+  "total_est": 334581,
+  "paying_members": 1068,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "covqInK4mSY",
-   "start": "2026-11-07 18:03",
-   "title": "【#にじイカ祭り2026】大会本番！！つつうらうら、プルャ(勝つぞ)！！【にじさんじ】",
-   "kind": "配信",
-   "chatters": 709,
-   "member_chatters": 396,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "NnWGcqWhtu4",
    "start": "2026-11-09 21:31",
@@ -257,6 +247,16 @@
    "member_chatters": 356,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "fPVz2MWR8dU",
+   "start": "2026-12-07 20:59",
+   "title": "【#KokoroNijisanji】Find the Words! Time Attack \"Character Correction Quiz\"【NIJISANJI】",
+   "kind": "配信",
+   "chatters": 928,
+   "member_chatters": 409,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -269,7 +269,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 343,
+   "like_count": 345,
    "view_count": null
   }
  ],
@@ -281,7 +281,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 343,
+   "like_count": 345,
    "view_count": null
   }
  ],
@@ -505,23 +505,24 @@
    },
    "avg_member_chatters": 331.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:27"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 1,
-   "unique_chatters": 3132,
-   "members_confirmed": 792,
+   "unique_chatters": 3490,
+   "members_confirmed": 844,
    "member_classes": {
-    "unknown": 771,
+    "unknown": 823,
     "known": 21
    },
-   "long_term_members": 626,
+   "long_term_members": 668,
    "badges": [
     {
      "months": 0,
@@ -533,27 +534,27 @@
     },
     {
      "months": 2,
-     "members": 60
+     "members": 65
     },
     {
      "months": 6,
-     "members": 83
+     "members": 88
     },
     {
      "months": 12,
-     "members": 103
+     "members": 114
     },
     {
      "months": 24,
-     "members": 130
+     "members": 135
     },
     {
      "months": 36,
-     "members": 105
+     "members": 111
     },
     {
      "months": 48,
-     "members": 288
+     "members": 308
     }
    ],
    "events": {
@@ -567,15 +568,15 @@
      "tier": "フレン親衛隊",
      "price": 490,
      "confirmed_members": 21,
-     "estimated_members": 792.0
+     "estimated_members": 844.0
     }
    ],
    "revenue": {
-    "monthly_low": 246960,
-    "monthly_est": 246960,
+    "monthly_low": 263175,
+    "monthly_est": 263175,
     "gift_once": 0
    },
-   "avg_member_chatters": 419,
+   "avg_member_chatters": 417,
    "partial": true,
    "finalized": false
   }

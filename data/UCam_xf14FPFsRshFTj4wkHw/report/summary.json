@@ -3,16 +3,16 @@
  "channel_id": "UCam_xf14FPFsRshFTj4wkHw",
  "handle": "@ShirasaAyane",
  "subscribers": 145000,
- "fetched_at": "2026-12-07 12:27",
- "generated_at": "2026-12-07 12:27",
+ "fetched_at": "2026-12-08 05:37",
+ "generated_at": "2026-12-08 05:38",
  "period": {
-  "from": "2026-11-07 12:27",
-  "to": "2026-12-07 12:27",
+  "from": "2026-11-08 05:37",
+  "to": "2026-12-08 05:37",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 2,
- "unique_chatters": 2361,
+ "unique_chatters": 2335,
  "members_confirmed": 299,
  "member_classes": {
   "unknown": 270,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 60
+   "members": 61
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 200
+   "members": 199
   }
  ],
  "events": {
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "e_mzcK3Gkwo",
-   "start": "2026-11-07 22:00",
-   "title": "【魔法少女ノ魔女裁判】全エンド回収#2 いろいろ聞いてみたい、1話裁判前からです【 白砂あやね / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 277,
-   "member_chatters": 75,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "pm9bFWLKi5U",
    "start": "2026-11-10 00:00",
@@ -227,6 +217,16 @@
    "member_chatters": 76,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "FmskBvpFoxo",
+   "start": "2026-12-07 22:01",
+   "title": "【 MOTHER2 ギーグの逆襲 】#8 完全初見🤍スリークに連れ戻されちゃったよ?!【 白砂あやね / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 256,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -251,7 +251,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "海月花学院美術部",
-   "like_count": 173,
+   "like_count": 174,
    "view_count": null
   }
  ],
@@ -273,7 +273,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "海月花学院美術部",
-   "like_count": 173,
+   "like_count": 174,
    "view_count": null
   }
  ],
@@ -448,20 +448,21 @@
    },
    "avg_member_chatters": 81.1,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:38"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 1180,
-   "members_confirmed": 230,
+   "unique_chatters": 1253,
+   "members_confirmed": 236,
    "member_classes": {
-    "unknown": 207,
+    "unknown": 213,
     "known": 18,
     "gift": 5
    },
@@ -477,11 +478,11 @@
     },
     {
      "months": 2,
-     "members": 49
+     "members": 51
     },
     {
      "months": 6,
-     "members": 154
+     "members": 158
     }
    ],
    "events": {
@@ -495,15 +496,15 @@
      "tier": "海月花学院美術部",
      "price": 490,
      "confirmed_members": 18,
-     "estimated_members": 225.0
+     "estimated_members": 231.0
     }
    ],
    "revenue": {
-    "monthly_low": 70159,
-    "monthly_est": 70159,
+    "monthly_low": 72030,
+    "monthly_est": 72030,
     "gift_once": 1559
    },
-   "avg_member_chatters": 104,
+   "avg_member_chatters": 101.7,
    "partial": true,
    "finalized": false
   }

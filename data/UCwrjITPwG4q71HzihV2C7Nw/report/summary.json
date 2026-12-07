@@ -3,16 +3,16 @@
  "channel_id": "UCwrjITPwG4q71HzihV2C7Nw",
  "handle": "@Fumi",
  "subscribers": 280000,
- "fetched_at": "2026-12-07 05:23",
- "generated_at": "2026-12-07 05:23",
+ "fetched_at": "2026-12-08 05:24",
+ "generated_at": "2026-12-08 05:25",
  "period": {
-  "from": "2026-11-07 05:23",
-  "to": "2026-12-07 05:23",
+  "from": "2026-11-08 05:24",
+  "to": "2026-12-08 05:24",
   "days": 30
  },
- "streams_analyzed": 21,
+ "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 3226,
+ "unique_chatters": 3199,
  "members_confirmed": 254,
  "member_classes": {
   "unknown": 169,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "d6pT5AzgKCk",
-   "start": "2026-11-07 15:03",
-   "title": "【#にじイカ祭り2026】＃かみかごWIN【 #神の御籠/フミ視点 】",
-   "kind": "配信",
-   "chatters": 133,
-   "member_chatters": 47,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "RRaNSGvj1ak",
    "start": "2026-11-09 23:05",
@@ -355,6 +345,16 @@
    "status": "members_only",
    "members_level": "ツクヨミ",
    "like_count": 79,
+   "view_count": null
+  },
+  {
+   "video_id": "6RiOo1foDLQ",
+   "start": "2026-12-07 23:45",
+   "title": "【アマテラス限定動画】泣きっ面に🐝【 にじさんじフミ 】",
+   "kind": "video",
+   "status": "members_only_video",
+   "members_level": "アマテラス",
+   "like_count": 26,
    "view_count": null
   }
  ],
@@ -608,13 +608,14 @@
    },
    "avg_member_chatters": 59.5,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:25"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
    "streams_analyzed": 4,
    "streams_missed": 0,

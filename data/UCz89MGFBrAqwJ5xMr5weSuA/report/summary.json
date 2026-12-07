@@ -3,66 +3,66 @@
  "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
  "handle": "@InamiRai",
  "subscribers": 429000,
- "fetched_at": "2026-12-07 12:26",
- "generated_at": "2026-12-07 12:26",
+ "fetched_at": "2026-12-08 05:33",
+ "generated_at": "2026-12-08 05:36",
  "period": {
-  "from": "2026-11-07 12:26",
-  "to": "2026-12-07 12:26",
+  "from": "2026-11-08 05:33",
+  "to": "2026-12-08 05:33",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 0,
- "unique_chatters": 7145,
- "members_confirmed": 2860,
+ "unique_chatters": 7155,
+ "members_confirmed": 2870,
  "member_classes": {
-  "unknown": 1920,
-  "known": 824,
-  "gift": 116
+  "known": 826,
+  "unknown": 1923,
+  "gift": 121
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 276
+   "members": 273
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 247
+   "members": 254
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 308
+   "members": 305
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 483
+   "members": 488
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 979
+   "members": 981
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 346
+   "members": 345
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 221
+   "members": 224
   }
  ],
  "events": {
-  "new_members": 40,
+  "new_members": 41,
   "rejoins": 23,
-  "milestones": 499,
-  "gift_purchases": 12,
-  "gifted_total": 163,
-  "gift_redemptions": 116
+  "milestones": 498,
+  "gift_purchases": 13,
+  "gifted_total": 168,
+  "gift_redemptions": 121
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "伊波すたじお",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 824,
+   "confirmed_members": 826,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1920.0,
-   "estimated_members": 2744.0,
-   "monthly_net_confirmed": 256938,
-   "monthly_net_estimated": 855629
+   "allocated_unknown": 1923.0,
+   "estimated_members": 2749.0,
+   "monthly_net_confirmed": 257562,
+   "monthly_net_estimated": 857188
   }
  ],
  "revenue": {
-  "monthly_low": 855629,
-  "monthly_est": 855629,
-  "gift_once": 50826,
-  "total_low": 906455,
-  "total_est": 906455,
-  "paying_members": 2744,
+  "monthly_low": 857188,
+  "monthly_est": 857188,
+  "gift_once": 52385,
+  "total_low": 909574,
+  "total_est": 909574,
+  "paying_members": 2749,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zW34i8MSUBs",
-   "start": "2026-11-07 14:35",
-   "title": "【 #にじイカ祭り2026 】哀愁 本番Day1 【 伊波ライ / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 954,
-   "member_chatters": 771,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "AsuLcucqd40",
    "start": "2026-11-08 13:31",
@@ -352,6 +342,16 @@
    "member_chatters": 2056,
    "new_members": 15,
    "gifted_total": 163
+  },
+  {
+   "video_id": "FuveO-WSJmA",
+   "start": "2026-12-07 23:01",
+   "title": "【 雑 】3Dライブありがとうございました【 伊波ライ / にじさんじ 】",
+   "kind": "配信",
+   "chatters": 1202,
+   "member_chatters": 931,
+   "new_members": 2,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [],
@@ -558,74 +558,75 @@
    },
    "avg_member_chatters": 582.6,
    "partial": false,
-   "finalized": false
+   "finalized": true,
+   "finalized_at": "2026-12-08 05:36"
   },
   {
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 5564,
-   "members_confirmed": 2341,
+   "unique_chatters": 5717,
+   "members_confirmed": 2427,
    "member_classes": {
-    "unknown": 1476,
-    "known": 749,
-    "gift": 116
+    "unknown": 1547,
+    "known": 759,
+    "gift": 121
    },
-   "long_term_members": 1299,
+   "long_term_members": 1339,
    "badges": [
     {
      "months": 0,
-     "members": 188
+     "members": 197
     },
     {
      "months": 1,
-     "members": 203
+     "members": 213
     },
     {
      "months": 2,
-     "members": 233
+     "members": 242
     },
     {
      "months": 6,
-     "members": 418
+     "members": 436
     },
     {
      "months": 12,
-     "members": 817
+     "members": 839
     },
     {
      "months": 24,
-     "members": 292
+     "members": 301
     },
     {
      "months": 36,
-     "members": 190
+     "members": 199
     }
    ],
    "events": {
-    "new_members": 20,
+    "new_members": 22,
     "rejoins": 6,
-    "milestones": 475,
-    "gifted_total": 163
+    "milestones": 476,
+    "gifted_total": 168
    },
    "tiers": [
     {
      "tier": "伊波すたじお",
      "price": 490,
-     "confirmed_members": 749,
-     "estimated_members": 2225.0
+     "confirmed_members": 759,
+     "estimated_members": 2306.0
     }
    ],
    "revenue": {
-    "monthly_low": 693795,
-    "monthly_est": 693795,
-    "gift_once": 50826
+    "monthly_low": 719053,
+    "monthly_est": 719053,
+    "gift_once": 52385
    },
-   "avg_member_chatters": 984.8,
+   "avg_member_chatters": 974,
    "partial": true,
    "finalized": false
   }
