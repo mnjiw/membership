@@ -3,15 +3,15 @@
  "channel_id": "UCMwGHR0BTZuLsmjY_NT5Pwg",
  "handle": "@NinomaeInanis",
  "subscribers": 1680000,
- "fetched_at": "2026-12-07 06:33",
- "generated_at": "2026-12-07 06:34",
+ "fetched_at": "2026-12-07 12:29",
+ "generated_at": "2026-12-07 12:29",
  "period": {
-  "from": "2026-11-07 06:33",
-  "to": "2026-12-07 06:33",
+  "from": "2026-11-07 12:29",
+  "to": "2026-12-07 12:29",
   "days": 30
  },
  "streams_analyzed": 5,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 4369,
  "members_confirmed": 1588,
  "member_classes": {
@@ -192,7 +192,20 @@
    "gifted_total": 21
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "9KJ3TQ4CJgQ",
+   "start": "2026-12-07 00:00",
+   "title": "【Culdcept BEGINS】 May the Rolls Be In My Favor...! Playing With Biboo!! #sponsored",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3522,
+   "view_count": 15330
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -468,7 +481,7 @@
     "to": "2026-12-07"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2000,
    "members_confirmed": 871,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UCf-QRi_9sjik_BZBn7lFY_Q",
  "handle": "@neruko_kamitaba",
  "subscribers": 22000,
- "fetched_at": "2026-12-07 06:42",
- "generated_at": "2026-12-07 06:43",
+ "fetched_at": "2026-12-07 12:30",
+ "generated_at": "2026-12-07 12:31",
  "period": {
-  "from": "2026-11-07 06:42",
-  "to": "2026-12-07 06:42",
+  "from": "2026-11-07 12:30",
+  "to": "2026-12-07 12:30",
   "days": 30
  },
- "streams_analyzed": 37,
+ "streams_analyzed": 38,
  "streams_missed": 10,
- "unique_chatters": 1445,
- "members_confirmed": 728,
+ "unique_chatters": 1458,
+ "members_confirmed": 731,
  "member_classes": {
-  "unknown": 381,
+  "unknown": 384,
   "known": 36,
   "gift": 311
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 422
+   "members": 423
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 52
+   "members": 53
   },
   {
    "months": 2,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 60
+   "members": 59
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 126
+   "members": 128
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 381.0,
-   "estimated_members": 417.0,
+   "allocated_unknown": 384.0,
+   "estimated_members": 420.0,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 130028
+   "monthly_net_estimated": 130964
   }
  ],
  "revenue": {
-  "monthly_low": 130028,
-  "monthly_est": 130028,
+  "monthly_low": 130964,
+  "monthly_est": 130964,
   "gift_once": 162457,
-  "total_low": 292485,
-  "total_est": 292485,
-  "paying_members": 417,
+  "total_low": 293421,
+  "total_est": 293421,
+  "paying_members": 420,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -450,6 +450,16 @@
    "kind": "配信",
    "chatters": 149,
    "member_chatters": 107,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "CKmxhBwW52M",
+   "start": "2026-12-07 05:59",
+   "title": "【デジモンアリシオン】初めてのデジモンカードゲーム！デジカの世界へいくぞ！【紙束ねるこ/すぺしゃりて】#デジモンカードゲーム #デジモンアリシオン #デジモン",
+   "kind": "配信",
+   "chatters": 142,
+   "member_chatters": 92,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -855,36 +865,36 @@
     "from": "2026-12-01",
     "to": "2026-12-07"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 1,
-   "unique_chatters": 493,
-   "members_confirmed": 281,
+   "unique_chatters": 528,
+   "members_confirmed": 299,
    "member_classes": {
-    "unknown": 236,
+    "unknown": 254,
     "known": 21,
     "gift": 24
    },
-   "long_term_members": 90,
+   "long_term_members": 99,
    "badges": [
     {
      "months": 0,
-     "members": 80
+     "members": 86
     },
     {
      "months": 1,
-     "members": 28
+     "members": 29
     },
     {
      "months": 2,
-     "members": 43
+     "members": 46
     },
     {
      "months": 6,
-     "members": 40
+     "members": 39
     },
     {
      "months": 12,
-     "members": 90
+     "members": 99
     }
    ],
    "events": {
@@ -898,15 +908,15 @@
      "tier": "かーどねる",
      "price": 490,
      "confirmed_members": 21,
-     "estimated_members": 257.0
+     "estimated_members": 275.0
     }
    ],
    "revenue": {
-    "monthly_low": 80137,
-    "monthly_est": 80137,
+    "monthly_low": 85750,
+    "monthly_est": 85750,
     "gift_once": 7484
    },
-   "avg_member_chatters": 106.5,
+   "avg_member_chatters": 104.9,
    "partial": true,
    "finalized": false
   }

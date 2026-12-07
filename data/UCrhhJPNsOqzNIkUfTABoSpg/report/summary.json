@@ -3,16 +3,16 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-07 05:28",
- "generated_at": "2026-12-07 05:28",
+ "fetched_at": "2026-12-07 12:26",
+ "generated_at": "2026-12-07 12:26",
  "period": {
-  "from": "2026-11-07 05:28",
-  "to": "2026-12-07 05:28",
+  "from": "2026-11-07 12:26",
+  "to": "2026-12-07 12:26",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 1,
- "unique_chatters": 4294,
+ "streams_analyzed": 14,
+ "streams_missed": 0,
+ "unique_chatters": 4295,
  "members_confirmed": 269,
  "member_classes": {
   "known": 50,
@@ -217,22 +217,19 @@
    "member_chatters": 21,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "AbDloW5ypas",
-   "start": "2026-12-06 00:00",
+   "start": "2026-12-06 14:11",
    "title": "【APEX】 この中に無限APEXやっている人がいます 【ハユン/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 263,
-   "view_count": 9573
+   "kind": "配信",
+   "chatters": 35,
+   "member_chatters": 26,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -434,16 +431,16 @@
     "from": "2026-12-01",
     "to": "2026-12-07"
    },
-   "streams_analyzed": 4,
-   "streams_missed": 1,
-   "unique_chatters": 82,
-   "members_confirmed": 76,
+   "streams_analyzed": 5,
+   "streams_missed": 0,
+   "unique_chatters": 88,
+   "members_confirmed": 80,
    "member_classes": {
-    "known": 17,
-    "unknown": 39,
+    "known": 18,
+    "unknown": 42,
     "gift": 20
    },
-   "long_term_members": 36,
+   "long_term_members": 40,
    "badges": [
     {
      "months": 0,
@@ -463,11 +460,11 @@
     },
     {
      "months": 12,
-     "members": 5
+     "members": 7
     },
     {
      "months": 24,
-     "members": 31
+     "members": 33
     }
    ],
    "events": {
@@ -480,16 +477,16 @@
     {
      "tier": "HaYun Membership",
      "price": 490,
-     "confirmed_members": 17,
-     "estimated_members": 56.0
+     "confirmed_members": 18,
+     "estimated_members": 60.0
     }
    ],
    "revenue": {
-    "monthly_low": 17462,
-    "monthly_est": 17462,
+    "monthly_low": 18709,
+    "monthly_est": 18709,
     "gift_once": 6236
    },
-   "avg_member_chatters": 33.2,
+   "avg_member_chatters": 31.8,
    "partial": true,
    "finalized": false
   }

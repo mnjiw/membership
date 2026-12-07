@@ -4,19 +4,24 @@
   "from": "2026-12-01",
   "to": "2026-12-07"
  },
- "streams_analyzed": 4,
- "streams_missed": 1,
- "unique_chatters": 237,
- "members_confirmed": 84,
+ "streams_analyzed": 5,
+ "streams_missed": 0,
+ "unique_chatters": 258,
+ "members_confirmed": 97,
  "member_classes": {
-  "unknown": 57,
-  "known": 27
+  "unknown": 66,
+  "known": 27,
+  "gift": 4
  },
- "long_term_members": 49,
+ "long_term_members": 54,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 9
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
@@ -24,33 +29,33 @@
   },
   {
    "months": 6,
-   "members": 18
+   "members": 21
   },
   {
    "months": 12,
-   "members": 49
+   "members": 54
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
   "milestones": 1,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "うららの天界",
    "price": 490,
    "confirmed_members": 27,
-   "estimated_members": 84.0
+   "estimated_members": 93.0
   }
  ],
  "revenue": {
-  "monthly_low": 26193,
-  "monthly_est": 26193,
-  "gift_once": 0
+  "monthly_low": 28999,
+  "monthly_est": 28999,
+  "gift_once": 1559
  },
- "avg_member_chatters": 55.8,
+ "avg_member_chatters": 59,
  "partial": true,
  "finalized": false
 }

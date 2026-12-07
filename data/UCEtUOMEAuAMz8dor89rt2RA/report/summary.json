@@ -3,27 +3,27 @@
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-12-07 06:43",
- "generated_at": "2026-12-07 06:44",
+ "fetched_at": "2026-12-07 12:31",
+ "generated_at": "2026-12-07 12:31",
  "period": {
-  "from": "2026-11-07 06:43",
-  "to": "2026-12-07 06:43",
+  "from": "2026-11-07 12:31",
+  "to": "2026-12-07 12:31",
   "days": 30
  },
  "streams_analyzed": 35,
- "streams_missed": 7,
- "unique_chatters": 1051,
- "members_confirmed": 286,
+ "streams_missed": 6,
+ "unique_chatters": 1045,
+ "members_confirmed": 278,
  "member_classes": {
-  "known": 75,
-  "unknown": 105,
-  "gift": 106
+  "unknown": 104,
+  "known": 73,
+  "gift": 101
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 119
+   "members": 116
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 24
+   "members": 21
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 35
+   "members": 34
   },
   {
    "months": 24,
@@ -53,16 +53,16 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 56
+   "members": 55
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 7,
   "rejoins": 4,
-  "milestones": 49,
-  "gift_purchases": 13,
-  "gifted_total": 106,
-  "gift_redemptions": 106
+  "milestones": 45,
+  "gift_purchases": 12,
+  "gifted_total": 101,
+  "gift_redemptions": 101
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "心白糖 Member",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 75,
+   "confirmed_members": 73,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 105.0,
-   "estimated_members": 180.0,
-   "monthly_net_confirmed": 23386,
-   "monthly_net_estimated": 56127
+   "allocated_unknown": 104.0,
+   "estimated_members": 177.0,
+   "monthly_net_confirmed": 22763,
+   "monthly_net_estimated": 55192
   }
  ],
  "revenue": {
-  "monthly_low": 56127,
-  "monthly_est": 56127,
-  "gift_once": 33053,
-  "total_low": 89180,
-  "total_est": 89180,
-  "paying_members": 180,
+  "monthly_low": 55192,
+  "monthly_est": 55192,
+  "gift_once": 31494,
+  "total_low": 86685,
+  "total_est": 86685,
+  "paying_members": 177,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "nCcrc5EeVRI",
-   "start": "2026-11-07 09:45",
-   "title": "〖 雑談 〗 ちょこっとだけ🌟 〖 心白てと / ネオポルテ 〗",
-   "kind": "配信",
-   "chatters": 109,
-   "member_chatters": 61,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "Ulazsa4Ny64",
    "start": "2026-11-08 00:36",
@@ -442,6 +432,16 @@
    "member_chatters": 54,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "oDmgwjt673I",
+   "start": "2026-12-06 18:01",
+   "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 86,
+   "member_chatters": 46,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -516,18 +516,6 @@
    "members_level": "",
    "like_count": 26,
    "view_count": null
-  },
-  {
-   "video_id": "oDmgwjt673I",
-   "start": "2026-12-06 00:00",
-   "title": "〖 APEX 〗 ネオポルテフルパパパ.ᐟ.ᐟ⭐︎ / ニウたそ、とい →うーちゃん、テンちゃん→シノくん〖 心白てと / ネオポルテ 〗",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 412,
-   "view_count": 21800
   }
  ],
  "members_only_content": [
@@ -787,9 +775,9 @@
     "from": "2026-12-01",
     "to": "2026-12-07"
    },
-   "streams_analyzed": 5,
-   "streams_missed": 2,
-   "unique_chatters": 356,
+   "streams_analyzed": 6,
+   "streams_missed": 1,
+   "unique_chatters": 373,
    "members_confirmed": 109,
    "member_classes": {
     "known": 53,
@@ -845,7 +833,7 @@
     "monthly_est": 33988,
     "gift_once": 0
    },
-   "avg_member_chatters": 54.4,
+   "avg_member_chatters": 53,
    "partial": true,
    "finalized": false
   }
