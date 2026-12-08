@@ -3,32 +3,32 @@
  "channel_id": "UChKXd7oqD18qiIYBoRIHTlw",
  "handle": "@MelocoKyoran",
  "subscribers": 737000,
- "fetched_at": "2026-12-08 05:40",
- "generated_at": "2026-12-08 05:40",
+ "fetched_at": "2026-12-09 05:34",
+ "generated_at": "2026-12-09 05:35",
  "period": {
-  "from": "2026-11-08 05:40",
-  "to": "2026-12-08 05:40",
+  "from": "2026-11-09 05:34",
+  "to": "2026-12-09 05:34",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 1,
- "unique_chatters": 6236,
- "members_confirmed": 617,
+ "streams_analyzed": 16,
+ "streams_missed": 2,
+ "unique_chatters": 6105,
+ "members_confirmed": 613,
  "member_classes": {
-  "known": 111,
-  "unknown": 360,
+  "known": 109,
+  "unknown": 358,
   "gift": 146
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 182
+   "members": 181
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 22
+   "members": 21
   },
   {
    "months": 2,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 143
+   "members": 141
   },
   {
    "months": 24,
@@ -53,7 +53,7 @@
  ],
  "events": {
   "new_members": 14,
-  "rejoins": 6,
+  "rejoins": 5,
   "milestones": 39,
   "gift_purchases": 6,
   "gifted_total": 146,
@@ -65,21 +65,21 @@
    "tier": "Meloveship",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 111,
+   "confirmed_members": 109,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 360.0,
-   "estimated_members": 471.0,
-   "monthly_net_confirmed": 34612,
-   "monthly_net_estimated": 146866
+   "allocated_unknown": 358.0,
+   "estimated_members": 467.0,
+   "monthly_net_confirmed": 33988,
+   "monthly_net_estimated": 145619
   }
  ],
  "revenue": {
-  "monthly_low": 146866,
-  "monthly_est": 146866,
+  "monthly_low": 145619,
+  "monthly_est": 145619,
   "gift_once": 45525,
-  "total_low": 192392,
-  "total_est": 192392,
-  "paying_members": 471,
+  "total_low": 191145,
+  "total_est": 191145,
+  "paying_members": 467,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "he0dZKfH17E",
-   "start": "2026-11-08 23:21",
-   "title": "【龍が如く 極2】HE'S BACK  第五章 隠された過去～闘技場から【NIJISANJI EN￤Meloco Kyoran】",
-   "kind": "配信",
-   "chatters": 547,
-   "member_chatters": 100,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "FV9ZUjKsfSA",
    "start": "2026-11-10 00:00",
@@ -269,8 +259,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 144,
+   "like_count": 145,
    "view_count": null
+  },
+  {
+   "video_id": "TLGjgpudM34",
+   "start": "2026-12-08 00:00",
+   "title": "【SHRED A BILLION】 10億ドルをシュレッダーにかける深夜【NIJISANJI EN￤Meloco Kyoran】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1381,
+   "view_count": 71744
   }
  ],
  "members_only_content": [
@@ -281,7 +283,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 144,
+   "like_count": 145,
    "view_count": null
   }
  ],
@@ -488,10 +490,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    "streams_analyzed": 5,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1677,
    "members_confirmed": 401,
    "member_classes": {

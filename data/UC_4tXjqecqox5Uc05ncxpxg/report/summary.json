@@ -3,27 +3,27 @@
  "channel_id": "UC_4tXjqecqox5Uc05ncxpxg",
  "handle": "@ShiinaYuika",
  "subscribers": 921000,
- "fetched_at": "2026-12-08 05:19",
- "generated_at": "2026-12-08 05:21",
+ "fetched_at": "2026-12-09 05:19",
+ "generated_at": "2026-12-09 05:20",
  "period": {
-  "from": "2026-11-08 05:19",
-  "to": "2026-12-08 05:19",
+  "from": "2026-11-09 05:19",
+  "to": "2026-12-09 05:19",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 10597,
- "members_confirmed": 1450,
+ "unique_chatters": 10274,
+ "members_confirmed": 1409,
  "member_classes": {
+  "unknown": 992,
   "known": 77,
-  "unknown": 1008,
-  "gift": 365
+  "gift": 340
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 390
+   "members": 366
   },
   {
    "months": 1,
@@ -43,36 +43,36 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 105
+   "members": 102
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 122
+   "members": 117
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 140
+   "members": 136
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 97
+   "members": 96
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 449
+   "members": 445
   }
  ],
  "events": {
   "new_members": 12,
-  "rejoins": 9,
-  "milestones": 40,
-  "gift_purchases": 52,
-  "gifted_total": 437,
-  "gift_redemptions": 365
+  "rejoins": 8,
+  "milestones": 36,
+  "gift_purchases": 48,
+  "gifted_total": 412,
+  "gift_redemptions": 340
  },
  "tiers_configured": true,
  "tiers": [
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 77,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1008.0,
-   "estimated_members": 1085.0,
+   "allocated_unknown": 992.0,
+   "estimated_members": 1069.0,
    "monthly_net_confirmed": 24010,
-   "monthly_net_estimated": 338323
+   "monthly_net_estimated": 333334
   }
  ],
  "revenue": {
-  "monthly_low": 338323,
-  "monthly_est": 338323,
-  "gift_once": 136265,
-  "total_low": 474587,
-  "total_est": 474587,
-  "paying_members": 1085,
+  "monthly_low": 333334,
+  "monthly_est": 333334,
+  "gift_once": 128469,
+  "total_low": 461803,
+  "total_est": 461803,
+  "paying_members": 1069,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "8q-zVZ8HEms",
-   "start": "2026-11-08 15:34",
-   "title": "【 スプラトゥーン3 】本番🔥 #にじイカ祭り2026 絶対優勝ドロップス/小柳鏑木倉持【にじさんじ/椎名唯華】",
-   "kind": "配信",
-   "chatters": 1390,
-   "member_chatters": 500,
-   "new_members": 0,
-   "gifted_total": 25
-  },
   {
    "video_id": "cx6UdUwWkhQ",
    "start": "2026-11-09 18:03",
@@ -332,6 +322,16 @@
    "member_chatters": 198,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "3TAdqHRRiBU",
+   "start": "2026-12-08 22:02",
+   "title": "【 ウィズジェネレーション 】完全初見！新時代のクイズアクションRPGをプレイするぞ！【にじさんじ/椎名唯華】",
+   "kind": "配信",
+   "chatters": 369,
+   "member_chatters": 234,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -344,7 +344,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 231,
+   "like_count": 233,
    "view_count": null
   },
   {
@@ -356,7 +356,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 221,
+   "like_count": 223,
    "view_count": null
   }
  ],
@@ -368,7 +368,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 231,
+   "like_count": 233,
    "view_count": null
   },
   {
@@ -378,7 +378,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 221,
+   "like_count": 223,
    "view_count": null
   }
  ],
@@ -621,18 +621,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 7,
+   "streams_analyzed": 8,
    "streams_missed": 0,
-   "unique_chatters": 2689,
-   "members_confirmed": 599,
+   "unique_chatters": 2770,
+   "members_confirmed": 618,
    "member_classes": {
-    "unknown": 522,
-    "known": 47,
+    "unknown": 538,
+    "known": 50,
     "gift": 30
    },
-   "long_term_members": 494,
+   "long_term_members": 510,
    "badges": [
     {
      "months": 0,
@@ -644,11 +644,11 @@
     },
     {
      "months": 2,
-     "members": 25
+     "members": 26
     },
     {
      "months": 6,
-     "members": 24
+     "members": 26
     },
     {
      "months": 12,
@@ -656,24 +656,24 @@
     },
     {
      "months": 24,
-     "members": 54
-    },
-    {
-     "months": 36,
-     "members": 74
-    },
-    {
-     "months": 48,
      "members": 57
     },
     {
+     "months": 36,
+     "members": 76
+    },
+    {
+     "months": 48,
+     "members": 59
+    },
+    {
      "months": 60,
-     "members": 255
+     "members": 264
     }
    ],
    "events": {
     "new_members": 6,
-    "rejoins": 2,
+    "rejoins": 3,
     "milestones": 1,
     "gifted_total": 30
    },
@@ -681,16 +681,16 @@
     {
      "tier": "ゴリスナー",
      "price": 490,
-     "confirmed_members": 47,
-     "estimated_members": 569.0
+     "confirmed_members": 50,
+     "estimated_members": 588.0
     }
    ],
    "revenue": {
-    "monthly_low": 177425,
-    "monthly_est": 177425,
+    "monthly_low": 183349,
+    "monthly_est": 183349,
     "gift_once": 9355
    },
-   "avg_member_chatters": 251.4,
+   "avg_member_chatters": 249.2,
    "partial": true,
    "finalized": false
   }

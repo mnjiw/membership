@@ -3,20 +3,20 @@
  "channel_id": "UCRcLAVTbmx2-iNcXSsupdNA",
  "handle": "@KurusuNatsume",
  "subscribers": 269000,
- "fetched_at": "2026-12-08 05:25",
- "generated_at": "2026-12-08 05:27",
+ "fetched_at": "2026-12-09 05:24",
+ "generated_at": "2026-12-09 05:25",
  "period": {
-  "from": "2026-11-08 05:25",
-  "to": "2026-12-08 05:25",
+  "from": "2026-11-09 05:24",
+  "to": "2026-12-09 05:24",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 11,
- "unique_chatters": 1269,
- "members_confirmed": 540,
+ "streams_analyzed": 21,
+ "streams_missed": 10,
+ "unique_chatters": 1274,
+ "members_confirmed": 541,
  "member_classes": {
   "unknown": 497,
-  "known": 33,
+  "known": 34,
   "gift": 10
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 21
+   "members": 22
   },
   {
    "months": 6,
@@ -73,7 +73,7 @@
  ],
  "events": {
   "new_members": 14,
-  "rejoins": 12,
+  "rejoins": 13,
   "milestones": 0,
   "gift_purchases": 2,
   "gifted_total": 10,
@@ -85,32 +85,32 @@
    "tier": "なつめいとスタンダード",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 29,
-   "share_of_confirmed_pct": 87.9,
-   "allocated_unknown": 436.8,
-   "estimated_members": 465.8,
-   "monthly_net_confirmed": 9043,
-   "monthly_net_estimated": 145232
+   "confirmed_members": 30,
+   "share_of_confirmed_pct": 88.2,
+   "allocated_unknown": 438.5,
+   "estimated_members": 468.5,
+   "monthly_net_confirmed": 9355,
+   "monthly_net_estimated": 146096
   },
   {
    "tier": "なつめいとクリエイティブ",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 4,
-   "share_of_confirmed_pct": 12.1,
-   "allocated_unknown": 60.2,
-   "estimated_members": 64.2,
+   "share_of_confirmed_pct": 11.8,
+   "allocated_unknown": 58.5,
+   "estimated_members": 62.5,
    "monthly_net_confirmed": 3029,
-   "monthly_net_estimated": 48649
+   "monthly_net_estimated": 47307
   }
  ],
  "revenue": {
-  "monthly_low": 167045,
-  "monthly_est": 193881,
+  "monthly_low": 167357,
+  "monthly_est": 193403,
   "gift_once": 3118,
-  "total_low": 170164,
-  "total_est": 196999,
-  "paying_members": 530,
+  "total_low": 170475,
+  "total_est": 196521,
+  "paying_members": 531,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -318,21 +318,19 @@
    "member_chatters": 81,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "l745isEvjXU",
+   "start": "2026-12-08 21:00",
+   "title": "【パラノマサイト FILE23 本所七不思議】＃6　呪いも謎も解決しましょうよ！　*ネタバレ注意！【来栖夏芽/にじさんじ】",
+   "kind": "配信",
+   "chatters": 144,
+   "member_chatters": 82,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "adB8Vm-RBKk",
-   "start": "2026-11-08 22:00",
-   "title": "【同時視聴】ゴジラ-1.0",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 149,
-   "view_count": null
-  },
   {
    "video_id": "bibdBGEyhLk",
    "start": "2026-11-14 15:00",
@@ -414,7 +412,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 79,
+   "like_count": 80,
    "view_count": null
   },
   {
@@ -438,7 +436,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 73,
+   "like_count": 74,
    "view_count": null
   },
   {
@@ -450,22 +448,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "なつめいとスタンダード",
-   "like_count": 168,
+   "like_count": 170,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "adB8Vm-RBKk",
-   "start": "2026-11-08 22:00",
-   "title": "【同時視聴】ゴジラ-1.0",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 149,
-   "view_count": null
-  },
-  {
    "video_id": "bibdBGEyhLk",
    "start": "2026-11-14 15:00",
    "title": "【同時視聴】マインクラフト／ザ・ムービー",
@@ -532,7 +520,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 79,
+   "like_count": 80,
    "view_count": null
   },
   {
@@ -552,7 +540,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 73,
+   "like_count": 74,
    "view_count": null
   },
   {
@@ -562,7 +550,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "なつめいとスタンダード",
-   "like_count": 168,
+   "like_count": 170,
    "view_count": null
   }
  ],
@@ -835,17 +823,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 2,
-   "unique_chatters": 493,
-   "members_confirmed": 241,
+   "unique_chatters": 504,
+   "members_confirmed": 246,
    "member_classes": {
-    "unknown": 229,
-    "known": 12
+    "unknown": 233,
+    "known": 13
    },
-   "long_term_members": 208,
+   "long_term_members": 212,
    "badges": [
     {
      "months": 0,
@@ -857,7 +845,7 @@
     },
     {
      "months": 2,
-     "members": 8
+     "members": 9
     },
     {
      "months": 6,
@@ -865,7 +853,7 @@
     },
     {
      "months": 12,
-     "members": 34
+     "members": 35
     },
     {
      "months": 24,
@@ -877,11 +865,11 @@
     },
     {
      "months": 48,
-     "members": 42
+     "members": 43
     },
     {
      "months": 60,
-     "members": 52
+     "members": 54
     },
     {
      "months": 72,
@@ -890,7 +878,7 @@
    ],
    "events": {
     "new_members": 6,
-    "rejoins": 2,
+    "rejoins": 3,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -898,22 +886,22 @@
     {
      "tier": "なつめいとスタンダード",
      "price": 490,
-     "confirmed_members": 9,
-     "estimated_members": 180.8
+     "confirmed_members": 10,
+     "estimated_members": 189.2
     },
     {
      "tier": "なつめいとクリエイティブ",
      "price": 1190,
      "confirmed_members": 3,
-     "estimated_members": 60.2
+     "estimated_members": 56.8
     }
    ],
    "revenue": {
-    "monthly_low": 76485,
-    "monthly_est": 101987,
+    "monthly_low": 78044,
+    "monthly_est": 101995,
     "gift_once": 0
    },
-   "avg_member_chatters": 103.5,
+   "avg_member_chatters": 100.4,
    "partial": true,
    "finalized": false
   }

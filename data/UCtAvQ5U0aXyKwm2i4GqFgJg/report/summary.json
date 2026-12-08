@@ -3,15 +3,15 @@
  "channel_id": "UCtAvQ5U0aXyKwm2i4GqFgJg",
  "handle": "@HarusakiAir",
  "subscribers": 203000,
- "fetched_at": "2026-12-08 16:40",
- "generated_at": "2026-12-08 16:40",
+ "fetched_at": "2026-12-09 05:20",
+ "generated_at": "2026-12-09 05:20",
  "period": {
-  "from": "2026-11-08 16:40",
-  "to": "2026-12-08 16:40",
+  "from": "2026-11-09 05:20",
+  "to": "2026-12-09 05:20",
   "days": 30
  },
  "streams_analyzed": 14,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1398,
  "members_confirmed": 317,
  "member_classes": {
@@ -229,7 +229,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "A11xqPTgBFU",
+   "start": "2026-12-08 00:00",
+   "title": "【Potato Please】俺、バカだからよくわかんねぇけどよ、芋食うのは好きだぜ【春崎エアル/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 711,
+   "view_count": 22605
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -434,10 +447,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 571,
    "members_confirmed": 145,
    "member_classes": {

@@ -3,56 +3,61 @@
  "channel_id": "UCIzZDiilcPv0wim_MbuizFA",
  "handle": "@RyomaBarrenwort",
  "subscribers": 81300,
- "fetched_at": "2026-12-08 16:44",
- "generated_at": "2026-12-08 16:44",
+ "fetched_at": "2026-12-09 05:35",
+ "generated_at": "2026-12-09 05:35",
  "period": {
-  "from": "2026-11-08 16:44",
-  "to": "2026-12-08 16:44",
+  "from": "2026-11-09 05:35",
+  "to": "2026-12-09 05:35",
   "days": 30
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 170,
- "members_confirmed": 46,
+ "unique_chatters": 200,
+ "members_confirmed": 54,
  "member_classes": {
-  "unknown": 20,
-  "known": 15,
-  "gift": 11
+  "unknown": 23,
+  "known": 19,
+  "gift": 12
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 10
+   "members": 11
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 2
+   "members": 3
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 20
+   "members": 22
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 11
+   "members": 13
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
-  "milestones": 10,
-  "gift_purchases": 7,
-  "gifted_total": 11,
-  "gift_redemptions": 11
+  "milestones": 16,
+  "gift_purchases": 8,
+  "gifted_total": 12,
+  "gift_redemptions": 12
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +65,21 @@
    "tier": "Ryonins",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 15,
+   "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 20.0,
-   "estimated_members": 35.0,
-   "monthly_net_confirmed": 6586,
-   "monthly_net_estimated": 15368
+   "allocated_unknown": 23.0,
+   "estimated_members": 42.0,
+   "monthly_net_confirmed": 8343,
+   "monthly_net_estimated": 18442
   }
  ],
  "revenue": {
-  "monthly_low": 15368,
-  "monthly_est": 15368,
-  "gift_once": 4830,
-  "total_low": 20198,
-  "total_est": 20198,
-  "paying_members": 35,
+  "monthly_low": 18442,
+  "monthly_est": 18442,
+  "gift_once": 5269,
+  "total_low": 23711,
+  "total_est": 23711,
+  "paying_members": 42,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -131,6 +136,16 @@
    "chatters": 47,
    "member_chatters": 12,
    "new_members": 0,
+   "gifted_total": 1
+  },
+  {
+   "video_id": "mwDtVom4V1M",
+   "start": "2026-12-08 15:38",
+   "title": "who up chopping they con | APEX Legends",
+   "kind": "配信",
+   "chatters": 56,
+   "member_chatters": 22,
+   "new_members": 1,
    "gifted_total": 1
   }
  ],
@@ -339,56 +354,64 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 47,
-   "members_confirmed": 12,
+   "unique_chatters": 93,
+   "members_confirmed": 28,
    "member_classes": {
-    "known": 4,
-    "unknown": 7,
-    "gift": 1
+    "known": 13,
+    "unknown": 13,
+    "gift": 2
    },
-   "long_term_members": 10,
+   "long_term_members": 20,
    "badges": [
     {
      "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
      "members": 1
     },
     {
      "months": 2,
-     "members": 1
+     "members": 2
+    },
+    {
+     "months": 6,
+     "members": 3
     },
     {
      "months": 12,
-     "members": 7
+     "members": 13
     },
     {
      "months": 24,
-     "members": 3
+     "members": 7
     }
    ],
    "events": {
-    "new_members": 0,
+    "new_members": 1,
     "rejoins": 0,
-    "milestones": 0,
-    "gifted_total": 1
+    "milestones": 6,
+    "gifted_total": 2
    },
    "tiers": [
     {
      "tier": "Ryonins",
      "price": 690,
-     "confirmed_members": 4,
-     "estimated_members": 11.0
+     "confirmed_members": 13,
+     "estimated_members": 26.0
     }
    ],
    "revenue": {
-    "monthly_low": 4830,
-    "monthly_est": 4830,
-    "gift_once": 439
+    "monthly_low": 11416,
+    "monthly_est": 11416,
+    "gift_once": 878
    },
-   "avg_member_chatters": 12,
+   "avg_member_chatters": 17,
    "partial": true,
    "finalized": false
   }

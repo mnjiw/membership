@@ -2,56 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-08"
+  "to": "2026-12-09"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 47,
- "members_confirmed": 12,
+ "unique_chatters": 93,
+ "members_confirmed": 28,
  "member_classes": {
-  "known": 4,
-  "unknown": 7,
-  "gift": 1
+  "known": 13,
+  "unknown": 13,
+  "gift": 2
  },
- "long_term_members": 10,
+ "long_term_members": 20,
  "badges": [
   {
    "months": 0,
+   "members": 2
+  },
+  {
+   "months": 1,
    "members": 1
   },
   {
    "months": 2,
-   "members": 1
+   "members": 2
+  },
+  {
+   "months": 6,
+   "members": 3
   },
   {
    "months": 12,
-   "members": 7
+   "members": 13
   },
   {
    "months": 24,
-   "members": 3
+   "members": 7
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
-  "milestones": 0,
-  "gifted_total": 1
+  "milestones": 6,
+  "gifted_total": 2
  },
  "tiers": [
   {
    "tier": "Ryonins",
    "price": 690,
-   "confirmed_members": 4,
-   "estimated_members": 11.0
+   "confirmed_members": 13,
+   "estimated_members": 26.0
   }
  ],
  "revenue": {
-  "monthly_low": 4830,
-  "monthly_est": 4830,
-  "gift_once": 439
+  "monthly_low": 11416,
+  "monthly_est": 11416,
+  "gift_once": 878
  },
- "avg_member_chatters": 12,
+ "avg_member_chatters": 17,
  "partial": true,
  "finalized": false
 }

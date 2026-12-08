@@ -3,19 +3,19 @@
  "channel_id": "UC48jH1ul-6HOrcSSfoR02fQ",
  "handle": "@YuhiRiri",
  "subscribers": 427000,
- "fetched_at": "2026-12-08 05:18",
- "generated_at": "2026-12-08 05:19",
+ "fetched_at": "2026-12-09 05:18",
+ "generated_at": "2026-12-09 05:19",
  "period": {
-  "from": "2026-11-08 05:18",
-  "to": "2026-12-08 05:18",
+  "from": "2026-11-09 05:18",
+  "to": "2026-12-09 05:18",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 2,
- "unique_chatters": 1573,
- "members_confirmed": 324,
+ "unique_chatters": 1584,
+ "members_confirmed": 321,
  "member_classes": {
-  "unknown": 299,
+  "unknown": 296,
   "known": 21,
   "gift": 4
  },
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 29
+   "members": 26
   },
   {
    "months": 24,
@@ -53,7 +53,7 @@
  ],
  "events": {
   "new_members": 5,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 3,
   "gift_purchases": 4,
   "gifted_total": 4,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 21,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 299.0,
-   "estimated_members": 320.0,
+   "allocated_unknown": 296.0,
+   "estimated_members": 317.0,
    "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 99782
+   "monthly_net_estimated": 98846
   }
  ],
  "revenue": {
-  "monthly_low": 99782,
-  "monthly_est": 99782,
+  "monthly_low": 98846,
+  "monthly_est": 98846,
   "gift_once": 1247,
-  "total_low": 101029,
-  "total_est": 101029,
-  "paying_members": 320,
+  "total_low": 100094,
+  "total_est": 100094,
+  "paying_members": 317,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "xdqhHSbeLNM",
-   "start": "2026-11-08 15:06",
-   "title": "▶︎▷ スプラトゥーン3 ｜ #にじイカ祭り2026 DAY2 地元に帰らせてくれ #ただイカWIN ｜ 夕陽リリ ￤ にじさんじ",
-   "kind": "配信",
-   "chatters": 133,
-   "member_chatters": 81,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "GHpMj2S3l6U",
    "start": "2026-11-10 21:03",
@@ -245,6 +235,16 @@
    "kind": "配信",
    "chatters": 157,
    "member_chatters": 83,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "nZr4YtO8NaE",
+   "start": "2026-12-08 22:36",
+   "title": "▶︎▷ 雑談 ｜ 12月ですが⛄🎄🎍🌅 ｜ 夕陽リリ ￤ にじさんじ",
+   "kind": "配信",
+   "chatters": 206,
+   "member_chatters": 102,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -499,46 +499,46 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 356,
-   "members_confirmed": 128,
+   "unique_chatters": 463,
+   "members_confirmed": 157,
    "member_classes": {
-    "unknown": 121,
-    "known": 7
+    "unknown": 149,
+    "known": 8
    },
-   "long_term_members": 107,
+   "long_term_members": 123,
    "badges": [
     {
      "months": 0,
-     "members": 2
+     "members": 4
     },
     {
      "months": 1,
-     "members": 2
+     "members": 4
     },
     {
      "months": 2,
-     "members": 7
+     "members": 11
     },
     {
      "months": 6,
-     "members": 10
+     "members": 15
     },
     {
      "months": 12,
-     "members": 13
+     "members": 16
     },
     {
      "months": 24,
-     "members": 94
+     "members": 107
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 0,
+    "rejoins": 1,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -546,16 +546,16 @@
     {
      "tier": "Level5",
      "price": 490,
-     "confirmed_members": 7,
-     "estimated_members": 128.0
+     "confirmed_members": 8,
+     "estimated_members": 157.0
     }
    ],
    "revenue": {
-    "monthly_low": 39913,
-    "monthly_est": 39913,
+    "monthly_low": 48955,
+    "monthly_est": 48955,
     "gift_once": 0
    },
-   "avg_member_chatters": 68,
+   "avg_member_chatters": 73.7,
    "partial": true,
    "finalized": false
   }
