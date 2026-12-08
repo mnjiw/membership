@@ -3,15 +3,15 @@
  "channel_id": "UC-WX1CXssCtCtc2TNIRnJzg",
  "handle": "@Kokage_Tsumugi",
  "subscribers": 465000,
- "fetched_at": "2026-12-08 06:29",
- "generated_at": "2026-12-08 06:29",
+ "fetched_at": "2026-12-08 16:49",
+ "generated_at": "2026-12-08 16:49",
  "period": {
-  "from": "2026-11-08 06:29",
-  "to": "2026-12-08 06:29",
+  "from": "2026-11-08 16:49",
+  "to": "2026-12-08 16:49",
   "days": 30
  },
  "streams_analyzed": 32,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3420,
  "members_confirmed": 728,
  "member_classes": {
@@ -409,7 +409,20 @@
    "gifted_total": 5
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "OUkOLh1qf9U",
+   "start": "2026-12-07 23:49",
+   "title": "【メン限】aiueo",
+   "kind": "live",
+   "status": "no_chat",
+   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 218,
+   "view_count": null
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -606,7 +619,7 @@
     "to": "2026-12-08"
    },
    "streams_analyzed": 12,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1673,
    "members_confirmed": 364,
    "member_classes": {

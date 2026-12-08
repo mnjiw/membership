@@ -3,37 +3,37 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-08 05:18",
- "generated_at": "2026-12-08 05:19",
+ "fetched_at": "2026-12-08 16:39",
+ "generated_at": "2026-12-08 16:40",
  "period": {
-  "from": "2026-11-08 05:18",
-  "to": "2026-12-08 05:18",
+  "from": "2026-11-08 16:39",
+  "to": "2026-12-08 16:39",
   "days": 30
  },
  "streams_analyzed": 35,
  "streams_missed": 7,
- "unique_chatters": 737,
- "members_confirmed": 239,
+ "unique_chatters": 770,
+ "members_confirmed": 238,
  "member_classes": {
+  "unknown": 185,
   "known": 35,
-  "unknown": 186,
   "gift": 18
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 22
+   "members": 21
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 4
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 9
+   "members": 10
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 25
+   "members": 24
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 13
+   "members": 14
   },
   {
    "months": 36,
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 35,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 186.0,
-   "estimated_members": 221.0,
+   "allocated_unknown": 185.0,
+   "estimated_members": 220.0,
    "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 68912
+   "monthly_net_estimated": 68600
   }
  ],
  "revenue": {
-  "monthly_low": 68912,
-  "monthly_est": 68912,
+  "monthly_low": 68600,
+  "monthly_est": 68600,
   "gift_once": 5613,
-  "total_low": 74525,
-  "total_est": 74525,
-  "paying_members": 221,
+  "total_low": 74213,
+  "total_est": 74213,
+  "paying_members": 220,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ETma1YeizPU",
-   "start": "2026-11-08 13:53",
-   "title": "⚽ | 同時視聴 | サンフレvsゼルビア💜 | J1リーグ2026:第14節【静凛/にじさんじ】",
-   "kind": "配信",
-   "chatters": 70,
-   "member_chatters": 36,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "URMzr3Rudp8",
    "start": "2026-11-09 02:23",
@@ -445,6 +435,16 @@
    "kind": "配信",
    "chatters": 64,
    "member_chatters": 34,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "5lHoCGGe7iE",
+   "start": "2026-12-07 21:33",
+   "title": "🐭 | ねずみの王国をつくります！ | Ratopia【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 180,
+   "member_chatters": 96,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -836,15 +836,15 @@
     "from": "2026-12-01",
     "to": "2026-12-08"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 4,
-   "unique_chatters": 275,
-   "members_confirmed": 140,
+   "unique_chatters": 348,
+   "members_confirmed": 158,
    "member_classes": {
-    "unknown": 115,
-    "known": 25
+    "unknown": 132,
+    "known": 26
    },
-   "long_term_members": 125,
+   "long_term_members": 140,
    "badges": [
     {
      "months": 0,
@@ -856,19 +856,19 @@
     },
     {
      "months": 2,
-     "members": 3
+     "members": 4
     },
     {
      "months": 6,
-     "members": 8
+     "members": 10
     },
     {
      "months": 12,
-     "members": 12
+     "members": 14
     },
     {
      "months": 24,
-     "members": 9
+     "members": 12
     },
     {
      "months": 36,
@@ -876,7 +876,7 @@
     },
     {
      "months": 48,
-     "members": 97
+     "members": 107
     }
    ],
    "events": {
@@ -889,16 +889,16 @@
     {
      "tier": "しずりんのメンバーシップだよ！",
      "price": 490,
-     "confirmed_members": 25,
-     "estimated_members": 140.0
+     "confirmed_members": 26,
+     "estimated_members": 158.0
     }
    ],
    "revenue": {
-    "monthly_low": 43655,
-    "monthly_est": 43655,
+    "monthly_low": 49267,
+    "monthly_est": 49267,
     "gift_once": 0
    },
-   "avg_member_chatters": 67,
+   "avg_member_chatters": 72.8,
    "partial": true,
    "finalized": false
   }

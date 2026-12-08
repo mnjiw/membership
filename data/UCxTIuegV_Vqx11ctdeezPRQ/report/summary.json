@@ -3,19 +3,19 @@
  "channel_id": "UCxTIuegV_Vqx11ctdeezPRQ",
  "handle": "@KaminagaTaiga",
  "subscribers": 219000,
- "fetched_at": "2026-12-08 05:41",
- "generated_at": "2026-12-08 05:44",
+ "fetched_at": "2026-12-08 16:44",
+ "generated_at": "2026-12-08 16:44",
  "period": {
-  "from": "2026-11-08 05:41",
-  "to": "2026-12-08 05:41",
+  "from": "2026-11-08 16:44",
+  "to": "2026-12-08 16:44",
   "days": 30
  },
- "streams_analyzed": 38,
+ "streams_analyzed": 39,
  "streams_missed": 3,
- "unique_chatters": 8409,
- "members_confirmed": 2456,
+ "unique_chatters": 8519,
+ "members_confirmed": 2463,
  "member_classes": {
-  "known": 1468,
+  "known": 1475,
   "unknown": 959,
   "gift": 29
  },
@@ -23,16 +23,16 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1308
+   "members": 1305
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1148
+   "members": 1158
   }
  ],
  "events": {
-  "new_members": 278,
+  "new_members": 285,
   "rejoins": 0,
   "milestones": 0,
   "gift_purchases": 5,
@@ -45,21 +45,21 @@
    "tier": "虎っ子部",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1468,
+   "confirmed_members": 1475,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 959.0,
-   "estimated_members": 2427.0,
-   "monthly_net_confirmed": 457749,
-   "monthly_net_estimated": 756783
+   "estimated_members": 2434.0,
+   "monthly_net_confirmed": 459932,
+   "monthly_net_estimated": 758965
   }
  ],
  "revenue": {
-  "monthly_low": 756783,
-  "monthly_est": 756783,
+  "monthly_low": 758965,
+  "monthly_est": 758965,
   "gift_once": 9355,
-  "total_low": 766137,
-  "total_est": 766137,
-  "paying_members": 2427,
+  "total_low": 768320,
+  "total_est": 768320,
+  "paying_members": 2434,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -447,6 +447,16 @@
    "member_chatters": 797,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ZcXr9aBScdU",
+   "start": "2026-12-08 07:01",
+   "title": "【朝活#４１】朝活配信！✉　〜12月8日(火)〜　 【神永タイガ / にじさんじ】",
+   "kind": "配信",
+   "chatters": 848,
+   "member_chatters": 505,
+   "new_members": 7,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -644,27 +654,27 @@
     "from": "2026-12-01",
     "to": "2026-12-08"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 0,
-   "unique_chatters": 4601,
-   "members_confirmed": 1669,
+   "unique_chatters": 4745,
+   "members_confirmed": 1688,
    "member_classes": {
-    "unknown": 617,
-    "known": 1052
+    "unknown": 623,
+    "known": 1065
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 521
+     "members": 530
     },
     {
      "months": 1,
-     "members": 1148
+     "members": 1158
     }
    ],
    "events": {
-    "new_members": 60,
+    "new_members": 67,
     "rejoins": 0,
     "milestones": 0,
     "gifted_total": 0
@@ -673,16 +683,16 @@
     {
      "tier": "虎っ子部",
      "price": 490,
-     "confirmed_members": 1052,
-     "estimated_members": 1669.0
+     "confirmed_members": 1065,
+     "estimated_members": 1688.0
     }
    ],
    "revenue": {
-    "monthly_low": 520425,
-    "monthly_est": 520425,
+    "monthly_low": 526349,
+    "monthly_est": 526349,
     "gift_once": 0
    },
-   "avg_member_chatters": 588,
+   "avg_member_chatters": 581.6,
    "partial": true,
    "finalized": false
   }
