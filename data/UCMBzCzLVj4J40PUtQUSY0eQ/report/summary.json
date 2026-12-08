@@ -3,51 +3,51 @@
  "channel_id": "UCMBzCzLVj4J40PUtQUSY0eQ",
  "handle": "@mizuchimakomori",
  "subscribers": 320000,
- "fetched_at": "2026-12-08 06:36",
- "generated_at": "2026-12-08 06:37",
+ "fetched_at": "2026-12-09 06:43",
+ "generated_at": "2026-12-09 06:43",
  "period": {
-  "from": "2026-11-08 06:36",
-  "to": "2026-12-08 06:36",
+  "from": "2026-11-09 06:43",
+  "to": "2026-12-09 06:43",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 10,
  "streams_missed": 3,
- "unique_chatters": 2459,
- "members_confirmed": 625,
+ "unique_chatters": 2171,
+ "members_confirmed": 569,
  "member_classes": {
-  "unknown": 413,
-  "known": 148,
-  "gift": 64
+  "known": 139,
+  "unknown": 386,
+  "gift": 44
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 100
+   "members": 75
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 81
+   "members": 72
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 426
+   "members": 405
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 8,
   "rejoins": 2,
-  "milestones": 54,
-  "gift_purchases": 13,
-  "gifted_total": 64,
-  "gift_redemptions": 64
+  "milestones": 28,
+  "gift_purchases": 9,
+  "gifted_total": 44,
+  "gift_redemptions": 44
  },
  "tiers_configured": true,
  "tiers": [
@@ -55,21 +55,21 @@
    "tier": "稚魚の水槽",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 148,
+   "confirmed_members": 139,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 413.0,
-   "estimated_members": 561.0,
-   "monthly_net_confirmed": 46149,
-   "monthly_net_estimated": 174930
+   "allocated_unknown": 386.0,
+   "estimated_members": 525.0,
+   "monthly_net_confirmed": 43343,
+   "monthly_net_estimated": 163705
   }
  ],
  "revenue": {
-  "monthly_low": 174930,
-  "monthly_est": 174930,
-  "gift_once": 19956,
-  "total_low": 194886,
-  "total_est": 194886,
-  "paying_members": 561,
+  "monthly_low": 163705,
+  "monthly_est": 163705,
+  "gift_once": 13720,
+  "total_low": 177425,
+  "total_est": 177425,
+  "paying_members": 525,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "6xQv9mNEJKY",
-   "start": "2026-11-08 08:01",
-   "title": "【初見歓迎】あ～まだ寝ぼけてる【鮫升コモリ／新人Vtuber】",
-   "kind": "配信",
-   "chatters": 708,
-   "member_chatters": 273,
-   "new_members": 2,
-   "gifted_total": 20
-  },
   {
    "video_id": "v6iIcSEElKU",
    "start": "2026-11-10 18:30",
@@ -200,7 +190,7 @@
    "members_only": true,
    "members_level": "",
    "like_count": 3683,
-   "view_count": 95262
+   "view_count": 95285
   },
   {
    "video_id": "fgSiylVOICI",
@@ -223,7 +213,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 229,
+   "like_count": 235,
    "view_count": null
   }
  ],
@@ -236,7 +226,7 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 3683,
-   "view_count": 95262
+   "view_count": 95285
   },
   {
    "video_id": "fgSiylVOICI",
@@ -255,7 +245,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 229,
+   "like_count": 235,
    "view_count": null
   }
  ],
@@ -419,7 +409,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    "streams_analyzed": 3,
    "streams_missed": 1,

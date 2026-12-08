@@ -3,15 +3,15 @@
  "channel_id": "UC7Xglp1fske9zmRe7Oj8YyA",
  "handle": "@rikosolari",
  "subscribers": 73300,
- "fetched_at": "2026-12-08 06:30",
- "generated_at": "2026-12-08 06:30",
+ "fetched_at": "2026-12-09 06:35",
+ "generated_at": "2026-12-09 06:35",
  "period": {
-  "from": "2026-11-08 06:30",
-  "to": "2026-12-08 06:30",
+  "from": "2026-11-09 06:35",
+  "to": "2026-12-09 06:35",
   "days": 30
  },
  "streams_analyzed": 9,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 580,
  "members_confirmed": 81,
  "member_classes": {
@@ -179,7 +179,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "VduUBs1n9Dw",
+   "start": "2026-12-08 00:00",
+   "title": "【APEX LEGENDS】diamond shenanigans【#VSPOEN #RikoSolari】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 612,
+   "view_count": 14823
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -372,10 +385,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    "streams_analyzed": 4,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 330,
    "members_confirmed": 53,
    "member_classes": {

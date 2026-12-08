@@ -3,11 +3,11 @@
  "channel_id": "UCyVypf7vg9KqoDiXkDIvetg",
  "handle": "@mishiomolf",
  "subscribers": 49200,
- "fetched_at": "2026-12-08 06:35",
- "generated_at": "2026-12-08 06:35",
+ "fetched_at": "2026-12-09 06:41",
+ "generated_at": "2026-12-09 06:42",
  "period": {
-  "from": "2026-11-08 06:35",
-  "to": "2026-12-08 06:35",
+  "from": "2026-11-09 06:41",
+  "to": "2026-12-09 06:41",
   "days": 30
  },
  "streams_analyzed": 16,
@@ -284,18 +284,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Hlpm3vUtsDg",
-   "start": "2026-11-08 20:00",
-   "title": "【メン限】またまたおやすみ！の前におしゃべりする～【海汐もるふ/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 106,
-   "view_count": null
-  },
-  {
    "video_id": "fDL6WkGRoY0",
    "start": "2026-11-14 23:03",
    "title": "【メン限】深夜にちょっとおはなし♡【海汐もるふ/Varium】",
@@ -316,7 +304,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 115,
+   "like_count": 117,
    "view_count": null
   },
   {
@@ -340,22 +328,24 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 77,
+   "like_count": 80,
+   "view_count": null
+  },
+  {
+   "video_id": "7NmhPDSlCQ0",
+   "start": "2026-12-08 19:59",
+   "title": "【メン限】風邪治りかけのおしゃべり【海汐もるふ/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 76,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Hlpm3vUtsDg",
-   "start": "2026-11-08 20:00",
-   "title": "【メン限】またまたおやすみ！の前におしゃべりする～【海汐もるふ/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 106,
-   "view_count": null
-  },
-  {
    "video_id": "fDL6WkGRoY0",
    "start": "2026-11-14 23:03",
    "title": "【メン限】深夜にちょっとおはなし♡【海汐もるふ/Varium】",
@@ -372,7 +362,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 115,
+   "like_count": 117,
    "view_count": null
   },
   {
@@ -392,7 +382,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 77,
+   "like_count": 80,
+   "view_count": null
+  },
+  {
+   "video_id": "7NmhPDSlCQ0",
+   "start": "2026-12-08 19:59",
+   "title": "【メン限】風邪治りかけのおしゃべり【海汐もるふ/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 76,
    "view_count": null
   }
  ],
@@ -624,10 +624,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
    "streams_analyzed": 4,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 189,
    "members_confirmed": 276,
    "member_classes": {

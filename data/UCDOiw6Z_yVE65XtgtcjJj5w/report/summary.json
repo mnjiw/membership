@@ -3,19 +3,19 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42600,
- "fetched_at": "2026-12-08 06:35",
- "generated_at": "2026-12-08 06:36",
+ "fetched_at": "2026-12-09 06:42",
+ "generated_at": "2026-12-09 06:43",
  "period": {
-  "from": "2026-11-08 06:35",
-  "to": "2026-12-08 06:35",
+  "from": "2026-11-09 06:42",
+  "to": "2026-12-09 06:42",
   "days": 30
  },
  "streams_analyzed": 28,
  "streams_missed": 5,
- "unique_chatters": 2017,
- "members_confirmed": 408,
+ "unique_chatters": 2053,
+ "members_confirmed": 398,
  "member_classes": {
-  "unknown": 349,
+  "unknown": 339,
   "known": 17,
   "gift": 42
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 47
+   "members": 44
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 95
+   "members": 90
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 140
+   "members": 138
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 17,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 349.0,
-   "estimated_members": 366.0,
+   "allocated_unknown": 339.0,
+   "estimated_members": 356.0,
    "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 114125
+   "monthly_net_estimated": 111007
   },
   {
    "tier": "花束ちゃま",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 114125,
-  "monthly_est": 114125,
+  "monthly_low": 111007,
+  "monthly_est": 111007,
   "gift_once": 31494,
-  "total_low": 145619,
-  "total_est": 145619,
-  "paying_members": 366,
+  "total_low": 142501,
+  "total_est": 142501,
+  "paying_members": 356,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "BSaHPlP7dAo",
-   "start": "2026-11-08 16:59",
-   "title": "#最終回 【Bloodborne】vsゲールマン！パリィで倒します！！！倒すまで終わりません！！！【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 162,
-   "member_chatters": 90,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "-0T8x3R0fYs",
    "start": "2026-11-09 17:01",
@@ -393,6 +383,16 @@
    "kind": "配信",
    "chatters": 239,
    "member_chatters": 125,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "EO-LqVSkVzE",
+   "start": "2026-12-08 16:56",
+   "title": "【FF8】最強オメガウェポンを倒します！！【兎ノ花ののち/Varium】",
+   "kind": "配信",
+   "chatters": 415,
+   "member_chatters": 110,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -727,21 +727,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 1,
-   "unique_chatters": 838,
-   "members_confirmed": 212,
+   "unique_chatters": 977,
+   "members_confirmed": 218,
    "member_classes": {
-    "unknown": 206,
+    "unknown": 212,
     "known": 6
    },
-   "long_term_members": 112,
+   "long_term_members": 113,
    "badges": [
     {
      "months": 0,
-     "members": 11
+     "members": 14
     },
     {
      "months": 1,
@@ -749,15 +749,15 @@
     },
     {
      "months": 2,
-     "members": 33
+     "members": 34
     },
     {
      "months": 6,
-     "members": 40
+     "members": 41
     },
     {
      "months": 12,
-     "members": 112
+     "members": 113
     }
    ],
    "events": {
@@ -771,7 +771,7 @@
      "tier": "花束ちゃん",
      "price": 490,
      "confirmed_members": 6,
-     "estimated_members": 212.0
+     "estimated_members": 218.0
     },
     {
      "tier": "花束ちゃま",
@@ -793,11 +793,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 66105,
-    "monthly_est": 66105,
+    "monthly_low": 67976,
+    "monthly_est": 67976,
     "gift_once": 0
    },
-   "avg_member_chatters": 120.4,
+   "avg_member_chatters": 118.7,
    "partial": true,
    "finalized": false
   }

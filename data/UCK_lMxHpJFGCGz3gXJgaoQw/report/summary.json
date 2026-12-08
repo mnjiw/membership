@@ -3,42 +3,42 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27800,
- "fetched_at": "2026-12-08 06:31",
- "generated_at": "2026-12-08 06:32",
+ "fetched_at": "2026-12-09 06:37",
+ "generated_at": "2026-12-09 06:37",
  "period": {
-  "from": "2026-11-08 06:31",
-  "to": "2026-12-08 06:31",
+  "from": "2026-11-09 06:37",
+  "to": "2026-12-09 06:37",
   "days": 30
  },
  "streams_analyzed": 26,
- "streams_missed": 2,
- "unique_chatters": 346,
- "members_confirmed": 121,
+ "streams_missed": 3,
+ "unique_chatters": 344,
+ "members_confirmed": 119,
  "member_classes": {
-  "unknown": 57,
   "known": 8,
-  "gift": 56
+  "unknown": 56,
+  "gift": 55
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 65
+   "members": 64
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 5
+   "members": 6
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 7
+   "members": 6
   },
   {
    "months": 12,
@@ -55,9 +55,9 @@
   "new_members": 0,
   "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 7,
-  "gifted_total": 56,
-  "gift_redemptions": 56
+  "gift_purchases": 6,
+  "gifted_total": 55,
+  "gift_redemptions": 55
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 57.0,
-   "estimated_members": 65.0,
+   "allocated_unknown": 56.0,
+   "estimated_members": 64.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 20268
+   "monthly_net_estimated": 19956
   }
  ],
  "revenue": {
-  "monthly_low": 20268,
-  "monthly_est": 20268,
-  "gift_once": 17462,
-  "total_low": 37730,
-  "total_est": 37730,
-  "paying_members": 65,
+  "monthly_low": 19956,
+  "monthly_est": 19956,
+  "gift_once": 17150,
+  "total_low": 37106,
+  "total_est": 37106,
+  "paying_members": 64,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "TF2_icHojSI",
-   "start": "2026-11-08 19:48",
-   "title": "*❅ GTA5 #ガチグラ2┊まずは分隊に属したい。DAY2〖 雪芽るみ┊すぺしゃりて 〗",
-   "kind": "配信",
-   "chatters": 42,
-   "member_chatters": 17,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "1h3vVCRaH34",
    "start": "2026-11-09 19:45",
@@ -347,6 +337,16 @@
    "member_chatters": 16,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "_fyIYhXW-qU",
+   "start": "2026-12-08 21:49",
+   "title": "*❅ GTA5 #リライフ┊職業体験。2日目〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "配信",
+   "chatters": 37,
+   "member_chatters": 10,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -373,6 +373,18 @@
    "members_level": "",
    "like_count": 329,
    "view_count": 7199
+  },
+  {
+   "video_id": "kGGfd2o_aiU",
+   "start": "2026-12-08 00:00",
+   "title": "【#SURGETOWN】初心者なのに運転も打ち合いも想像以上に強すぎる【切り抜き/雪芽るみ/GTA5】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 83,
+   "view_count": 3249
   }
  ],
  "members_only_content": [
@@ -579,15 +591,15 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
    },
-   "streams_analyzed": 6,
-   "streams_missed": 1,
-   "unique_chatters": 168,
-   "members_confirmed": 25,
+   "streams_analyzed": 7,
+   "streams_missed": 2,
+   "unique_chatters": 178,
+   "members_confirmed": 26,
    "member_classes": {
     "unknown": 19,
-    "known": 6
+    "known": 7
    },
    "long_term_members": 10,
    "badges": [
@@ -597,7 +609,7 @@
     },
     {
      "months": 1,
-     "members": 1
+     "members": 2
     },
     {
      "months": 2,
@@ -626,16 +638,16 @@
     {
      "tier": "ゆきめにめろめろ",
      "price": 490,
-     "confirmed_members": 6,
-     "estimated_members": 25.0
+     "confirmed_members": 7,
+     "estimated_members": 26.0
     }
    ],
    "revenue": {
-    "monthly_low": 7795,
-    "monthly_est": 7795,
+    "monthly_low": 8107,
+    "monthly_est": 8107,
     "gift_once": 0
    },
-   "avg_member_chatters": 10.7,
+   "avg_member_chatters": 10.6,
    "partial": true,
    "finalized": false
   }
