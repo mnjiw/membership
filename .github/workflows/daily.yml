@@ -48,7 +48,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340   # 上限は 6 時間 (360 分)。commit の時間を残す
     steps:
+      # ref を指定しないと、起動した時点の版を取り出す。前の実行の終わりを待っていた実行は、
+      # 前の実行が push した分を持たずに始まり、最後の push で食い違って失敗する (12/4 に発生)。
+      # main を指定して、始まった時点の最新を取り出す
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
