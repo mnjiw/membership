@@ -3,27 +3,22 @@
  "channel_id": "UC2hc-00y-MSR6eYA4eQ4tjQ",
  "handle": "@Rene_Ryugasaki",
  "subscribers": 250000,
- "fetched_at": "2026-12-09 06:32",
- "generated_at": "2026-12-09 06:33",
+ "fetched_at": "2026-12-10 06:27",
+ "generated_at": "2026-12-10 06:28",
  "period": {
-  "from": "2026-11-09 06:32",
-  "to": "2026-12-09 06:32",
+  "from": "2026-11-10 06:27",
+  "to": "2026-12-10 06:27",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 1307,
- "members_confirmed": 151,
+ "unique_chatters": 1322,
+ "members_confirmed": 150,
  "member_classes": {
   "unknown": 137,
-  "known": 14
+  "known": 13
  },
  "badges": [
-  {
-   "months": 0,
-   "label": "新規(1ヶ月未満)",
-   "members": 2
-  },
   {
    "months": 1,
    "label": "1ヶ月",
@@ -42,17 +37,17 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 33
+   "members": 32
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 31
+   "members": 32
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 59
+   "members": 60
   }
  ],
  "events": {
@@ -69,21 +64,21 @@
    "tier": "きりん組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 14,
+   "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 137.0,
-   "estimated_members": 151.0,
-   "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 47085
+   "estimated_members": 150.0,
+   "monthly_net_confirmed": 4054,
+   "monthly_net_estimated": 46773
   }
  ],
  "revenue": {
-  "monthly_low": 47085,
-  "monthly_est": 47085,
+  "monthly_low": 46773,
+  "monthly_est": 46773,
   "gift_once": 0,
-  "total_low": 47085,
-  "total_est": 47085,
-  "paying_members": 151,
+  "total_low": 46773,
+  "total_est": 46773,
+  "paying_members": 150,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QogXIg_70ZE",
-   "start": "2026-11-09 14:00",
-   "title": "【FF9】完全初見でプレイする「ファイナルファンタジーⅨ | FINAL FANTASY Ⅸ」#6【龍ヶ崎リン / ななしいんく】",
-   "kind": "配信",
-   "chatters": 135,
-   "member_chatters": 24,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "9RuNEx3oN1o",
    "start": "2026-11-13 23:00",
@@ -249,6 +234,16 @@
    "kind": "配信",
    "chatters": 251,
    "member_chatters": 28,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "b7jF5basPnA",
+   "start": "2026-12-09 16:00",
+   "title": "【ドラクエV】人生初のドラクエ「ドラゴンクエスト5 天空の花嫁」初見実況プレイ #5【龍ヶ崎リン / ななしいんく】",
+   "kind": "配信",
+   "chatters": 254,
+   "member_chatters": 31,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -457,25 +452,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 494,
-   "members_confirmed": 51,
+   "unique_chatters": 554,
+   "members_confirmed": 55,
    "member_classes": {
-    "unknown": 45,
-    "known": 6
+    "unknown": 48,
+    "known": 7
    },
-   "long_term_members": 45,
+   "long_term_members": 49,
    "badges": [
     {
-     "months": 0,
-     "members": 1
-    },
-    {
      "months": 1,
-     "members": 1
+     "members": 2
     },
     {
      "months": 2,
@@ -491,11 +482,11 @@
     },
     {
      "months": 24,
-     "members": 14
+     "members": 16
     },
     {
      "months": 36,
-     "members": 24
+     "members": 26
     }
    ],
    "events": {
@@ -508,16 +499,16 @@
     {
      "tier": "きりん組",
      "price": 490,
-     "confirmed_members": 6,
-     "estimated_members": 51.0
+     "confirmed_members": 7,
+     "estimated_members": 55.0
     }
    ],
    "revenue": {
-    "monthly_low": 15903,
-    "monthly_est": 15903,
+    "monthly_low": 17150,
+    "monthly_est": 17150,
     "gift_once": 0
    },
-   "avg_member_chatters": 32.7,
+   "avg_member_chatters": 32.2,
    "partial": true,
    "finalized": false
   }

@@ -3,19 +3,19 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20500,
- "fetched_at": "2026-12-09 15:49",
- "generated_at": "2026-12-09 15:49",
+ "fetched_at": "2026-12-10 06:32",
+ "generated_at": "2026-12-10 06:33",
  "period": {
-  "from": "2026-11-09 15:49",
-  "to": "2026-12-09 15:49",
+  "from": "2026-11-10 06:32",
+  "to": "2026-12-10 06:32",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 26,
  "streams_missed": 3,
- "unique_chatters": 815,
- "members_confirmed": 190,
+ "unique_chatters": 824,
+ "members_confirmed": 191,
  "member_classes": {
-  "known": 50,
+  "known": 51,
   "unknown": 126,
   "gift": 14
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 42
+   "members": 43
   },
   {
    "months": 1,
@@ -38,18 +38,18 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 33
+   "members": 32
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 78
+   "members": 79
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 9,
   "rejoins": 1,
-  "milestones": 13,
+  "milestones": 14,
   "gift_purchases": 3,
   "gifted_total": 15,
   "gift_redemptions": 14
@@ -60,21 +60,21 @@
    "tier": "うららの天界",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 50,
+   "confirmed_members": 51,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 126.0,
-   "estimated_members": 176.0,
-   "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 54880
+   "estimated_members": 177.0,
+   "monthly_net_confirmed": 15903,
+   "monthly_net_estimated": 55192
   }
  ],
  "revenue": {
-  "monthly_low": 54880,
-  "monthly_est": 54880,
+  "monthly_low": 55192,
+  "monthly_est": 55192,
   "gift_once": 4677,
-  "total_low": 59557,
-  "total_est": 59557,
-  "paying_members": 176,
+  "total_low": 59869,
+  "total_est": 59869,
+  "paying_members": 177,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -332,6 +332,16 @@
    "member_chatters": 68,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "88nMK20UjQo",
+   "start": "2026-12-09 15:21",
+   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖！＃１９【 あいうらら / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 134,
+   "member_chatters": 69,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -368,7 +378,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 62,
+   "like_count": 67,
    "view_count": null
   }
  ],
@@ -390,7 +400,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 62,
+   "like_count": 67,
    "view_count": null
   }
  ],
@@ -574,22 +584,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 1,
-   "unique_chatters": 284,
-   "members_confirmed": 104,
+   "unique_chatters": 304,
+   "members_confirmed": 110,
    "member_classes": {
-    "unknown": 69,
-    "known": 31,
+    "unknown": 72,
+    "known": 34,
     "gift": 4
    },
-   "long_term_members": 58,
+   "long_term_members": 61,
    "badges": [
     {
      "months": 0,
-     "members": 10
+     "members": 11
     },
     {
      "months": 1,
@@ -597,7 +607,7 @@
     },
     {
      "months": 2,
-     "members": 12
+     "members": 14
     },
     {
      "months": 6,
@@ -605,29 +615,29 @@
     },
     {
      "months": 12,
-     "members": 58
+     "members": 61
     }
    ],
    "events": {
-    "new_members": 2,
+    "new_members": 3,
     "rejoins": 0,
-    "milestones": 1,
+    "milestones": 2,
     "gifted_total": 5
    },
    "tiers": [
     {
      "tier": "うららの天界",
      "price": 490,
-     "confirmed_members": 31,
-     "estimated_members": 100.0
+     "confirmed_members": 34,
+     "estimated_members": 106.0
     }
    ],
    "revenue": {
-    "monthly_low": 31182,
-    "monthly_est": 31182,
+    "monthly_low": 33053,
+    "monthly_est": 33053,
     "gift_once": 1559
    },
-   "avg_member_chatters": 60.5,
+   "avg_member_chatters": 61.7,
    "partial": true,
    "finalized": false
   }

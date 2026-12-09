@@ -3,15 +3,15 @@
  "channel_id": "UCP03XuewcMC2DaSFDJhqJmA",
  "handle": "@HanamaeHaru",
  "subscribers": 46500,
- "fetched_at": "2026-12-09 06:43",
- "generated_at": "2026-12-09 06:44",
+ "fetched_at": "2026-12-10 06:37",
+ "generated_at": "2026-12-10 06:38",
  "period": {
-  "from": "2026-11-09 06:43",
-  "to": "2026-12-09 06:43",
+  "from": "2026-11-10 06:37",
+  "to": "2026-12-10 06:37",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 3,
+ "streams_missed": 4,
  "unique_chatters": 742,
  "members_confirmed": 243,
  "member_classes": {
@@ -336,8 +336,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 151,
+   "like_count": 153,
    "view_count": null
+  },
+  {
+   "video_id": "2d3sMX_MIJY",
+   "start": "2026-12-09 00:00",
+   "title": "診断で「自分専用のホラーゲーム」を作ってみる【花前ハル/REJECT】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 361,
+   "view_count": 3520
   }
  ],
  "members_only_content": [
@@ -368,7 +380,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 151,
+   "like_count": 153,
    "view_count": null
   }
  ],
@@ -556,10 +568,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
    "streams_analyzed": 4,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 346,
    "members_confirmed": 99,
    "member_classes": {

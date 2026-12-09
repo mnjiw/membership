@@ -3,56 +3,56 @@
  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
  "handle": "@KoganeiNiko",
  "subscribers": 676000,
- "fetched_at": "2026-12-09 15:47",
- "generated_at": "2026-12-09 15:47",
+ "fetched_at": "2026-12-10 06:24",
+ "generated_at": "2026-12-10 06:24",
  "period": {
-  "from": "2026-11-09 15:47",
-  "to": "2026-12-09 15:47",
+  "from": "2026-11-10 06:24",
+  "to": "2026-12-10 06:24",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 8,
  "streams_missed": 2,
- "unique_chatters": 4981,
- "members_confirmed": 1076,
+ "unique_chatters": 4306,
+ "members_confirmed": 885,
  "member_classes": {
-  "unknown": 652,
-  "known": 101,
-  "gift": 323
+  "known": 83,
+  "unknown": 558,
+  "gift": 244
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 336
+   "members": 253
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 94
+   "members": 76
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 123
+   "members": 107
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 502
+   "members": 429
   }
  ],
  "events": {
-  "new_members": 7,
-  "rejoins": 9,
-  "milestones": 57,
-  "gift_purchases": 24,
-  "gifted_total": 371,
-  "gift_redemptions": 324
+  "new_members": 3,
+  "rejoins": 6,
+  "milestones": 29,
+  "gift_purchases": 18,
+  "gifted_total": 246,
+  "gift_redemptions": 245
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "ニコ担メン",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 101,
+   "confirmed_members": 83,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 652.0,
-   "estimated_members": 753.0,
-   "monthly_net_confirmed": 31494,
-   "monthly_net_estimated": 234799
+   "allocated_unknown": 558.0,
+   "estimated_members": 641.0,
+   "monthly_net_confirmed": 25881,
+   "monthly_net_estimated": 199875
   }
  ],
  "revenue": {
-  "monthly_low": 234799,
-  "monthly_est": 234799,
-  "gift_once": 115685,
-  "total_low": 350484,
-  "total_est": 350484,
-  "paying_members": 753,
+  "monthly_low": 199875,
+  "monthly_est": 199875,
+  "gift_once": 76707,
+  "total_low": 276583,
+  "total_est": 276583,
+  "paying_members": 641,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "WYg7Qpux_mA",
-   "start": "2026-11-09 17:55",
-   "title": "【 ２周年記念歌枠 】二周年だー！！告知もあるぞー！！【虎金妃笑虎】",
-   "kind": "配信",
-   "chatters": 1245,
-   "member_chatters": 451,
-   "new_members": 3,
-   "gifted_total": 75
-  },
-  {
-   "video_id": "IHm3yvo50Dw",
-   "start": "2026-11-09 19:07",
-   "title": "月光-鬼束ちひろ／虎金妃笑虎(cover)",
-   "kind": "プレミア",
-   "chatters": 492,
-   "member_chatters": 204,
-   "new_members": 1,
-   "gifted_total": 50
-  },
   {
    "video_id": "1Z4o-H557WU",
    "start": "2026-11-14 09:08",
@@ -194,7 +174,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 646,
+   "like_count": 647,
    "view_count": null
   },
   {
@@ -206,8 +186,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 6409,
-   "view_count": 282842
+   "like_count": 6535,
+   "view_count": 292446
   }
  ],
  "members_only_content": [
@@ -218,7 +198,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 646,
+   "like_count": 647,
    "view_count": null
   }
  ],
@@ -412,7 +392,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
    "streams_analyzed": 1,
    "streams_missed": 1,

@@ -3,31 +3,31 @@
  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
  "handle": "@kazamairoha",
  "subscribers": 1150000,
- "fetched_at": "2026-12-09 15:47",
- "generated_at": "2026-12-09 15:47",
+ "fetched_at": "2026-12-10 06:22",
+ "generated_at": "2026-12-10 06:23",
  "period": {
-  "from": "2026-11-09 15:47",
-  "to": "2026-12-09 15:47",
+  "from": "2026-11-10 06:22",
+  "to": "2026-12-10 06:22",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 3,
- "unique_chatters": 11725,
- "members_confirmed": 3047,
+ "unique_chatters": 11895,
+ "members_confirmed": 3037,
  "member_classes": {
-  "known": 1113,
-  "unknown": 1934
+  "known": 1109,
+  "unknown": 1928
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 79
+   "members": 77
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 58
+   "members": 59
   },
   {
    "months": 2,
@@ -37,28 +37,28 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 263
+   "members": 262
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 673
+   "members": 676
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 410
+   "members": 404
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1381
+   "members": 1376
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 21,
-  "milestones": 850,
+  "new_members": 20,
+  "rejoins": 20,
+  "milestones": 843,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,21 +69,21 @@
    "tier": "かざま隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1113,
+   "confirmed_members": 1109,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1934.0,
-   "estimated_members": 3047.0,
-   "monthly_net_confirmed": 347054,
-   "monthly_net_estimated": 950110
+   "allocated_unknown": 1928.0,
+   "estimated_members": 3037.0,
+   "monthly_net_confirmed": 345806,
+   "monthly_net_estimated": 946992
   }
  ],
  "revenue": {
-  "monthly_low": 950110,
-  "monthly_est": 950110,
+  "monthly_low": 946992,
+  "monthly_est": 946992,
   "gift_once": 0,
-  "total_low": 950110,
-  "total_est": 950110,
-  "paying_members": 3047,
+  "total_low": 946992,
+  "total_est": 946992,
+  "paying_members": 3037,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "PMiMH0svbKY",
-   "start": "2026-11-10 00:00",
-   "title": "【VALORANT】再インストールしました(^o^)存在していたはずの記憶をもとにがんばります🔥【風真いろは/ホロライブ】",
-   "kind": "配信",
-   "chatters": 1019,
-   "member_chatters": 654,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "0QHAcaOXA9g",
    "start": "2026-11-12 08:00",
@@ -281,6 +271,16 @@
    "member_chatters": 355,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Lfw_rfj04hw",
+   "start": "2026-12-09 19:00",
+   "title": "【#ホロじゃん】勝ちしか見えないランクマッチ(特大フラグ)【風真いろは/ホロライブ】",
+   "kind": "配信",
+   "chatters": 1340,
+   "member_chatters": 625,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -305,7 +305,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 786,
+   "like_count": 788,
    "view_count": null
   },
   {
@@ -317,7 +317,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 1007,
+   "like_count": 1012,
    "view_count": null
   }
  ],
@@ -339,7 +339,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 786,
+   "like_count": 788,
    "view_count": null
   },
   {
@@ -349,7 +349,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 1007,
+   "like_count": 1012,
    "view_count": null
   }
  ],
@@ -565,49 +565,49 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 1,
-   "unique_chatters": 2865,
-   "members_confirmed": 1307,
+   "unique_chatters": 3531,
+   "members_confirmed": 1450,
    "member_classes": {
-    "unknown": 736,
-    "known": 571
+    "unknown": 837,
+    "known": 613
    },
-   "long_term_members": 1054,
+   "long_term_members": 1175,
    "badges": [
     {
      "months": 0,
-     "members": 25
+     "members": 30
     },
     {
      "months": 1,
-     "members": 29
+     "members": 31
     },
     {
      "months": 2,
-     "members": 79
+     "members": 84
     },
     {
      "months": 6,
-     "members": 120
+     "members": 130
     },
     {
      "months": 12,
-     "members": 302
+     "members": 336
     },
     {
      "months": 24,
-     "members": 171
+     "members": 188
     },
     {
      "months": 36,
-     "members": 581
+     "members": 651
     }
    ],
    "events": {
-    "new_members": 2,
+    "new_members": 3,
     "rejoins": 4,
     "milestones": 17,
     "gifted_total": 0
@@ -616,16 +616,16 @@
     {
      "tier": "かざま隊",
      "price": 490,
-     "confirmed_members": 571,
-     "estimated_members": 1307.0
+     "confirmed_members": 613,
+     "estimated_members": 1450.0
     }
    ],
    "revenue": {
-    "monthly_low": 407546,
-    "monthly_est": 407546,
+    "monthly_low": 452136,
+    "monthly_est": 452136,
     "gift_once": 0
    },
-   "avg_member_chatters": 472.7,
+   "avg_member_chatters": 494.4,
    "partial": true,
    "finalized": false
   }
