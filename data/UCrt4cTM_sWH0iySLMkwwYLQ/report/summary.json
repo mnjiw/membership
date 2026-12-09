@@ -3,15 +3,15 @@
  "channel_id": "UCrt4cTM_sWH0iySLMkwwYLQ",
  "handle": "@Tier_Hebiyoi",
  "subscribers": 96100,
- "fetched_at": "2026-12-09 06:33",
- "generated_at": "2026-12-09 06:33",
+ "fetched_at": "2026-12-09 15:48",
+ "generated_at": "2026-12-09 15:48",
  "period": {
-  "from": "2026-11-09 06:33",
-  "to": "2026-12-09 06:33",
+  "from": "2026-11-09 15:48",
+  "to": "2026-12-09 15:48",
   "days": 30
  },
  "streams_analyzed": 39,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1006,
  "members_confirmed": 141,
  "member_classes": {
@@ -479,7 +479,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "k87jnKabZE4",
+   "start": "2026-12-09 00:00",
+   "title": "【 Lightyear Frontier #最終回 】私が全ての惑星を救います【 蛇宵ティア / ななしいんく 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 334,
+   "view_count": 2845
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -676,7 +689,7 @@
     "to": "2026-12-09"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 485,
    "members_confirmed": 85,
    "member_classes": {

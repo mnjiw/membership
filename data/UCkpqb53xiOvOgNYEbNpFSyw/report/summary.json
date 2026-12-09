@@ -3,20 +3,20 @@
  "channel_id": "UCkpqb53xiOvOgNYEbNpFSyw",
  "handle": "@Canna_Akane",
  "subscribers": 54400,
- "fetched_at": "2026-12-09 06:33",
- "generated_at": "2026-12-09 06:33",
+ "fetched_at": "2026-12-09 15:48",
+ "generated_at": "2026-12-09 15:48",
  "period": {
-  "from": "2026-11-09 06:33",
-  "to": "2026-12-09 06:33",
+  "from": "2026-11-09 15:48",
+  "to": "2026-12-09 15:48",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 337,
- "members_confirmed": 125,
+ "unique_chatters": 347,
+ "members_confirmed": 128,
  "member_classes": {
-  "unknown": 93,
-  "known": 30,
+  "unknown": 95,
+  "known": 31,
   "gift": 2
  },
  "badges": [
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 11
+   "members": 12
   },
   {
    "months": 12,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 46
+   "members": 48
   }
  ],
  "events": {
@@ -75,21 +75,21 @@
    "tier": "茜音色の絆",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 30,
+   "confirmed_members": 31,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 93.0,
-   "estimated_members": 123.0,
-   "monthly_net_confirmed": 9355,
-   "monthly_net_estimated": 38354
+   "allocated_unknown": 95.0,
+   "estimated_members": 126.0,
+   "monthly_net_confirmed": 9666,
+   "monthly_net_estimated": 39289
   }
  ],
  "revenue": {
-  "monthly_low": 38354,
-  "monthly_est": 38354,
+  "monthly_low": 39289,
+  "monthly_est": 39289,
   "gift_once": 624,
-  "total_low": 38977,
-  "total_est": 38977,
-  "paying_members": 123,
+  "total_low": 39913,
+  "total_est": 39913,
+  "paying_members": 126,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -235,6 +235,16 @@
    "kind": "配信",
    "chatters": 81,
    "member_chatters": 46,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "tP_Qw6_DhpA",
+   "start": "2026-12-09 08:00",
+   "title": "【 朝ラジ 】わんもに！～第164回～【茜音カンナ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 83,
+   "member_chatters": 44,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -483,15 +493,15 @@
     "from": "2026-12-01",
     "to": "2026-12-09"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 125,
-   "members_confirmed": 69,
+   "unique_chatters": 164,
+   "members_confirmed": 81,
    "member_classes": {
-    "known": 22,
-    "unknown": 47
+    "known": 24,
+    "unknown": 57
    },
-   "long_term_members": 59,
+   "long_term_members": 68,
    "badges": [
     {
      "months": 0,
@@ -503,27 +513,27 @@
     },
     {
      "months": 2,
-     "members": 1
+     "members": 2
     },
     {
      "months": 6,
-     "members": 6
+     "members": 8
     },
     {
      "months": 12,
-     "members": 5
-    },
-    {
-     "months": 24,
      "members": 6
     },
     {
+     "months": 24,
+     "members": 7
+    },
+    {
      "months": 36,
-     "members": 18
+     "members": 21
     },
     {
      "months": 48,
-     "members": 30
+     "members": 34
     }
    ],
    "events": {
@@ -536,16 +546,16 @@
     {
      "tier": "茜音色の絆",
      "price": 490,
-     "confirmed_members": 22,
-     "estimated_members": 69.0
+     "confirmed_members": 24,
+     "estimated_members": 81.0
     }
    ],
    "revenue": {
-    "monthly_low": 21515,
-    "monthly_est": 21515,
+    "monthly_low": 25257,
+    "monthly_est": 25257,
     "gift_once": 0
    },
-   "avg_member_chatters": 45,
+   "avg_member_chatters": 44.8,
    "partial": true,
    "finalized": false
   }
