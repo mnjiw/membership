@@ -3,19 +3,19 @@
  "channel_id": "UC_4tXjqecqox5Uc05ncxpxg",
  "handle": "@ShiinaYuika",
  "subscribers": 921000,
- "fetched_at": "2026-12-09 05:19",
- "generated_at": "2026-12-09 05:20",
+ "fetched_at": "2026-12-10 05:19",
+ "generated_at": "2026-12-10 05:20",
  "period": {
-  "from": "2026-11-09 05:19",
-  "to": "2026-12-09 05:19",
+  "from": "2026-11-10 05:19",
+  "to": "2026-12-10 05:19",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 2,
- "unique_chatters": 10274,
- "members_confirmed": 1409,
+ "streams_analyzed": 22,
+ "streams_missed": 3,
+ "unique_chatters": 10095,
+ "members_confirmed": 1397,
  "member_classes": {
-  "unknown": 992,
+  "unknown": 980,
   "known": 77,
   "gift": 340
  },
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 63
+   "members": 62
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 62
+   "members": 59
   },
   {
    "months": 12,
@@ -48,26 +48,26 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 117
+   "members": 116
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 136
+   "members": 134
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 96
+   "members": 95
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 445
+   "members": 441
   }
  ],
  "events": {
-  "new_members": 12,
+  "new_members": 11,
   "rejoins": 8,
   "milestones": 36,
   "gift_purchases": 48,
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 77,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 992.0,
-   "estimated_members": 1069.0,
+   "allocated_unknown": 980.0,
+   "estimated_members": 1057.0,
    "monthly_net_confirmed": 24010,
-   "monthly_net_estimated": 333334
+   "monthly_net_estimated": 329592
   }
  ],
  "revenue": {
-  "monthly_low": 333334,
-  "monthly_est": 333334,
+  "monthly_low": 329592,
+  "monthly_est": 329592,
   "gift_once": 128469,
-  "total_low": 461803,
-  "total_est": 461803,
-  "paying_members": 1069,
+  "total_low": 458061,
+  "total_est": 458061,
+  "paying_members": 1057,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "cx6UdUwWkhQ",
-   "start": "2026-11-09 18:03",
-   "title": "【雑談】スプラおつかれさまでした👻【 椎名唯華/にじさんじ】",
-   "kind": "配信",
-   "chatters": 828,
-   "member_chatters": 331,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "USdYbzmUN_4",
    "start": "2026-11-11 19:03",
@@ -344,7 +334,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 233,
+   "like_count": 234,
    "view_count": null
   },
   {
@@ -358,6 +348,18 @@
    "members_level": "",
    "like_count": 223,
    "view_count": null
+  },
+  {
+   "video_id": "SdPrGT-_6U8",
+   "start": "2026-12-09 00:00",
+   "title": "【メン限】雑談👻【にじさんじ/椎名唯華】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 268,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -368,7 +370,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 233,
+   "like_count": 234,
    "view_count": null
   },
   {
@@ -379,6 +381,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 223,
+   "view_count": null
+  },
+  {
+   "video_id": "SdPrGT-_6U8",
+   "start": "2026-12-09 00:00",
+   "title": "【メン限】雑談👻【にじさんじ/椎名唯華】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 268,
    "view_count": null
   }
  ],
@@ -621,10 +633,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
    "streams_analyzed": 8,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2770,
    "members_confirmed": 618,
    "member_classes": {

@@ -3,16 +3,16 @@
  "channel_id": "UCeK9HFcRZoTrvqcUCtccMoQ",
  "handle": "@ShibuyaHajime",
  "subscribers": 161000,
- "fetched_at": "2026-12-09 05:18",
- "generated_at": "2026-12-09 05:18",
+ "fetched_at": "2026-12-10 05:18",
+ "generated_at": "2026-12-10 05:18",
  "period": {
-  "from": "2026-11-09 05:18",
-  "to": "2026-12-09 05:18",
+  "from": "2026-11-10 05:18",
+  "to": "2026-12-10 05:18",
   "days": 30
  },
- "streams_analyzed": 16,
- "streams_missed": 0,
- "unique_chatters": 279,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 274,
  "members_confirmed": 57,
  "member_classes": {
   "unknown": 57
@@ -50,8 +50,8 @@
   }
  ],
  "events": {
-  "new_members": 4,
-  "rejoins": 2,
+  "new_members": 3,
+  "rejoins": 1,
   "milestones": 9,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -86,16 +86,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "oLTirp9LC7g",
-   "start": "2026-11-10 00:00",
-   "title": "【LoL】お誕生日さんにお勧めされたので森でランク。【にじさんじ/渋谷ハジメ】",
-   "kind": "配信",
-   "chatters": 27,
-   "member_chatters": 17,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "EQm8m05h4-Y",
    "start": "2026-11-12 23:06",
@@ -247,7 +237,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "7rbSx3CjvYs",
+   "start": "2026-12-10 01:16",
+   "title": "【遊戯王マスターデュエル】三幻魔でDCに挑戦！【にじさんじ/渋谷ハジメ】",
+   "kind": "live",
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 98,
+   "view_count": 1652
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -446,10 +449,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 57,
    "members_confirmed": 32,
    "member_classes": {

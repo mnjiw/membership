@@ -3,11 +3,11 @@
  "channel_id": "UClS6k3w1sPwlVFqK3-yID5A",
  "handle": "@RyuHari",
  "subscribers": 45200,
- "fetched_at": "2026-12-09 05:27",
- "generated_at": "2026-12-09 05:27",
+ "fetched_at": "2026-12-10 05:28",
+ "generated_at": "2026-12-10 05:28",
  "period": {
-  "from": "2026-11-09 05:27",
-  "to": "2026-12-09 05:27",
+  "from": "2026-11-10 05:28",
+  "to": "2026-12-10 05:28",
   "days": 30
  },
  "streams_analyzed": 10,
@@ -177,30 +177,19 @@
  ],
  "missed_streams": [
   {
-   "video_id": "8qNFMYLe-6w",
-   "start": "2026-11-09 22:01",
-   "title": "さむいっす",
+   "video_id": "NphSgsVhrqc",
+   "start": "2026-12-09 00:00",
+   "title": "ざつだん",
    "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
+   "members_only": false,
    "members_level": "",
-   "like_count": 27,
-   "view_count": null
+   "like_count": 152,
+   "view_count": 1364
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "8qNFMYLe-6w",
-   "start": "2026-11-09 22:01",
-   "title": "さむいっす",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 27,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",

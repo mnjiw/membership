@@ -3,19 +3,19 @@
  "channel_id": "UCo2N7C-Z91waaR6lF3LL_jw",
  "handle": "@KaidaHaru",
  "subscribers": 745000,
- "fetched_at": "2026-12-09 05:24",
- "generated_at": "2026-12-09 05:24",
+ "fetched_at": "2026-12-10 05:25",
+ "generated_at": "2026-12-10 05:26",
  "period": {
-  "from": "2026-11-09 05:24",
-  "to": "2026-12-09 05:24",
+  "from": "2026-11-10 05:25",
+  "to": "2026-12-10 05:25",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 4495,
- "members_confirmed": 2521,
+ "unique_chatters": 4538,
+ "members_confirmed": 2532,
  "member_classes": {
-  "unknown": 2423,
+  "unknown": 2434,
   "known": 98
  },
  "badges": [
@@ -32,22 +32,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 234
+   "members": 233
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 297
+   "members": 300
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 632
+   "members": 634
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 366
+   "members": 371
   },
   {
    "months": 36,
@@ -57,7 +57,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 575
+   "members": 577
   }
  ],
  "events": {
@@ -76,10 +76,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 54,
    "share_of_confirmed_pct": 55.1,
-   "allocated_unknown": 1335.1,
-   "estimated_members": 1389.1,
+   "allocated_unknown": 1341.2,
+   "estimated_members": 1395.2,
    "monthly_net_confirmed": 16838,
-   "monthly_net_estimated": 433154
+   "monthly_net_estimated": 435044
   },
   {
    "tier": "見習い助手コース",
@@ -87,19 +87,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 44,
    "share_of_confirmed_pct": 44.9,
-   "allocated_unknown": 1087.9,
-   "estimated_members": 1131.9,
+   "allocated_unknown": 1092.8,
+   "estimated_members": 1136.8,
    "monthly_net_confirmed": 33320,
-   "monthly_net_estimated": 857140
+   "monthly_net_estimated": 860880
   }
  ],
  "revenue": {
-  "monthly_low": 805694,
-  "monthly_est": 1290294,
+  "monthly_low": 809124,
+  "monthly_est": 1295924,
   "gift_once": 0,
-  "total_low": 805694,
-  "total_est": 1290294,
-  "paying_members": 2521,
+  "total_low": 809124,
+  "total_est": 1295924,
+  "paying_members": 2532,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -266,6 +266,16 @@
    "chatters": 1062,
    "member_chatters": 886,
    "new_members": 2,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "xEoTYGCoag0",
+   "start": "2026-12-09 00:00",
+   "title": "【アズールプロミリア】探索しながらストーリー進めるぞ！【甲斐田晴/にじさんじ】",
+   "kind": "配信",
+   "chatters": 784,
+   "member_chatters": 667,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -537,17 +547,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 2276,
-   "members_confirmed": 1585,
+   "unique_chatters": 2346,
+   "members_confirmed": 1611,
    "member_classes": {
-    "unknown": 1529,
+    "unknown": 1555,
     "known": 56
    },
-   "long_term_members": 1226,
+   "long_term_members": 1246,
    "badges": [
     {
      "months": 0,
@@ -559,27 +569,27 @@
     },
     {
      "months": 2,
-     "members": 123
+     "members": 124
     },
     {
      "months": 6,
-     "members": 172
+     "members": 177
     },
     {
      "months": 12,
-     "members": 386
+     "members": 390
     },
     {
      "months": 24,
-     "members": 254
+     "members": 259
     },
     {
      "months": 36,
-     "members": 204
+     "members": 207
     },
     {
      "months": 48,
-     "members": 382
+     "members": 390
     }
    ],
    "events": {
@@ -593,21 +603,21 @@
      "tier": "研修助手コース",
      "price": 490,
      "confirmed_members": 30,
-     "estimated_members": 849.1
+     "estimated_members": 863.0
     },
     {
      "tier": "見習い助手コース",
      "price": 1190,
      "confirmed_members": 26,
-     "estimated_members": 735.9
+     "estimated_members": 748.0
     }
    ],
    "revenue": {
-    "monthly_low": 505814,
-    "monthly_est": 822039,
+    "monthly_low": 513921,
+    "monthly_est": 835523,
     "gift_once": 0
    },
-   "avg_member_chatters": 781.3,
+   "avg_member_chatters": 765,
    "partial": true,
    "finalized": false
   }

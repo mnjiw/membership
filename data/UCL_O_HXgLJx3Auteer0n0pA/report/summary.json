@@ -3,26 +3,26 @@
  "channel_id": "UCL_O_HXgLJx3Auteer0n0pA",
  "handle": "@SuoSango",
  "subscribers": 682000,
- "fetched_at": "2026-12-09 05:24",
- "generated_at": "2026-12-09 05:25",
+ "fetched_at": "2026-12-10 05:25",
+ "generated_at": "2026-12-10 05:26",
  "period": {
-  "from": "2026-11-09 05:24",
-  "to": "2026-12-09 05:24",
+  "from": "2026-11-10 05:25",
+  "to": "2026-12-10 05:25",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 9,
  "streams_missed": 5,
- "unique_chatters": 1669,
- "members_confirmed": 314,
+ "unique_chatters": 1566,
+ "members_confirmed": 296,
  "member_classes": {
-  "unknown": 280,
-  "known": 34
+  "known": 34,
+  "unknown": 262
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 13
+   "members": 11
   },
   {
    "months": 1,
@@ -32,22 +32,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 17
+   "members": 14
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 37
+   "members": 33
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 60
+   "members": 57
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 184
+   "members": 178
   }
  ],
  "events": {
@@ -66,10 +66,10 @@
    "net_per_member": 248.2,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 14.7,
-   "allocated_unknown": 41.2,
-   "estimated_members": 46.2,
+   "allocated_unknown": 38.5,
+   "estimated_members": 43.5,
    "monthly_net_confirmed": 1241,
-   "monthly_net_estimated": 11460
+   "monthly_net_estimated": 10803
   },
   {
    "tier": "どすふぁんご",
@@ -77,10 +77,10 @@
    "net_per_member": 439.1,
    "confirmed_members": 24,
    "share_of_confirmed_pct": 70.6,
-   "allocated_unknown": 197.6,
-   "estimated_members": 221.6,
+   "allocated_unknown": 184.9,
+   "estimated_members": 208.9,
    "monthly_net_confirmed": 10538,
-   "monthly_net_estimated": 97323
+   "monthly_net_estimated": 91744
   },
   {
    "tier": "ファ～♪ンゴ",
@@ -88,19 +88,19 @@
    "net_per_member": 2602.7,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 14.7,
-   "allocated_unknown": 41.2,
-   "estimated_members": 46.2,
+   "allocated_unknown": 38.5,
+   "estimated_members": 43.5,
    "monthly_net_confirmed": 13014,
-   "monthly_net_estimated": 120185
+   "monthly_net_estimated": 113295
   }
  ],
  "revenue": {
-  "monthly_low": 94284,
-  "monthly_est": 228968,
+  "monthly_low": 89816,
+  "monthly_est": 215843,
   "gift_once": 0,
-  "total_low": 94284,
-  "total_est": 228968,
-  "paying_members": 314,
+  "total_low": 89816,
+  "total_est": 215843,
+  "paying_members": 296,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -109,16 +109,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "8GtbuaL0y_8",
-   "start": "2026-11-09 23:31",
-   "title": "【おつかれさんご】ゆるゆる定期雑談！第193回！USJのサンクチュアリ【周央サンゴ】",
-   "kind": "配信",
-   "chatters": 263,
-   "member_chatters": 99,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Sn58XLHtRDc",
    "start": "2026-11-15 23:16",
@@ -220,7 +210,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "どすふぁんご",
-   "like_count": 125,
+   "like_count": 126,
    "view_count": null
   },
   {
@@ -268,7 +258,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "どすふぁんご",
-   "like_count": 120,
+   "like_count": 122,
    "view_count": null
   }
  ],
@@ -280,7 +270,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "どすふぁんご",
-   "like_count": 125,
+   "like_count": 126,
    "view_count": null
   },
   {
@@ -320,7 +310,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "どすふぁんご",
-   "like_count": 120,
+   "like_count": 122,
    "view_count": null
   }
  ],
@@ -560,7 +550,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
    "streams_analyzed": 2,
    "streams_missed": 1,

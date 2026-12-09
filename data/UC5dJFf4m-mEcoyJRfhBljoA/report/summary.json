@@ -3,56 +3,56 @@
  "channel_id": "UC5dJFf4m-mEcoyJRfhBljoA",
  "handle": "@SeraphDazzlegarden",
  "subscribers": 432000,
- "fetched_at": "2026-12-09 05:26",
- "generated_at": "2026-12-09 05:26",
+ "fetched_at": "2026-12-10 05:27",
+ "generated_at": "2026-12-10 05:28",
  "period": {
-  "from": "2026-11-09 05:26",
-  "to": "2026-12-09 05:26",
+  "from": "2026-11-10 05:27",
+  "to": "2026-12-10 05:27",
   "days": 30
  },
- "streams_analyzed": 28,
+ "streams_analyzed": 27,
  "streams_missed": 1,
- "unique_chatters": 2951,
- "members_confirmed": 1327,
+ "unique_chatters": 2720,
+ "members_confirmed": 1230,
  "member_classes": {
-  "known": 205,
-  "unknown": 1086,
-  "gift": 36
+  "unknown": 1033,
+  "known": 196,
+  "gift": 1
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 117
+   "members": 77
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 60
+   "members": 53
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 152
+   "members": 142
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 199
+   "members": 195
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 799
+   "members": 763
   }
  ],
  "events": {
-  "new_members": 44,
+  "new_members": 39,
   "rejoins": 15,
-  "milestones": 60,
-  "gift_purchases": 5,
-  "gifted_total": 41,
-  "gift_redemptions": 36
+  "milestones": 59,
+  "gift_purchases": 2,
+  "gifted_total": 6,
+  "gift_redemptions": 1
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,32 +60,32 @@
    "tier": "アシスタントエージェント",
    "price": 140,
    "net_per_member": 89.1,
-   "confirmed_members": 20,
-   "share_of_confirmed_pct": 9.8,
-   "allocated_unknown": 106.0,
-   "estimated_members": 126.0,
-   "monthly_net_confirmed": 1782,
-   "monthly_net_estimated": 11221
+   "confirmed_members": 18,
+   "share_of_confirmed_pct": 9.2,
+   "allocated_unknown": 94.9,
+   "estimated_members": 112.9,
+   "monthly_net_confirmed": 1604,
+   "monthly_net_estimated": 10055
   },
   {
    "tier": "バディエージェント",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 185,
-   "share_of_confirmed_pct": 90.2,
-   "allocated_unknown": 980.0,
-   "estimated_members": 1165.0,
-   "monthly_net_confirmed": 57686,
-   "monthly_net_estimated": 363283
+   "confirmed_members": 178,
+   "share_of_confirmed_pct": 90.8,
+   "allocated_unknown": 938.1,
+   "estimated_members": 1116.1,
+   "monthly_net_confirmed": 55504,
+   "monthly_net_estimated": 348030
   }
  ],
  "revenue": {
-  "monthly_low": 156221,
-  "monthly_est": 374505,
-  "gift_once": 3653,
-  "total_low": 159874,
-  "total_est": 378157,
-  "paying_members": 1291,
+  "monthly_low": 149138,
+  "monthly_est": 358086,
+  "gift_once": 535,
+  "total_low": 149673,
+  "total_est": 358620,
+  "paying_members": 1229,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,26 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zu2rpHfrEpc",
-   "start": "2026-11-09 20:02",
-   "title": "【山手線一周】夜→朝の東京を歩いて一周してみた！【セラフ・ダズルガーデン/にじさんじ】",
-   "kind": "プレミア",
-   "chatters": 623,
-   "member_chatters": 382,
-   "new_members": 1,
-   "gifted_total": 30
-  },
-  {
-   "video_id": "MjA9clELwb4",
-   "start": "2026-11-09 23:13",
-   "title": "【雑談】イカ祭りが終わり、テレビ出演が終わり、動画投稿が終わり、機材を少し変えた男のちょい雑談【セラフ・ダズルガーデン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 456,
-   "member_chatters": 358,
-   "new_members": 5,
-   "gifted_total": 5
-  },
   {
    "video_id": "hbg32vtC8_w",
    "start": "2026-11-10 19:01",
@@ -373,6 +353,16 @@
    "member_chatters": 262,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "jLCfKKh8vmw",
+   "start": "2026-12-09 00:00",
+   "title": "【 ウィズジェネレーション 】完全初見！新時代のクイズアクションRPGをプレイするぞ！【セラフ・ダズルガーデン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 328,
+   "member_chatters": 259,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -385,7 +375,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "バディエージェント",
-   "like_count": 359,
+   "like_count": 360,
    "view_count": null
   }
  ],
@@ -397,7 +387,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "バディエージェント",
-   "like_count": 359,
+   "like_count": 360,
    "view_count": null
   }
  ],
@@ -610,17 +600,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 991,
-   "members_confirmed": 663,
+   "unique_chatters": 1062,
+   "members_confirmed": 694,
    "member_classes": {
-    "known": 110,
-    "unknown": 553
+    "known": 113,
+    "unknown": 581
    },
-   "long_term_members": 412,
+   "long_term_members": 432,
    "badges": [
     {
      "months": 0,
@@ -628,23 +618,23 @@
     },
     {
      "months": 1,
-     "members": 32
+     "members": 30
     },
     {
      "months": 2,
-     "members": 75
+     "members": 80
     },
     {
      "months": 6,
-     "members": 104
+     "members": 112
     },
     {
      "months": 12,
-     "members": 412
+     "members": 432
     }
    ],
    "events": {
-    "new_members": 4,
+    "new_members": 5,
     "rejoins": 2,
     "milestones": 17,
     "gifted_total": 0
@@ -653,22 +643,22 @@
     {
      "tier": "アシスタントエージェント",
      "price": 140,
-     "confirmed_members": 9,
-     "estimated_members": 54.2
+     "confirmed_members": 10,
+     "estimated_members": 61.4
     },
     {
      "tier": "バディエージェント",
      "price": 490,
-     "confirmed_members": 101,
-     "estimated_members": 608.8
+     "confirmed_members": 103,
+     "estimated_members": 632.6
     }
    ],
    "revenue": {
-    "monthly_low": 81563,
-    "monthly_est": 194654,
+    "monthly_low": 84770,
+    "monthly_est": 202723,
     "gift_once": 0
    },
-   "avg_member_chatters": 314.2,
+   "avg_member_chatters": 303.2,
    "partial": true,
    "finalized": false
   }

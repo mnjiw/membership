@@ -3,82 +3,82 @@
  "channel_id": "UCPvGypSgfDkVe7JG2KygK7A",
  "handle": "@RindouMikoto",
  "subscribers": 595000,
- "fetched_at": "2026-12-09 05:20",
- "generated_at": "2026-12-09 05:20",
+ "fetched_at": "2026-12-10 05:21",
+ "generated_at": "2026-12-10 05:21",
  "period": {
-  "from": "2026-11-09 05:20",
-  "to": "2026-12-09 05:20",
+  "from": "2026-11-10 05:21",
+  "to": "2026-12-10 05:21",
   "days": 30
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 3,
  "streams_missed": 1,
- "unique_chatters": 465,
- "members_confirmed": 166,
+ "unique_chatters": 266,
+ "members_confirmed": 104,
  "member_classes": {
-  "known": 67,
-  "unknown": 99
+  "known": 53,
+  "unknown": 51
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 10
+   "members": 6
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 5
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 7
+   "members": 5
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 7
+   "members": 6
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 20
+   "members": 15
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 20
+   "members": 13
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 15
+   "members": 9
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 20
+   "members": 8
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 18
+   "members": 11
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 23
+   "members": 16
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 21
+   "members": 12
   }
  ],
  "events": {
-  "new_members": 8,
-  "rejoins": 9,
-  "milestones": 7,
+  "new_members": 5,
+  "rejoins": 8,
+  "milestones": 1,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -89,32 +89,32 @@
    "tier": "鬼の居る間",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 13,
-   "share_of_confirmed_pct": 19.4,
-   "allocated_unknown": 19.2,
-   "estimated_members": 32.2,
-   "monthly_net_confirmed": 4054,
-   "monthly_net_estimated": 10043
+   "confirmed_members": 8,
+   "share_of_confirmed_pct": 15.1,
+   "allocated_unknown": 7.7,
+   "estimated_members": 15.7,
+   "monthly_net_confirmed": 2495,
+   "monthly_net_estimated": 4895
   },
   {
    "tier": "鬼に癒されたい者の集い",
    "price": 2790,
    "net_per_member": 1775.5,
-   "confirmed_members": 54,
-   "share_of_confirmed_pct": 80.6,
-   "allocated_unknown": 79.8,
-   "estimated_members": 133.8,
-   "monthly_net_confirmed": 95875,
-   "monthly_net_estimated": 237540
+   "confirmed_members": 45,
+   "share_of_confirmed_pct": 84.9,
+   "allocated_unknown": 43.3,
+   "estimated_members": 88.3,
+   "monthly_net_confirmed": 79895,
+   "monthly_net_estimated": 156776
   }
  ],
  "revenue": {
-  "monthly_low": 130798,
-  "monthly_est": 247583,
+  "monthly_low": 98293,
+  "monthly_est": 161671,
   "gift_once": 0,
-  "total_low": 130798,
-  "total_est": 247583,
-  "paying_members": 166,
+  "total_low": 98293,
+  "total_est": 161671,
+  "paying_members": 104,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -123,16 +123,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "RgW7s9O000M",
-   "start": "2026-11-09 22:04",
-   "title": "【  雑談 】わらわとおはなし ～嬉しいお知らせを添えて～【  竜胆 尊┆ にじさんじ  】",
-   "kind": "配信",
-   "chatters": 288,
-   "member_chatters": 115,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "0qEKEolLmho",
    "start": "2026-11-13 00:03",
@@ -174,7 +164,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "鬼に癒されたい者の集い",
-   "like_count": 408,
+   "like_count": 412,
    "view_count": null
   }
  ],
@@ -186,7 +176,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "鬼に癒されたい者の集い",
-   "like_count": 408,
+   "like_count": 412,
    "view_count": null
   }
  ],

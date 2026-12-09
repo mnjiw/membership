@@ -3,16 +3,16 @@
  "channel_id": "UCwrjITPwG4q71HzihV2C7Nw",
  "handle": "@Fumi",
  "subscribers": 280000,
- "fetched_at": "2026-12-09 05:23",
- "generated_at": "2026-12-09 05:23",
+ "fetched_at": "2026-12-10 05:23",
+ "generated_at": "2026-12-10 05:23",
  "period": {
-  "from": "2026-11-09 05:23",
-  "to": "2026-12-09 05:23",
+  "from": "2026-11-10 05:23",
+  "to": "2026-12-10 05:23",
   "days": 30
  },
  "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 3199,
+ "unique_chatters": 3188,
  "members_confirmed": 254,
  "member_classes": {
   "unknown": 169,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 12
+   "members": 11
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 24
+   "members": 25
   },
   {
    "months": 24,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "RRaNSGvj1ak",
-   "start": "2026-11-09 23:05",
-   "title": "#にじイカ祭り2026 お疲れさま🍵神の御籠と過ごした１週間を振り返ろう🔖＃かみかごWIN【 にじさんじフミ】",
-   "kind": "配信",
-   "chatters": 146,
-   "member_chatters": 54,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "uI6ZaYcxa0U",
    "start": "2026-11-11 18:00",
@@ -320,6 +310,16 @@
    "member_chatters": 49,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "PzRuAeQyQGg",
+   "start": "2026-12-09 00:00",
+   "title": "【Potato Please】深夜の無言芋剥き【 にじさんじフミ 】Part.2",
+   "kind": "配信",
+   "chatters": 115,
+   "member_chatters": 49,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -354,7 +354,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "アマテラス",
-   "like_count": 39,
+   "like_count": 40,
    "view_count": null
   }
  ],
@@ -615,21 +615,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-09"
+    "to": "2026-12-10"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 577,
-   "members_confirmed": 74,
+   "unique_chatters": 633,
+   "members_confirmed": 87,
    "member_classes": {
-    "unknown": 71,
+    "unknown": 84,
     "known": 3
    },
-   "long_term_members": 58,
+   "long_term_members": 69,
    "badges": [
     {
      "months": 0,
-     "members": 5
+     "members": 6
     },
     {
      "months": 1,
@@ -637,7 +637,7 @@
     },
     {
      "months": 2,
-     "members": 3
+     "members": 4
     },
     {
      "months": 6,
@@ -645,11 +645,11 @@
     },
     {
      "months": 12,
-     "members": 13
+     "members": 16
     },
     {
      "months": 24,
-     "members": 45
+     "members": 53
     }
    ],
    "events": {
@@ -663,7 +663,7 @@
      "tier": "スサノオ",
      "price": 290,
      "confirmed_members": 1,
-     "estimated_members": 24.7
+     "estimated_members": 29.0
     },
     {
      "tier": "ツクヨミ",
@@ -675,21 +675,21 @@
      "tier": "ワダツミ",
      "price": 490,
      "confirmed_members": 1,
-     "estimated_members": 24.7
+     "estimated_members": 29.0
     },
     {
      "tier": "アマテラス",
      "price": 690,
      "confirmed_members": 1,
-     "estimated_members": 24.7
+     "estimated_members": 29.0
     }
    ],
    "revenue": {
-    "monthly_low": 14038,
-    "monthly_est": 23075,
+    "monthly_low": 16437,
+    "monthly_est": 27128,
     "gift_once": 0
    },
-   "avg_member_chatters": 41.8,
+   "avg_member_chatters": 43.2,
    "partial": true,
    "finalized": false
   }
