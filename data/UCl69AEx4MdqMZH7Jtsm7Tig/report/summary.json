@@ -3,61 +3,61 @@
  "channel_id": "UCl69AEx4MdqMZH7Jtsm7Tig",
  "handle": "@holoen_raorapanthera",
  "subscribers": 711000,
- "fetched_at": "2026-12-10 06:27",
- "generated_at": "2026-12-10 06:27",
+ "fetched_at": "2026-12-10 19:28",
+ "generated_at": "2026-12-10 19:28",
  "period": {
-  "from": "2026-11-10 06:27",
-  "to": "2026-12-10 06:27",
+  "from": "2026-11-10 19:28",
+  "to": "2026-12-10 19:28",
   "days": 30
  },
- "streams_analyzed": 7,
- "streams_missed": 3,
- "unique_chatters": 8435,
- "members_confirmed": 1046,
+ "streams_analyzed": 8,
+ "streams_missed": 2,
+ "unique_chatters": 9501,
+ "members_confirmed": 1145,
  "member_classes": {
-  "unknown": 592,
-  "known": 445,
-  "gift": 9
+  "unknown": 650,
+  "known": 476,
+  "gift": 19
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 46
+   "members": 57
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 24
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 70
+   "members": 77
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 106
+   "members": 117
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 267
+   "members": 281
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 536
+   "members": 589
   }
  ],
  "events": {
-  "new_members": 13,
-  "rejoins": 8,
-  "milestones": 147,
-  "gift_purchases": 5,
-  "gifted_total": 9,
-  "gift_redemptions": 9
+  "new_members": 16,
+  "rejoins": 9,
+  "milestones": 176,
+  "gift_purchases": 7,
+  "gifted_total": 19,
+  "gift_redemptions": 19
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,43 +65,43 @@
    "tier": "Chattino",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 410,
-   "share_of_confirmed_pct": 92.1,
-   "allocated_unknown": 545.4,
-   "estimated_members": 955.4,
-   "monthly_net_confirmed": 180027,
-   "monthly_net_estimated": 419524
+   "confirmed_members": 439,
+   "share_of_confirmed_pct": 92.2,
+   "allocated_unknown": 599.5,
+   "estimated_members": 1038.5,
+   "monthly_net_confirmed": 192761,
+   "monthly_net_estimated": 455985
   },
   {
    "tier": "Chaddino",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 20,
-   "share_of_confirmed_pct": 4.5,
-   "allocated_unknown": 26.6,
-   "estimated_members": 46.6,
-   "monthly_net_confirmed": 16418,
-   "monthly_net_estimated": 38260
+   "confirmed_members": 22,
+   "share_of_confirmed_pct": 4.6,
+   "allocated_unknown": 30.0,
+   "estimated_members": 52.0,
+   "monthly_net_confirmed": 18060,
+   "monthly_net_estimated": 42722
   },
   {
    "tier": "Giga Chaddino",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 15,
-   "share_of_confirmed_pct": 3.4,
-   "allocated_unknown": 20.0,
-   "estimated_members": 35.0,
+   "share_of_confirmed_pct": 3.2,
+   "allocated_unknown": 20.5,
+   "estimated_members": 35.5,
    "monthly_net_confirmed": 33314,
-   "monthly_net_estimated": 77632
+   "monthly_net_estimated": 78805
   }
  ],
  "revenue": {
-  "monthly_low": 489701,
-  "monthly_est": 535416,
-  "gift_once": 3952,
-  "total_low": 493653,
-  "total_est": 539368,
-  "paying_members": 1037,
+  "monthly_low": 529544,
+  "monthly_est": 577512,
+  "gift_once": 8343,
+  "total_low": 537886,
+  "total_est": 585854,
+  "paying_members": 1126,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -179,6 +179,16 @@
    "member_chatters": 280,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "A2uxZELjOC0",
+   "start": "2026-12-10 01:02",
+   "title": "【Drunken Goddess Reflux】The Things I Do for Women... 【SPOILERS】",
+   "kind": "配信",
+   "chatters": 2122,
+   "member_chatters": 435,
+   "new_members": 3,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -205,18 +215,6 @@
    "members_level": "",
    "like_count": 537,
    "view_count": null
-  },
-  {
-   "video_id": "A2uxZELjOC0",
-   "start": "2026-12-09 00:00",
-   "title": "【Drunken Goddess Reflux】The Things I Do for Women... 【SPOILERS】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 7047,
-   "view_count": 138332
   }
  ],
  "members_only_content": [
@@ -449,73 +447,74 @@
     "from": "2026-12-01",
     "to": "2026-12-10"
    },
-   "streams_analyzed": 2,
-   "streams_missed": 2,
-   "unique_chatters": 2604,
-   "members_confirmed": 449,
+   "streams_analyzed": 3,
+   "streams_missed": 1,
+   "unique_chatters": 4151,
+   "members_confirmed": 669,
    "member_classes": {
-    "known": 224,
-    "unknown": 225
+    "known": 309,
+    "unknown": 350,
+    "gift": 10
    },
-   "long_term_members": 349,
+   "long_term_members": 512,
    "badges": [
     {
      "months": 0,
-     "members": 15
+     "members": 26
     },
     {
      "months": 1,
-     "members": 12
+     "members": 18
     },
     {
      "months": 2,
-     "members": 30
+     "members": 45
     },
     {
      "months": 6,
-     "members": 43
+     "members": 68
     },
     {
      "months": 12,
-     "members": 123
+     "members": 167
     },
     {
      "months": 24,
-     "members": 226
+     "members": 345
     }
    ],
    "events": {
-    "new_members": 3,
-    "rejoins": 2,
-    "milestones": 37,
-    "gifted_total": 0
+    "new_members": 6,
+    "rejoins": 3,
+    "milestones": 66,
+    "gifted_total": 10
    },
    "tiers": [
     {
      "tier": "Chattino",
      "price": 690,
-     "confirmed_members": 206,
-     "estimated_members": 412.9
+     "confirmed_members": 286,
+     "estimated_members": 609.9
     },
     {
      "tier": "Chaddino",
      "price": 1290,
-     "confirmed_members": 10,
-     "estimated_members": 20.0
+     "confirmed_members": 14,
+     "estimated_members": 29.9
     },
     {
      "tier": "Giga Chaddino",
      "price": 3490,
-     "confirmed_members": 8,
-     "estimated_members": 16.0
+     "confirmed_members": 9,
+     "estimated_members": 19.2
     }
    ],
    "revenue": {
-    "monthly_low": 215225,
-    "monthly_est": 233378,
-    "gift_once": 0
+    "monthly_low": 310743,
+    "monthly_est": 334962,
+    "gift_once": 4391
    },
-   "avg_member_chatters": 262.5,
+   "avg_member_chatters": 320,
    "partial": true,
    "finalized": false
   }

@@ -3,27 +3,27 @@
  "channel_id": "UCpJtk0myFr5WnyfsmnInP-w",
  "handle": "@HanaMacchia",
  "subscribers": 279000,
- "fetched_at": "2026-12-10 05:28",
- "generated_at": "2026-12-10 05:28",
+ "fetched_at": "2026-12-10 19:24",
+ "generated_at": "2026-12-10 19:24",
  "period": {
-  "from": "2026-11-10 05:28",
-  "to": "2026-12-10 05:28",
+  "from": "2026-11-10 19:24",
+  "to": "2026-12-10 19:24",
   "days": 30
  },
- "streams_analyzed": 5,
- "streams_missed": 1,
- "unique_chatters": 212,
- "members_confirmed": 61,
+ "streams_analyzed": 6,
+ "streams_missed": 0,
+ "unique_chatters": 252,
+ "members_confirmed": 68,
  "member_classes": {
-  "known": 9,
-  "unknown": 32,
+  "known": 10,
+  "unknown": 38,
   "gift": 20
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 21
+   "members": 22
   },
   {
    "months": 2,
@@ -43,13 +43,13 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 36
+   "members": 42
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 2,
-  "milestones": 1,
+  "rejoins": 3,
+  "milestones": 2,
   "gift_purchases": 3,
   "gifted_total": 20,
   "gift_redemptions": 20
@@ -60,21 +60,21 @@
    "tier": "Nijisenja",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 9,
+   "confirmed_members": 10,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 32.0,
-   "estimated_members": 41.0,
-   "monthly_net_confirmed": 3952,
-   "monthly_net_estimated": 18003
+   "allocated_unknown": 38.0,
+   "estimated_members": 48.0,
+   "monthly_net_confirmed": 4391,
+   "monthly_net_estimated": 21076
   }
  ],
  "revenue": {
-  "monthly_low": 18003,
-  "monthly_est": 18003,
+  "monthly_low": 21076,
+  "monthly_est": 21076,
   "gift_once": 8782,
-  "total_low": 26785,
-  "total_est": 26785,
-  "paying_members": 41,
+  "total_low": 29858,
+  "total_est": 29858,
+  "paying_members": 48,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -132,22 +132,19 @@
    "member_chatters": 15,
    "new_members": 0,
    "gifted_total": 5
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "C9VA1A2b13w",
-   "start": "2026-12-09 00:00",
+   "start": "2026-12-09 23:23",
    "title": "(Touhou 6: EOSD New Classic) i probably won't even make it to sakuya【NIJISANJI | Hana Macchia】",
-   "kind": "live",
-   "status": "processing",
-   "reason": "アーカイブ処理中（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 215,
-   "view_count": 2955
+   "kind": "配信",
+   "chatters": 81,
+   "member_chatters": 27,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -329,20 +326,24 @@
     "from": "2026-12-01",
     "to": "2026-12-10"
    },
-   "streams_analyzed": 2,
-   "streams_missed": 1,
-   "unique_chatters": 55,
-   "members_confirmed": 32,
+   "streams_analyzed": 3,
+   "streams_missed": 0,
+   "unique_chatters": 117,
+   "members_confirmed": 49,
    "member_classes": {
-    "unknown": 15,
-    "known": 2,
+    "unknown": 28,
+    "known": 6,
     "gift": 15
    },
-   "long_term_members": 17,
+   "long_term_members": 31,
    "badges": [
     {
      "months": 0,
-     "members": 15
+     "members": 17
+    },
+    {
+     "months": 6,
+     "members": 1
     },
     {
      "months": 12,
@@ -350,29 +351,29 @@
     },
     {
      "months": 24,
-     "members": 16
+     "members": 30
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 0,
-    "milestones": 0,
+    "rejoins": 1,
+    "milestones": 1,
     "gifted_total": 15
    },
    "tiers": [
     {
      "tier": "Nijisenja",
      "price": 690,
-     "confirmed_members": 2,
-     "estimated_members": 17.0
+     "confirmed_members": 6,
+     "estimated_members": 34.0
     }
    ],
    "revenue": {
-    "monthly_low": 7465,
-    "monthly_est": 7465,
+    "monthly_low": 14929,
+    "monthly_est": 14929,
     "gift_once": 6586
    },
-   "avg_member_chatters": 19,
+   "avg_member_chatters": 21.7,
    "partial": true,
    "finalized": false
   }

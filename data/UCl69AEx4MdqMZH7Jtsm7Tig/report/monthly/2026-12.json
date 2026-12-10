@@ -4,73 +4,74 @@
   "from": "2026-12-01",
   "to": "2026-12-10"
  },
- "streams_analyzed": 2,
- "streams_missed": 2,
- "unique_chatters": 2604,
- "members_confirmed": 449,
+ "streams_analyzed": 3,
+ "streams_missed": 1,
+ "unique_chatters": 4151,
+ "members_confirmed": 669,
  "member_classes": {
-  "known": 224,
-  "unknown": 225
+  "known": 309,
+  "unknown": 350,
+  "gift": 10
  },
- "long_term_members": 349,
+ "long_term_members": 512,
  "badges": [
   {
    "months": 0,
-   "members": 15
+   "members": 26
   },
   {
    "months": 1,
-   "members": 12
+   "members": 18
   },
   {
    "months": 2,
-   "members": 30
+   "members": 45
   },
   {
    "months": 6,
-   "members": 43
+   "members": 68
   },
   {
    "months": 12,
-   "members": 123
+   "members": 167
   },
   {
    "months": 24,
-   "members": 226
+   "members": 345
   }
  ],
  "events": {
-  "new_members": 3,
-  "rejoins": 2,
-  "milestones": 37,
-  "gifted_total": 0
+  "new_members": 6,
+  "rejoins": 3,
+  "milestones": 66,
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "Chattino",
    "price": 690,
-   "confirmed_members": 206,
-   "estimated_members": 412.9
+   "confirmed_members": 286,
+   "estimated_members": 609.9
   },
   {
    "tier": "Chaddino",
    "price": 1290,
-   "confirmed_members": 10,
-   "estimated_members": 20.0
+   "confirmed_members": 14,
+   "estimated_members": 29.9
   },
   {
    "tier": "Giga Chaddino",
    "price": 3490,
-   "confirmed_members": 8,
-   "estimated_members": 16.0
+   "confirmed_members": 9,
+   "estimated_members": 19.2
   }
  ],
  "revenue": {
-  "monthly_low": 215225,
-  "monthly_est": 233378,
-  "gift_once": 0
+  "monthly_low": 310743,
+  "monthly_est": 334962,
+  "gift_once": 4391
  },
- "avg_member_chatters": 262.5,
+ "avg_member_chatters": 320,
  "partial": true,
  "finalized": false
 }

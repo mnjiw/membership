@@ -3,27 +3,27 @@
  "channel_id": "UCdVYY2166hyjUAMHwp2almg",
  "handle": "@Mitsuba_Eni",
  "subscribers": 102000,
- "fetched_at": "2026-12-10 06:35",
- "generated_at": "2026-12-10 06:35",
+ "fetched_at": "2026-12-10 19:31",
+ "generated_at": "2026-12-10 19:31",
  "period": {
-  "from": "2026-11-10 06:35",
-  "to": "2026-12-10 06:35",
+  "from": "2026-11-10 19:31",
+  "to": "2026-12-10 19:31",
   "days": 30
  },
  "streams_analyzed": 28,
- "streams_missed": 0,
- "unique_chatters": 1284,
- "members_confirmed": 109,
+ "streams_missed": 1,
+ "unique_chatters": 1299,
+ "members_confirmed": 112,
  "member_classes": {
-  "known": 30,
-  "unknown": 74,
-  "gift": 5
+  "known": 33,
+  "unknown": 73,
+  "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 16
+   "members": 17
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 20
+   "members": 21
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 43
+   "members": 44
   }
  ],
  "events": {
-  "new_members": 5,
-  "rejoins": 0,
+  "new_members": 6,
+  "rejoins": 1,
   "milestones": 9,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "gift_purchases": 2,
+  "gifted_total": 6,
+  "gift_redemptions": 6
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "エニマニア",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 30,
+   "confirmed_members": 33,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 74.0,
-   "estimated_members": 104.0,
-   "monthly_net_confirmed": 9355,
-   "monthly_net_estimated": 32429
+   "allocated_unknown": 73.0,
+   "estimated_members": 106.0,
+   "monthly_net_confirmed": 10290,
+   "monthly_net_estimated": 33053
   }
  ],
  "revenue": {
-  "monthly_low": 32429,
-  "monthly_est": 32429,
-  "gift_once": 1559,
-  "total_low": 33988,
-  "total_est": 33988,
-  "paying_members": 104,
+  "monthly_low": 33053,
+  "monthly_est": 33053,
+  "gift_once": 1871,
+  "total_low": 34924,
+  "total_est": 34924,
+  "paying_members": 106,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "u1DD6ZcsqAw",
-   "start": "2026-11-10 12:03",
-   "title": "【 ゼルダの伝説 時のオカリナ 】完全初見実況！なのでネタバレ禁止！#2【ネオポルテ / 光葉エニ】",
-   "kind": "配信",
-   "chatters": 77,
-   "member_chatters": 21,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "rwwG_CPYL3Y",
    "start": "2026-11-11 12:04",
@@ -362,9 +352,32 @@
    "member_chatters": 12,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "FP9qf5sfnyQ",
+   "start": "2026-12-10 12:13",
+   "title": "【 雑談 】今週の雑談タイム！！！！【ネオポルテ / 光葉エニ】",
+   "kind": "配信",
+   "chatters": 112,
+   "member_chatters": 27,
+   "new_members": 1,
+   "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "__82EoGiRW0",
+   "start": "2026-12-10 00:00",
+   "title": "【 マスターデュエル】DC走ります！光闇覚えてませんので一旦烙印で！【ネオポルテ / 光葉エニ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 380,
+   "view_count": 20495
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -548,19 +561,20 @@
     "from": "2026-12-01",
     "to": "2026-12-10"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 0,
-   "unique_chatters": 564,
-   "members_confirmed": 61,
+   "streams_analyzed": 11,
+   "streams_missed": 1,
+   "unique_chatters": 618,
+   "members_confirmed": 68,
    "member_classes": {
-    "known": 18,
-    "unknown": 43
+    "known": 22,
+    "unknown": 45,
+    "gift": 1
    },
-   "long_term_members": 29,
+   "long_term_members": 31,
    "badges": [
     {
      "months": 0,
-     "members": 2
+     "members": 5
     },
     {
      "months": 1,
@@ -568,37 +582,37 @@
     },
     {
      "months": 2,
-     "members": 11
+     "members": 12
     },
     {
      "months": 6,
-     "members": 17
+     "members": 18
     },
     {
      "months": 12,
-     "members": 29
+     "members": 31
     }
    ],
    "events": {
-    "new_members": 2,
-    "rejoins": 0,
-    "milestones": 4,
-    "gifted_total": 0
+    "new_members": 3,
+    "rejoins": 1,
+    "milestones": 5,
+    "gifted_total": 1
    },
    "tiers": [
     {
      "tier": "エニマニア",
      "price": 490,
-     "confirmed_members": 18,
-     "estimated_members": 61.0
+     "confirmed_members": 22,
+     "estimated_members": 67.0
     }
    ],
    "revenue": {
-    "monthly_low": 19021,
-    "monthly_est": 19021,
-    "gift_once": 0
+    "monthly_low": 20892,
+    "monthly_est": 20892,
+    "gift_once": 312
    },
-   "avg_member_chatters": 16.8,
+   "avg_member_chatters": 17.7,
    "partial": true,
    "finalized": false
   }

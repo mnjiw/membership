@@ -3,27 +3,27 @@
  "channel_id": "UCAHQGIKolfBfoeXXMY79SBA",
  "handle": "@ShironaShizuku",
  "subscribers": 152000,
- "fetched_at": "2026-12-10 06:34",
- "generated_at": "2026-12-10 06:35",
+ "fetched_at": "2026-12-10 19:31",
+ "generated_at": "2026-12-10 19:31",
  "period": {
-  "from": "2026-11-10 06:34",
-  "to": "2026-12-10 06:34",
+  "from": "2026-11-10 19:31",
+  "to": "2026-12-10 19:31",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 1776,
- "members_confirmed": 339,
+ "unique_chatters": 1929,
+ "members_confirmed": 352,
  "member_classes": {
-  "known": 125,
-  "unknown": 188,
-  "gift": 26
+  "known": 129,
+  "unknown": 187,
+  "gift": 36
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 48
+   "members": 59
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 54
+   "members": 55
   },
   {
    "months": 12,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 104
+   "members": 105
   }
  ],
  "events": {
-  "new_members": 9,
-  "rejoins": 5,
-  "milestones": 80,
-  "gift_purchases": 4,
-  "gifted_total": 26,
-  "gift_redemptions": 26
+  "new_members": 10,
+  "rejoins": 6,
+  "milestones": 84,
+  "gift_purchases": 5,
+  "gifted_total": 36,
+  "gift_redemptions": 36
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 125,
+   "confirmed_members": 129,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 188.0,
-   "estimated_members": 313.0,
-   "monthly_net_confirmed": 38977,
-   "monthly_net_estimated": 97599
+   "allocated_unknown": 187.0,
+   "estimated_members": 316.0,
+   "monthly_net_confirmed": 40225,
+   "monthly_net_estimated": 98535
   }
  ],
  "revenue": {
-  "monthly_low": 97599,
-  "monthly_est": 97599,
-  "gift_once": 8107,
-  "total_low": 105706,
-  "total_est": 105706,
-  "paying_members": 313,
+  "monthly_low": 98535,
+  "monthly_est": 98535,
+  "gift_once": 11225,
+  "total_low": 109760,
+  "total_est": 109760,
+  "paying_members": 316,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -267,6 +267,16 @@
    "member_chatters": 42,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ELNqeTCP4Pk",
+   "start": "2026-12-10 02:00",
+   "title": "ありえない時間から始まるTFT生活 #2【白那しずく / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 321,
+   "member_chatters": 62,
+   "new_members": 1,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -488,20 +498,20 @@
     "from": "2026-12-01",
     "to": "2026-12-10"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 0,
-   "unique_chatters": 735,
-   "members_confirmed": 176,
+   "unique_chatters": 900,
+   "members_confirmed": 193,
    "member_classes": {
-    "known": 83,
-    "unknown": 92,
-    "gift": 1
+    "known": 89,
+    "unknown": 93,
+    "gift": 11
    },
-   "long_term_members": 98,
+   "long_term_members": 101,
    "badges": [
     {
      "months": 0,
-     "members": 12
+     "members": 23
     },
     {
      "months": 1,
@@ -513,37 +523,37 @@
     },
     {
      "months": 6,
-     "members": 33
+     "members": 36
     },
     {
      "months": 12,
-     "members": 45
+     "members": 47
     },
     {
      "months": 24,
-     "members": 53
+     "members": 54
     }
    ],
    "events": {
-    "new_members": 2,
-    "rejoins": 4,
-    "milestones": 15,
-    "gifted_total": 1
+    "new_members": 3,
+    "rejoins": 5,
+    "milestones": 19,
+    "gifted_total": 11
    },
    "tiers": [
     {
      "tier": "メンバーシップ",
      "price": 490,
-     "confirmed_members": 83,
-     "estimated_members": 175.0
+     "confirmed_members": 89,
+     "estimated_members": 182.0
     }
    ],
    "revenue": {
-    "monthly_low": 54568,
-    "monthly_est": 54568,
-    "gift_once": 312
+    "monthly_low": 56751,
+    "monthly_est": 56751,
+    "gift_once": 3430
    },
-   "avg_member_chatters": 58.8,
+   "avg_member_chatters": 59.1,
    "partial": true,
    "finalized": false
   }

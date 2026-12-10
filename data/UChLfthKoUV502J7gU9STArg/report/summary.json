@@ -3,19 +3,19 @@
  "channel_id": "UChLfthKoUV502J7gU9STArg",
  "handle": "@ShibuyaHAL",
  "subscribers": 902000,
- "fetched_at": "2026-12-10 06:33",
- "generated_at": "2026-12-10 06:34",
+ "fetched_at": "2026-12-10 19:30",
+ "generated_at": "2026-12-10 19:31",
  "period": {
-  "from": "2026-11-10 06:33",
-  "to": "2026-12-10 06:33",
+  "from": "2026-11-10 19:30",
+  "to": "2026-12-10 19:30",
   "days": 30
  },
- "streams_analyzed": 31,
- "streams_missed": 2,
- "unique_chatters": 4733,
- "members_confirmed": 309,
+ "streams_analyzed": 30,
+ "streams_missed": 1,
+ "unique_chatters": 4637,
+ "members_confirmed": 301,
  "member_classes": {
-  "unknown": 280,
+  "unknown": 272,
   "known": 8,
   "gift": 21
  },
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 10
+   "members": 9
   },
   {
    "months": 12,
@@ -48,17 +48,17 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 47
+   "members": 45
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 60
+   "members": 58
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 130
+   "members": 127
   }
  ],
  "events": {
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 87.5,
-   "allocated_unknown": 245.0,
-   "estimated_members": 252.0,
+   "allocated_unknown": 238.0,
+   "estimated_members": 245.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 78578
+   "monthly_net_estimated": 76395
   },
   {
    "tier": "バイトリーダー",
@@ -88,10 +88,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 12.5,
-   "allocated_unknown": 35.0,
-   "estimated_members": 36.0,
+   "allocated_unknown": 34.0,
+   "estimated_members": 35.0,
    "monthly_net_confirmed": 757,
-   "monthly_net_estimated": 27262
+   "monthly_net_estimated": 26505
   },
   {
    "tier": "店長",
@@ -117,12 +117,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 90249,
-  "monthly_est": 105840,
+  "monthly_low": 87755,
+  "monthly_est": 102900,
   "gift_once": 6548,
-  "total_low": 96797,
-  "total_est": 112388,
-  "paying_members": 288,
+  "total_low": 94303,
+  "total_est": 109448,
+  "paying_members": 280,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -131,16 +131,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "JJoRYTLJVg0",
-   "start": "2026-11-10 19:01",
-   "title": "【#クロスタTCG】※実写 ついにやるぞクロスタ開封配信 #渋ハルクロスタ開封配信",
-   "kind": "配信",
-   "chatters": 279,
-   "member_chatters": 104,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "WcGu3Lx08MY",
    "start": "2026-11-10 23:32",
@@ -444,18 +434,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "MW8KByw_IhQ",
-   "start": "2026-12-07 00:00",
-   "title": "【STREET FIGHTER6】キズナアイの数々の口撃でボロボロに破壊される柊ツルギに爆笑する渋ハル【渋谷ハル/ネオポルテ/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1484,
-   "view_count": 245943
-  },
-  {
    "video_id": "aCuDG3YAW3U",
    "start": "2026-12-09 00:00",
    "title": "【APEX LEGENDS】V最のマップにE-Districtを激推しするボドカの理由に納得する渋ハル【渋谷ハル/ボドカ/橘ひなの/RIDDLE/ぶいすぽっ！/ネオポルテ/切り抜き】",
@@ -464,8 +442,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 192,
-   "view_count": 36180
+   "like_count": 238,
+   "view_count": 49636
   }
  ],
  "members_only_content": [],
@@ -720,7 +698,7 @@
     "to": "2026-12-10"
    },
    "streams_analyzed": 13,
-   "streams_missed": 2,
+   "streams_missed": 1,
    "unique_chatters": 3617,
    "members_confirmed": 271,
    "member_classes": {

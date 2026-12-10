@@ -3,19 +3,19 @@
  "channel_id": "UCfQVs_KuXeNAlGa3fb8rlnQ",
  "handle": "@SakuraRitsuki",
  "subscribers": 281000,
- "fetched_at": "2026-12-10 05:21",
- "generated_at": "2026-12-10 05:21",
+ "fetched_at": "2026-12-10 19:23",
+ "generated_at": "2026-12-10 19:23",
  "period": {
-  "from": "2026-11-10 05:21",
-  "to": "2026-12-10 05:21",
+  "from": "2026-11-10 19:23",
+  "to": "2026-12-10 19:23",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 1165,
- "members_confirmed": 104,
+ "unique_chatters": 1180,
+ "members_confirmed": 105,
  "member_classes": {
-  "unknown": 78,
+  "unknown": 79,
   "known": 25,
   "gift": 1
  },
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 4
+   "members": 5
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 13
+   "members": 14
   },
   {
    "months": 24,
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 10,
    "share_of_confirmed_pct": 40.0,
-   "allocated_unknown": 31.2,
-   "estimated_members": 41.2,
+   "allocated_unknown": 31.6,
+   "estimated_members": 41.6,
    "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 12847
+   "monthly_net_estimated": 12972
   },
   {
    "tier": "桜SP",
@@ -88,19 +88,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 15,
    "share_of_confirmed_pct": 60.0,
-   "allocated_unknown": 46.8,
-   "estimated_members": 61.8,
+   "allocated_unknown": 47.4,
+   "estimated_members": 62.4,
    "monthly_net_confirmed": 33314,
-   "monthly_net_estimated": 137252
+   "monthly_net_estimated": 138585
   }
  ],
  "revenue": {
-  "monthly_low": 60754,
-  "monthly_est": 150099,
+  "monthly_low": 61065,
+  "monthly_est": 151556,
   "gift_once": 312,
-  "total_low": 61065,
-  "total_est": 150411,
-  "paying_members": 103,
+  "total_low": 61377,
+  "total_est": 151868,
+  "paying_members": 104,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -307,6 +307,16 @@
    "chatters": 49,
    "member_chatters": 19,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Qi67ZDcJd6g",
+   "start": "2026-12-10 11:33",
+   "title": "【APEX】ダイヤ行きたいよ！！って【にじさんじ/桜凛月】",
+   "kind": "配信",
+   "chatters": 58,
+   "member_chatters": 24,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -592,15 +602,15 @@
     "from": "2026-12-01",
     "to": "2026-12-10"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 0,
-   "unique_chatters": 594,
-   "members_confirmed": 73,
+   "unique_chatters": 614,
+   "members_confirmed": 76,
    "member_classes": {
-    "unknown": 54,
+    "unknown": 57,
     "known": 19
    },
-   "long_term_members": 62,
+   "long_term_members": 65,
    "badges": [
     {
      "months": 0,
@@ -612,15 +622,15 @@
     },
     {
      "months": 2,
-     "members": 4
-    },
-    {
-     "months": 6,
      "members": 3
     },
     {
+     "months": 6,
+     "members": 4
+    },
+    {
      "months": 12,
-     "members": 7
+     "members": 8
     },
     {
      "months": 24,
@@ -628,11 +638,11 @@
     },
     {
      "months": 36,
-     "members": 6
+     "members": 7
     },
     {
      "months": 48,
-     "members": 46
+     "members": 47
     }
    ],
    "events": {
@@ -646,21 +656,21 @@
      "tier": "桜ンボの箱舟",
      "price": 490,
      "confirmed_members": 7,
-     "estimated_members": 26.9
+     "estimated_members": 28.0
     },
     {
      "tier": "桜SP",
      "price": 3490,
      "confirmed_members": 12,
-     "estimated_members": 46.1
+     "estimated_members": 48.0
     }
    ],
    "revenue": {
-    "monthly_low": 45672,
-    "monthly_est": 110782,
+    "monthly_low": 46607,
+    "monthly_est": 115335,
     "gift_once": 0
    },
-   "avg_member_chatters": 30,
+   "avg_member_chatters": 29.3,
    "partial": true,
    "finalized": false
   }
