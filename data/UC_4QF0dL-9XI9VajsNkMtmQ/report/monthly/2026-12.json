@@ -2,15 +2,15 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-10"
+  "to": "2026-12-11"
  },
- "streams_analyzed": 8,
- "streams_missed": 2,
- "unique_chatters": 2455,
- "members_confirmed": 445,
+ "streams_analyzed": 10,
+ "streams_missed": 1,
+ "unique_chatters": 2491,
+ "members_confirmed": 454,
  "member_classes": {
-  "unknown": 408,
-  "known": 37
+  "unknown": 416,
+  "known": 38
  },
  "long_term_members": 0,
  "badges": [
@@ -20,11 +20,15 @@
   },
   {
    "months": 1,
-   "members": 18
+   "members": 19
   },
   {
    "months": 2,
-   "members": 399
+   "members": 383
+  },
+  {
+   "months": 6,
+   "members": 24
   }
  ],
  "events": {
@@ -37,16 +41,16 @@
   {
    "tier": "Ris7",
    "price": 490,
-   "confirmed_members": 37,
-   "estimated_members": 445.0
+   "confirmed_members": 38,
+   "estimated_members": 454.0
   }
  ],
  "revenue": {
-  "monthly_low": 138759,
-  "monthly_est": 138759,
+  "monthly_low": 141565,
+  "monthly_est": 141565,
   "gift_once": 0
  },
- "avg_member_chatters": 139.9,
+ "avg_member_chatters": 122.8,
  "partial": true,
  "finalized": false
 }

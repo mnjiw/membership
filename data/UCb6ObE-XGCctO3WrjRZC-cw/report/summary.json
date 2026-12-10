@@ -3,16 +3,16 @@
  "channel_id": "UCb6ObE-XGCctO3WrjRZC-cw",
  "handle": "@LuisCammy",
  "subscribers": 258000,
- "fetched_at": "2026-12-10 05:24",
- "generated_at": "2026-12-10 05:24",
+ "fetched_at": "2026-12-11 05:22",
+ "generated_at": "2026-12-11 05:22",
  "period": {
-  "from": "2026-11-10 05:24",
-  "to": "2026-12-10 05:24",
+  "from": "2026-11-11 05:22",
+  "to": "2026-12-11 05:22",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 2002,
+ "unique_chatters": 1979,
  "members_confirmed": 102,
  "member_classes": {
   "known": 8,
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 9
+   "members": 8
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 80
+   "members": 81
   }
  ],
  "events": {
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "J4zjrOMSCBU",
-   "start": "2026-11-10 11:01",
-   "title": "2回目！Steamで圧倒的に好評の神ゲーインクリメンタル遊ぶ🫐【Berry Bury Berry/ルイス・キャミー/にじさんじ】",
-   "kind": "配信",
-   "chatters": 128,
-   "member_chatters": 27,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "PUo-GYqQA_Y",
    "start": "2026-11-13 11:01",
@@ -227,6 +217,16 @@
    "member_chatters": 25,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-yIxIVwgNAc",
+   "start": "2026-12-10 21:00",
+   "title": "アライグマになって好き勝手やる【Trash Day/ルイス・キャミー/にじさんじ】",
+   "kind": "配信",
+   "chatters": 44,
+   "member_chatters": 21,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -251,7 +251,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ルイスの相棒",
-   "like_count": 21,
+   "like_count": 22,
    "view_count": null
   }
  ],
@@ -273,7 +273,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ルイスの相棒",
-   "like_count": 21,
+   "like_count": 22,
    "view_count": null
   }
  ],
@@ -496,17 +496,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 617,
-   "members_confirmed": 65,
+   "unique_chatters": 629,
+   "members_confirmed": 71,
    "member_classes": {
-    "unknown": 60,
+    "unknown": 66,
     "known": 5
    },
-   "long_term_members": 59,
+   "long_term_members": 65,
    "badges": [
     {
      "months": 0,
@@ -530,7 +530,7 @@
     },
     {
      "months": 24,
-     "members": 53
+     "members": 59
     }
    ],
    "events": {
@@ -544,21 +544,21 @@
      "tier": "怪盗団",
      "price": 690,
      "confirmed_members": 3,
-     "estimated_members": 39.0
+     "estimated_members": 42.6
     },
     {
      "tier": "ルイスの相棒",
      "price": 1990,
      "confirmed_members": 2,
-     "estimated_members": 26.0
+     "estimated_members": 28.4
     }
    ],
    "revenue": {
-    "monthly_low": 30195,
-    "monthly_est": 50050,
+    "monthly_low": 32830,
+    "monthly_est": 54670,
     "gift_once": 0
    },
-   "avg_member_chatters": 31.5,
+   "avg_member_chatters": 29.4,
    "partial": true,
    "finalized": false
   }

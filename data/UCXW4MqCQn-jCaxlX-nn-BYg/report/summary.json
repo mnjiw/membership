@@ -3,61 +3,61 @@
  "channel_id": "UCXW4MqCQn-jCaxlX-nn-BYg",
  "handle": "@NagaoKei",
  "subscribers": 564000,
- "fetched_at": "2026-12-10 05:24",
- "generated_at": "2026-12-10 05:25",
+ "fetched_at": "2026-12-11 05:23",
+ "generated_at": "2026-12-11 05:24",
  "period": {
-  "from": "2026-11-10 05:24",
-  "to": "2026-12-10 05:24",
+  "from": "2026-11-11 05:23",
+  "to": "2026-12-11 05:23",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 26,
  "streams_missed": 2,
- "unique_chatters": 3194,
- "members_confirmed": 1026,
+ "unique_chatters": 3274,
+ "members_confirmed": 1079,
  "member_classes": {
-  "unknown": 639,
-  "known": 378,
-  "gift": 9
+  "unknown": 666,
+  "known": 384,
+  "gift": 29
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 35
+   "members": 55
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 13
+   "members": 15
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 57
+   "members": 60
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 118
+   "members": 119
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 157
+   "members": 167
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 646
+   "members": 663
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 6,
   "rejoins": 6,
-  "milestones": 11,
-  "gift_purchases": 1,
-  "gifted_total": 10,
-  "gift_redemptions": 9
+  "milestones": 16,
+  "gift_purchases": 4,
+  "gifted_total": 30,
+  "gift_redemptions": 29
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,43 +65,43 @@
    "tier": "ゆうしきしゃ8GB",
    "price": 140,
    "net_per_member": 89.1,
-   "confirmed_members": 21,
-   "share_of_confirmed_pct": 5.6,
-   "allocated_unknown": 35.5,
-   "estimated_members": 56.5,
-   "monthly_net_confirmed": 1871,
-   "monthly_net_estimated": 5034
+   "confirmed_members": 23,
+   "share_of_confirmed_pct": 6.0,
+   "allocated_unknown": 39.9,
+   "estimated_members": 62.9,
+   "monthly_net_confirmed": 2049,
+   "monthly_net_estimated": 5603
   },
   {
    "tier": "ゆうしきしゃ16GB",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 138,
+   "confirmed_members": 140,
    "share_of_confirmed_pct": 36.5,
-   "allocated_unknown": 233.3,
-   "estimated_members": 371.3,
-   "monthly_net_confirmed": 43031,
-   "monthly_net_estimated": 115774
+   "allocated_unknown": 242.8,
+   "estimated_members": 382.8,
+   "monthly_net_confirmed": 43655,
+   "monthly_net_estimated": 119368
   },
   {
    "tier": "ゆうしきしゃ32GB",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 219,
-   "share_of_confirmed_pct": 57.9,
-   "allocated_unknown": 370.2,
-   "estimated_members": 589.2,
-   "monthly_net_confirmed": 277334,
-   "monthly_net_estimated": 746160
+   "confirmed_members": 221,
+   "share_of_confirmed_pct": 57.6,
+   "allocated_unknown": 383.3,
+   "estimated_members": 604.3,
+   "monthly_net_confirmed": 279866,
+   "monthly_net_estimated": 765260
   }
  ],
  "revenue": {
-  "monthly_low": 379165,
-  "monthly_est": 866967,
-  "gift_once": 891,
-  "total_low": 380055,
-  "total_est": 867858,
-  "paying_members": 1017,
+  "monthly_low": 384905,
+  "monthly_est": 890230,
+  "gift_once": 2673,
+  "total_low": 387577,
+  "total_est": 892903,
+  "paying_members": 1050,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -359,6 +359,16 @@
    "member_chatters": 326,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "KvF-gfHAcLo",
+   "start": "2026-12-10 20:01",
+   "title": "【歌枠】挑戦枠多め歌枠【長尾景/にじさんじ】",
+   "kind": "配信",
+   "chatters": 621,
+   "member_chatters": 487,
+   "new_members": 1,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -383,7 +393,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ゆうしきしゃ32GB",
-   "like_count": 195,
+   "like_count": 196,
    "view_count": null
   }
  ],
@@ -405,7 +415,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ゆうしきしゃ32GB",
-   "like_count": 195,
+   "like_count": 196,
    "view_count": null
   }
  ],
@@ -647,75 +657,76 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
-   "streams_analyzed": 9,
+   "streams_analyzed": 10,
    "streams_missed": 0,
-   "unique_chatters": 1475,
-   "members_confirmed": 701,
+   "unique_chatters": 1625,
+   "members_confirmed": 794,
    "member_classes": {
-    "known": 275,
-    "unknown": 426
+    "known": 290,
+    "unknown": 484,
+    "gift": 20
    },
-   "long_term_members": 557,
+   "long_term_members": 618,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 33
     },
     {
      "months": 1,
-     "members": 5
+     "members": 8
     },
     {
      "months": 2,
-     "members": 42
+     "members": 46
     },
     {
      "months": 6,
-     "members": 84
+     "members": 89
     },
     {
      "months": 12,
-     "members": 95
+     "members": 113
     },
     {
      "months": 24,
-     "members": 462
+     "members": 505
     }
    ],
    "events": {
-    "new_members": 1,
+    "new_members": 2,
     "rejoins": 1,
-    "milestones": 0,
-    "gifted_total": 0
+    "milestones": 5,
+    "gifted_total": 20
    },
    "tiers": [
     {
      "tier": "ゆうしきしゃ8GB",
      "price": 140,
-     "confirmed_members": 11,
-     "estimated_members": 28.0
+     "confirmed_members": 14,
+     "estimated_members": 37.4
     },
     {
      "tier": "ゆうしきしゃ16GB",
      "price": 490,
-     "confirmed_members": 75,
-     "estimated_members": 191.2
+     "confirmed_members": 80,
+     "estimated_members": 213.5
     },
     {
      "tier": "ゆうしきしゃ32GB",
      "price": 1990,
-     "confirmed_members": 189,
-     "estimated_members": 481.8
+     "confirmed_members": 196,
+     "estimated_members": 523.1
     }
    ],
    "revenue": {
-    "monthly_low": 301662,
-    "monthly_est": 672218,
-    "gift_once": 0
+    "monthly_low": 317520,
+    "monthly_est": 732364,
+    "gift_once": 1782
    },
-   "avg_member_chatters": 318.8,
+   "avg_member_chatters": 335.6,
    "partial": true,
    "finalized": false
   }

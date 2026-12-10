@@ -3,15 +3,15 @@
  "channel_id": "UCeK9HFcRZoTrvqcUCtccMoQ",
  "handle": "@ShibuyaHajime",
  "subscribers": 161000,
- "fetched_at": "2026-12-10 19:22",
- "generated_at": "2026-12-10 19:22",
+ "fetched_at": "2026-12-11 05:18",
+ "generated_at": "2026-12-11 05:18",
  "period": {
-  "from": "2026-11-10 19:22",
-  "to": "2026-12-10 19:22",
+  "from": "2026-11-11 05:18",
+  "to": "2026-12-11 05:18",
   "days": 30
  },
  "streams_analyzed": 16,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 287,
  "members_confirmed": 57,
  "member_classes": {
@@ -247,7 +247,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "sby1Q8YP0S4",
+   "start": "2026-12-10 00:00",
+   "title": "【LoL】深夜といえばLoLですね。【にじさんじ/渋谷ハジメ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 64,
+   "view_count": 975
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -446,10 +459,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 76,
    "members_confirmed": 35,
    "member_classes": {

@@ -3,27 +3,27 @@
  "channel_id": "UCckdfYDGrjojJM28n5SHYrA",
  "handle": "@VoxAkuma",
  "subscribers": 1300000,
- "fetched_at": "2026-12-10 05:34",
- "generated_at": "2026-12-10 05:34",
+ "fetched_at": "2026-12-11 05:33",
+ "generated_at": "2026-12-11 05:33",
  "period": {
-  "from": "2026-11-10 05:34",
-  "to": "2026-12-10 05:34",
+  "from": "2026-11-11 05:33",
+  "to": "2026-12-11 05:33",
   "days": 30
  },
- "streams_analyzed": 8,
- "streams_missed": 0,
- "unique_chatters": 1705,
- "members_confirmed": 893,
+ "streams_analyzed": 7,
+ "streams_missed": 1,
+ "unique_chatters": 1664,
+ "members_confirmed": 880,
  "member_classes": {
-  "known": 231,
-  "unknown": 309,
-  "gift": 353
+  "known": 227,
+  "unknown": 305,
+  "gift": 348
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 381
+   "members": 375
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 355
+   "members": 348
   }
  ],
  "events": {
-  "new_members": 14,
+  "new_members": 11,
   "rejoins": 9,
   "milestones": 151,
-  "gift_purchases": 44,
-  "gifted_total": 359,
-  "gift_redemptions": 353
+  "gift_purchases": 43,
+  "gifted_total": 354,
+  "gift_redemptions": 348
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Citizenship",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 231,
+   "confirmed_members": 227,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 309.0,
-   "estimated_members": 540.0,
-   "monthly_net_confirmed": 72030,
-   "monthly_net_estimated": 168382
+   "allocated_unknown": 305.0,
+   "estimated_members": 532.0,
+   "monthly_net_confirmed": 70783,
+   "monthly_net_estimated": 165887
   }
  ],
  "revenue": {
-  "monthly_low": 168382,
-  "monthly_est": 168382,
-  "gift_once": 111943,
-  "total_low": 280325,
-  "total_est": 280325,
-  "paying_members": 540,
+  "monthly_low": 165887,
+  "monthly_est": 165887,
+  "gift_once": 110384,
+  "total_low": 276271,
+  "total_est": 276271,
+  "paying_members": 532,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "KlWgLRWcU8c",
-   "start": "2026-11-10 08:07",
-   "title": "【#DistrictV2 DAY 7】We are Legion【NIJISANJI EN | Vox Akuma】",
-   "kind": "配信",
-   "chatters": 337,
-   "member_chatters": 192,
-   "new_members": 3,
-   "gifted_total": 5
-  },
   {
    "video_id": "TaywC4Koi38",
    "start": "2026-11-11 08:30",
@@ -169,8 +159,32 @@
    "gifted_total": 102
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "XSgvVTtuLvE",
+   "start": "2026-12-10 23:01",
+   "title": "Hey ❤️",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 232,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "XSgvVTtuLvE",
+   "start": "2026-12-10 23:01",
+   "title": "Hey ❤️",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 232,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-11",
@@ -242,10 +256,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1107,
    "members_confirmed": 645,
    "member_classes": {

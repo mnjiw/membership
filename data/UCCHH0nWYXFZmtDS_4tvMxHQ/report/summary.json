@@ -3,76 +3,26 @@
  "channel_id": "UCCHH0nWYXFZmtDS_4tvMxHQ",
  "handle": "@YangNari",
  "subscribers": 338000,
- "fetched_at": "2026-12-10 05:28",
- "generated_at": "2026-12-10 05:28",
+ "fetched_at": "2026-12-11 05:26",
+ "generated_at": "2026-12-11 05:26",
  "period": {
-  "from": "2026-11-10 05:28",
-  "to": "2026-12-10 05:28",
+  "from": "2026-11-11 05:26",
+  "to": "2026-12-11 05:26",
   "days": 30
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 0,
  "streams_missed": 1,
- "unique_chatters": 407,
- "members_confirmed": 240,
- "member_classes": {
-  "unknown": 214,
-  "known": 6,
-  "gift": 20
- },
- "badges": [
-  {
-   "months": 0,
-   "label": "新規(1ヶ月未満)",
-   "members": 22
-  },
-  {
-   "months": 1,
-   "label": "1ヶ月",
-   "members": 4
-  },
-  {
-   "months": 2,
-   "label": "2ヶ月",
-   "members": 16
-  },
-  {
-   "months": 6,
-   "label": "6ヶ月",
-   "members": 13
-  },
-  {
-   "months": 12,
-   "label": "1年",
-   "members": 30
-  },
-  {
-   "months": 24,
-   "label": "2年",
-   "members": 36
-  },
-  {
-   "months": 36,
-   "label": "3年",
-   "members": 61
-  },
-  {
-   "months": 48,
-   "label": "4年",
-   "members": 50
-  },
-  {
-   "months": 60,
-   "label": "5年",
-   "members": 8
-  }
- ],
+ "unique_chatters": 0,
+ "members_confirmed": 0,
+ "member_classes": {},
+ "badges": [],
  "events": {
   "new_members": 0,
-  "rejoins": 2,
+  "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 1,
-  "gifted_total": 20,
-  "gift_redemptions": 20
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +30,21 @@
    "tier": "옆집 양📌おとなり羊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 6,
-   "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 214.0,
-   "estimated_members": 220.0,
-   "monthly_net_confirmed": 1871,
-   "monthly_net_estimated": 68600
+   "confirmed_members": 0,
+   "share_of_confirmed_pct": "",
+   "allocated_unknown": 0.0,
+   "estimated_members": 0.0,
+   "monthly_net_confirmed": 0,
+   "monthly_net_estimated": 0
   }
  ],
  "revenue": {
-  "monthly_low": 68600,
-  "monthly_est": 68600,
-  "gift_once": 6236,
-  "total_low": 74836,
-  "total_est": 74836,
-  "paying_members": 220,
+  "monthly_low": 0,
+  "monthly_est": 0,
+  "gift_once": 0,
+  "total_low": 0,
+  "total_est": 0,
+  "paying_members": 0,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -102,18 +52,7 @@
   "currency": "JPY",
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
- "streams": [
-  {
-   "video_id": "meBjgs7MV1g",
-   "start": "2026-11-10 20:30",
-   "title": "🌼タンポポは耐える。たんぽぽ？ぽぽんた？ぽぽぴ？世界征服？【ナリ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 407,
-   "member_chatters": 240,
-   "new_members": 0,
-   "gifted_total": 20
-  }
- ],
+ "streams": [],
  "missed_streams": [
   {
    "video_id": "YAo-VlmMnd4",
@@ -298,7 +237,7 @@
    "finalized_at": "2026-12-08 05:30"
   }
  ],
- "no_streams": false,
+ "no_streams": true,
  "membership": true,
  "price_history": [
   {

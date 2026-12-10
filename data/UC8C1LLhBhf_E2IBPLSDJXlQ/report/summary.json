@@ -3,11 +3,11 @@
  "channel_id": "UC8C1LLhBhf_E2IBPLSDJXlQ",
  "handle": "@SukoyaKana",
  "subscribers": 668000,
- "fetched_at": "2026-12-10 05:23",
- "generated_at": "2026-12-10 05:23",
+ "fetched_at": "2026-12-11 05:21",
+ "generated_at": "2026-12-11 05:22",
  "period": {
-  "from": "2026-11-10 05:23",
-  "to": "2026-12-10 05:23",
+  "from": "2026-11-11 05:21",
+  "to": "2026-12-11 05:21",
   "days": 30
  },
  "streams_analyzed": 20,
@@ -301,18 +301,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "_oK-F_G55N4",
-   "start": "2026-11-11 00:06",
-   "title": "【メン限】11月のカレンダーつくったりイカ祭りの話だったり【健屋花那/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 85,
-   "view_count": null
-  },
-  {
    "video_id": "DWYBHHp-VvM",
    "start": "2026-11-15 21:31",
    "title": "【メン限】リクエストボイス読み上げ配信！テーマ：「マフラー」「猫」【健屋花那/にじさんじ】",
@@ -346,21 +334,23 @@
    "members_only": true,
    "members_level": "健屋の家の壁",
    "like_count": 66,
+   "view_count": null
+  },
+  {
+   "video_id": "TsW1H2O2RbI",
+   "start": "2026-12-10 23:03",
+   "title": "【メン限】12月のカレンダーつくったり入りきらなかったベストバイだったり【健屋花那/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "健屋の家の壁",
+   "like_count": 45,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "_oK-F_G55N4",
-   "start": "2026-11-11 00:06",
-   "title": "【メン限】11月のカレンダーつくったりイカ祭りの話だったり【健屋花那/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 85,
-   "view_count": null
-  },
-  {
    "video_id": "DWYBHHp-VvM",
    "start": "2026-11-15 21:31",
    "title": "【メン限】リクエストボイス読み上げ配信！テーマ：「マフラー」「猫」【健屋花那/にじさんじ】",
@@ -388,6 +378,16 @@
    "status": "members_only",
    "members_level": "健屋の家の壁",
    "like_count": 66,
+   "view_count": null
+  },
+  {
+   "video_id": "TsW1H2O2RbI",
+   "start": "2026-12-10 23:03",
+   "title": "【メン限】12月のカレンダーつくったり入りきらなかったベストバイだったり【健屋花那/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "健屋の家の壁",
+   "like_count": 45,
    "view_count": null
   }
  ],
@@ -609,10 +609,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
    "streams_analyzed": 6,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 511,
    "members_confirmed": 87,
    "member_classes": {

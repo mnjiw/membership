@@ -3,26 +3,27 @@
  "channel_id": "UCqjTqdVlvIipZXIKeCkHKUA",
  "handle": "@OliverEvans",
  "subscribers": 358000,
- "fetched_at": "2026-12-10 05:26",
- "generated_at": "2026-12-10 05:26",
+ "fetched_at": "2026-12-11 05:24",
+ "generated_at": "2026-12-11 05:24",
  "period": {
-  "from": "2026-11-10 05:26",
-  "to": "2026-12-10 05:26",
+  "from": "2026-11-11 05:24",
+  "to": "2026-12-11 05:24",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 4,
- "unique_chatters": 2292,
- "members_confirmed": 374,
+ "unique_chatters": 2318,
+ "members_confirmed": 384,
  "member_classes": {
   "known": 60,
-  "unknown": 314
+  "unknown": 314,
+  "gift": 10
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 12
+   "members": 22
   },
   {
    "months": 1,
@@ -54,9 +55,9 @@
   "new_members": 4,
   "rejoins": 1,
   "milestones": 41,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "gift_purchases": 1,
+  "gifted_total": 10,
+  "gift_redemptions": 10
  },
  "tiers_configured": true,
  "tiers": [
@@ -86,9 +87,9 @@
  "revenue": {
   "monthly_low": 132656,
   "monthly_est": 216580,
-  "gift_once": 0,
-  "total_low": 132656,
-  "total_est": 216580,
+  "gift_once": 3118,
+  "total_low": 135775,
+  "total_est": 219698,
   "paying_members": 374,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -227,6 +228,16 @@
    "member_chatters": 135,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "2Q1xmAwPbBQ",
+   "start": "2026-12-10 22:01",
+   "title": "【 #はじめてのPCゲーム道場 】Google Play Gamesで鳴潮をプレイ！【オリバー・エバンス/にじさんじ】#PR",
+   "kind": "配信",
+   "chatters": 152,
+   "member_chatters": 101,
+   "new_members": 0,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -275,7 +286,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ゼミ打ち上げ",
-   "like_count": 129,
+   "like_count": 130,
    "view_count": null
   }
  ],
@@ -317,7 +328,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ゼミ打ち上げ",
-   "like_count": 129,
+   "like_count": 130,
    "view_count": null
   }
  ],
@@ -540,21 +551,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 1,
-   "unique_chatters": 792,
-   "members_confirmed": 247,
+   "unique_chatters": 832,
+   "members_confirmed": 265,
    "member_classes": {
-    "known": 43,
-    "unknown": 204
+    "known": 44,
+    "unknown": 211,
+    "gift": 10
    },
-   "long_term_members": 210,
+   "long_term_members": 217,
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 17
     },
     {
      "months": 1,
@@ -562,7 +574,7 @@
     },
     {
      "months": 2,
-     "members": 7
+     "members": 8
     },
     {
      "months": 6,
@@ -574,35 +586,35 @@
     },
     {
      "months": 24,
-     "members": 187
+     "members": 194
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 0,
     "milestones": 3,
-    "gifted_total": 0
+    "gifted_total": 10
    },
    "tiers": [
     {
      "tier": "ゼミ打ち上げ",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 74.7
+     "estimated_members": 75.3
     },
     {
      "tier": "ゼミアルバム",
      "price": 1190,
-     "confirmed_members": 30,
-     "estimated_members": 172.3
+     "confirmed_members": 31,
+     "estimated_members": 179.7
     }
    ],
    "revenue": {
-    "monthly_low": 90383,
-    "monthly_est": 153782,
-    "gift_once": 0
+    "monthly_low": 93323,
+    "monthly_est": 159544,
+    "gift_once": 3118
    },
-   "avg_member_chatters": 126,
+   "avg_member_chatters": 121,
    "partial": true,
    "finalized": false
   }

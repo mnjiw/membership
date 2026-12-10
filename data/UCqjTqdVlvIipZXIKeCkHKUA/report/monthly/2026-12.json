@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-10"
+  "to": "2026-12-11"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 1,
- "unique_chatters": 792,
- "members_confirmed": 247,
+ "unique_chatters": 832,
+ "members_confirmed": 265,
  "member_classes": {
-  "known": 43,
-  "unknown": 204
+  "known": 44,
+  "unknown": 211,
+  "gift": 10
  },
- "long_term_members": 210,
+ "long_term_members": 217,
  "badges": [
   {
    "months": 0,
-   "members": 7
+   "members": 17
   },
   {
    "months": 1,
@@ -24,7 +25,7 @@
   },
   {
    "months": 2,
-   "members": 7
+   "members": 8
   },
   {
    "months": 6,
@@ -36,35 +37,35 @@
   },
   {
    "months": 24,
-   "members": 187
+   "members": 194
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
   "milestones": 3,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "ゼミ打ち上げ",
    "price": 490,
    "confirmed_members": 13,
-   "estimated_members": 74.7
+   "estimated_members": 75.3
   },
   {
    "tier": "ゼミアルバム",
    "price": 1190,
-   "confirmed_members": 30,
-   "estimated_members": 172.3
+   "confirmed_members": 31,
+   "estimated_members": 179.7
   }
  ],
  "revenue": {
-  "monthly_low": 90383,
-  "monthly_est": 153782,
-  "gift_once": 0
+  "monthly_low": 93323,
+  "monthly_est": 159544,
+  "gift_once": 3118
  },
- "avg_member_chatters": 126,
+ "avg_member_chatters": 121,
  "partial": true,
  "finalized": false
 }

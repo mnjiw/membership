@@ -3,26 +3,26 @@
  "channel_id": "UCllKI7VjyANuS1RXatizfLQ",
  "handle": "@YamagamiKaruta",
  "subscribers": 296000,
- "fetched_at": "2026-12-10 19:23",
- "generated_at": "2026-12-10 19:23",
+ "fetched_at": "2026-12-11 05:22",
+ "generated_at": "2026-12-11 05:22",
  "period": {
-  "from": "2026-11-10 19:23",
-  "to": "2026-12-10 19:23",
+  "from": "2026-11-11 05:22",
+  "to": "2026-12-11 05:22",
   "days": 30
  },
  "streams_analyzed": 11,
  "streams_missed": 2,
- "unique_chatters": 1495,
+ "unique_chatters": 1539,
  "members_confirmed": 325,
  "member_classes": {
-  "known": 32,
-  "unknown": 293
+  "unknown": 293,
+  "known": 32
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 7
+   "members": 8
   },
   {
    "months": 1,
@@ -47,12 +47,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 35
+   "members": 33
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 54
+   "members": 55
   },
   {
    "months": 48,
@@ -61,7 +61,7 @@
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 5,
   "rejoins": 5,
   "milestones": 3,
   "gift_purchases": 0,
@@ -97,16 +97,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ZF7I1Cuj47Y",
-   "start": "2026-11-10 23:06",
-   "title": "【雑談】雑談をしているやまだよ～♡【にじさんじ/山神カルタ】",
-   "kind": "配信",
-   "chatters": 361,
-   "member_chatters": 169,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "cg72UaACX0w",
    "start": "2026-11-15 00:02",
@@ -205,6 +195,16 @@
    "chatters": 318,
    "member_chatters": 150,
    "new_members": 2,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "z62M-DoLq1Q",
+   "start": "2026-12-10 19:05",
+   "title": "【Potato Please】お芋をさ、剥いていこうと思うんだ🥔【にじさんじ/山神カルタ】",
+   "kind": "配信",
+   "chatters": 384,
+   "member_chatters": 156,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -480,49 +480,49 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 588,
-   "members_confirmed": 237,
+   "unique_chatters": 783,
+   "members_confirmed": 274,
    "member_classes": {
-    "unknown": 209,
-    "known": 28
+    "unknown": 245,
+    "known": 29
    },
-   "long_term_members": 209,
+   "long_term_members": 240,
    "badges": [
     {
      "months": 0,
-     "members": 5
+     "members": 7
     },
     {
      "months": 2,
-     "members": 8
+     "members": 10
     },
     {
      "months": 6,
-     "members": 15
+     "members": 17
     },
     {
      "months": 12,
-     "members": 35
-    },
-    {
-     "months": 24,
-     "members": 20
-    },
-    {
-     "months": 36,
      "members": 43
     },
     {
+     "months": 24,
+     "members": 22
+    },
+    {
+     "months": 36,
+     "members": 48
+    },
+    {
      "months": 48,
-     "members": 111
+     "members": 127
     }
    ],
    "events": {
-    "new_members": 4,
+    "new_members": 5,
     "rejoins": 2,
     "milestones": 3,
     "gifted_total": 0
@@ -531,16 +531,16 @@
     {
      "tier": "かるたっこ",
      "price": 490,
-     "confirmed_members": 28,
-     "estimated_members": 237.0
+     "confirmed_members": 29,
+     "estimated_members": 274.0
     }
    ],
    "revenue": {
-    "monthly_low": 73901,
-    "monthly_est": 73901,
+    "monthly_low": 85438,
+    "monthly_est": 85438,
     "gift_once": 0
    },
-   "avg_member_chatters": 128.7,
+   "avg_member_chatters": 135.5,
    "partial": true,
    "finalized": false
   }
