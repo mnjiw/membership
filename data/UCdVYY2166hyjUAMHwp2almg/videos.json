@@ -2018,7 +2018,7 @@
    "has_chat": false,
    "checked_at": "2026-12-10 19:31",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1796898686.8379507
@@ -2045,8 +2045,8 @@
  "channel_id": "UCdVYY2166hyjUAMHwp2almg",
  "handle": "@Mitsuba_Eni",
  "subscribers": 102000,
- "fetched_at": "2026-12-10 19:31",
- "fetched_at_ts": 1796898686.8379507,
- "checked_from": "2026-12-03 19:31",
+ "fetched_at": "2026-12-11 06:24",
+ "fetched_at_ts": 1796937881.7114606,
+ "checked_from": "2026-12-04 06:24",
  "initial_fetch_done": true
 }

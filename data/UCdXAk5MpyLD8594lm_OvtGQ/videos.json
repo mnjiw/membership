@@ -781,15 +781,15 @@
    "start_jst": "2026-11-19 22:01",
    "duration_sec": 3372,
    "view_count": null,
-   "like_count": 1137,
+   "like_count": 1138,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-20 06:31",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851399.204003,
-   "likes_checked_at": "2026-12-10 06:23"
+   "likes_checked_ts": 1796937543.1759279,
+   "likes_checked_at": "2026-12-11 06:19"
   },
   "HEbxkEWEX0A": {
    "id": "HEbxkEWEX0A",
@@ -865,15 +865,15 @@
    "start_jst": "2026-11-30 23:10",
    "duration_sec": 4876,
    "view_count": null,
-   "like_count": 1115,
+   "like_count": 1122,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-01 06:27",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851399.204003,
-   "likes_checked_at": "2026-12-10 06:23"
+   "likes_checked_ts": 1796937543.1759279,
+   "likes_checked_at": "2026-12-11 06:19"
   },
   "q7QlugJ6BE0": {
    "id": "q7QlugJ6BE0",
@@ -982,17 +982,26 @@
   "e1bj7SaiNV0": {
    "id": "e1bj7SaiNV0",
    "title": "【出張りりらでん日本酒の会】岐阜で美濃焼の歴史探訪＆作陶体験！酒器を作ろうの会！！【儒烏風亭らでん/一条莉々華】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:27",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937543.1759279
+  },
+  "aa8btOV3VGM": {
+   "id": "aa8btOV3VGM",
+   "title": "【りりらでん日本酒の会特別版】3Dでリアル凸待ち！選りすぐり日本酒揃ってます。告知あり！【儒烏風亭らでん/一条莉々華】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937543.1759279
   }
  },
  "channel": "Raden Ch. 儒烏風亭らでん ‐ ReGLOSS",
  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
  "handle": "@JuufuuteiRaden",
  "subscribers": 1280000,
- "fetched_at": "2026-12-10 19:27",
- "fetched_at_ts": 1796898436.2922168,
- "checked_from": "2026-12-03 19:27",
+ "fetched_at": "2026-12-11 06:19",
+ "fetched_at_ts": 1796937543.1759279,
+ "checked_from": "2026-12-04 06:19",
  "initial_fetch_done": true
 }

@@ -1712,8 +1712,8 @@
    "checked_at": "2026-12-01 06:35",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851695.3275058,
-   "likes_checked_at": "2026-12-10 06:28"
+   "likes_checked_ts": 1796937636.0927114,
+   "likes_checked_at": "2026-12-11 06:20"
   },
   "C0feAX_1cMM": {
    "id": "C0feAX_1cMM",
@@ -1807,17 +1807,19 @@
   "-lAPsg1q-A4": {
    "id": "-lAPsg1q-A4",
    "title": "【告知あり】ポポパーク流行語大賞発表会【家入ポポ / ななしいんく】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:28",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937636.0927114
   }
  },
  "channel": "家入ポポ / Popo Channel【ななしいんく】",
  "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
  "handle": "@Popo_Ieiri",
  "subscribers": 131000,
- "fetched_at": "2026-12-10 19:28",
- "fetched_at_ts": 1796898537.0588548,
- "checked_from": "2026-12-03 19:28",
+ "fetched_at": "2026-12-11 06:20",
+ "fetched_at_ts": 1796937636.0927114,
+ "checked_from": "2026-12-04 06:20",
  "initial_fetch_done": true
 }

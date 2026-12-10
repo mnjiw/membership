@@ -612,8 +612,8 @@
    "checked_at": "2026-11-09 06:52",
    "members_level": "せおかざメンバーシップ",
    "status": "members_only",
-   "likes_checked_ts": 1796852068.6819925,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937855.4468825,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "tIoAh8EcN8w": {
    "id": "tIoAh8EcN8w",
@@ -832,8 +832,8 @@
    "checked_at": "2026-11-29 06:44",
    "members_level": "せおかざメンバーシップ",
    "status": "members_only",
-   "likes_checked_ts": 1796852068.6819925,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937855.4468825,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "P-To97igTro": {
    "id": "P-To97igTro",
@@ -957,17 +957,38 @@
   "SnPMVx6ii4Q": {
    "id": "SnPMVx6ii4Q",
    "title": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
-   "status": "live_now",
+   "kind": "video",
+   "start_ts": 1796828400.0,
+   "start_jst": "2026-12-10 00:00",
+   "duration_sec": null,
+   "view_count": 944,
+   "like_count": 31,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-11 06:24",
+   "info_limited": true,
    "seen_live_at": "2026-12-10 19:31",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "live",
+   "status": "error",
+   "failed_since_ts": 1796937855.4468825
+  },
+  "7KMNa3Rd8Sk": {
+   "id": "7KMNa3Rd8Sk",
+   "title": "【league of legends】k4senさんlol＠9初参戦く、くる【瀬尾カザリ / ネオポルテ】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937855.4468825
   }
  },
  "channel": "瀬尾カザリ / Ceo Kazari",
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31600,
- "fetched_at": "2026-12-10 19:31",
- "fetched_at_ts": 1796898671.4252982,
- "checked_from": "2026-12-03 19:31",
+ "fetched_at": "2026-12-11 06:24",
+ "fetched_at_ts": 1796937855.4468825,
+ "checked_from": "2026-12-04 06:24",
  "initial_fetch_done": true
 }

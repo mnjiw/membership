@@ -1651,8 +1651,8 @@
    "checked_at": "2026-11-11 06:33",
    "members_level": "こずや大好きっ子クラブ",
    "status": "members_only",
-   "likes_checked_ts": 1796851925.6507251,
-   "likes_checked_at": "2026-12-10 06:32"
+   "likes_checked_ts": 1796937755.0138993,
+   "likes_checked_at": "2026-12-11 06:22"
   },
   "_q3ilvOjM_I": {
    "id": "_q3ilvOjM_I",
@@ -2109,8 +2109,8 @@
    "checked_at": "2026-12-07 06:40",
    "members_level": "こずや大好きっ子クラブ",
    "status": "members_only",
-   "likes_checked_ts": 1796851925.6507251,
-   "likes_checked_at": "2026-12-10 06:32"
+   "likes_checked_ts": 1796937755.0138993,
+   "likes_checked_at": "2026-12-11 06:22"
   },
   "EoS0S0J28mE": {
    "id": "EoS0S0J28mE",
@@ -2183,17 +2183,19 @@
   "wauPIrkHj94": {
    "id": "wauPIrkHj94",
    "title": "〖 魔法少女ノ魔女裁判  〗＃13 まのさば完全初見✨️遂に、戦えるのか……‼️ ※ネタバレ注意〖 小鳥谷なの / すぺしゃりて 〗",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:30",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937755.0138993
   }
  },
  "channel": "小鳥谷なの / Nano Kozuya",
  "channel_id": "UCej9K_bcaQdvDh49RkHYsUw",
  "handle": "@nano_kozuya",
  "subscribers": 35900,
- "fetched_at": "2026-12-10 19:30",
- "fetched_at_ts": 1796898628.7482567,
- "checked_from": "2026-12-03 19:30",
+ "fetched_at": "2026-12-11 06:22",
+ "fetched_at_ts": 1796937755.0138993,
+ "checked_from": "2026-12-04 06:22",
  "initial_fetch_done": true
 }

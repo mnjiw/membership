@@ -814,15 +814,15 @@
    "start_jst": "2026-11-09 18:58",
    "duration_sec": 18290,
    "view_count": null,
-   "like_count": 3611,
+   "like_count": 3613,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-10 06:23",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851500.4997978,
-   "likes_checked_at": "2026-12-10 06:25"
+   "likes_checked_ts": 1796937556.5557652,
+   "likes_checked_at": "2026-12-11 06:19"
   },
   "JyHztd5iGqs": {
    "id": "JyHztd5iGqs",
@@ -1024,8 +1024,8 @@
    "checked_at": "2026-11-25 06:28",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851500.4997978,
-   "likes_checked_at": "2026-12-10 06:25"
+   "likes_checked_ts": 1796937556.5557652,
+   "likes_checked_at": "2026-12-11 06:19"
   },
   "WTqj7ex4An8": {
    "id": "WTqj7ex4An8",
@@ -1234,17 +1234,19 @@
   "Q78cQLTDnkc": {
    "id": "Q78cQLTDnkc",
    "title": "電柱ソムリエの一歩も動かないGeoGuessrなのじゃ【ホロライブ/熱千めら】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:27",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937556.5557652
   }
  },
  "channel": "Mela Ch. 熱千めら‐ アソビ★まわり隊!",
  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
  "handle": "@AchichiMela",
  "subscribers": 436000,
- "fetched_at": "2026-12-10 19:27",
- "fetched_at_ts": 1796898449.4850235,
- "checked_from": "2026-12-03 19:27",
+ "fetched_at": "2026-12-11 06:19",
+ "fetched_at_ts": 1796937556.5557652,
+ "checked_from": "2026-12-04 06:19",
  "initial_fetch_done": true
 }

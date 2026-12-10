@@ -3,20 +3,20 @@
  "channel_id": "UCt7_srJeiw55kTcK7M9ID6g",
  "handle": "@tamako0212",
  "subscribers": 536000,
- "fetched_at": "2026-12-10 19:30",
- "generated_at": "2026-12-10 19:30",
+ "fetched_at": "2026-12-11 06:22",
+ "generated_at": "2026-12-11 06:22",
  "period": {
-  "from": "2026-11-10 19:30",
-  "to": "2026-12-10 19:30",
+  "from": "2026-11-11 06:22",
+  "to": "2026-12-11 06:22",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 14,
  "streams_missed": 6,
- "unique_chatters": 2209,
- "members_confirmed": 1016,
+ "unique_chatters": 2177,
+ "members_confirmed": 1014,
  "member_classes": {
-  "unknown": 331,
   "known": 116,
+  "unknown": 329,
   "gift": 569
  },
  "badges": [
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 7
+   "members": 6
   },
   {
    "months": 2,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 116
+   "members": 115
   },
   {
    "months": 24,
@@ -74,7 +74,7 @@
  "events": {
   "new_members": 13,
   "rejoins": 5,
-  "milestones": 79,
+  "milestones": 77,
   "gift_purchases": 68,
   "gifted_total": 621,
   "gift_redemptions": 569
@@ -87,19 +87,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 116,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 331.0,
-   "estimated_members": 447.0,
+   "allocated_unknown": 329.0,
+   "estimated_members": 445.0,
    "monthly_net_confirmed": 36171,
-   "monthly_net_estimated": 139383
+   "monthly_net_estimated": 138759
   }
  ],
  "revenue": {
-  "monthly_low": 139383,
-  "monthly_est": 139383,
+  "monthly_low": 138759,
+  "monthly_est": 138759,
   "gift_once": 193639,
-  "total_low": 333022,
-  "total_est": 333022,
-  "paying_members": 447,
+  "total_low": 332398,
+  "total_est": 332398,
+  "paying_members": 445,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ITbFIFdESWI",
-   "start": "2026-11-10 22:34",
-   "title": "[Casual chat] It's getting cold enough to make you crave human warmth~",
-   "kind": "配信",
-   "chatters": 260,
-   "member_chatters": 145,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "uafKHRm6hAM",
    "start": "2026-11-18 23:01",
@@ -317,8 +307,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 2386,
-   "view_count": 101579
+   "like_count": 2720,
+   "view_count": 156148
   },
   {
    "video_id": "tXHuvgsZ9Go",
@@ -329,7 +319,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 167,
+   "like_count": 177,
    "view_count": null
   }
  ],
@@ -381,7 +371,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 167,
+   "like_count": 177,
    "view_count": null
   }
  ],
@@ -625,7 +615,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
    },
    "streams_analyzed": 6,
    "streams_missed": 4,

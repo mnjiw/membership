@@ -1302,15 +1302,15 @@
    "start_jst": "2026-11-30 19:06",
    "duration_sec": 7956,
    "view_count": null,
-   "like_count": 1664,
+   "like_count": 1666,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-01 06:20",
    "members_level": "常闇Family",
    "status": "members_only",
-   "likes_checked_ts": 1796851292.6565864,
-   "likes_checked_at": "2026-12-10 06:21"
+   "likes_checked_ts": 1796937522.3136861,
+   "likes_checked_at": "2026-12-11 06:18"
   },
   "FBsCWAiaCIg": {
    "id": "FBsCWAiaCIg",
@@ -1383,17 +1383,19 @@
   "-AYzLmJfJAE": {
    "id": "-AYzLmJfJAE",
    "title": "【 STREET FIGHTER 6 】千速の先生になれるのか…⁉️トワ…⁉️【常闇トワ/ホロライブ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:26",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937522.3136861
   }
  },
  "channel": "Towa Ch.Tokoyami Towa",
  "channel_id": "UC1uv2Oq6kNxgATlCiez59hw",
  "handle": "@TokoyamiTowa",
  "subscribers": 1590000,
- "fetched_at": "2026-12-10 19:26",
- "fetched_at_ts": 1796898410.701146,
- "checked_from": "2026-12-03 19:26",
+ "fetched_at": "2026-12-11 06:18",
+ "fetched_at_ts": 1796937522.3136861,
+ "checked_from": "2026-12-04 06:18",
  "initial_fetch_done": true
 }

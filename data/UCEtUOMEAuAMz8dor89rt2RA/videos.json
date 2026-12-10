@@ -1869,8 +1869,8 @@
    "checked_at": "2026-11-09 06:52",
    "members_level": "心白糖 Member",
    "status": "members_only",
-   "likes_checked_ts": 1796852060.4830976,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937852.260778,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "0INAiQ-NveA": {
    "id": "0INAiQ-NveA",
@@ -2074,8 +2074,8 @@
    "checked_at": "2026-11-17 06:37",
    "members_level": "心白糖 Member",
    "status": "members_only",
-   "likes_checked_ts": 1796852060.4830976,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937852.260778,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "xKV2LBB9Xpw": {
    "id": "xKV2LBB9Xpw",
@@ -2109,8 +2109,8 @@
    "checked_at": "2026-11-19 12:31",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796852060.4830976,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937852.260778,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "juZP45MTvRU": {
    "id": "juZP45MTvRU",
@@ -2331,8 +2331,8 @@
    "checked_at": "2026-11-29 06:44",
    "members_level": "心白糖 Member",
    "status": "members_only",
-   "likes_checked_ts": 1796852060.4830976,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937852.260778,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "cxMxVJQE6D4": {
    "id": "cxMxVJQE6D4",
@@ -2495,15 +2495,15 @@
    "start_jst": "2026-12-05 00:00",
    "duration_sec": 14956,
    "view_count": null,
-   "like_count": 26,
+   "like_count": 27,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-06 06:43",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796852060.4830976,
-   "likes_checked_at": "2026-12-10 06:34"
+   "likes_checked_ts": 1796937852.260778,
+   "likes_checked_at": "2026-12-11 06:24"
   },
   "o_wXyWXcSiI": {
    "id": "o_wXyWXcSiI",
@@ -2574,9 +2574,11 @@
   "99PCIAVaBYI": {
    "id": "99PCIAVaBYI",
    "title": "〖 #心白てと4周年〗 今年もありがとう⁺₊✦お知らせいっぱい〖 心白てと / ネオポルテ 〗",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:31",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937852.260778
   },
   "z3oMg8fojx8": {
    "id": "z3oMg8fojx8",
@@ -2594,14 +2596,21 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "9t_4fZP2NG0": {
+   "id": "9t_4fZP2NG0",
+   "title": "〖 デス桃太郎 〗 デス桃太郎ってなんだ！？🔪🍑🎊 〖 心白てと / ネオポルテ 〗",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937852.260778
   }
  },
  "channel": "心白てと / Kohaku Teto",
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-12-10 19:31",
- "fetched_at_ts": 1796898662.7553349,
- "checked_from": "2026-12-03 19:31",
+ "fetched_at": "2026-12-11 06:24",
+ "fetched_at_ts": 1796937852.260778,
+ "checked_from": "2026-12-04 06:24",
  "initial_fetch_done": true
 }

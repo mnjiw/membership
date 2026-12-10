@@ -1245,8 +1245,8 @@
    "checked_at": "2026-11-27 06:34",
    "members_level": "じぇす汰のおやつ",
    "status": "members_only",
-   "likes_checked_ts": 1796851721.602673,
-   "likes_checked_at": "2026-12-10 06:28"
+   "likes_checked_ts": 1796937651.1892643,
+   "likes_checked_at": "2026-12-11 06:20"
   },
   "LXuK4nJhS28": {
    "id": "LXuK4nJhS28",
@@ -1418,8 +1418,8 @@
    "checked_at": "2026-12-07 06:36",
    "members_level": "じぇす汰のおやつ",
    "status": "members_only",
-   "likes_checked_ts": 1796851721.602673,
-   "likes_checked_at": "2026-12-10 06:28"
+   "likes_checked_ts": 1796937651.1892643,
+   "likes_checked_at": "2026-12-11 06:20"
   },
   "5oFWVttjQho": {
    "id": "5oFWVttjQho",
@@ -1458,17 +1458,19 @@
   "X9cIxm0lyQM": {
    "id": "X9cIxm0lyQM",
    "title": "スピってる狐が挑む都市伝説解体センター【 ここ・じぇす汰 / ななしいんく】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:29",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937651.1892643
   }
  },
  "channel": "ここ・じぇす汰 / Coco･Jester【ななしいんく】",
  "channel_id": "UCuDfldiO-ujdFC-36eYMl2g",
  "handle": "@Coco_Jester",
  "subscribers": 16900,
- "fetched_at": "2026-12-10 19:29",
- "fetched_at_ts": 1796898552.662888,
- "checked_from": "2026-12-03 19:29",
+ "fetched_at": "2026-12-11 06:20",
+ "fetched_at_ts": 1796937651.1892643,
+ "checked_from": "2026-12-04 06:20",
  "initial_fetch_done": true
 }

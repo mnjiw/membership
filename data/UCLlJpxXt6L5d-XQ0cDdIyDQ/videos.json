@@ -896,8 +896,8 @@
    "checked_at": "2026-11-13 11:47",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851850.6248944,
-   "likes_checked_at": "2026-12-10 06:30"
+   "likes_checked_ts": 1796937710.6912,
+   "likes_checked_at": "2026-12-11 06:21"
   },
   "l5VCV5yeFy0": {
    "id": "l5VCV5yeFy0",
@@ -1035,8 +1035,8 @@
    "checked_at": "2026-11-26 13:17",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1796851850.6248944,
-   "likes_checked_at": "2026-12-10 06:30"
+   "likes_checked_ts": 1796937710.6912,
+   "likes_checked_at": "2026-12-11 06:21"
   },
   "2Qm0bOp7sks": {
    "id": "2Qm0bOp7sks",
@@ -1183,15 +1183,17 @@
    "members_only": false,
    "has_chat": false,
    "checked_at": "2026-12-10 19:30",
-   "status": "processing"
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937710.6912
   }
  },
  "channel": "Arya Kuroha 【VSPO! EN】",
  "channel_id": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
  "handle": "@AryaKuroha",
  "subscribers": 103000,
- "fetched_at": "2026-12-10 19:30",
- "fetched_at_ts": 1796898602.2974756,
- "checked_from": "2026-12-03 19:30",
+ "fetched_at": "2026-12-11 06:21",
+ "fetched_at_ts": 1796937710.6912,
+ "checked_from": "2026-12-04 06:21",
  "initial_fetch_done": true
 }

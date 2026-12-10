@@ -846,9 +846,11 @@
   "jPsT6EjgT5I": {
    "id": "jPsT6EjgT5I",
    "title": "【重大告知】Vtuber初（多分）の特殊なオフイベ告知！！！【獅白ぼたん/ホロライブ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-10 19:26",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1796937529.3095121
   },
   "sKj8QpaOuEw": {
    "id": "sKj8QpaOuEw",
@@ -872,8 +874,8 @@
  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
  "handle": "@ShishiroBotan",
  "subscribers": 1600000,
- "fetched_at": "2026-12-10 19:26",
- "fetched_at_ts": 1796898415.641735,
- "checked_from": "2026-12-03 19:26",
+ "fetched_at": "2026-12-11 06:18",
+ "fetched_at_ts": 1796937529.3095121,
+ "checked_from": "2026-12-04 06:18",
  "initial_fetch_done": true
 }
