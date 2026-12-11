@@ -3,16 +3,16 @@
  "channel_id": "UCZjjxaAK8FIB50pjYQ1BwRg",
  "handle": "@KureaShuri",
  "subscribers": 36200,
- "fetched_at": "2026-12-11 21:00",
- "generated_at": "2026-12-11 21:00",
+ "fetched_at": "2026-12-12 06:37",
+ "generated_at": "2026-12-12 06:37",
  "period": {
-  "from": "2026-11-11 21:00",
-  "to": "2026-12-11 21:00",
+  "from": "2026-11-12 06:37",
+  "to": "2026-12-12 06:37",
   "days": 30
  },
- "streams_analyzed": 32,
+ "streams_analyzed": 33,
  "streams_missed": 6,
- "unique_chatters": 1801,
+ "unique_chatters": 1816,
  "members_confirmed": 1185,
  "member_classes": {
   "unknown": 405,
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 740
+   "members": 739
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 178
+   "members": 179
   },
   {
    "months": 2,
@@ -425,6 +425,16 @@
    "member_chatters": 78,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "MlQxbZ7bS54",
+   "start": "2026-12-11 16:00",
+   "title": "【 ロックマン4 】# 3 完全初見！ラスボスを倒します！！【紅愛しゅり/Varium】",
+   "kind": "配信",
+   "chatters": 131,
+   "member_chatters": 62,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -437,7 +447,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 216,
+   "like_count": 217,
    "view_count": null
   },
   {
@@ -489,16 +499,16 @@
    "view_count": null
   },
   {
-   "video_id": "MlQxbZ7bS54",
-   "start": "2026-12-11 00:00",
-   "title": "【 ロックマン4 】# 3 完全初見！ラスボスを倒します！！【紅愛しゅり/Varium】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
+   "video_id": "qJ23YWqABRY",
+   "start": "2026-12-11 22:00",
+   "title": "【メン限】たまには敬語、いかがですか…♡ 敬語縛り囁きASMR【紅愛しゅり/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
    "members_level": "",
-   "like_count": 446,
-   "view_count": 8773
+   "like_count": 163,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -509,7 +519,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 216,
+   "like_count": 217,
    "view_count": null
   },
   {
@@ -550,6 +560,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 265,
+   "view_count": null
+  },
+  {
+   "video_id": "qJ23YWqABRY",
+   "start": "2026-12-11 22:00",
+   "title": "【メン限】たまには敬語、いかがですか…♡ 敬語縛り囁きASMR【紅愛しゅり/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 163,
    "view_count": null
   }
  ],
@@ -745,14 +765,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 2,
-   "unique_chatters": 1003,
-   "members_confirmed": 508,
+   "unique_chatters": 1036,
+   "members_confirmed": 510,
    "member_classes": {
-    "unknown": 319,
+    "unknown": 321,
     "known": 27,
     "gift": 162
    },
@@ -760,11 +780,11 @@
    "badges": [
     {
      "months": 0,
-     "members": 209
+     "members": 210
     },
     {
      "months": 1,
-     "members": 87
+     "members": 88
     },
     {
      "months": 2,
@@ -782,13 +802,13 @@
      "tier": "おにがしま -うめ-",
      "price": 490,
      "confirmed_members": 26,
-     "estimated_members": 333.2
+     "estimated_members": 335.1
     },
     {
      "tier": "おにがしま -たけ-",
      "price": 1190,
      "confirmed_members": 1,
-     "estimated_members": 12.8
+     "estimated_members": 12.9
     },
     {
      "tier": "おにがしま -まつ-",
@@ -804,11 +824,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 108335,
-    "monthly_est": 113598,
+    "monthly_low": 108958,
+    "monthly_est": 114254,
     "gift_once": 50826
    },
-   "avg_member_chatters": 120.1,
+   "avg_member_chatters": 115.6,
    "partial": true,
    "finalized": false
   }

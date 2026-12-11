@@ -3,15 +3,15 @@
  "channel_id": "UCa9Y57gfeY0Zro_noHRVrnw",
  "handle": "@HimemoriLuna",
  "subscribers": 1170000,
- "fetched_at": "2026-12-11 20:45",
- "generated_at": "2026-12-11 20:45",
+ "fetched_at": "2026-12-12 06:20",
+ "generated_at": "2026-12-12 06:21",
  "period": {
-  "from": "2026-11-11 20:45",
-  "to": "2026-12-11 20:45",
+  "from": "2026-11-12 06:20",
+  "to": "2026-12-12 06:20",
   "days": 30
  },
  "streams_analyzed": 17,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7414,
  "members_confirmed": 2738,
  "member_classes": {
@@ -290,7 +290,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "rrIV1QBU_GA",
+   "start": "2026-12-11 19:43",
+   "title": "【 鳴潮 】「Ver.4.0予告特別通信」同時視聴会なのら！！！Ver.3.8＃33【姫森ルーナ/ホロライブ】",
+   "kind": "live",
+   "status": "no_chat",
+   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3895,
+   "view_count": 76450
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -561,10 +574,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
    },
    "streams_analyzed": 8,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3978,
    "members_confirmed": 1578,
    "member_classes": {

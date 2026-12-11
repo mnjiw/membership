@@ -3,15 +3,15 @@
  "channel_id": "UCo6mwsozDGMW0UNGowBJGhg",
  "handle": "@KonkonAria",
  "subscribers": 163000,
- "fetched_at": "2026-12-11 20:59",
- "generated_at": "2026-12-11 20:59",
+ "fetched_at": "2026-12-12 06:35",
+ "generated_at": "2026-12-12 06:35",
  "period": {
-  "from": "2026-11-11 20:59",
-  "to": "2026-12-11 20:59",
+  "from": "2026-11-12 06:35",
+  "to": "2026-12-12 06:35",
   "days": 30
  },
  "streams_analyzed": 25,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 4692,
  "members_confirmed": 1067,
  "member_classes": {
@@ -339,8 +339,32 @@
    "gifted_total": 5
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "-8LyzLbeVhU",
+   "start": "2026-12-11 20:02",
+   "title": "【 LoL 】なにも見据えていないLoL配信　JGとかADCするかも？【昏昏アリア/ネオポルテ】",
+   "kind": "live",
+   "status": "became_members_only",
+   "reason": "配信後にメンバー限定に変更",
+   "members_only": true,
+   "members_level": "メンバーシップ",
+   "like_count": 1026,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "-8LyzLbeVhU",
+   "start": "2026-12-11 20:02",
+   "title": "【 LoL 】なにも見据えていないLoL配信　JGとかADCするかも？【昏昏アリア/ネオポルテ】",
+   "kind": "live",
+   "status": "became_members_only",
+   "members_level": "メンバーシップ",
+   "like_count": 1026,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -533,10 +557,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1908,
    "members_confirmed": 506,
    "member_classes": {
