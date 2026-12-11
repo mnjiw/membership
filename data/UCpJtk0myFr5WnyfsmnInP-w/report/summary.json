@@ -3,15 +3,15 @@
  "channel_id": "UCpJtk0myFr5WnyfsmnInP-w",
  "handle": "@HanaMacchia",
  "subscribers": 279000,
- "fetched_at": "2026-12-11 20:35",
- "generated_at": "2026-12-11 20:35",
+ "fetched_at": "2026-12-12 05:27",
+ "generated_at": "2026-12-12 05:27",
  "period": {
-  "from": "2026-11-11 20:35",
-  "to": "2026-12-11 20:35",
+  "from": "2026-11-12 05:27",
+  "to": "2026-12-12 05:27",
   "days": 30
  },
  "streams_analyzed": 7,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 287,
  "members_confirmed": 70,
  "member_classes": {
@@ -154,7 +154,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "JKnNgfQShMs",
+   "start": "2026-12-11 00:00",
+   "title": "【#2.5】(Metaphor: ReFantazio) equivalent exchange of friendship【NIJISANJI | Hana Macchia】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 136,
+   "view_count": 1478
+  },
+  {
+   "video_id": "jBBim4NOG6A",
+   "start": "2026-12-11 00:00",
+   "title": "【#2】(Metaphor: ReFantazio) i sure hope playing on hard doesn't backfire【NIJISANJI | Hana Macchia】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 182,
+   "view_count": 2842
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -334,10 +359,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
    },
    "streams_analyzed": 4,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 162,
    "members_confirmed": 56,
    "member_classes": {

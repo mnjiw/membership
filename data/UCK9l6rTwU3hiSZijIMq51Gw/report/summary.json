@@ -3,16 +3,16 @@
  "channel_id": "UCK9l6rTwU3hiSZijIMq51Gw",
  "handle": "@VezaliusBandage",
  "subscribers": 238000,
- "fetched_at": "2026-12-11 20:37",
- "generated_at": "2026-12-11 20:38",
+ "fetched_at": "2026-12-12 05:34",
+ "generated_at": "2026-12-12 05:34",
  "period": {
-  "from": "2026-11-11 20:37",
-  "to": "2026-12-11 20:37",
+  "from": "2026-11-12 05:34",
+  "to": "2026-12-12 05:34",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 4,
- "unique_chatters": 1126,
+ "streams_analyzed": 18,
+ "streams_missed": 3,
+ "unique_chatters": 1133,
  "members_confirmed": 513,
  "member_classes": {
   "known": 112,
@@ -257,6 +257,16 @@
    "member_chatters": 72,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "a7bx5oJbFVs",
+   "start": "2026-12-11 15:59",
+   "title": "【Deadlock】Claude said Hopcon【NIJISANJI EN | Vezalius Bandage】",
+   "kind": "配信",
+   "chatters": 50,
+   "member_chatters": 31,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -295,18 +305,6 @@
    "members_level": "",
    "like_count": 83,
    "view_count": null
-  },
-  {
-   "video_id": "a7bx5oJbFVs",
-   "start": "2026-12-11 00:00",
-   "title": "【Deadlock】Claude said Hopcon【NIJISANJI EN | Vezalius Bandage】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 313,
-   "view_count": 4050
   }
  ],
  "members_only_content": [
@@ -534,18 +532,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
    },
-   "streams_analyzed": 3,
-   "streams_missed": 1,
-   "unique_chatters": 222,
-   "members_confirmed": 127,
+   "streams_analyzed": 4,
+   "streams_missed": 0,
+   "unique_chatters": 233,
+   "members_confirmed": 128,
    "member_classes": {
     "unknown": 74,
-    "known": 48,
+    "known": 49,
     "gift": 5
    },
-   "long_term_members": 86,
+   "long_term_members": 87,
    "badges": [
     {
      "months": 0,
@@ -569,7 +567,7 @@
     },
     {
      "months": 24,
-     "members": 54
+     "members": 55
     }
    ],
    "events": {
@@ -582,16 +580,16 @@
     {
      "tier": "VezShip",
      "price": 490,
-     "confirmed_members": 48,
-     "estimated_members": 122.0
+     "confirmed_members": 49,
+     "estimated_members": 123.0
     }
    ],
    "revenue": {
-    "monthly_low": 38042,
-    "monthly_est": 38042,
+    "monthly_low": 38354,
+    "monthly_est": 38354,
     "gift_once": 1559
    },
-   "avg_member_chatters": 77,
+   "avg_member_chatters": 65.5,
    "partial": true,
    "finalized": false
   }
