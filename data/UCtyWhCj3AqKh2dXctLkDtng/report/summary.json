@@ -3,15 +3,15 @@
  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
  "handle": "@IchijouRirika",
  "subscribers": 760000,
- "fetched_at": "2026-12-11 06:19",
- "generated_at": "2026-12-11 06:19",
+ "fetched_at": "2026-12-11 20:47",
+ "generated_at": "2026-12-11 20:47",
  "period": {
-  "from": "2026-11-11 06:19",
-  "to": "2026-12-11 06:19",
+  "from": "2026-11-11 20:47",
+  "to": "2026-12-11 20:47",
   "days": 30
  },
  "streams_analyzed": 14,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7721,
  "members_confirmed": 2151,
  "member_classes": {
@@ -234,7 +234,20 @@
    "gifted_total": 176
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "GQNtzOwTjNY",
+   "start": "2026-12-11 00:00",
+   "title": "【 #ホロ新春ゲーム祭2027 】チーム＆ゲーム発表だ!!【常闇トワ 一条莉々華 / ホロライブ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 9227,
+   "view_count": 22466
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -450,7 +463,7 @@
     "to": "2026-12-11"
    },
    "streams_analyzed": 5,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5592,
    "members_confirmed": 1329,
    "member_classes": {

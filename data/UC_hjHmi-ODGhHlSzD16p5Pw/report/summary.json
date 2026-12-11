@@ -3,31 +3,31 @@
  "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
  "handle": "@Popo_Ieiri",
  "subscribers": 131000,
- "fetched_at": "2026-12-11 06:20",
- "generated_at": "2026-12-11 06:20",
+ "fetched_at": "2026-12-11 20:54",
+ "generated_at": "2026-12-11 20:54",
  "period": {
-  "from": "2026-11-11 06:20",
-  "to": "2026-12-11 06:20",
+  "from": "2026-11-11 20:54",
+  "to": "2026-12-11 20:54",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 468,
- "members_confirmed": 86,
+ "unique_chatters": 508,
+ "members_confirmed": 93,
  "member_classes": {
   "known": 11,
-  "unknown": 75
+  "unknown": 82
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2
+   "members": 1
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 4
+   "members": 5
   },
   {
    "months": 2,
@@ -47,12 +47,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 10
+   "members": 12
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 43
+   "members": 48
   }
  ],
  "events": {
@@ -71,19 +71,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 75.0,
-   "estimated_members": 86.0,
+   "allocated_unknown": 82.0,
+   "estimated_members": 93.0,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 26816
+   "monthly_net_estimated": 28999
   }
  ],
  "revenue": {
-  "monthly_low": 26816,
-  "monthly_est": 26816,
+  "monthly_low": 28999,
+  "monthly_est": 28999,
   "gift_once": 0,
-  "total_low": 26816,
-  "total_est": 26816,
-  "paying_members": 86,
+  "total_low": 28999,
+  "total_est": 28999,
+  "paying_members": 93,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -270,6 +270,16 @@
    "chatters": 59,
    "member_chatters": 23,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "-lAPsg1q-A4",
+   "start": "2026-12-10 19:00",
+   "title": "[Announcement Included] Popo Park Buzzword Awards Ceremony [Ieiri Popo / Nanashi Ink]",
+   "kind": "配信",
+   "chatters": 119,
+   "member_chatters": 50,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -504,15 +514,15 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 213,
-   "members_confirmed": 60,
+   "unique_chatters": 268,
+   "members_confirmed": 73,
    "member_classes": {
-    "unknown": 52,
-    "known": 8
+    "unknown": 64,
+    "known": 9
    },
-   "long_term_members": 51,
+   "long_term_members": 63,
    "badges": [
     {
      "months": 0,
@@ -520,7 +530,7 @@
     },
     {
      "months": 1,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
@@ -532,15 +542,15 @@
     },
     {
      "months": 12,
-     "members": 10
+     "members": 11
     },
     {
      "months": 24,
-     "members": 10
+     "members": 12
     },
     {
      "months": 36,
-     "members": 31
+     "members": 40
     }
    ],
    "events": {
@@ -553,16 +563,16 @@
     {
      "tier": "ポポパーク",
      "price": 490,
-     "confirmed_members": 8,
-     "estimated_members": 60.0
+     "confirmed_members": 9,
+     "estimated_members": 73.0
     }
    ],
    "revenue": {
-    "monthly_low": 18709,
-    "monthly_est": 18709,
+    "monthly_low": 22763,
+    "monthly_est": 22763,
     "gift_once": 0
    },
-   "avg_member_chatters": 25,
+   "avg_member_chatters": 29.2,
    "partial": true,
    "finalized": false
   }

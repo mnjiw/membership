@@ -3,27 +3,27 @@
  "channel_id": "UCCugV2RWXqJMjVVQl_Yh4TQ",
  "handle": "@Seible_nijisanji",
  "subscribers": 181000,
- "fetched_at": "2026-12-11 05:34",
- "generated_at": "2026-12-11 05:34",
+ "fetched_at": "2026-12-11 20:38",
+ "generated_at": "2026-12-11 20:38",
  "period": {
-  "from": "2026-11-11 05:34",
-  "to": "2026-12-11 05:34",
+  "from": "2026-11-11 20:38",
+  "to": "2026-12-11 20:38",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 19,
  "streams_missed": 0,
- "unique_chatters": 2419,
- "members_confirmed": 669,
+ "unique_chatters": 2371,
+ "members_confirmed": 659,
  "member_classes": {
-  "unknown": 190,
-  "known": 201,
-  "gift": 278
+  "known": 196,
+  "unknown": 189,
+  "gift": 274
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 302
+   "members": 298
   },
   {
    "months": 1,
@@ -38,21 +38,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 60
+   "members": 57
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 232
+   "members": 229
   }
  ],
  "events": {
   "new_members": 13,
   "rejoins": 18,
-  "milestones": 140,
-  "gift_purchases": 87,
-  "gifted_total": 281,
-  "gift_redemptions": 280
+  "milestones": 138,
+  "gift_purchases": 86,
+  "gifted_total": 276,
+  "gift_redemptions": 275
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,32 +60,32 @@
    "tier": "Seinyan （セイニャン）",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 78,
+   "confirmed_members": 76,
    "share_of_confirmed_pct": 38.8,
-   "allocated_unknown": 73.7,
-   "estimated_members": 151.7,
-   "monthly_net_confirmed": 24322,
-   "monthly_net_estimated": 47313
+   "allocated_unknown": 73.3,
+   "estimated_members": 149.3,
+   "monthly_net_confirmed": 23698,
+   "monthly_net_estimated": 46550
   },
   {
    "tier": "Big Seinyan (セイニャンましまし）",
    "price": 1190,
    "net_per_member": 757.3,
-   "confirmed_members": 123,
+   "confirmed_members": 120,
    "share_of_confirmed_pct": 61.2,
-   "allocated_unknown": 116.3,
-   "estimated_members": 239.3,
-   "monthly_net_confirmed": 93145,
-   "monthly_net_estimated": 181192
+   "allocated_unknown": 115.7,
+   "estimated_members": 235.7,
+   "monthly_net_confirmed": 90873,
+   "monthly_net_estimated": 178500
   }
  ],
  "revenue": {
-  "monthly_low": 176712,
-  "monthly_est": 228504,
-  "gift_once": 87621,
-  "total_low": 264333,
-  "total_est": 316125,
-  "paying_members": 391,
+  "monthly_low": 173505,
+  "monthly_est": 225050,
+  "gift_once": 86062,
+  "total_low": 259566,
+  "total_est": 311112,
+  "paying_members": 385,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2fuTZ01lU-8",
-   "start": "2026-11-11 12:14",
-   "title": "【#DistrictV2】 There's always...【NIJISANJI EN | Seible】",
-   "kind": "配信",
-   "chatters": 245,
-   "member_chatters": 110,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "EgEmXb3ovvw",
    "start": "2026-11-13 12:00",
@@ -315,6 +305,16 @@
    "status": "members_only_video",
    "members_level": "Big Seinyan (セイニャンましまし）",
    "like_count": 90,
+   "view_count": null
+  },
+  {
+   "video_id": "dF7rxhnv2fc",
+   "start": "2026-12-11 16:56",
+   "title": "【Private Vlog #20】DistrictV2, Nijisanji IkaMatsuri2026, & SeibleTake2",
+   "kind": "video",
+   "status": "members_only_video",
+   "members_level": "Big Seinyan (セイニャンましまし）",
+   "like_count": 59,
    "view_count": null
   }
  ],

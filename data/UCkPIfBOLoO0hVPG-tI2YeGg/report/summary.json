@@ -3,16 +3,16 @@
  "channel_id": "UCkPIfBOLoO0hVPG-tI2YeGg",
  "handle": "@TOMARI_MARI",
  "subscribers": 511000,
- "fetched_at": "2026-12-11 06:26",
- "generated_at": "2026-12-11 06:26",
+ "fetched_at": "2026-12-11 21:02",
+ "generated_at": "2026-12-11 21:02",
  "period": {
-  "from": "2026-11-11 06:26",
-  "to": "2026-12-11 06:26",
+  "from": "2026-11-11 21:02",
+  "to": "2026-12-11 21:02",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 1610,
+ "unique_chatters": 1692,
  "members_confirmed": 437,
  "member_classes": {
   "unknown": 315,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 114
+   "members": 112
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 12
+   "members": 13
   },
   {
    "months": 12,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 196
+   "members": 197
   }
  ],
  "events": {
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "uSpNA5dTVIg",
-   "start": "2026-11-11 20:00",
-   "title": "PLAYING \"ABSOLUTE OBEDIENCE\": ONE BROKEN RULE AND IT'S GAME OVER!!! #TomaLive",
-   "kind": "配信",
-   "chatters": 222,
-   "member_chatters": 121,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "vKWgZ_Y7aC8",
    "start": "2026-11-12 20:01",
@@ -387,6 +377,16 @@
    "member_chatters": 145,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "b4djgCdF8lA",
+   "start": "2026-12-10 20:01",
+   "title": "【ネタバレ注意】超話題の悪魔と酒飲み対決リベンジマッチ！！PUKEY GODDESS SHOT TRICKやる！【＃とまライブ】",
+   "kind": "配信",
+   "chatters": 360,
+   "member_chatters": 127,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -633,20 +633,20 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 7,
+   "streams_analyzed": 8,
    "streams_missed": 0,
-   "unique_chatters": 905,
-   "members_confirmed": 292,
+   "unique_chatters": 1023,
+   "members_confirmed": 298,
    "member_classes": {
-    "unknown": 245,
+    "unknown": 250,
     "known": 7,
-    "gift": 40
+    "gift": 41
    },
-   "long_term_members": 232,
+   "long_term_members": 236,
    "badges": [
     {
      "months": 0,
-     "members": 41
+     "members": 42
     },
     {
      "months": 1,
@@ -658,7 +658,7 @@
     },
     {
      "months": 6,
-     "members": 9
+     "members": 10
     },
     {
      "months": 12,
@@ -674,29 +674,29 @@
     },
     {
      "months": 48,
-     "members": 154
+     "members": 158
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 40
+    "gifted_total": 41
    },
    "tiers": [
     {
      "tier": "にんじんども",
      "price": 490,
      "confirmed_members": 7,
-     "estimated_members": 252.0
+     "estimated_members": 257.0
     }
    ],
    "revenue": {
-    "monthly_low": 78578,
-    "monthly_est": 78578,
-    "gift_once": 12473
+    "monthly_low": 80137,
+    "monthly_est": 80137,
+    "gift_once": 12785
    },
-   "avg_member_chatters": 127.9,
+   "avg_member_chatters": 127.8,
    "partial": true,
    "finalized": false
   }

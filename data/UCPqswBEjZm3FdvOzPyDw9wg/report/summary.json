@@ -3,19 +3,19 @@
  "channel_id": "UCPqswBEjZm3FdvOzPyDw9wg",
  "handle": "@AnonRemu",
  "subscribers": 48300,
- "fetched_at": "2026-12-11 06:25",
- "generated_at": "2026-12-11 06:25",
+ "fetched_at": "2026-12-11 21:00",
+ "generated_at": "2026-12-11 21:00",
  "period": {
-  "from": "2026-11-11 06:25",
-  "to": "2026-12-11 06:25",
+  "from": "2026-11-11 21:00",
+  "to": "2026-12-11 21:00",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 1,
- "unique_chatters": 688,
- "members_confirmed": 435,
+ "unique_chatters": 695,
+ "members_confirmed": 436,
  "member_classes": {
-  "unknown": 179,
+  "unknown": 180,
   "known": 7,
   "gift": 249
  },
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 101
+   "members": 102
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 179.0,
-   "estimated_members": 186.0,
+   "allocated_unknown": 180.0,
+   "estimated_members": 187.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 57998
+   "monthly_net_estimated": 58310
   },
   {
    "tier": "ししゃく",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 57998,
-  "monthly_est": 57998,
+  "monthly_low": 58310,
+  "monthly_est": 58310,
   "gift_once": 79202,
-  "total_low": 137200,
-  "total_est": 137200,
-  "paying_members": 186,
+  "total_low": 137512,
+  "total_est": 137512,
+  "paying_members": 187,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -275,6 +275,16 @@
    "member_chatters": 75,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "WyICqeew7zA",
+   "start": "2026-12-10 20:01",
+   "title": "『  ハイシン -Haishin- 』何気なく始めた部屋紹介ライブ...『綺音れむ / Varium』",
+   "kind": "配信",
+   "chatters": 107,
+   "member_chatters": 57,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -521,16 +531,16 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 0,
-   "unique_chatters": 357,
-   "members_confirmed": 142,
+   "unique_chatters": 374,
+   "members_confirmed": 146,
    "member_classes": {
-    "unknown": 127,
+    "unknown": 131,
     "known": 3,
     "gift": 12
    },
-   "long_term_members": 81,
+   "long_term_members": 83,
    "badges": [
     {
      "months": 0,
@@ -542,15 +552,15 @@
     },
     {
      "months": 2,
-     "members": 27
+     "members": 28
     },
     {
      "months": 6,
-     "members": 17
+     "members": 18
     },
     {
      "months": 12,
-     "members": 81
+     "members": 83
     }
    ],
    "events": {
@@ -564,7 +574,7 @@
      "tier": "だんしゃく",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 130.0
+     "estimated_members": 134.0
     },
     {
      "tier": "ししゃく",
@@ -586,11 +596,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 40536,
-    "monthly_est": 40536,
+    "monthly_low": 41784,
+    "monthly_est": 41784,
     "gift_once": 3742
    },
-   "avg_member_chatters": 75.2,
+   "avg_member_chatters": 71.6,
    "partial": true,
    "finalized": false
   }

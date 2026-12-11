@@ -3,37 +3,37 @@
  "channel_id": "UCfQVs_KuXeNAlGa3fb8rlnQ",
  "handle": "@SakuraRitsuki",
  "subscribers": 281000,
- "fetched_at": "2026-12-11 05:20",
- "generated_at": "2026-12-11 05:20",
+ "fetched_at": "2026-12-11 20:34",
+ "generated_at": "2026-12-11 20:34",
  "period": {
-  "from": "2026-11-11 05:20",
-  "to": "2026-12-11 05:20",
+  "from": "2026-11-11 20:34",
+  "to": "2026-12-11 20:34",
   "days": 30
  },
  "streams_analyzed": 22,
  "streams_missed": 1,
- "unique_chatters": 1184,
+ "unique_chatters": 1154,
  "members_confirmed": 105,
  "member_classes": {
-  "unknown": 79,
-  "known": 25,
+  "unknown": 80,
+  "known": 24,
   "gift": 1
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 4
+   "members": 3
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 7
+   "members": 6
   },
   {
    "months": 6,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 58
+   "members": 59
   }
  ],
  "events": {
@@ -75,31 +75,31 @@
    "tier": "桜ンボの箱舟",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 10,
-   "share_of_confirmed_pct": 40.0,
-   "allocated_unknown": 31.6,
-   "estimated_members": 41.6,
-   "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 12972
+   "confirmed_members": 9,
+   "share_of_confirmed_pct": 37.5,
+   "allocated_unknown": 30.0,
+   "estimated_members": 39.0,
+   "monthly_net_confirmed": 2806,
+   "monthly_net_estimated": 12161
   },
   {
    "tier": "桜SP",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 15,
-   "share_of_confirmed_pct": 60.0,
-   "allocated_unknown": 47.4,
-   "estimated_members": 62.4,
+   "share_of_confirmed_pct": 62.5,
+   "allocated_unknown": 50.0,
+   "estimated_members": 65.0,
    "monthly_net_confirmed": 33314,
-   "monthly_net_estimated": 138585
+   "monthly_net_estimated": 144359
   }
  ],
  "revenue": {
   "monthly_low": 61065,
-  "monthly_est": 151556,
+  "monthly_est": 156520,
   "gift_once": 312,
   "total_low": 61377,
-  "total_est": 151868,
+  "total_est": 156832,
   "paying_members": 104,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -109,16 +109,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "F0igPyElJoY",
-   "start": "2026-11-11 12:00",
-   "title": "【健康スプラ】 メンタルケアって大事 【にじさんじ/桜凛月】",
-   "kind": "配信",
-   "chatters": 92,
-   "member_chatters": 25,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "8KwvX_B_Ngs",
    "start": "2026-11-13 12:01",
@@ -326,6 +316,16 @@
    "kind": "配信",
    "chatters": 53,
    "member_chatters": 34,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "BNaBm8HM5uw",
+   "start": "2026-12-11 12:00",
+   "title": "【APEX→スプラ３】ダイヤへ行ったので健康スプラ【にじさんじ/桜凛月】",
+   "kind": "配信",
+   "chatters": 44,
+   "member_chatters": 25,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -612,15 +612,15 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 0,
-   "unique_chatters": 624,
-   "members_confirmed": 79,
+   "unique_chatters": 630,
+   "members_confirmed": 81,
    "member_classes": {
-    "unknown": 60,
+    "unknown": 62,
     "known": 19
    },
-   "long_term_members": 68,
+   "long_term_members": 69,
    "badges": [
     {
      "months": 0,
@@ -628,7 +628,7 @@
     },
     {
      "months": 1,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
@@ -652,7 +652,7 @@
     },
     {
      "months": 48,
-     "members": 48
+     "members": 49
     }
    ],
    "events": {
@@ -666,21 +666,21 @@
      "tier": "桜ンボの箱舟",
      "price": 490,
      "confirmed_members": 7,
-     "estimated_members": 29.1
+     "estimated_members": 29.8
     },
     {
      "tier": "桜SP",
      "price": 3490,
      "confirmed_members": 12,
-     "estimated_members": 49.9
+     "estimated_members": 51.2
     }
    ],
    "revenue": {
-    "monthly_low": 47543,
-    "monthly_est": 119887,
+    "monthly_low": 48166,
+    "monthly_est": 122922,
     "gift_once": 0
    },
-   "avg_member_chatters": 29.8,
+   "avg_member_chatters": 29.4,
    "partial": true,
    "finalized": false
   }

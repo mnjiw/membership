@@ -2213,17 +2213,15 @@
    "start_ts": 1796569200.0,
    "start_jst": "2026-12-07 00:00",
    "duration_sec": null,
-   "view_count": 8973,
-   "like_count": 664,
+   "view_count": 9993,
+   "like_count": 682,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-11 06:26",
+   "checked_at": "2026-12-11 21:01",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1796679364.2711213
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "PqnZSNVtqH4": {
    "id": "PqnZSNVtqH4",
@@ -2245,19 +2243,36 @@
   "1C726YaL62s": {
    "id": "1C726YaL62s",
    "title": "【 利用規約に同意したい 】完全初見！もういいだろう？決めても【向日守ぽた/ Varium】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1796896802.200258,
+   "start_jst": "2026-12-10 19:00",
+   "duration_sec": 22206,
+   "view_count": 21132,
+   "like_count": 860,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-11 21:00",
+   "info_limited": true,
    "seen_live_at": "2026-12-10 19:31",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1796937959.4299684
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "pE90vyH-EoQ": {
+   "id": "pE90vyH-EoQ",
+   "title": "【 Getting Over It 】もう沼とは言わせない。プロの壺おじ、見ます？【向日守ぽた/ Varium】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-11 21:00",
+   "was_public_when_live": true
   }
  },
  "channel": "Pota Ch. 向日守ぽた",
  "channel_id": "UCrS80YZ_-a_BaH_d8XL-3og",
  "handle": "@HimamoriPota",
  "subscribers": 45000,
- "fetched_at": "2026-12-11 06:25",
- "fetched_at_ts": 1796937959.4299684,
- "checked_from": "2026-12-04 06:25",
+ "fetched_at": "2026-12-11 21:00",
+ "fetched_at_ts": 1796990435.482569,
+ "checked_from": "2026-12-04 21:00",
  "initial_fetch_done": true
 }

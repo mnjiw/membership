@@ -3,37 +3,37 @@
  "channel_id": "UCF_U2GCKHvDz52jWdizppIA",
  "handle": "@asumi_sena",
  "subscribers": 531000,
- "fetched_at": "2026-12-11 06:21",
- "generated_at": "2026-12-11 06:21",
+ "fetched_at": "2026-12-11 20:55",
+ "generated_at": "2026-12-11 20:55",
  "period": {
-  "from": "2026-11-11 06:21",
-  "to": "2026-12-11 06:21",
+  "from": "2026-11-11 20:55",
+  "to": "2026-12-11 20:55",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 2,
- "unique_chatters": 3104,
- "members_confirmed": 758,
+ "streams_missed": 1,
+ "unique_chatters": 3194,
+ "members_confirmed": 784,
  "member_classes": {
-  "unknown": 629,
+  "unknown": 645,
   "known": 121,
-  "gift": 8
+  "gift": 18
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 40
+   "members": 51
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 14
+   "members": 13
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 99
+   "members": 102
   },
   {
    "months": 6,
@@ -43,31 +43,31 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 129
+   "members": 131
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 149
+   "members": 154
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 127
+   "members": 130
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 106
+   "members": 109
   }
  ],
  "events": {
   "new_members": 20,
-  "rejoins": 12,
-  "milestones": 26,
-  "gift_purchases": 4,
-  "gifted_total": 8,
-  "gift_redemptions": 8
+  "rejoins": 11,
+  "milestones": 27,
+  "gift_purchases": 6,
+  "gifted_total": 19,
+  "gift_redemptions": 18
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 121,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 629.0,
-   "estimated_members": 750.0,
+   "allocated_unknown": 645.0,
+   "estimated_members": 766.0,
    "monthly_net_confirmed": 37730,
-   "monthly_net_estimated": 233864
+   "monthly_net_estimated": 238853
   }
  ],
  "revenue": {
-  "monthly_low": 233864,
-  "monthly_est": 233864,
-  "gift_once": 2495,
-  "total_low": 236358,
-  "total_est": 236358,
-  "paying_members": 750,
+  "monthly_low": 238853,
+  "monthly_est": 238853,
+  "gift_once": 5925,
+  "total_low": 244777,
+  "total_est": 244777,
+  "paying_members": 766,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "NHicNBPwpZc",
-   "start": "2026-11-11 19:08",
-   "title": "【LoL】NEXT3戦スクリムあるよ～   #LTK【空澄セナ/叶3.獅子堂あかり.鷹宮リオン.Yufuna.yuhiコーチぶいすぽっ！】",
-   "kind": "配信",
-   "chatters": 138,
-   "member_chatters": 102,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "RF1SQPPWBQY",
    "start": "2026-11-13 06:50",
@@ -287,6 +277,16 @@
    "member_chatters": 157,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "WEkaFVeJZPo",
+   "start": "2026-12-10 23:18",
+   "title": "【APEX】ブロンズです。⇒熱血TFT【空澄セナ/ぶいすぽっ！】",
+   "kind": "配信",
+   "chatters": 391,
+   "member_chatters": 223,
+   "new_members": 2,
+   "gifted_total": 11
   }
  ],
  "missed_streams": [
@@ -301,18 +301,6 @@
    "members_level": "",
    "like_count": 350,
    "view_count": null
-  },
-  {
-   "video_id": "WEkaFVeJZPo",
-   "start": "2026-12-10 00:00",
-   "title": "【APEX】ブロンズです。⇒熱血TFT【空澄セナ/ぶいすぽっ！】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 2035,
-   "view_count": 150441
   }
  ],
  "members_only_content": [
@@ -545,19 +533,20 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 6,
-   "streams_missed": 1,
-   "unique_chatters": 1061,
-   "members_confirmed": 456,
+   "streams_analyzed": 7,
+   "streams_missed": 0,
+   "unique_chatters": 1215,
+   "members_confirmed": 501,
    "member_classes": {
-    "known": 71,
-    "unknown": 385
+    "known": 80,
+    "unknown": 411,
+    "gift": 10
    },
-   "long_term_members": 324,
+   "long_term_members": 350,
    "badges": [
     {
      "months": 0,
-     "members": 14
+     "members": 27
     },
     {
      "months": 1,
@@ -565,7 +554,7 @@
     },
     {
      "months": 2,
-     "members": 54
+     "members": 60
     },
     {
      "months": 6,
@@ -573,41 +562,41 @@
     },
     {
      "months": 12,
-     "members": 88
+     "members": 91
     },
     {
      "months": 24,
-     "members": 95
+     "members": 103
     },
     {
      "months": 36,
-     "members": 80
+     "members": 88
     },
     {
      "months": 48,
-     "members": 61
+     "members": 68
     }
    ],
    "events": {
-    "new_members": 5,
+    "new_members": 7,
     "rejoins": 2,
-    "milestones": 7,
-    "gifted_total": 0
+    "milestones": 8,
+    "gifted_total": 11
    },
    "tiers": [
     {
      "tier": "空澄色 -ぽぐもん-",
      "price": 490,
-     "confirmed_members": 71,
-     "estimated_members": 456.0
+     "confirmed_members": 80,
+     "estimated_members": 491.0
     }
    ],
    "revenue": {
-    "monthly_low": 142189,
-    "monthly_est": 142189,
-    "gift_once": 0
+    "monthly_low": 153103,
+    "monthly_est": 153103,
+    "gift_once": 3430
    },
-   "avg_member_chatters": 180.2,
+   "avg_member_chatters": 186.3,
    "partial": true,
    "finalized": false
   }

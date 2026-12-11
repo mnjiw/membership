@@ -3,58 +3,58 @@
  "channel_id": "UCDHABijvPBnJm7F-KlNME3w",
  "handle": "@holoen_gigimurin",
  "subscribers": 621000,
- "fetched_at": "2026-12-11 06:20",
- "generated_at": "2026-12-11 06:20",
+ "fetched_at": "2026-12-11 20:53",
+ "generated_at": "2026-12-11 20:53",
  "period": {
-  "from": "2026-11-11 06:20",
-  "to": "2026-12-11 06:20",
+  "from": "2026-11-11 20:53",
+  "to": "2026-12-11 20:53",
   "days": 30
  },
- "streams_analyzed": 12,
- "streams_missed": 0,
- "unique_chatters": 9883,
- "members_confirmed": 1759,
+ "streams_analyzed": 11,
+ "streams_missed": 1,
+ "unique_chatters": 9341,
+ "members_confirmed": 1693,
  "member_classes": {
-  "unknown": 1192,
-  "known": 552,
+  "unknown": 1150,
+  "known": 528,
   "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 89
+   "members": 85
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 72
+   "members": 69
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 180
+   "members": 168
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 169
+   "members": 165
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 689
+   "members": 660
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 560
+   "members": 546
   }
  ],
  "events": {
-  "new_members": 16,
-  "rejoins": 9,
-  "milestones": 135,
+  "new_members": 14,
+  "rejoins": 8,
+  "milestones": 126,
   "gift_purchases": 3,
   "gifted_total": 15,
   "gift_redemptions": 15
@@ -65,43 +65,43 @@
    "tier": "gregg",
    "price": 390,
    "net_per_member": 248.2,
-   "confirmed_members": 61,
-   "share_of_confirmed_pct": 11.1,
-   "allocated_unknown": 131.7,
-   "estimated_members": 192.7,
-   "monthly_net_confirmed": 15139,
-   "monthly_net_estimated": 47831
+   "confirmed_members": 54,
+   "share_of_confirmed_pct": 10.2,
+   "allocated_unknown": 117.6,
+   "estimated_members": 171.6,
+   "monthly_net_confirmed": 13402,
+   "monthly_net_estimated": 42591
   },
   {
    "tier": "grem",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 474,
-   "share_of_confirmed_pct": 85.9,
-   "allocated_unknown": 1023.6,
-   "estimated_members": 1497.6,
-   "monthly_net_confirmed": 208129,
-   "monthly_net_estimated": 657567
+   "confirmed_members": 458,
+   "share_of_confirmed_pct": 86.7,
+   "allocated_unknown": 997.5,
+   "estimated_members": 1455.5,
+   "monthly_net_confirmed": 201104,
+   "monthly_net_estimated": 639113
   },
   {
    "tier": "gigremurins",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 17,
-   "share_of_confirmed_pct": 3.1,
-   "allocated_unknown": 36.7,
-   "estimated_members": 53.7,
-   "monthly_net_confirmed": 21528,
-   "monthly_net_estimated": 68017
+   "confirmed_members": 16,
+   "share_of_confirmed_pct": 3.0,
+   "allocated_unknown": 34.8,
+   "estimated_members": 50.8,
+   "monthly_net_confirmed": 20262,
+   "monthly_net_estimated": 64393
   }
  ],
  "revenue": {
-  "monthly_low": 540629,
-  "monthly_est": 773415,
+  "monthly_low": 520176,
+  "monthly_est": 746098,
   "gift_once": 3723,
-  "total_low": 544352,
-  "total_est": 777137,
-  "paying_members": 1744,
+  "total_low": 523899,
+  "total_est": 749820,
+  "paying_members": 1678,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "tNpNejI5B0Q",
-   "start": "2026-11-11 11:01",
-   "title": "【DEADLOCK】MORE DEADLOCK MORE DEADLOCK MORE DEADLOCK @HyakutoKyoko​",
-   "kind": "配信",
-   "chatters": 1587,
-   "member_chatters": 510,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "h8_2CtnhOvQ",
    "start": "2026-11-12 07:04",
@@ -231,7 +221,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "1zLT508uo_I",
+   "start": "2026-12-10 00:00",
+   "title": "Learning Beastmaster Together with my Sprout #ad",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1463,
+   "view_count": 21402
+  }
+ ],
  "members_only_content": [],
  "history": [
   {

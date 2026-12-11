@@ -3,16 +3,16 @@
  "channel_id": "UCOlST3jJKEG3RIf_MYha58Q",
  "handle": "@FAC2RS",
  "subscribers": 186000,
- "fetched_at": "2026-12-11 05:34",
- "generated_at": "2026-12-11 05:34",
+ "fetched_at": "2026-12-11 21:02",
+ "generated_at": "2026-12-11 21:03",
  "period": {
-  "from": "2026-11-11 05:34",
-  "to": "2026-12-11 05:34",
+  "from": "2026-11-11 21:02",
+  "to": "2026-12-11 21:02",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 0,
- "unique_chatters": 14671,
+ "streams_analyzed": 16,
+ "streams_missed": 1,
+ "unique_chatters": 14895,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -177,9 +177,32 @@
    "member_chatters": 0,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ycqJZkCVQTk",
+   "start": "2026-12-11 07:01",
+   "title": "【雑談】朝活すると一日が長くなるからいいことしかない【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "配信",
+   "chatters": 953,
+   "member_chatters": 0,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "1nTpq3n2Wyw",
+   "start": "2026-12-11 00:00",
+   "title": "【Potato Please】休憩は要りません、だって二人だから【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2576,
+   "view_count": 40038
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -214,9 +237,9 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 9,
-   "streams_missed": 0,
-   "unique_chatters": 5794,
+   "streams_analyzed": 10,
+   "streams_missed": 1,
+   "unique_chatters": 6067,
    "members_confirmed": 0,
    "member_classes": {},
    "long_term_members": 0,

@@ -3,15 +3,15 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31600,
- "fetched_at": "2026-12-11 06:24",
- "generated_at": "2026-12-11 06:24",
+ "fetched_at": "2026-12-11 20:58",
+ "generated_at": "2026-12-11 20:59",
  "period": {
-  "from": "2026-11-11 06:24",
-  "to": "2026-12-11 06:24",
+  "from": "2026-11-11 20:58",
+  "to": "2026-12-11 20:58",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 2,
+ "streams_analyzed": 19,
+ "streams_missed": 1,
  "unique_chatters": 109,
  "members_confirmed": 138,
  "member_classes": {
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 5
+   "members": 6
   },
   {
    "months": 24,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "NYNFQZqDAIM",
-   "start": "2026-11-11 20:05",
-   "title": "【ガチグラ２】＃1 ド、パ？【瀬尾カザリ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 17,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "RKHadHwXbDA",
    "start": "2026-11-13 20:58",
@@ -267,6 +257,26 @@
    "member_chatters": 7,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "SnPMVx6ii4Q",
+   "start": "2026-12-10 19:06",
+   "title": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 7,
+   "member_chatters": 6,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "7KMNa3Rd8Sk",
+   "start": "2026-12-10 21:59",
+   "title": "【league of legends】k4senさんlol＠9初参戦く、くる【瀬尾カザリ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 12,
+   "member_chatters": 10,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -281,18 +291,6 @@
    "members_level": "せおかざメンバーシップ",
    "like_count": 21,
    "view_count": null
-  },
-  {
-   "video_id": "SnPMVx6ii4Q",
-   "start": "2026-12-10 00:00",
-   "title": "【league of legends】おいしいたのしい、これがlolさ。【瀬尾カザリ / ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 31,
-   "view_count": 944
   }
  ],
  "members_only_content": [
@@ -486,15 +484,15 @@
     "from": "2026-12-01",
     "to": "2026-12-11"
    },
-   "streams_analyzed": 4,
-   "streams_missed": 1,
-   "unique_chatters": 30,
-   "members_confirmed": 23,
+   "streams_analyzed": 6,
+   "streams_missed": 0,
+   "unique_chatters": 36,
+   "members_confirmed": 26,
    "member_classes": {
-    "unknown": 22,
+    "unknown": 25,
     "known": 1
    },
-   "long_term_members": 11,
+   "long_term_members": 14,
    "badges": [
     {
      "months": 0,
@@ -510,11 +508,11 @@
     },
     {
      "months": 12,
-     "members": 4
+     "members": 5
     },
     {
      "months": 24,
-     "members": 7
+     "members": 9
     }
    ],
    "events": {
@@ -528,15 +526,15 @@
      "tier": "せおかざメンバーシップ",
      "price": 490,
      "confirmed_members": 1,
-     "estimated_members": 23.0
+     "estimated_members": 26.0
     }
    ],
    "revenue": {
-    "monthly_low": 7172,
-    "monthly_est": 7172,
+    "monthly_low": 8107,
+    "monthly_est": 8107,
     "gift_once": 0
    },
-   "avg_member_chatters": 12.8,
+   "avg_member_chatters": 11.2,
    "partial": true,
    "finalized": false
   }

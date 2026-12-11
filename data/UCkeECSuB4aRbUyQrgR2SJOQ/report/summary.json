@@ -3,20 +3,20 @@
  "channel_id": "UCkeECSuB4aRbUyQrgR2SJOQ",
  "handle": "@seira_chinen",
  "subscribers": 62500,
- "fetched_at": "2026-12-11 06:22",
- "generated_at": "2026-12-11 06:22",
+ "fetched_at": "2026-12-11 20:57",
+ "generated_at": "2026-12-11 20:58",
  "period": {
-  "from": "2026-11-11 06:22",
-  "to": "2026-12-11 06:22",
+  "from": "2026-11-11 20:57",
+  "to": "2026-12-11 20:57",
   "days": 30
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 418,
- "members_confirmed": 98,
+ "unique_chatters": 508,
+ "members_confirmed": 106,
  "member_classes": {
-  "unknown": 91,
-  "known": 7
+  "unknown": 98,
+  "known": 8
  },
  "badges": [
   {
@@ -27,7 +27,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1
+   "members": 2
   },
   {
    "months": 2,
@@ -37,22 +37,22 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 26
+   "members": 25
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 36
+   "members": 40
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 23
+   "members": 27
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 1,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -64,21 +64,21 @@
    "tier": "ずっ兎も",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 7,
+   "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 91.0,
-   "estimated_members": 98.0,
-   "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 30558
+   "allocated_unknown": 98.0,
+   "estimated_members": 106.0,
+   "monthly_net_confirmed": 2495,
+   "monthly_net_estimated": 33053
   }
  ],
  "revenue": {
-  "monthly_low": 30558,
-  "monthly_est": 30558,
+  "monthly_low": 33053,
+  "monthly_est": 33053,
   "gift_once": 0,
-  "total_low": 30558,
-  "total_est": 30558,
-  "paying_members": 98,
+  "total_low": 33053,
+  "total_est": 33053,
+  "paying_members": 106,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -104,6 +104,16 @@
    "kind": "配信",
    "chatters": 253,
    "member_chatters": 64,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "iXxFAZzTpR4",
+   "start": "2026-12-10 21:01",
+   "title": "シャドバWB 🐰 きみをうさぎさんにするランクマッチ【#智念せいら #すぺしゃりて】",
+   "kind": "配信",
+   "chatters": 212,
+   "member_chatters": 60,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -296,6 +306,66 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-12-08 06:31"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-11"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 212,
+   "members_confirmed": 60,
+   "member_classes": {
+    "unknown": 54,
+    "known": 6
+   },
+   "long_term_members": 46,
+   "badges": [
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 10
+    },
+    {
+     "months": 12,
+     "members": 27
+    },
+    {
+     "months": 24,
+     "members": 19
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ずっ兎も",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 60.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 18709,
+    "monthly_est": 18709,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 60,
+   "partial": true,
+   "finalized": false
   }
  ],
  "no_streams": false,
