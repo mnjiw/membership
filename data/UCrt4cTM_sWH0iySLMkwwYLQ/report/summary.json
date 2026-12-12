@@ -3,16 +3,16 @@
  "channel_id": "UCrt4cTM_sWH0iySLMkwwYLQ",
  "handle": "@Tier_Hebiyoi",
  "subscribers": 96300,
- "fetched_at": "2026-12-12 21:04",
- "generated_at": "2026-12-12 21:05",
+ "fetched_at": "2026-12-13 06:28",
+ "generated_at": "2026-12-13 06:29",
  "period": {
-  "from": "2026-11-12 21:04",
-  "to": "2026-12-12 21:04",
+  "from": "2026-11-13 06:28",
+  "to": "2026-12-13 06:28",
   "days": 30
  },
- "streams_analyzed": 37,
- "streams_missed": 1,
- "unique_chatters": 965,
+ "streams_analyzed": 39,
+ "streams_missed": 0,
+ "unique_chatters": 988,
  "members_confirmed": 131,
  "member_classes": {
   "unknown": 79,
@@ -457,22 +457,29 @@
    "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "CFmVzsLlUYA",
-   "start": "2026-12-12 00:00",
+   "start": "2026-12-12 12:02",
    "title": "【 No Asteroids #1 】地球救うの得意なんで…【 蛇宵ティア / ななしいんく 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 478,
-   "view_count": 8967
+   "kind": "配信",
+   "chatters": 106,
+   "member_chatters": 31,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "bqzm9YUJ8JI",
+   "start": "2026-12-12 19:00",
+   "title": "【 UNSTOPPABLE 】初めての謎解きを君と一緒にやりたい【 蛇宵ティア / ななしいんく 】",
+   "kind": "配信",
+   "chatters": 72,
+   "member_chatters": 31,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -666,18 +673,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
    },
-   "streams_analyzed": 13,
-   "streams_missed": 1,
-   "unique_chatters": 540,
-   "members_confirmed": 95,
+   "streams_analyzed": 15,
+   "streams_missed": 0,
+   "unique_chatters": 577,
+   "members_confirmed": 97,
    "member_classes": {
     "known": 30,
-    "unknown": 54,
+    "unknown": 56,
     "gift": 11
    },
-   "long_term_members": 70,
+   "long_term_members": 72,
    "badges": [
     {
      "months": 0,
@@ -697,11 +704,11 @@
     },
     {
      "months": 12,
-     "members": 7
+     "members": 8
     },
     {
      "months": 24,
-     "members": 63
+     "members": 64
     }
    ],
    "events": {
@@ -715,12 +722,12 @@
      "tier": "蛇宵幸福教団",
      "price": 490,
      "confirmed_members": 30,
-     "estimated_members": 84.0
+     "estimated_members": 86.0
     }
    ],
    "revenue": {
-    "monthly_low": 26193,
-    "monthly_est": 26193,
+    "monthly_low": 26816,
+    "monthly_est": 26816,
     "gift_once": 3430
    },
    "avg_member_chatters": 31.3,

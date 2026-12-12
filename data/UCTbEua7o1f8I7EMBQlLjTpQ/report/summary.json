@@ -3,42 +3,42 @@
  "channel_id": "UCTbEua7o1f8I7EMBQlLjTpQ",
  "handle": "@Shino_Kasukane",
  "subscribers": 30700,
- "fetched_at": "2026-12-12 21:05",
- "generated_at": "2026-12-12 21:05",
+ "fetched_at": "2026-12-13 06:28",
+ "generated_at": "2026-12-13 06:29",
  "period": {
-  "from": "2026-11-12 21:05",
-  "to": "2026-12-12 21:05",
+  "from": "2026-11-13 06:28",
+  "to": "2026-12-13 06:28",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 418,
- "members_confirmed": 181,
+ "unique_chatters": 423,
+ "members_confirmed": 192,
  "member_classes": {
-  "unknown": 102,
-  "known": 52,
-  "gift": 27
+  "known": 51,
+  "unknown": 103,
+  "gift": 38
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 27
+   "members": 33
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 11
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 24
+   "members": 27
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 30
+   "members": 31
   },
   {
    "months": 12,
@@ -49,10 +49,10 @@
  "events": {
   "new_members": 2,
   "rejoins": 1,
-  "milestones": 11,
-  "gift_purchases": 7,
-  "gifted_total": 27,
-  "gift_redemptions": 27
+  "milestones": 10,
+  "gift_purchases": 10,
+  "gifted_total": 38,
+  "gift_redemptions": 38
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,20 +60,20 @@
    "tier": "しののヒトダマ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 52,
+   "confirmed_members": 51,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 102.0,
+   "allocated_unknown": 103.0,
    "estimated_members": 154.0,
-   "monthly_net_confirmed": 16215,
+   "monthly_net_confirmed": 15903,
    "monthly_net_estimated": 48020
   }
  ],
  "revenue": {
   "monthly_low": 48020,
   "monthly_est": 48020,
-  "gift_once": 8419,
-  "total_low": 56439,
-  "total_est": 56439,
+  "gift_once": 11849,
+  "total_low": 59869,
+  "total_est": 59869,
   "paying_members": 154,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "RI4Oqf8WxGI",
-   "start": "2026-11-12 23:05",
-   "title": "【#apexlegends 】にこつんと潜るエペの世界！【幽音しの:ななしいんく】",
-   "kind": "配信",
-   "chatters": 47,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "I7sJDZH0tYs",
    "start": "2026-11-13 22:05",
@@ -242,6 +232,16 @@
    "member_chatters": 54,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "cOdM_mdyr-A",
+   "start": "2026-12-12 21:04",
+   "title": "【  #歌枠 】みじかめ！！！！ライブ前に緊張をほぐしたい！！【幽音しの:ななしいんく】　#shorts  #vsinger 　 singing stream",
+   "kind": "配信",
+   "chatters": 75,
+   "member_chatters": 53,
+   "new_members": 0,
+   "gifted_total": 11
   }
  ],
  "missed_streams": [],
@@ -426,55 +426,60 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 166,
-   "members_confirmed": 88,
+   "unique_chatters": 191,
+   "members_confirmed": 105,
    "member_classes": {
     "known": 35,
-    "unknown": 53
+    "unknown": 59,
+    "gift": 11
    },
-   "long_term_members": 55,
+   "long_term_members": 58,
    "badges": [
     {
+     "months": 0,
+     "members": 7
+    },
+    {
      "months": 1,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
-     "members": 13
+     "members": 16
     },
     {
      "months": 6,
-     "members": 18
+     "members": 21
     },
     {
      "months": 12,
-     "members": 55
+     "members": 58
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 1,
     "milestones": 1,
-    "gifted_total": 0
+    "gifted_total": 11
    },
    "tiers": [
     {
      "tier": "しののヒトダマ",
      "price": 490,
      "confirmed_members": 35,
-     "estimated_members": 88.0
+     "estimated_members": 94.0
     }
    ],
    "revenue": {
-    "monthly_low": 27440,
-    "monthly_est": 27440,
-    "gift_once": 0
+    "monthly_low": 29311,
+    "monthly_est": 29311,
+    "gift_once": 3430
    },
-   "avg_member_chatters": 44.8,
+   "avg_member_chatters": 46.2,
    "partial": true,
    "finalized": false
   }

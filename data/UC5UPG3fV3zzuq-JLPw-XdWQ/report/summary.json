@@ -3,19 +3,19 @@
  "channel_id": "UC5UPG3fV3zzuq-JLPw-XdWQ",
  "handle": "@azusa_honami",
  "subscribers": 445000,
- "fetched_at": "2026-12-12 21:06",
- "generated_at": "2026-12-12 21:06",
+ "fetched_at": "2026-12-13 06:32",
+ "generated_at": "2026-12-13 06:32",
  "period": {
-  "from": "2026-11-12 21:06",
-  "to": "2026-12-12 21:06",
+  "from": "2026-11-13 06:32",
+  "to": "2026-12-13 06:32",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 3356,
- "members_confirmed": 305,
+ "unique_chatters": 3499,
+ "members_confirmed": 306,
  "member_classes": {
-  "unknown": 257,
+  "unknown": 258,
   "known": 47,
   "gift": 1
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 23
+   "members": 22
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 28
+   "members": 29
   },
   {
    "months": 6,
@@ -38,12 +38,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 109
+   "members": 107
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 103
+   "members": 106
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 47,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 257.0,
-   "estimated_members": 304.0,
+   "allocated_unknown": 258.0,
+   "estimated_members": 305.0,
    "monthly_net_confirmed": 14655,
-   "monthly_net_estimated": 94793
+   "monthly_net_estimated": 95105
   }
  ],
  "revenue": {
-  "monthly_low": 94793,
-  "monthly_est": 94793,
+  "monthly_low": 95105,
+  "monthly_est": 95105,
   "gift_once": 312,
-  "total_low": 95105,
-  "total_est": 95105,
-  "paying_members": 304,
+  "total_low": 95416,
+  "total_est": 95416,
+  "paying_members": 305,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -281,6 +281,16 @@
    "chatters": 303,
    "member_chatters": 87,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Yq0WTcvpo1c",
+   "start": "2026-12-12 13:58",
+   "title": "【モグラ～ニャ】GBの名作パズルゲー モグラ～ニャ【 本阿弥あずさ / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 452,
+   "member_chatters": 94,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -490,17 +500,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
    },
-   "streams_analyzed": 7,
+   "streams_analyzed": 8,
    "streams_missed": 0,
-   "unique_chatters": 1462,
-   "members_confirmed": 208,
+   "unique_chatters": 1650,
+   "members_confirmed": 216,
    "member_classes": {
-    "unknown": 170,
-    "known": 38
+    "unknown": 177,
+    "known": 39
    },
-   "long_term_members": 154,
+   "long_term_members": 160,
    "badges": [
     {
      "months": 0,
@@ -508,19 +518,19 @@
     },
     {
      "months": 2,
-     "members": 14
+     "members": 15
     },
     {
      "months": 6,
-     "members": 27
+     "members": 28
     },
     {
      "months": 12,
-     "members": 74
+     "members": 76
     },
     {
      "months": 24,
-     "members": 80
+     "members": 84
     }
    ],
    "events": {
@@ -533,16 +543,16 @@
     {
      "tier": "ゲームセンターアジュール",
      "price": 490,
-     "confirmed_members": 38,
-     "estimated_members": 208.0
+     "confirmed_members": 39,
+     "estimated_members": 216.0
     }
    ],
    "revenue": {
-    "monthly_low": 64858,
-    "monthly_est": 64858,
+    "monthly_low": 67353,
+    "monthly_est": 67353,
     "gift_once": 0
    },
-   "avg_member_chatters": 95.3,
+   "avg_member_chatters": 95.1,
    "partial": true,
    "finalized": false
   }

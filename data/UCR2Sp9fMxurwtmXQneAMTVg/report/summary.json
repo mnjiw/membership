@@ -3,16 +3,16 @@
  "channel_id": "UCR2Sp9fMxurwtmXQneAMTVg",
  "handle": "@magomo_magomori",
  "subscribers": 14200,
- "fetched_at": "2026-12-12 21:07",
- "generated_at": "2026-12-12 21:07",
+ "fetched_at": "2026-12-13 06:32",
+ "generated_at": "2026-12-13 06:33",
  "period": {
-  "from": "2026-11-12 21:07",
-  "to": "2026-12-12 21:07",
+  "from": "2026-11-13 06:32",
+  "to": "2026-12-13 06:32",
   "days": 30
  },
- "streams_analyzed": 42,
- "streams_missed": 9,
- "unique_chatters": 642,
+ "streams_analyzed": 44,
+ "streams_missed": 8,
+ "unique_chatters": 675,
  "members_confirmed": 116,
  "member_classes": {
   "unknown": 77,
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 20
+   "members": 15
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 24
+   "members": 29
   },
   {
    "months": 6,
@@ -502,6 +502,26 @@
    "member_chatters": 19,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "0d6b5IWIixY",
+   "start": "2026-12-12 12:58",
+   "title": "【Potato Please】今話題の6万個のお芋を全部剥く仕事をする!!【すぺしゃりて/孫守まごも】",
+   "kind": "配信",
+   "chatters": 105,
+   "member_chatters": 35,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "idzsL1omx70",
+   "start": "2026-12-12 21:34",
+   "title": "【XP3122】XP3000越えのVTuber2人でデュオXマッチに挑む！！【すぺしゃりて  / 新人vtuber  孫守まごも】スプラトゥーン3",
+   "kind": "配信",
+   "chatters": 83,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -586,7 +606,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 19,
+   "like_count": 20,
    "view_count": null
   },
   {
@@ -598,20 +618,8 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 22,
+   "like_count": 26,
    "view_count": null
-  },
-  {
-   "video_id": "0d6b5IWIixY",
-   "start": "2026-12-12 00:00",
-   "title": "【Potato Please】今話題の6万個のお芋を全部剥く仕事をする!!【すぺしゃりて/孫守まごも】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 297,
-   "view_count": 7264
   }
  ],
  "members_only_content": [
@@ -692,7 +700,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 19,
+   "like_count": 20,
    "view_count": null
   },
   {
@@ -702,7 +710,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 22,
+   "like_count": 26,
    "view_count": null
   }
  ],
@@ -882,17 +890,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
    },
-   "streams_analyzed": 14,
-   "streams_missed": 5,
-   "unique_chatters": 297,
-   "members_confirmed": 61,
+   "streams_analyzed": 16,
+   "streams_missed": 4,
+   "unique_chatters": 356,
+   "members_confirmed": 67,
    "member_classes": {
-    "unknown": 47,
-    "known": 14
+    "unknown": 52,
+    "known": 15
    },
-   "long_term_members": 19,
+   "long_term_members": 21,
    "badges": [
     {
      "months": 0,
@@ -900,19 +908,19 @@
     },
     {
      "months": 1,
-     "members": 8
+     "members": 6
     },
     {
      "months": 2,
-     "members": 17
+     "members": 22
     },
     {
      "months": 6,
-     "members": 13
+     "members": 14
     },
     {
      "months": 12,
-     "members": 19
+     "members": 21
     }
    ],
    "events": {
@@ -925,16 +933,16 @@
     {
      "tier": "まごもをさらにかわいがる会",
      "price": 490,
-     "confirmed_members": 14,
-     "estimated_members": 61.0
+     "confirmed_members": 15,
+     "estimated_members": 67.0
     }
    ],
    "revenue": {
-    "monthly_low": 19021,
-    "monthly_est": 19021,
+    "monthly_low": 20892,
+    "monthly_est": 20892,
     "gift_once": 0
    },
-   "avg_member_chatters": 19.9,
+   "avg_member_chatters": 21.5,
    "partial": true,
    "finalized": false
   }

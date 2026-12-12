@@ -3,27 +3,27 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27800,
- "fetched_at": "2026-12-12 21:07",
- "generated_at": "2026-12-12 21:07",
+ "fetched_at": "2026-12-13 06:32",
+ "generated_at": "2026-12-13 06:32",
  "period": {
-  "from": "2026-11-12 21:07",
-  "to": "2026-12-12 21:07",
+  "from": "2026-11-13 06:32",
+  "to": "2026-12-13 06:32",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 3,
- "unique_chatters": 330,
- "members_confirmed": 126,
+ "unique_chatters": 316,
+ "members_confirmed": 141,
  "member_classes": {
-  "unknown": 53,
-  "known": 8,
-  "gift": 65
+  "known": 9,
+  "unknown": 47,
+  "gift": 85
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 72
+   "members": 91
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 17
+   "members": 14
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 12
+   "members": 11
   },
   {
    "months": 24,
@@ -56,8 +56,8 @@
   "rejoins": 0,
   "milestones": 1,
   "gift_purchases": 7,
-  "gifted_total": 65,
-  "gift_redemptions": 65
+  "gifted_total": 85,
+  "gift_redemptions": 85
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "ゆきめにめろめろ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 8,
+   "confirmed_members": 9,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 53.0,
-   "estimated_members": 61.0,
-   "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 19021
+   "allocated_unknown": 47.0,
+   "estimated_members": 56.0,
+   "monthly_net_confirmed": 2806,
+   "monthly_net_estimated": 17462
   }
  ],
  "revenue": {
-  "monthly_low": 19021,
-  "monthly_est": 19021,
-  "gift_once": 20268,
-  "total_low": 39289,
-  "total_est": 39289,
-  "paying_members": 61,
+  "monthly_low": 17462,
+  "monthly_est": 17462,
+  "gift_once": 26505,
+  "total_low": 43966,
+  "total_est": 43966,
+  "paying_members": 56,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "aPE8hMVm61Y",
-   "start": "2026-11-12 22:00",
-   "title": "*❅ 歌枠┊まったりお歌♪🎤 Singing stream〖 雪芽るみ┊すぺしゃりて 〗",
-   "kind": "配信",
-   "chatters": 62,
-   "member_chatters": 36,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "NkwoSFEvpUk",
    "start": "2026-11-13 19:49",
@@ -327,6 +317,16 @@
    "member_chatters": 25,
    "new_members": 0,
    "gifted_total": 10
+  },
+  {
+   "video_id": "lUPFWWxrMxk",
+   "start": "2026-12-12 21:41",
+   "title": "*❅ GTA5 #リライフ┊警察体験2日目。3日目〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "配信",
+   "chatters": 27,
+   "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 30
   }
  ],
  "missed_streams": [
@@ -581,26 +581,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-12"
+    "to": "2026-12-13"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 2,
-   "unique_chatters": 187,
-   "members_confirmed": 39,
+   "unique_chatters": 194,
+   "members_confirmed": 70,
    "member_classes": {
     "unknown": 21,
-    "known": 8,
-    "gift": 10
+    "known": 9,
+    "gift": 40
    },
    "long_term_members": 13,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 42
     },
     {
      "months": 1,
-     "members": 2
+     "members": 4
     },
     {
      "months": 2,
@@ -623,22 +623,22 @@
     "new_members": 0,
     "rejoins": 0,
     "milestones": 1,
-    "gifted_total": 10
+    "gifted_total": 40
    },
    "tiers": [
     {
      "tier": "ゆきめにめろめろ",
      "price": 490,
-     "confirmed_members": 8,
-     "estimated_members": 29.0
+     "confirmed_members": 9,
+     "estimated_members": 30.0
     }
    ],
    "revenue": {
-    "monthly_low": 9043,
-    "monthly_est": 9043,
-    "gift_once": 3118
+    "monthly_low": 9355,
+    "monthly_est": 9355,
+    "gift_once": 12473
    },
-   "avg_member_chatters": 12.4,
+   "avg_member_chatters": 15.4,
    "partial": true,
    "finalized": false
   }

@@ -2,63 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-12"
+  "to": "2026-12-13"
  },
- "streams_analyzed": 1,
- "streams_missed": 1,
- "unique_chatters": 2413,
- "members_confirmed": 750,
+ "streams_analyzed": 3,
+ "streams_missed": 0,
+ "unique_chatters": 7801,
+ "members_confirmed": 1783,
  "member_classes": {
-  "unknown": 706,
-  "known": 44
+  "unknown": 1577,
+  "known": 112,
+  "gift": 94
  },
- "long_term_members": 594,
+ "long_term_members": 1270,
  "badges": [
   {
    "months": 0,
-   "members": 47
+   "members": 226
   },
   {
    "months": 1,
-   "members": 10
+   "members": 25
   },
   {
    "months": 2,
-   "members": 50
+   "members": 129
   },
   {
    "months": 6,
-   "members": 49
+   "members": 133
   },
   {
    "months": 12,
-   "members": 139
+   "members": 294
   },
   {
    "months": 24,
-   "members": 455
+   "members": 976
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 16,
+  "new_members": 45,
+  "rejoins": 28,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 97
  },
  "tiers": [
   {
    "tier": "百鬼組",
    "price": 490,
-   "confirmed_members": 44,
-   "estimated_members": 750.0
+   "confirmed_members": 112,
+   "estimated_members": 1689.0
   }
  ],
  "revenue": {
-  "monthly_low": 233864,
-  "monthly_est": 233864,
-  "gift_once": 0
+  "monthly_low": 526661,
+  "monthly_est": 526661,
+  "gift_once": 30246
  },
- "avg_member_chatters": 750,
+ "avg_member_chatters": 895.7,
  "partial": true,
  "finalized": false
 }
