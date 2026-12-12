@@ -3,16 +3,16 @@
  "channel_id": "UCElYE3bfzjjmJ9xwjvro9Yw",
  "handle": "@HiuraKuro0914",
  "subscribers": 36500,
- "fetched_at": "2026-12-12 06:35",
- "generated_at": "2026-12-12 06:35",
+ "fetched_at": "2026-12-12 21:07",
+ "generated_at": "2026-12-12 21:08",
  "period": {
-  "from": "2026-11-12 06:35",
-  "to": "2026-12-12 06:35",
+  "from": "2026-11-12 21:07",
+  "to": "2026-12-12 21:07",
   "days": 30
  },
- "streams_analyzed": 24,
- "streams_missed": 5,
- "unique_chatters": 168,
+ "streams_analyzed": 25,
+ "streams_missed": 4,
+ "unique_chatters": 170,
  "members_confirmed": 54,
  "member_classes": {
   "unknown": 47,
@@ -20,14 +20,9 @@
  },
  "badges": [
   {
-   "months": 0,
-   "label": "新規(1ヶ月未満)",
-   "members": 1
-  },
-  {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 2,
@@ -326,6 +321,16 @@
    "member_chatters": 23,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "20-krZw_HP4",
+   "start": "2026-12-11 22:02",
+   "title": "[Chat] It’s gotten genuinely cold, so let's chat [Hiura Kuro / Neo-Porte]",
+   "kind": "配信",
+   "chatters": 23,
+   "member_chatters": 20,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -376,18 +381,6 @@
    "members_level": "ワニ園",
    "like_count": 13,
    "view_count": null
-  },
-  {
-   "video_id": "20-krZw_HP4",
-   "start": "2026-12-11 00:00",
-   "title": "【雑談】本格的に寒くなったので雑談【日裏クロ / ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 58,
-   "view_count": 1127
   }
  ],
  "members_only_content": [
@@ -624,23 +617,19 @@
     "from": "2026-12-01",
     "to": "2026-12-12"
    },
-   "streams_analyzed": 9,
-   "streams_missed": 2,
-   "unique_chatters": 73,
-   "members_confirmed": 39,
+   "streams_analyzed": 10,
+   "streams_missed": 1,
+   "unique_chatters": 77,
+   "members_confirmed": 41,
    "member_classes": {
-    "unknown": 34,
+    "unknown": 36,
     "known": 5
    },
-   "long_term_members": 17,
+   "long_term_members": 18,
    "badges": [
     {
-     "months": 0,
-     "members": 1
-    },
-    {
      "months": 1,
-     "members": 3
+     "members": 4
     },
     {
      "months": 2,
@@ -648,7 +637,7 @@
     },
     {
      "months": 6,
-     "members": 13
+     "members": 14
     },
     {
      "months": 12,
@@ -656,7 +645,7 @@
     },
     {
      "months": 24,
-     "members": 10
+     "members": 11
     }
    ],
    "events": {
@@ -670,15 +659,15 @@
      "tier": "ワニ園",
      "price": 490,
      "confirmed_members": 5,
-     "estimated_members": 39.0
+     "estimated_members": 41.0
     }
    ],
    "revenue": {
-    "monthly_low": 12161,
-    "monthly_est": 12161,
+    "monthly_low": 12785,
+    "monthly_est": 12785,
     "gift_once": 0
    },
-   "avg_member_chatters": 15,
+   "avg_member_chatters": 15.5,
    "partial": true,
    "finalized": false
   }

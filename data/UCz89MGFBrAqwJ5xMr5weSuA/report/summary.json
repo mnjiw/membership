@@ -3,15 +3,15 @@
  "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
  "handle": "@InamiRai",
  "subscribers": 429000,
- "fetched_at": "2026-12-12 05:29",
- "generated_at": "2026-12-12 05:29",
+ "fetched_at": "2026-12-12 20:54",
+ "generated_at": "2026-12-12 20:54",
  "period": {
-  "from": "2026-11-12 05:29",
-  "to": "2026-12-12 05:29",
+  "from": "2026-11-12 20:54",
+  "to": "2026-12-12 20:54",
   "days": 30
  },
  "streams_analyzed": 29,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7261,
  "members_confirmed": 2903,
  "member_classes": {
@@ -384,7 +384,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "RDRh6tNDa10",
+   "start": "2026-12-12 00:00",
+   "title": "【 VALORANT 】TEAM KANAE HONBAN w / 叶3, かなっつ, ソフィア3, Rei73【 伊波ライ / にじさんじ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2010,
+   "view_count": 62494
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -598,7 +611,7 @@
     "to": "2026-12-12"
    },
    "streams_analyzed": 11,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 6119,
    "members_confirmed": 2569,
    "member_classes": {

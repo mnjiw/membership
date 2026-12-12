@@ -3,20 +3,20 @@
  "channel_id": "UCkngxfPbmGyGl_RIq4FA3MQ",
  "handle": "@NishizonoChigusa",
  "subscribers": 713000,
- "fetched_at": "2026-12-12 05:25",
- "generated_at": "2026-12-12 05:25",
+ "fetched_at": "2026-12-12 20:53",
+ "generated_at": "2026-12-12 20:53",
  "period": {
-  "from": "2026-11-12 05:25",
-  "to": "2026-12-12 05:25",
+  "from": "2026-11-12 20:53",
+  "to": "2026-12-12 20:53",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 23,
  "streams_missed": 8,
- "unique_chatters": 3486,
- "members_confirmed": 227,
+ "unique_chatters": 3618,
+ "members_confirmed": 232,
  "member_classes": {
   "known": 34,
-  "unknown": 193
+  "unknown": 198
  },
  "badges": [
   {
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 40
+   "members": 44
   },
   {
    "months": 36,
@@ -57,7 +57,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 73
+   "members": 74
   }
  ],
  "events": {
@@ -76,10 +76,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 25,
    "share_of_confirmed_pct": 73.5,
-   "allocated_unknown": 141.9,
-   "estimated_members": 166.9,
+   "allocated_unknown": 145.6,
+   "estimated_members": 170.6,
    "monthly_net_confirmed": 7795,
-   "monthly_net_estimated": 52046
+   "monthly_net_estimated": 53193
   },
   {
    "tier": "ちぐにゃーの裏庭",
@@ -87,19 +87,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 26.5,
-   "allocated_unknown": 51.1,
-   "estimated_members": 60.1,
+   "allocated_unknown": 52.4,
+   "estimated_members": 61.4,
    "monthly_net_confirmed": 6815,
-   "monthly_net_estimated": 45503
+   "monthly_net_estimated": 46505
   }
  ],
  "revenue": {
-  "monthly_low": 74792,
-  "monthly_est": 97549,
+  "monthly_low": 76351,
+  "monthly_est": 99698,
   "gift_once": 0,
-  "total_low": 74792,
-  "total_est": 97549,
-  "paying_members": 227,
+  "total_low": 76351,
+  "total_est": 99698,
+  "paying_members": 232,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -327,21 +327,19 @@
    "member_chatters": 19,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "XhZGVbJ1ko0",
+   "start": "2026-12-12 11:02",
+   "title": "【 崩壊：スターレイル 】Ver.4.8「フィルムから来た旅人」予告番組＆アッハPV＆新キャラ待機！全てを楽しもう！【 にじさんじ / 西園チグサ 】",
+   "kind": "配信",
+   "chatters": 359,
+   "member_chatters": 43,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "UIP8X5n4egE",
-   "start": "2026-11-12 17:07",
-   "title": "（メン限）作業作業作業！",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ちぐにゃーの巣",
-   "like_count": null,
-   "view_count": null
-  },
   {
    "video_id": "Q3pjfjpiE5A",
    "start": "2026-11-14 08:00",
@@ -425,19 +423,21 @@
    "members_level": "ちぐにゃーの巣",
    "like_count": 422,
    "view_count": null
+  },
+  {
+   "video_id": "9_V1VQnK6HU",
+   "start": "2026-12-12 00:00",
+   "title": "【 崩壊：スターレイル 】満を持してアッハを引き、HoYoFairで完璧なフィナーレを迎えよう！【 にじさんじ / 西園チグサ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 473,
+   "view_count": 17922
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "UIP8X5n4egE",
-   "start": "2026-11-12 17:07",
-   "title": "（メン限）作業作業作業！",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ちぐにゃーの巣",
-   "like_count": null,
-   "view_count": null
-  },
   {
    "video_id": "Q3pjfjpiE5A",
    "start": "2026-11-14 08:00",
@@ -756,15 +756,15 @@
     "from": "2026-12-01",
     "to": "2026-12-12"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 1,
-   "unique_chatters": 2119,
-   "members_confirmed": 153,
+   "streams_analyzed": 11,
+   "streams_missed": 2,
+   "unique_chatters": 2264,
+   "members_confirmed": 159,
    "member_classes": {
     "known": 29,
-    "unknown": 124
+    "unknown": 130
    },
-   "long_term_members": 109,
+   "long_term_members": 114,
    "badges": [
     {
      "months": 0,
@@ -776,7 +776,7 @@
     },
     {
      "months": 2,
-     "members": 12
+     "members": 13
     },
     {
      "months": 6,
@@ -788,7 +788,7 @@
     },
     {
      "months": 24,
-     "members": 30
+     "members": 34
     },
     {
      "months": 36,
@@ -796,7 +796,7 @@
     },
     {
      "months": 48,
-     "members": 42
+     "members": 43
     }
    ],
    "events": {
@@ -810,21 +810,21 @@
      "tier": "ちぐにゃーの巣",
      "price": 490,
      "confirmed_members": 22,
-     "estimated_members": 116.1
+     "estimated_members": 120.6
     },
     {
      "tier": "ちぐにゃーの裏庭",
      "price": 1190,
      "confirmed_members": 7,
-     "estimated_members": 36.9
+     "estimated_members": 38.4
     }
    ],
    "revenue": {
-    "monthly_low": 50826,
-    "monthly_est": 64159,
+    "monthly_low": 52697,
+    "monthly_est": 66675,
     "gift_once": 0
    },
-   "avg_member_chatters": 39.8,
+   "avg_member_chatters": 40.1,
    "partial": true,
    "finalized": false
   }

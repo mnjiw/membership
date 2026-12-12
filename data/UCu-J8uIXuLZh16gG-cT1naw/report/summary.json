@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-12-12 05:33",
- "generated_at": "2026-12-12 05:33",
+ "fetched_at": "2026-12-12 20:57",
+ "generated_at": "2026-12-12 20:57",
  "period": {
-  "from": "2026-11-12 05:33",
-  "to": "2026-12-12 05:33",
+  "from": "2026-11-12 20:57",
+  "to": "2026-12-12 20:57",
   "days": 30
  },
  "streams_analyzed": 20,
  "streams_missed": 4,
- "unique_chatters": 645,
- "members_confirmed": 142,
+ "unique_chatters": 642,
+ "members_confirmed": 136,
  "member_classes": {
-  "unknown": 66,
+  "unknown": 67,
   "known": 27,
-  "gift": 49
+  "gift": 42
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 58
+   "members": 52
   },
   {
    "months": 1,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 4,
   "rejoins": 1,
-  "milestones": 11,
-  "gift_purchases": 25,
-  "gifted_total": 49,
-  "gift_redemptions": 49
+  "milestones": 13,
+  "gift_purchases": 22,
+  "gifted_total": 42,
+  "gift_redemptions": 42
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 66.0,
-   "estimated_members": 93.0,
+   "allocated_unknown": 67.0,
+   "estimated_members": 94.0,
    "monthly_net_confirmed": 11855,
-   "monthly_net_estimated": 40835
+   "monthly_net_estimated": 41275
   }
  ],
  "revenue": {
-  "monthly_low": 40835,
-  "monthly_est": 40835,
-  "gift_once": 21515,
-  "total_low": 62351,
-  "total_est": 62351,
-  "paying_members": 93,
+  "monthly_low": 41275,
+  "monthly_est": 41275,
+  "gift_once": 18442,
+  "total_low": 59716,
+  "total_est": 59716,
+  "paying_members": 94,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "805oBX9kQug",
-   "start": "2026-11-12 08:11",
-   "title": "【#DistrictV2 GTA V RP】 I can never catch a break 🚓",
-   "kind": "配信",
-   "chatters": 142,
-   "member_chatters": 43,
-   "new_members": 1,
-   "gifted_total": 7
-  },
   {
    "video_id": "XTcwpctvH8Y",
    "start": "2026-11-13 08:00",
@@ -287,6 +277,16 @@
    "member_chatters": 25,
    "new_members": 0,
    "gifted_total": 2
+  },
+  {
+   "video_id": "QYMX-3ycZbk",
+   "start": "2026-12-12 08:01",
+   "title": "【RWBY: Grimm Eclipse】I'M GONNA BE A HUNTRESS ! [Collab] ft. @keiseira",
+   "kind": "配信",
+   "chatters": 55,
+   "member_chatters": 24,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -576,20 +576,20 @@
     "from": "2026-12-01",
     "to": "2026-12-12"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 2,
-   "unique_chatters": 316,
-   "members_confirmed": 80,
+   "unique_chatters": 331,
+   "members_confirmed": 82,
    "member_classes": {
-    "unknown": 50,
-    "known": 17,
+    "unknown": 51,
+    "known": 18,
     "gift": 13
    },
-   "long_term_members": 49,
+   "long_term_members": 50,
    "badges": [
     {
      "months": 0,
-     "members": 20
+     "members": 21
     },
     {
      "months": 1,
@@ -609,29 +609,29 @@
     },
     {
      "months": 24,
-     "members": 37
+     "members": 38
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
-    "milestones": 3,
+    "milestones": 5,
     "gifted_total": 13
    },
    "tiers": [
     {
      "tier": "Ryuguard",
      "price": 690,
-     "confirmed_members": 17,
-     "estimated_members": 67.0
+     "confirmed_members": 18,
+     "estimated_members": 69.0
     }
    ],
    "revenue": {
-    "monthly_low": 29419,
-    "monthly_est": 29419,
+    "monthly_low": 30297,
+    "monthly_est": 30297,
     "gift_once": 5708
    },
-   "avg_member_chatters": 28.8,
+   "avg_member_chatters": 28.2,
    "partial": true,
    "finalized": false
   }

@@ -3,15 +3,15 @@
  "channel_id": "UCHBhnG2G-qN0JrrWmMO2FTA",
  "handle": "@ShellinBurgundy",
  "subscribers": 408000,
- "fetched_at": "2026-12-12 05:23",
- "generated_at": "2026-12-12 05:23",
+ "fetched_at": "2026-12-12 20:52",
+ "generated_at": "2026-12-12 20:52",
  "period": {
-  "from": "2026-11-12 05:23",
-  "to": "2026-12-12 05:23",
+  "from": "2026-11-12 20:52",
+  "to": "2026-12-12 20:52",
   "days": 30
  },
  "streams_analyzed": 17,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1392,
  "members_confirmed": 315,
  "member_classes": {
@@ -253,7 +253,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "BIYNRv14jE8",
+   "start": "2026-12-12 00:00",
+   "title": "【グランツーリスモ7】ニュルを攻めるぜ【シェリン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 393,
+   "view_count": 11848
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -458,7 +471,7 @@
     "to": "2026-12-12"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 771,
    "members_confirmed": 215,
    "member_classes": {

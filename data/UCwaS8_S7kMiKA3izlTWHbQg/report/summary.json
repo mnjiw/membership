@@ -3,19 +3,19 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 482000,
- "fetched_at": "2026-12-12 05:33",
- "generated_at": "2026-12-12 05:34",
+ "fetched_at": "2026-12-12 20:57",
+ "generated_at": "2026-12-12 20:58",
  "period": {
-  "from": "2026-11-12 05:33",
-  "to": "2026-12-12 05:33",
+  "from": "2026-11-12 20:57",
+  "to": "2026-12-12 20:57",
   "days": 30
  },
- "streams_analyzed": 24,
- "streams_missed": 2,
- "unique_chatters": 3120,
- "members_confirmed": 525,
+ "streams_analyzed": 25,
+ "streams_missed": 1,
+ "unique_chatters": 3133,
+ "members_confirmed": 526,
  "member_classes": {
-  "known": 87,
+  "known": 88,
   "unknown": 115,
   "gift": 323
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 19
+   "members": 20
   },
   {
    "months": 6,
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 9,
   "rejoins": 6,
-  "milestones": 64,
+  "milestones": 69,
   "gift_purchases": 38,
   "gifted_total": 325,
   "gift_redemptions": 325
@@ -65,21 +65,21 @@
    "tier": "The Dollhouse",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 87,
+   "confirmed_members": 88,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 115.0,
-   "estimated_members": 202.0,
-   "monthly_net_confirmed": 27128,
-   "monthly_net_estimated": 62987
+   "estimated_members": 203.0,
+   "monthly_net_confirmed": 27440,
+   "monthly_net_estimated": 63299
   }
  ],
  "revenue": {
-  "monthly_low": 62987,
-  "monthly_est": 62987,
+  "monthly_low": 63299,
+  "monthly_est": 63299,
   "gift_once": 101341,
-  "total_low": 164328,
-  "total_est": 164328,
-  "paying_members": 202,
+  "total_low": 164640,
+  "total_est": 164640,
+  "paying_members": 203,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -327,6 +327,16 @@
    "member_chatters": 27,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "htqJfcR7tkQ",
+   "start": "2026-12-11 16:03",
+   "title": "Cheki Decorating for #MariringBdayLive【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 80,
+   "member_chatters": 33,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -341,18 +351,6 @@
    "members_level": "",
    "like_count": 33,
    "view_count": null
-  },
-  {
-   "video_id": "htqJfcR7tkQ",
-   "start": "2026-12-11 00:00",
-   "title": "Cheki Decorating for #MariringBdayLive【Maria Marionette | NIJISANJI EN】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 512,
-   "view_count": 10974
   }
  ],
  "members_only_content": [
@@ -572,13 +570,13 @@
     "from": "2026-12-01",
     "to": "2026-12-12"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 1,
-   "unique_chatters": 2457,
-   "members_confirmed": 391,
+   "streams_analyzed": 11,
+   "streams_missed": 0,
+   "unique_chatters": 2470,
+   "members_confirmed": 392,
    "member_classes": {
     "unknown": 100,
-    "known": 80,
+    "known": 81,
     "gift": 211
    },
    "long_term_members": 131,
@@ -593,7 +591,7 @@
     },
     {
      "months": 2,
-     "members": 16
+     "members": 17
     },
     {
      "months": 6,
@@ -611,23 +609,23 @@
    "events": {
     "new_members": 6,
     "rejoins": 3,
-    "milestones": 43,
+    "milestones": 48,
     "gifted_total": 212
    },
    "tiers": [
     {
      "tier": "The Dollhouse",
      "price": 490,
-     "confirmed_members": 80,
-     "estimated_members": 180.0
+     "confirmed_members": 81,
+     "estimated_members": 181.0
     }
    ],
    "revenue": {
-    "monthly_low": 56127,
-    "monthly_est": 56127,
+    "monthly_low": 56439,
+    "monthly_est": 56439,
     "gift_once": 66105
    },
-   "avg_member_chatters": 69.5,
+   "avg_member_chatters": 66.2,
    "partial": true,
    "finalized": false
   }

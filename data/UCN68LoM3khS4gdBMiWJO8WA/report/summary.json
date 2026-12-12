@@ -3,27 +3,27 @@
  "channel_id": "UCN68LoM3khS4gdBMiWJO8WA",
  "handle": "@AiaAmare",
  "subscribers": 283000,
- "fetched_at": "2026-12-12 05:33",
- "generated_at": "2026-12-12 05:34",
+ "fetched_at": "2026-12-12 20:57",
+ "generated_at": "2026-12-12 20:58",
  "period": {
-  "from": "2026-11-12 05:33",
-  "to": "2026-12-12 05:33",
+  "from": "2026-11-12 20:57",
+  "to": "2026-12-12 20:57",
   "days": 30
  },
  "streams_analyzed": 28,
  "streams_missed": 2,
- "unique_chatters": 1233,
- "members_confirmed": 304,
+ "unique_chatters": 1228,
+ "members_confirmed": 299,
  "member_classes": {
   "known": 146,
   "unknown": 74,
-  "gift": 84
+  "gift": 79
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 81
+   "members": 76
   },
   {
    "months": 1,
@@ -38,22 +38,22 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 14
+   "members": 15
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 42
+   "members": 41
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 54
+   "members": 53
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 59
+   "members": 60
   },
   {
    "months": 48,
@@ -63,11 +63,11 @@
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 9,
-  "milestones": 109,
-  "gift_purchases": 36,
-  "gifted_total": 86,
-  "gift_redemptions": 86
+  "rejoins": 8,
+  "milestones": 111,
+  "gift_purchases": 35,
+  "gifted_total": 81,
+  "gift_redemptions": 81
  },
  "tiers_configured": true,
  "tiers": [
@@ -86,9 +86,9 @@
  "revenue": {
   "monthly_low": 96600,
   "monthly_est": 96600,
-  "gift_once": 37762,
-  "total_low": 134362,
-  "total_est": 134362,
+  "gift_once": 35566,
+  "total_low": 132166,
+  "total_est": 132166,
   "paying_members": 220,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zN1QpTHOXms",
-   "start": "2026-11-12 09:40",
-   "title": "【WOLFENSTEIN: THE NEW ORDER】 TO THE MOON! (part 6)",
-   "kind": "配信",
-   "chatters": 91,
-   "member_chatters": 51,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "Gopf-JaYQgg",
    "start": "2026-11-13 09:48",
@@ -377,6 +367,16 @@
    "member_chatters": 40,
    "new_members": 0,
    "gifted_total": 2
+  },
+  {
+   "video_id": "NWGUM2X1X4Y",
+   "start": "2026-12-12 09:18",
+   "title": "【WARHAMMER 40K: DARKTIDE】 CLEARLY YOU DONT OWN A MELTA (w/ Melizande, Ryoma, and Damien!)",
+   "kind": "配信",
+   "chatters": 94,
+   "member_chatters": 41,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -656,16 +656,16 @@
     "from": "2026-12-01",
     "to": "2026-12-12"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 0,
-   "unique_chatters": 588,
-   "members_confirmed": 162,
+   "unique_chatters": 605,
+   "members_confirmed": 165,
    "member_classes": {
-    "known": 104,
+    "known": 107,
     "unknown": 37,
     "gift": 21
    },
-   "long_term_members": 123,
+   "long_term_members": 125,
    "badges": [
     {
      "months": 0,
@@ -681,7 +681,7 @@
     },
     {
      "months": 6,
-     "members": 6
+     "members": 7
     },
     {
      "months": 12,
@@ -693,7 +693,7 @@
     },
     {
      "months": 36,
-     "members": 42
+     "members": 44
     },
     {
      "months": 48,
@@ -703,23 +703,23 @@
    "events": {
     "new_members": 2,
     "rejoins": 4,
-    "milestones": 37,
+    "milestones": 40,
     "gifted_total": 21
    },
    "tiers": [
     {
      "tier": "Maidenship",
      "price": 690,
-     "confirmed_members": 104,
-     "estimated_members": 141.0
+     "confirmed_members": 107,
+     "estimated_members": 144.0
     }
    ],
    "revenue": {
-    "monthly_low": 61912,
-    "monthly_est": 61912,
+    "monthly_low": 63229,
+    "monthly_est": 63229,
     "gift_once": 9221
    },
-   "avg_member_chatters": 48.4,
+   "avg_member_chatters": 47.8,
    "partial": true,
    "finalized": false
   }
