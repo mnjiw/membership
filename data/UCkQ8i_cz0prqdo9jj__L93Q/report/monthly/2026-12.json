@@ -2,59 +2,60 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-12"
+  "to": "2026-12-13"
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 11,
  "streams_missed": 1,
- "unique_chatters": 1782,
- "members_confirmed": 490,
+ "unique_chatters": 1884,
+ "members_confirmed": 528,
  "member_classes": {
-  "unknown": 462,
-  "known": 28
+  "unknown": 488,
+  "known": 30,
+  "gift": 10
  },
- "long_term_members": 258,
+ "long_term_members": 276,
  "badges": [
   {
    "months": 0,
-   "members": 35
+   "members": 46
   },
   {
    "months": 1,
-   "members": 14
+   "members": 15
   },
   {
    "months": 2,
-   "members": 98
+   "members": 97
   },
   {
    "months": 6,
-   "members": 85
+   "members": 94
   },
   {
    "months": 12,
-   "members": 258
+   "members": 276
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 6,
   "rejoins": 8,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "酒寄颯馬のメンバーシップ",
    "price": 490,
-   "confirmed_members": 28,
-   "estimated_members": 490.0
+   "confirmed_members": 30,
+   "estimated_members": 518.0
   }
  ],
  "revenue": {
-  "monthly_low": 152791,
-  "monthly_est": 152791,
-  "gift_once": 0
+  "monthly_low": 161522,
+  "monthly_est": 161522,
+  "gift_once": 3118
  },
- "avg_member_chatters": 191.2,
+ "avg_member_chatters": 200.6,
  "partial": true,
  "finalized": false
 }
