@@ -3,20 +3,20 @@
  "channel_id": "UCAHXqn4nAd2j3LRu1Qyi_JA",
  "handle": "@etrachannel",
  "subscribers": 222000,
- "fetched_at": "2026-12-13 18:54",
- "generated_at": "2026-12-13 18:54",
+ "fetched_at": "2026-12-14 06:37",
+ "generated_at": "2026-12-14 06:37",
  "period": {
-  "from": "2026-11-13 18:54",
-  "to": "2026-12-13 18:54",
+  "from": "2026-11-14 06:37",
+  "to": "2026-12-14 06:37",
   "days": 30
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 962,
- "members_confirmed": 230,
+ "unique_chatters": 987,
+ "members_confirmed": 231,
  "member_classes": {
   "unknown": 176,
-  "known": 39,
+  "known": 40,
   "gift": 15
  },
  "badges": [
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 48
+   "members": 49
   },
   {
    "months": 24,
@@ -63,7 +63,7 @@
  ],
  "events": {
   "new_members": 6,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 22,
   "gift_purchases": 2,
   "gifted_total": 15,
@@ -75,21 +75,21 @@
    "tier": "ももにく",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 39,
+   "confirmed_members": 40,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 176.0,
-   "estimated_members": 215.0,
-   "monthly_net_confirmed": 12161,
-   "monthly_net_estimated": 67041
+   "estimated_members": 216.0,
+   "monthly_net_confirmed": 12473,
+   "monthly_net_estimated": 67353
   }
  ],
  "revenue": {
-  "monthly_low": 67041,
-  "monthly_est": 67041,
+  "monthly_low": 67353,
+  "monthly_est": 67353,
   "gift_once": 4677,
-  "total_low": 71718,
-  "total_est": 71718,
-  "paying_members": 215,
+  "total_low": 72030,
+  "total_est": 72030,
+  "paying_members": 216,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -187,6 +187,16 @@
    "member_chatters": 94,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "GonILDXkruc",
+   "start": "2026-12-13 22:01",
+   "title": "【Biped2】久しぶりに萌エト二足歩行してくぅ～ 【 萌実・エトラ / #萌エトの楽屋 】",
+   "kind": "配信",
+   "chatters": 117,
+   "member_chatters": 62,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -199,7 +209,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 125,
+   "like_count": 126,
    "view_count": null
   }
  ],
@@ -211,7 +221,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 125,
+   "like_count": 126,
    "view_count": null
   }
  ],
@@ -431,18 +441,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 619,
-   "members_confirmed": 169,
+   "unique_chatters": 649,
+   "members_confirmed": 171,
    "member_classes": {
-    "known": 33,
-    "unknown": 131,
+    "known": 34,
+    "unknown": 132,
     "gift": 5
    },
-   "long_term_members": 129,
+   "long_term_members": 131,
    "badges": [
     {
      "months": 0,
@@ -462,7 +472,7 @@
     },
     {
      "months": 12,
-     "members": 38
+     "members": 40
     },
     {
      "months": 24,
@@ -479,7 +489,7 @@
    ],
    "events": {
     "new_members": 3,
-    "rejoins": 0,
+    "rejoins": 1,
     "milestones": 1,
     "gifted_total": 5
    },
@@ -487,16 +497,16 @@
     {
      "tier": "ももにく",
      "price": 490,
-     "confirmed_members": 33,
-     "estimated_members": 164.0
+     "confirmed_members": 34,
+     "estimated_members": 166.0
     }
    ],
    "revenue": {
-    "monthly_low": 51138,
-    "monthly_est": 51138,
+    "monthly_low": 51762,
+    "monthly_est": 51762,
     "gift_once": 1559
    },
-   "avg_member_chatters": 76.7,
+   "avg_member_chatters": 74.6,
    "partial": true,
    "finalized": false
   }

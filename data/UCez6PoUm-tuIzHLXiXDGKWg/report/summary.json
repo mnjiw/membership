@@ -3,37 +3,37 @@
  "channel_id": "UCez6PoUm-tuIzHLXiXDGKWg",
  "handle": "@PlaneiHoshikuzu",
  "subscribers": 37300,
- "fetched_at": "2026-12-13 18:54",
- "generated_at": "2026-12-13 18:54",
+ "fetched_at": "2026-12-14 06:37",
+ "generated_at": "2026-12-14 06:38",
  "period": {
-  "from": "2026-11-13 18:54",
-  "to": "2026-12-13 18:54",
+  "from": "2026-11-14 06:37",
+  "to": "2026-12-14 06:37",
   "days": 30
  },
- "streams_analyzed": 23,
+ "streams_analyzed": 24,
  "streams_missed": 4,
- "unique_chatters": 819,
- "members_confirmed": 166,
+ "unique_chatters": 827,
+ "members_confirmed": 175,
  "member_classes": {
   "known": 33,
   "unknown": 109,
-  "gift": 24
+  "gift": 33
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 40
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 12
+   "members": 13
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 16
+   "members": 17
   },
   {
    "months": 6,
@@ -55,9 +55,9 @@
   "new_members": 1,
   "rejoins": 2,
   "milestones": 8,
-  "gift_purchases": 8,
-  "gifted_total": 24,
-  "gift_redemptions": 24
+  "gift_purchases": 13,
+  "gifted_total": 33,
+  "gift_redemptions": 33
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 44278,
   "monthly_est": 44278,
-  "gift_once": 7484,
-  "total_low": 51762,
-  "total_est": 51762,
+  "gift_once": 10290,
+  "total_low": 54568,
+  "total_est": 54568,
   "paying_members": 142,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -317,21 +317,19 @@
    "member_chatters": 45,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "I3aOdCxmX6s",
+   "start": "2026-12-13 14:59",
+   "title": "＃04【流星のロックマン2】ロボ好きVtuberが完全初見で挑む✨ソロと仲良くなりたい!!【星屑ぷらね/すぺしゃりて】#すぺしゃりて #流星のロックマン2 #ロックマン",
+   "kind": "配信",
+   "chatters": 82,
+   "member_chatters": 42,
+   "new_members": 0,
+   "gifted_total": 9
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "acTsrFr2_IQ",
-   "start": "2026-11-13 23:01",
-   "title": "【メン限ASMR】ゆっくりまったりな時間を過ごそう～💓【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ぷらねの侵略会議室",
-   "like_count": 68,
-   "view_count": null
-  },
   {
    "video_id": "MA-ja933WJo",
    "start": "2026-11-21 00:01",
@@ -366,21 +364,23 @@
    "members_only": true,
    "members_level": "ぷらねの侵略会議室",
    "like_count": 54,
+   "view_count": null
+  },
+  {
+   "video_id": "Pq1MC1TbyI0",
+   "start": "2026-12-13 21:58",
+   "title": "【メン限配信】『霊屋』の続きを一緒にやっていこう!!!【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 47,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "acTsrFr2_IQ",
-   "start": "2026-11-13 23:01",
-   "title": "【メン限ASMR】ゆっくりまったりな時間を過ごそう～💓【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ぷらねの侵略会議室",
-   "like_count": 68,
-   "view_count": null
-  },
-  {
    "video_id": "MA-ja933WJo",
    "start": "2026-11-21 00:01",
    "title": "【メンバーシップ限定】今日もお疲れ様♪少しお話ししよーーーう♡【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
@@ -408,6 +408,16 @@
    "status": "members_only",
    "members_level": "ぷらねの侵略会議室",
    "like_count": 54,
+   "view_count": null
+  },
+  {
+   "video_id": "Pq1MC1TbyI0",
+   "start": "2026-12-13 21:58",
+   "title": "【メン限配信】『霊屋』の続きを一緒にやっていこう!!!【星屑ぷらね/すぺしゃりて】#すぺしゃりて",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 47,
    "view_count": null
   }
  ],
@@ -603,30 +613,30 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 9,
-   "streams_missed": 1,
-   "unique_chatters": 359,
-   "members_confirmed": 89,
+   "streams_analyzed": 10,
+   "streams_missed": 2,
+   "unique_chatters": 368,
+   "members_confirmed": 98,
    "member_classes": {
     "unknown": 57,
     "known": 30,
-    "gift": 2
+    "gift": 11
    },
    "long_term_members": 63,
    "badges": [
     {
      "months": 0,
-     "members": 4
+     "members": 11
     },
     {
      "months": 1,
-     "members": 5
+     "members": 6
     },
     {
      "months": 2,
-     "members": 7
+     "members": 8
     },
     {
      "months": 6,
@@ -645,7 +655,7 @@
     "new_members": 1,
     "rejoins": 2,
     "milestones": 6,
-    "gifted_total": 2
+    "gifted_total": 11
    },
    "tiers": [
     {
@@ -658,9 +668,9 @@
    "revenue": {
     "monthly_low": 27128,
     "monthly_est": 27128,
-    "gift_once": 624
+    "gift_once": 3430
    },
-   "avg_member_chatters": 36.6,
+   "avg_member_chatters": 37.1,
    "partial": true,
    "finalized": false
   }

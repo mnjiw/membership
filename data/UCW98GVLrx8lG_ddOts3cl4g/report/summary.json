@@ -3,15 +3,15 @@
  "channel_id": "UCW98GVLrx8lG_ddOts3cl4g",
  "handle": "@Amaui",
  "subscribers": 56200,
- "fetched_at": "2026-12-13 18:52",
- "generated_at": "2026-12-13 18:52",
+ "fetched_at": "2026-12-14 06:32",
+ "generated_at": "2026-12-14 06:32",
  "period": {
-  "from": "2026-11-13 18:52",
-  "to": "2026-12-13 18:52",
+  "from": "2026-11-14 06:32",
+  "to": "2026-12-14 06:32",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 861,
  "members_confirmed": 138,
  "member_classes": {
@@ -304,8 +304,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "9R2iYK2AGtg",
+   "start": "2026-12-13 22:01",
+   "title": "☾ ໋〖 11月メン限 〗ゲーム探しの会議です .ᐟ.ᐟ〖 天羽衣┊ななしいんく 〗",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 44,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "9R2iYK2AGtg",
+   "start": "2026-12-13 22:01",
+   "title": "☾ ໋〖 11月メン限 〗ゲーム探しの会議です .ᐟ.ᐟ〖 天羽衣┊ななしいんく 〗",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 44,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -510,10 +534,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
    "streams_analyzed": 11,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 546,
    "members_confirmed": 101,
    "member_classes": {

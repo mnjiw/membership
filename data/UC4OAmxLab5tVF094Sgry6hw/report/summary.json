@@ -3,27 +3,27 @@
  "channel_id": "UC4OAmxLab5tVF094Sgry6hw",
  "handle": "@AnshininMisa",
  "subscribers": 89200,
- "fetched_at": "2026-12-13 18:55",
- "generated_at": "2026-12-13 18:55",
+ "fetched_at": "2026-12-14 06:38",
+ "generated_at": "2026-12-14 06:39",
  "period": {
-  "from": "2026-11-13 18:55",
-  "to": "2026-12-13 18:55",
+  "from": "2026-11-14 06:38",
+  "to": "2026-12-14 06:38",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 3,
- "unique_chatters": 1065,
- "members_confirmed": 289,
+ "unique_chatters": 1110,
+ "members_confirmed": 293,
  "member_classes": {
-  "unknown": 241,
+  "unknown": 244,
   "known": 43,
-  "gift": 5
+  "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 15
+   "members": 17
   },
   {
    "months": 1,
@@ -33,26 +33,26 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 65
+   "members": 64
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 43
+   "members": 44
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 154
+   "members": 156
   }
  ],
  "events": {
   "new_members": 5,
   "rejoins": 3,
   "milestones": 7,
-  "gift_purchases": 5,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "gift_purchases": 6,
+  "gifted_total": 6,
+  "gift_redemptions": 6
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 43,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 241.0,
-   "estimated_members": 284.0,
+   "allocated_unknown": 244.0,
+   "estimated_members": 287.0,
    "monthly_net_confirmed": 13408,
-   "monthly_net_estimated": 88556
+   "monthly_net_estimated": 89492
   }
  ],
  "revenue": {
-  "monthly_low": 88556,
-  "monthly_est": 88556,
-  "gift_once": 1559,
-  "total_low": 90115,
-  "total_est": 90115,
-  "paying_members": 284,
+  "monthly_low": 89492,
+  "monthly_est": 89492,
+  "gift_once": 1871,
+  "total_low": 91363,
+  "total_est": 91363,
+  "paying_members": 287,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -212,6 +212,16 @@
    "member_chatters": 71,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Ig4eJUne8O8",
+   "start": "2026-12-13 16:03",
+   "title": "【ゼルダの伝説 時のオカリナ】#7 最終回 【安心院みさ / すぺしゃりて】",
+   "kind": "配信",
+   "chatters": 197,
+   "member_chatters": 78,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -248,7 +258,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 190,
+   "like_count": 192,
    "view_count": null
   }
  ],
@@ -270,7 +280,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 190,
+   "like_count": 192,
    "view_count": null
   }
  ],
@@ -454,21 +464,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 1,
-   "unique_chatters": 381,
-   "members_confirmed": 142,
+   "unique_chatters": 450,
+   "members_confirmed": 151,
    "member_classes": {
-    "unknown": 117,
-    "known": 25
+    "unknown": 125,
+    "known": 25,
+    "gift": 1
    },
-   "long_term_members": 81,
+   "long_term_members": 87,
    "badges": [
     {
      "months": 0,
-     "members": 2
+     "members": 4
     },
     {
      "months": 1,
@@ -480,33 +491,33 @@
     },
     {
      "months": 6,
-     "members": 25
+     "members": 26
     },
     {
      "months": 12,
-     "members": 81
+     "members": 87
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 2,
     "milestones": 0,
-    "gifted_total": 0
+    "gifted_total": 1
    },
    "tiers": [
     {
      "tier": "安心教",
      "price": 490,
      "confirmed_members": 25,
-     "estimated_members": 142.0
+     "estimated_members": 150.0
     }
    ],
    "revenue": {
-    "monthly_low": 44278,
-    "monthly_est": 44278,
-    "gift_once": 0
+    "monthly_low": 46773,
+    "monthly_est": 46773,
+    "gift_once": 312
    },
-   "avg_member_chatters": 63.8,
+   "avg_member_chatters": 65.9,
    "partial": true,
    "finalized": false
   }

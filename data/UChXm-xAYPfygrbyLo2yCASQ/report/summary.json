@@ -3,27 +3,27 @@
  "channel_id": "UChXm-xAYPfygrbyLo2yCASQ",
  "handle": "@Anko_Kisaki",
  "subscribers": 48000,
- "fetched_at": "2026-12-13 18:51",
- "generated_at": "2026-12-13 18:51",
+ "fetched_at": "2026-12-14 06:31",
+ "generated_at": "2026-12-14 06:31",
  "period": {
-  "from": "2026-11-13 18:51",
-  "to": "2026-12-13 18:51",
+  "from": "2026-11-14 06:31",
+  "to": "2026-12-14 06:31",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 1,
- "unique_chatters": 261,
- "members_confirmed": 119,
+ "streams_missed": 0,
+ "unique_chatters": 263,
+ "members_confirmed": 118,
  "member_classes": {
-  "unknown": 58,
   "known": 29,
-  "gift": 32
+  "unknown": 58,
+  "gift": 31
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 32
   },
   {
    "months": 1,
@@ -55,9 +55,9 @@
   "new_members": 0,
   "rejoins": 2,
   "milestones": 9,
-  "gift_purchases": 23,
-  "gifted_total": 32,
-  "gift_redemptions": 32
+  "gift_purchases": 22,
+  "gifted_total": 31,
+  "gift_redemptions": 31
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 27128,
   "monthly_est": 27128,
-  "gift_once": 9978,
-  "total_low": 37106,
-  "total_est": 37106,
+  "gift_once": 9666,
+  "total_low": 36795,
+  "total_est": 36795,
   "paying_members": 87,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "dXftx6VMHog",
-   "start": "2026-11-13 20:03",
-   "title": "【 ガチグラvol.2 】#5 シャノワール新人は今日もまったり働く～～☕🐈【 季咲あんこ / ななしいんく 】",
-   "kind": "配信",
-   "chatters": 41,
-   "member_chatters": 30,
-   "new_members": 0,
-   "gifted_total": 2
-  },
   {
    "video_id": "J7VUtAupxUY",
    "start": "2026-11-14 20:01",
@@ -297,22 +287,19 @@
    "member_chatters": 32,
    "new_members": 0,
    "gifted_total": 1
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "xweU9DcsaXs",
-   "start": "2026-12-13 00:00",
+   "start": "2026-12-13 10:02",
    "title": "【 原神 】- 魔神任務第7章1幕 - 「 神に愛されぬ雪国 」【 季咲あんこ / ななしいんく 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 181,
-   "view_count": 2193
+   "kind": "配信",
+   "chatters": 32,
+   "member_chatters": 23,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -506,22 +493,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 8,
-   "streams_missed": 1,
-   "unique_chatters": 179,
-   "members_confirmed": 72,
+   "streams_analyzed": 9,
+   "streams_missed": 0,
+   "unique_chatters": 187,
+   "members_confirmed": 76,
    "member_classes": {
     "known": 25,
-    "unknown": 39,
-    "gift": 8
+    "unknown": 42,
+    "gift": 9
    },
-   "long_term_members": 61,
+   "long_term_members": 64,
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 8
     },
     {
      "months": 2,
@@ -537,29 +524,29 @@
     },
     {
      "months": 24,
-     "members": 53
+     "members": 56
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 1,
     "milestones": 2,
-    "gifted_total": 8
+    "gifted_total": 9
    },
    "tiers": [
     {
      "tier": "あんこふぁんくらぶ",
      "price": 490,
      "confirmed_members": 25,
-     "estimated_members": 64.0
+     "estimated_members": 67.0
     }
    ],
    "revenue": {
-    "monthly_low": 19956,
-    "monthly_est": 19956,
-    "gift_once": 2495
+    "monthly_low": 20892,
+    "monthly_est": 20892,
+    "gift_once": 2806
    },
-   "avg_member_chatters": 31,
+   "avg_member_chatters": 30.1,
    "partial": true,
    "finalized": false
   }

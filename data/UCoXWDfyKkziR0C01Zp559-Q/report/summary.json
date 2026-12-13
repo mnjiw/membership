@@ -3,46 +3,46 @@
  "channel_id": "UCoXWDfyKkziR0C01Zp559-Q",
  "handle": "@Mirine_Shionari",
  "subscribers": 14500,
- "fetched_at": "2026-12-13 06:29",
- "generated_at": "2026-12-13 06:29",
+ "fetched_at": "2026-12-14 06:32",
+ "generated_at": "2026-12-14 06:32",
  "period": {
-  "from": "2026-11-13 06:29",
-  "to": "2026-12-13 06:29",
+  "from": "2026-11-14 06:32",
+  "to": "2026-12-14 06:32",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 2,
- "unique_chatters": 932,
- "members_confirmed": 467,
+ "unique_chatters": 986,
+ "members_confirmed": 533,
  "member_classes": {
   "known": 65,
-  "unknown": 137,
-  "gift": 265
+  "unknown": 136,
+  "gift": 332
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 234
+   "members": 294
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 57
+   "members": 62
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 176
+   "members": 177
   }
  ],
  "events": {
   "new_members": 5,
   "rejoins": 1,
   "milestones": 49,
-  "gift_purchases": 55,
-  "gifted_total": 267,
-  "gift_redemptions": 267
+  "gift_purchases": 68,
+  "gifted_total": 334,
+  "gift_redemptions": 333
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 65,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 137.0,
-   "estimated_members": 202.0,
+   "allocated_unknown": 136.0,
+   "estimated_members": 201.0,
    "monthly_net_confirmed": 20268,
-   "monthly_net_estimated": 62987
+   "monthly_net_estimated": 62675
   }
  ],
  "revenue": {
-  "monthly_low": 62987,
-  "monthly_est": 62987,
-  "gift_once": 83255,
-  "total_low": 146243,
-  "total_est": 146243,
-  "paying_members": 202,
+  "monthly_low": 62675,
+  "monthly_est": 62675,
+  "gift_once": 104147,
+  "total_low": 166823,
+  "total_est": 166823,
+  "paying_members": 201,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "lvqQBSlEy0c",
-   "start": "2026-11-13 22:50",
-   "title": "【歌枠】マイクの設定を変えたので少しだけテスト！【汐鳴みりね / ななしいんく】",
-   "kind": "配信",
-   "chatters": 90,
-   "member_chatters": 68,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "3Z9XbvtN6mo",
    "start": "2026-11-14 14:01",
@@ -332,6 +322,16 @@
    "member_chatters": 65,
    "new_members": 0,
    "gifted_total": 16
+  },
+  {
+   "video_id": "4kNlkE6FJM4",
+   "start": "2026-12-13 20:59",
+   "title": "【#SZNO主催歌枠リレー】ロックにぶち上げ🤘🏻【汐鳴みりね / ななしいんく】",
+   "kind": "配信",
+   "chatters": 164,
+   "member_chatters": 136,
+   "new_members": 0,
+   "gifted_total": 72
   }
  ],
  "missed_streams": [
@@ -538,52 +538,52 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 0,
-   "unique_chatters": 615,
-   "members_confirmed": 255,
+   "unique_chatters": 684,
+   "members_confirmed": 328,
    "member_classes": {
     "known": 61,
-    "unknown": 130,
-    "gift": 64
+    "unknown": 132,
+    "gift": 135
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 62
+     "members": 126
     },
     {
      "months": 1,
-     "members": 38
+     "members": 43
     },
     {
      "months": 2,
-     "members": 155
+     "members": 159
     }
    ],
    "events": {
     "new_members": 3,
     "rejoins": 0,
     "milestones": 13,
-    "gifted_total": 65
+    "gifted_total": 137
    },
    "tiers": [
     {
      "tier": "みりねちーむ",
      "price": 490,
      "confirmed_members": 61,
-     "estimated_members": 191.0
+     "estimated_members": 193.0
     }
    ],
    "revenue": {
-    "monthly_low": 59557,
-    "monthly_est": 59557,
-    "gift_once": 20268
+    "monthly_low": 60181,
+    "monthly_est": 60181,
+    "gift_once": 42719
    },
-   "avg_member_chatters": 73.6,
+   "avg_member_chatters": 79.3,
    "partial": true,
    "finalized": false
   }
