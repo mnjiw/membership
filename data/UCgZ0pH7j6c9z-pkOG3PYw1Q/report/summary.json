@@ -3,15 +3,15 @@
  "channel_id": "UCgZ0pH7j6c9z-pkOG3PYw1Q",
  "handle": "@HoshirubeSho",
  "subscribers": 511000,
- "fetched_at": "2026-12-13 05:31",
- "generated_at": "2026-12-13 05:32",
+ "fetched_at": "2026-12-13 18:42",
+ "generated_at": "2026-12-13 18:42",
  "period": {
-  "from": "2026-11-13 05:31",
-  "to": "2026-12-13 05:31",
+  "from": "2026-11-13 18:42",
+  "to": "2026-12-13 18:42",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7124,
  "members_confirmed": 3394,
  "member_classes": {
@@ -324,7 +324,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Uf35CnbTaJQ",
+   "start": "2026-12-13 00:00",
+   "title": "【APEX】Day1の弟子たち＋Day1さんでFPSです【星導ショウ/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2425,
+   "view_count": 53808
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -544,7 +557,7 @@
     "to": "2026-12-13"
    },
    "streams_analyzed": 11,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5072,
    "members_confirmed": 2637,
    "member_classes": {

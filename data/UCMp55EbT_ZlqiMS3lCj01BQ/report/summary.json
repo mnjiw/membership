@@ -3,26 +3,31 @@
  "channel_id": "UCMp55EbT_ZlqiMS3lCj01BQ",
  "handle": "@KaminariQpi",
  "subscribers": 495000,
- "fetched_at": "2026-12-13 06:29",
- "generated_at": "2026-12-13 06:29",
+ "fetched_at": "2026-12-13 18:53",
+ "generated_at": "2026-12-13 18:53",
  "period": {
-  "from": "2026-11-13 06:29",
-  "to": "2026-12-13 06:29",
+  "from": "2026-11-13 18:53",
+  "to": "2026-12-13 18:53",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 0,
- "unique_chatters": 2730,
- "members_confirmed": 287,
+ "unique_chatters": 2823,
+ "members_confirmed": 298,
  "member_classes": {
-  "unknown": 273,
-  "known": 14
+  "unknown": 283,
+  "known": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 7
+   "members": 6
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
   },
   {
    "months": 2,
@@ -32,21 +37,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 28
+   "members": 27
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 49
+   "members": 53
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 193
+   "members": 201
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 5,
   "rejoins": 7,
   "milestones": 0,
   "gift_purchases": 0,
@@ -59,21 +64,21 @@
    "tier": "かみなり組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 14,
+   "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 273.0,
-   "estimated_members": 287.0,
-   "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 89492
+   "allocated_unknown": 283.0,
+   "estimated_members": 298.0,
+   "monthly_net_confirmed": 4677,
+   "monthly_net_estimated": 92922
   }
  ],
  "revenue": {
-  "monthly_low": 89492,
-  "monthly_est": 89492,
+  "monthly_low": 92922,
+  "monthly_est": 92922,
   "gift_once": 0,
-  "total_low": 89492,
-  "total_est": 89492,
-  "paying_members": 287,
+  "total_low": 92922,
+  "total_est": 92922,
+  "paying_members": 298,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -200,6 +205,16 @@
    "chatters": 303,
    "member_chatters": 75,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "OEurhusr6IY",
+   "start": "2026-12-13 13:46",
+   "title": "【DQM4】雑談しながらギガンテスとおっきい筋肉マンつくる【ぶいすぽっ！/神成きゅぴ】",
+   "kind": "配信",
+   "chatters": 236,
+   "member_chatters": 78,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -395,19 +410,23 @@
     "from": "2026-12-01",
     "to": "2026-12-13"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 1883,
-   "members_confirmed": 199,
+   "unique_chatters": 1994,
+   "members_confirmed": 217,
    "member_classes": {
-    "unknown": 188,
-    "known": 11
+    "unknown": 205,
+    "known": 12
    },
-   "long_term_members": 167,
+   "long_term_members": 186,
    "badges": [
     {
      "months": 0,
-     "members": 4
+     "members": 3
+    },
+    {
+     "months": 1,
+     "members": 1
     },
     {
      "months": 2,
@@ -415,19 +434,19 @@
     },
     {
      "months": 6,
-     "members": 20
+     "members": 19
     },
     {
      "months": 12,
-     "members": 31
+     "members": 37
     },
     {
      "months": 24,
-     "members": 136
+     "members": 149
     }
    ],
    "events": {
-    "new_members": 2,
+    "new_members": 3,
     "rejoins": 5,
     "milestones": 0,
     "gifted_total": 0
@@ -436,16 +455,16 @@
     {
      "tier": "かみなり組",
      "price": 490,
-     "confirmed_members": 11,
-     "estimated_members": 199.0
+     "confirmed_members": 12,
+     "estimated_members": 217.0
     }
    ],
    "revenue": {
-    "monthly_low": 62052,
-    "monthly_est": 62052,
+    "monthly_low": 67665,
+    "monthly_est": 67665,
     "gift_once": 0
    },
-   "avg_member_chatters": 80.8,
+   "avg_member_chatters": 80.3,
    "partial": true,
    "finalized": false
   }

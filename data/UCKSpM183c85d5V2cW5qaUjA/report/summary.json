@@ -3,37 +3,37 @@
  "channel_id": "UCKSpM183c85d5V2cW5qaUjA",
  "handle": "@narinmikure",
  "subscribers": 67100,
- "fetched_at": "2026-12-13 06:31",
- "generated_at": "2026-12-13 06:31",
+ "fetched_at": "2026-12-13 18:53",
+ "generated_at": "2026-12-13 18:54",
  "period": {
-  "from": "2026-11-13 06:31",
-  "to": "2026-12-13 06:31",
+  "from": "2026-11-13 18:53",
+  "to": "2026-12-13 18:53",
   "days": 30
  },
- "streams_analyzed": 6,
- "streams_missed": 3,
- "unique_chatters": 465,
- "members_confirmed": 240,
+ "streams_analyzed": 5,
+ "streams_missed": 4,
+ "unique_chatters": 410,
+ "members_confirmed": 231,
  "member_classes": {
-  "unknown": 82,
-  "known": 60,
-  "gift": 98
+  "unknown": 78,
+  "known": 56,
+  "gift": 97
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 108
+   "members": 105
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 9
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 13
+   "members": 11
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 31
+   "members": 28
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 7,
-  "rejoins": 4,
-  "milestones": 27,
-  "gift_purchases": 15,
-  "gifted_total": 145,
-  "gift_redemptions": 98
+  "new_members": 6,
+  "rejoins": 3,
+  "milestones": 25,
+  "gift_purchases": 14,
+  "gifted_total": 144,
+  "gift_redemptions": 97
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Kuremon",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 60,
+   "confirmed_members": 56,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 82.0,
-   "estimated_members": 142.0,
-   "monthly_net_confirmed": 18709,
-   "monthly_net_estimated": 44278
+   "allocated_unknown": 78.0,
+   "estimated_members": 134.0,
+   "monthly_net_confirmed": 17462,
+   "monthly_net_estimated": 41784
   }
  ],
  "revenue": {
-  "monthly_low": 44278,
-  "monthly_est": 44278,
-  "gift_once": 45214,
-  "total_low": 89492,
-  "total_est": 89492,
-  "paying_members": 142,
+  "monthly_low": 41784,
+  "monthly_est": 41784,
+  "gift_once": 44902,
+  "total_low": 86685,
+  "total_est": 86685,
+  "paying_members": 134,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "z1tmBGpLqkQ",
-   "start": "2026-11-13 11:46",
-   "title": "【VALORANT】 asc 2 something rr 【#VSPOEN #NarinMikure】",
-   "kind": "配信",
-   "chatters": 149,
-   "member_chatters": 57,
-   "new_members": 1,
-   "gifted_total": 1
-  },
   {
    "video_id": "PNrZa6T4Bh4",
    "start": "2026-11-20 12:02",
@@ -185,6 +175,18 @@
    "members_level": "",
    "like_count": null,
    "view_count": null
+  },
+  {
+   "video_id": "ickq4Ghfqvc",
+   "start": "2026-12-13 12:30",
+   "title": "【Members Only】 blue box s2(アオのハコ) ep.1-6 【#VSPOEN #NarinMikure】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -222,6 +224,16 @@
    "video_id": "qyDy3i1OvUE",
    "start": "2026-12-12 12:05",
    "title": "【Members Only】 pls watch jojo with me :'3 steel ball run ep.2-7 【#VSPOEN #NarinMikure】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "ickq4Ghfqvc",
+   "start": "2026-12-13 12:30",
+   "title": "【Members Only】 blue box s2(アオのハコ) ep.1-6 【#VSPOEN #NarinMikure】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
@@ -411,7 +423,7 @@
     "to": "2026-12-13"
    },
    "streams_analyzed": 3,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 305,
    "members_confirmed": 210,
    "member_classes": {

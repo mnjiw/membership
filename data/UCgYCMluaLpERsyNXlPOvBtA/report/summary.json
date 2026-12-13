@@ -3,15 +3,15 @@
  "channel_id": "UCgYCMluaLpERsyNXlPOvBtA",
  "handle": "@-kamitochannel-2486",
  "subscribers": 525000,
- "fetched_at": "2026-12-13 06:37",
- "generated_at": "2026-12-13 06:37",
+ "fetched_at": "2026-12-13 18:57",
+ "generated_at": "2026-12-13 18:57",
  "period": {
-  "from": "2026-11-13 06:37",
-  "to": "2026-12-13 06:37",
+  "from": "2026-11-13 18:57",
+  "to": "2026-12-13 18:57",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1640,
  "members_confirmed": 281,
  "member_classes": {
@@ -219,7 +219,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "AbcOZcQPK_k",
+   "start": "2026-12-13 00:00",
+   "title": "【REBOO】Kamito gives a hopeless review for a scent-based sponsorship",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 183,
+   "view_count": 7367
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -416,7 +429,7 @@
     "to": "2026-12-13"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1098,
    "members_confirmed": 233,
    "member_classes": {

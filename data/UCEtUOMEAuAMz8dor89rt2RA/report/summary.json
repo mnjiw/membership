@@ -3,19 +3,19 @@
  "channel_id": "UCEtUOMEAuAMz8dor89rt2RA",
  "handle": "@kohakuteto_Q",
  "subscribers": 131000,
- "fetched_at": "2026-12-13 06:33",
- "generated_at": "2026-12-13 06:34",
+ "fetched_at": "2026-12-13 18:55",
+ "generated_at": "2026-12-13 18:55",
  "period": {
-  "from": "2026-11-13 06:33",
-  "to": "2026-12-13 06:33",
+  "from": "2026-11-13 18:55",
+  "to": "2026-12-13 18:55",
   "days": 30
  },
- "streams_analyzed": 32,
+ "streams_analyzed": 33,
  "streams_missed": 6,
- "unique_chatters": 831,
- "members_confirmed": 226,
+ "unique_chatters": 842,
+ "members_confirmed": 227,
  "member_classes": {
-  "known": 71,
+  "known": 72,
   "unknown": 88,
   "gift": 67
  },
@@ -23,17 +23,17 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 80
+   "members": 79
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 19
   },
   {
    "months": 6,
@@ -58,7 +58,7 @@
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 4,
+  "rejoins": 5,
   "milestones": 37,
   "gift_purchases": 10,
   "gifted_total": 67,
@@ -70,21 +70,21 @@
    "tier": "心白糖 Member",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 71,
+   "confirmed_members": 72,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 88.0,
-   "estimated_members": 159.0,
-   "monthly_net_confirmed": 22139,
-   "monthly_net_estimated": 49579
+   "estimated_members": 160.0,
+   "monthly_net_confirmed": 22451,
+   "monthly_net_estimated": 49891
   }
  ],
  "revenue": {
-  "monthly_low": 49579,
-  "monthly_est": 49579,
+  "monthly_low": 49891,
+  "monthly_est": 49891,
   "gift_once": 20892,
-  "total_low": 70471,
-  "total_est": 70471,
-  "paying_members": 159,
+  "total_low": 70783,
+  "total_est": 70783,
+  "paying_members": 160,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -410,6 +410,16 @@
    "kind": "配信",
    "chatters": 129,
    "member_chatters": 41,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "3ncBga0snWk",
+   "start": "2026-12-13 14:02",
+   "title": "〖 歌枠/KARAOKE 〗 明日歌枠リレーあるよ⁺₊✦〖 心白てと / ネオポルテ 〗",
+   "kind": "配信",
+   "chatters": 75,
+   "member_chatters": 42,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -746,12 +756,12 @@
     "from": "2026-12-01",
     "to": "2026-12-13"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 2,
-   "unique_chatters": 523,
-   "members_confirmed": 207,
+   "unique_chatters": 536,
+   "members_confirmed": 208,
    "member_classes": {
-    "known": 67,
+    "known": 68,
     "unknown": 74,
     "gift": 66
    },
@@ -759,15 +769,15 @@
    "badges": [
     {
      "months": 0,
-     "members": 73
+     "members": 72
     },
     {
      "months": 1,
-     "members": 3
+     "members": 4
     },
     {
      "months": 2,
-     "members": 14
+     "members": 15
     },
     {
      "months": 6,
@@ -788,7 +798,7 @@
    ],
    "events": {
     "new_members": 1,
-    "rejoins": 2,
+    "rejoins": 3,
     "milestones": 25,
     "gifted_total": 66
    },
@@ -796,16 +806,16 @@
     {
      "tier": "心白糖 Member",
      "price": 490,
-     "confirmed_members": 67,
-     "estimated_members": 141.0
+     "confirmed_members": 68,
+     "estimated_members": 142.0
     }
    ],
    "revenue": {
-    "monthly_low": 43966,
-    "monthly_est": 43966,
+    "monthly_low": 44278,
+    "monthly_est": 44278,
     "gift_once": 20580
    },
-   "avg_member_chatters": 59.5,
+   "avg_member_chatters": 58.2,
    "partial": true,
    "finalized": false
   }

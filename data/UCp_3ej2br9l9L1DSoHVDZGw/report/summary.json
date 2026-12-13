@@ -3,11 +3,11 @@
  "channel_id": "UCp_3ej2br9l9L1DSoHVDZGw",
  "handle": "@erissuzukami",
  "subscribers": 49300,
- "fetched_at": "2026-12-13 06:31",
- "generated_at": "2026-12-13 06:31",
+ "fetched_at": "2026-12-13 18:54",
+ "generated_at": "2026-12-13 18:54",
  "period": {
-  "from": "2026-11-13 06:31",
-  "to": "2026-12-13 06:31",
+  "from": "2026-11-13 18:54",
+  "to": "2026-12-13 18:54",
   "days": 30
  },
  "streams_analyzed": 15,
@@ -231,30 +231,19 @@
  ],
  "missed_streams": [
   {
-   "video_id": "R2RGb-rkQKs",
-   "start": "2026-11-13 09:04",
-   "title": "【membership】 breakfast time 【#VSPOEN #ErisSuzukami 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
+   "video_id": "hyy1cV6BfnA",
+   "start": "2026-12-13 00:00",
+   "title": "【DRAWQUARIUM】a game where your imaginations come to life!【 #VSPOEN #ErisSuzukami 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
    "members_level": "",
-   "like_count": 47,
-   "view_count": null
+   "like_count": 334,
+   "view_count": 4832
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "R2RGb-rkQKs",
-   "start": "2026-11-13 09:04",
-   "title": "【membership】 breakfast time 【#VSPOEN #ErisSuzukami 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 47,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -426,7 +415,7 @@
     "to": "2026-12-13"
    },
    "streams_analyzed": 8,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 722,
    "members_confirmed": 268,
    "member_classes": {

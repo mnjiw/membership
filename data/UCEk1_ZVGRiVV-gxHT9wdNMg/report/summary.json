@@ -3,20 +3,20 @@
  "channel_id": "UCEk1_ZVGRiVV-gxHT9wdNMg",
  "handle": "@Kasukano_Utsuro",
  "subscribers": 73700,
- "fetched_at": "2026-12-13 06:34",
- "generated_at": "2026-12-13 06:34",
+ "fetched_at": "2026-12-13 18:55",
+ "generated_at": "2026-12-13 18:55",
  "period": {
-  "from": "2026-11-13 06:34",
-  "to": "2026-12-13 06:34",
+  "from": "2026-11-13 18:55",
+  "to": "2026-12-13 18:55",
   "days": 30
  },
  "streams_analyzed": 27,
- "streams_missed": 5,
- "unique_chatters": 438,
+ "streams_missed": 4,
+ "unique_chatters": 434,
  "members_confirmed": 179,
  "member_classes": {
-  "unknown": 100,
   "known": 38,
+  "unknown": 100,
   "gift": 41
  },
  "badges": [
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 33
+   "members": 34
   },
   {
    "months": 24,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "D7QX82beppc",
-   "start": "2026-11-13 11:07",
-   "title": "【 OW 】プラチナいきたい お昼編【 幽乃うつろ / ネオポルテ 】",
-   "kind": "配信",
-   "chatters": 38,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "CveXKDN2z8M",
    "start": "2026-11-14 22:02",
@@ -362,6 +352,16 @@
    "member_chatters": 34,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "BragI4IqlfA",
+   "start": "2026-12-13 00:01",
+   "title": "【 ミッドナイトカフェ 】幽霊による幽霊のためのカフェ経営👻【 幽乃うつろ♱ネオポルテ 】",
+   "kind": "配信",
+   "chatters": 59,
+   "member_chatters": 36,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -412,18 +412,6 @@
    "members_level": "",
    "like_count": 55,
    "view_count": null
-  },
-  {
-   "video_id": "BragI4IqlfA",
-   "start": "2026-12-12 00:00",
-   "title": "【 ミッドナイトカフェ 】幽霊による幽霊のためのカフェ経営👻【 幽乃うつろ♱ネオポルテ 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 266,
-   "view_count": 6843
   }
  ],
  "members_only_content": [
@@ -673,20 +661,20 @@
     "from": "2026-12-01",
     "to": "2026-12-13"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 2,
-   "unique_chatters": 247,
-   "members_confirmed": 103,
+   "streams_analyzed": 11,
+   "streams_missed": 1,
+   "unique_chatters": 259,
+   "members_confirmed": 108,
    "member_classes": {
-    "unknown": 72,
+    "unknown": 77,
     "known": 26,
     "gift": 5
    },
-   "long_term_members": 65,
+   "long_term_members": 69,
    "badges": [
     {
      "months": 0,
-     "members": 12
+     "members": 13
     },
     {
      "months": 1,
@@ -702,7 +690,7 @@
     },
     {
      "months": 12,
-     "members": 20
+     "members": 23
     },
     {
      "months": 24,
@@ -710,7 +698,7 @@
     },
     {
      "months": 36,
-     "members": 35
+     "members": 36
     }
    ],
    "events": {
@@ -724,12 +712,12 @@
      "tier": "ひょういたいしょう",
      "price": 490,
      "confirmed_members": 26,
-     "estimated_members": 98.0
+     "estimated_members": 103.0
     }
    ],
    "revenue": {
-    "monthly_low": 30558,
-    "monthly_est": 30558,
+    "monthly_low": 32117,
+    "monthly_est": 32117,
     "gift_once": 1559
    },
    "avg_member_chatters": 35.5,
