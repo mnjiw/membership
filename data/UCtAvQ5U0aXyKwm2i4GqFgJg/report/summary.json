@@ -3,19 +3,19 @@
  "channel_id": "UCtAvQ5U0aXyKwm2i4GqFgJg",
  "handle": "@HarusakiAir",
  "subscribers": 203000,
- "fetched_at": "2026-12-13 05:21",
- "generated_at": "2026-12-13 05:21",
+ "fetched_at": "2026-12-14 05:21",
+ "generated_at": "2026-12-14 05:22",
  "period": {
-  "from": "2026-11-13 05:21",
-  "to": "2026-12-13 05:21",
+  "from": "2026-11-14 05:21",
+  "to": "2026-12-14 05:21",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 0,
- "unique_chatters": 1436,
- "members_confirmed": 329,
+ "unique_chatters": 1471,
+ "members_confirmed": 330,
  "member_classes": {
-  "unknown": 287,
+  "unknown": 288,
   "known": 23,
   "gift": 19
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 38
+   "members": 39
   },
   {
    "months": 1,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 23,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 287.0,
-   "estimated_members": 310.0,
+   "allocated_unknown": 288.0,
+   "estimated_members": 311.0,
    "monthly_net_confirmed": 7172,
-   "monthly_net_estimated": 96664
+   "monthly_net_estimated": 96975
   }
  ],
  "revenue": {
-  "monthly_low": 96664,
-  "monthly_est": 96664,
+  "monthly_low": 96975,
+  "monthly_est": 96975,
   "gift_once": 6236,
-  "total_low": 102900,
-  "total_est": 102900,
-  "paying_members": 310,
+  "total_low": 103212,
+  "total_est": 103212,
+  "paying_members": 311,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -245,6 +245,16 @@
    "kind": "配信",
    "chatters": 106,
    "member_chatters": 47,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "mw891qY_O0s",
+   "start": "2026-12-13 19:06",
+   "title": "【スプラトゥーン3】ついに長尾とXデュオマッチ【春崎エアル/にじさんじ】",
+   "kind": "配信",
+   "chatters": 203,
+   "member_chatters": 82,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -454,21 +464,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 774,
-   "members_confirmed": 194,
+   "unique_chatters": 832,
+   "members_confirmed": 202,
    "member_classes": {
-    "unknown": 179,
+    "unknown": 187,
     "known": 15
    },
-   "long_term_members": 131,
+   "long_term_members": 138,
    "badges": [
     {
      "months": 0,
-     "members": 11
+     "members": 12
     },
     {
      "months": 1,
@@ -484,11 +494,11 @@
     },
     {
      "months": 12,
-     "members": 27
+     "members": 30
     },
     {
      "months": 24,
-     "members": 104
+     "members": 108
     }
    ],
    "events": {
@@ -502,15 +512,15 @@
      "tier": "春の民",
      "price": 490,
      "confirmed_members": 15,
-     "estimated_members": 194.0
+     "estimated_members": 202.0
     }
    ],
    "revenue": {
-    "monthly_low": 60493,
-    "monthly_est": 60493,
+    "monthly_low": 62987,
+    "monthly_est": 62987,
     "gift_once": 0
    },
-   "avg_member_chatters": 81.8,
+   "avg_member_chatters": 81.9,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCwrjITPwG4q71HzihV2C7Nw",
  "handle": "@Fumi",
  "subscribers": 280000,
- "fetched_at": "2026-12-13 18:40",
- "generated_at": "2026-12-13 18:41",
+ "fetched_at": "2026-12-14 05:24",
+ "generated_at": "2026-12-14 05:24",
  "period": {
-  "from": "2026-11-13 18:40",
-  "to": "2026-12-13 18:40",
+  "from": "2026-11-14 05:24",
+  "to": "2026-12-14 05:24",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 2,
- "unique_chatters": 3226,
+ "streams_missed": 1,
+ "unique_chatters": 3270,
  "members_confirmed": 247,
  "member_classes": {
   "unknown": 167,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ZRmi5TVMRKY",
-   "start": "2026-11-13 22:01",
-   "title": "【#にじ声優マダミス】『魔法少女は涙を流さない』声優さんと❣ペアマーダーミステリーに挑戦するぞ🦊【 にじさんじフミ 】",
-   "kind": "配信",
-   "chatters": 52,
-   "member_chatters": 33,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "xa_ESD_TKA8",
    "start": "2026-11-15 16:02",
@@ -330,6 +320,16 @@
    "member_chatters": 34,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "r8bS_nIUoII",
+   "start": "2026-12-13 13:12",
+   "title": "【ドラゴンボールZ カカロット】🔰完全初見🔰ドラゴンボール初心者のカカロット【 にじさんじフミ 】#4",
+   "kind": "配信",
+   "chatters": 170,
+   "member_chatters": 48,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -344,18 +344,6 @@
    "members_level": "ツクヨミ",
    "like_count": 79,
    "view_count": null
-  },
-  {
-   "video_id": "r8bS_nIUoII",
-   "start": "2026-12-13 00:00",
-   "title": "【ドラゴンボールZ カカロット】🔰完全初見🔰ドラゴンボール初心者のカカロット【 にじさんじフミ 】#4",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 458,
-   "view_count": 20972
   }
  ],
  "members_only_content": [
@@ -637,17 +625,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-13"
+    "to": "2026-12-14"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 1,
-   "unique_chatters": 1091,
-   "members_confirmed": 106,
+   "streams_analyzed": 11,
+   "streams_missed": 0,
+   "unique_chatters": 1157,
+   "members_confirmed": 109,
    "member_classes": {
-    "unknown": 103,
+    "unknown": 106,
     "known": 3
    },
-   "long_term_members": 82,
+   "long_term_members": 85,
    "badges": [
     {
      "months": 0,
@@ -671,7 +659,7 @@
     },
     {
      "months": 24,
-     "members": 63
+     "members": 66
     }
    ],
    "events": {
@@ -685,7 +673,7 @@
      "tier": "スサノオ",
      "price": 290,
      "confirmed_members": 1,
-     "estimated_members": 35.3
+     "estimated_members": 36.3
     },
     {
      "tier": "ツクヨミ",
@@ -697,21 +685,21 @@
      "tier": "ワダツミ",
      "price": 490,
      "confirmed_members": 1,
-     "estimated_members": 35.3
+     "estimated_members": 36.3
     },
     {
      "tier": "アマテラス",
      "price": 690,
      "confirmed_members": 1,
-     "estimated_members": 35.3
+     "estimated_members": 36.3
     }
    ],
    "revenue": {
-    "monthly_low": 19944,
-    "monthly_est": 33053,
+    "monthly_low": 20497,
+    "monthly_est": 33988,
     "gift_once": 0
    },
-   "avg_member_chatters": 42,
+   "avg_member_chatters": 42.5,
    "partial": true,
    "finalized": false
   }

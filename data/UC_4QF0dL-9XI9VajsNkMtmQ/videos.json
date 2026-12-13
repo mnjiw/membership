@@ -2575,17 +2575,15 @@
    "start_ts": 1796828400.0,
    "start_jst": "2026-12-10 00:00",
    "duration_sec": null,
-   "view_count": 40456,
-   "like_count": 801,
+   "view_count": 40849,
+   "like_count": 802,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-13 18:44",
+   "checked_at": "2026-12-14 05:42",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1796898336.910864
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "SHjk-nvqGqM": {
    "id": "SHjk-nvqGqM",
@@ -2631,15 +2629,15 @@
    "start_jst": "2026-12-12 01:35",
    "duration_sec": 7357,
    "view_count": null,
-   "like_count": 209,
+   "like_count": 213,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-12 05:33",
    "members_level": "Ris7",
    "status": "members_only",
-   "likes_checked_ts": 1797107824.015666,
-   "likes_checked_at": "2026-12-13 05:37"
+   "likes_checked_ts": 1797194514.4087977,
+   "likes_checked_at": "2026-12-14 05:41"
   },
   "0-HKgvOOmpg": {
    "id": "0-HKgvOOmpg",
@@ -2691,14 +2689,31 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "mdfYBCHdmTw": {
+   "id": "mdfYBCHdmTw",
+   "title": "【プチプラネット】ふたりで楽しいスローライフを。【 Rei7 / にじさんじ 】",
+   "kind": "live",
+   "start_ts": 1797163215.7034411,
+   "start_jst": "2026-12-13 21:00",
+   "duration_sec": 4193,
+   "view_count": 21577,
+   "like_count": 778,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-14 05:41",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Rei7【にじさんじ】",
  "channel_id": "UC_4QF0dL-9XI9VajsNkMtmQ",
  "handle": "@Rei7_Y4T4",
- "subscribers": 188000,
- "fetched_at": "2026-12-13 18:43",
- "fetched_at_ts": 1797155036.6211941,
- "checked_from": "2026-12-06 18:43",
+ "subscribers": 189000,
+ "fetched_at": "2026-12-14 05:41",
+ "fetched_at_ts": 1797194514.4087977,
+ "checked_from": "2026-12-07 05:41",
  "initial_fetch_done": true
 }
