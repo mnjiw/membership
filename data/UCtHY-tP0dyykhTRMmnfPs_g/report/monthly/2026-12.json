@@ -4,19 +4,20 @@
   "from": "2026-12-01",
   "to": "2026-12-14"
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 0,
- "unique_chatters": 919,
- "members_confirmed": 153,
+ "unique_chatters": 1039,
+ "members_confirmed": 174,
  "member_classes": {
-  "unknown": 138,
-  "known": 15
+  "unknown": 146,
+  "known": 18,
+  "gift": 10
  },
- "long_term_members": 125,
+ "long_term_members": 134,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 16
   },
   {
    "months": 1,
@@ -24,7 +25,7 @@
   },
   {
    "months": 2,
-   "members": 11
+   "members": 12
   },
   {
    "months": 6,
@@ -32,43 +33,43 @@
   },
   {
    "months": 12,
-   "members": 20
+   "members": 22
   },
   {
    "months": 24,
-   "members": 12
+   "members": 14
   },
   {
    "months": 36,
-   "members": 93
+   "members": 98
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 3,
-  "gifted_total": 0
+  "milestones": 4,
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "コアツメイト",
    "price": 490,
-   "confirmed_members": 11,
-   "estimated_members": 112.2
+   "confirmed_members": 13,
+   "estimated_members": 118.4
   },
   {
    "tier": "ほごしゃ会",
    "price": 1190,
-   "confirmed_members": 4,
-   "estimated_members": 40.8
+   "confirmed_members": 5,
+   "estimated_members": 45.6
   }
  ],
  "revenue": {
-  "monthly_low": 49490,
-  "monthly_est": 65883,
-  "gift_once": 0
+  "monthly_low": 53365,
+  "monthly_est": 71431,
+  "gift_once": 3118
  },
- "avg_member_chatters": 54.2,
+ "avg_member_chatters": 56.9,
  "partial": true,
  "finalized": false
 }
