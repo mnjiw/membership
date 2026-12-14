@@ -1277,17 +1277,19 @@
   "h8DyHoR6vFc": {
    "id": "h8DyHoR6vFc",
    "title": "【VCR STORY】アニキ大丈夫っすか俺アニキに一生ついていｋ【ローレン・イロアス/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:00",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279736.4321167
   }
  },
  "channel": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
  "channel_id": "UCgmFrRcyH7d1zR9sIVQhFow",
  "handle": "@LaurenIroas",
  "subscribers": 1060000,
- "fetched_at": "2026-12-14 19:00",
- "fetched_at_ts": 1797242433.7907495,
- "checked_from": "2026-12-07 19:00",
+ "fetched_at": "2026-12-15 05:22",
+ "fetched_at_ts": 1797279736.4321167,
+ "checked_from": "2026-12-08 05:22",
  "initial_fetch_done": true
 }

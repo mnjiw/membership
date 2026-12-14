@@ -3,19 +3,19 @@
  "channel_id": "UClS6k3w1sPwlVFqK3-yID5A",
  "handle": "@RyuHari",
  "subscribers": 45200,
- "fetched_at": "2026-12-14 05:32",
- "generated_at": "2026-12-14 05:33",
+ "fetched_at": "2026-12-15 05:23",
+ "generated_at": "2026-12-15 05:23",
  "period": {
-  "from": "2026-11-14 05:32",
-  "to": "2026-12-14 05:32",
+  "from": "2026-11-15 05:23",
+  "to": "2026-12-15 05:23",
   "days": 30
  },
- "streams_analyzed": 10,
- "streams_missed": 1,
- "unique_chatters": 129,
- "members_confirmed": 52,
+ "streams_analyzed": 9,
+ "streams_missed": 2,
+ "unique_chatters": 124,
+ "members_confirmed": 50,
  "member_classes": {
-  "unknown": 36,
+  "unknown": 34,
   "known": 15,
   "gift": 1
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 52
+   "members": 50
   }
  ],
  "events": {
@@ -42,10 +42,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 10,
    "share_of_confirmed_pct": 66.7,
-   "allocated_unknown": 24.0,
-   "estimated_members": 34.0,
+   "allocated_unknown": 22.7,
+   "estimated_members": 32.7,
    "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 10602
+   "monthly_net_estimated": 10186
   },
   {
    "tier": "RIMONG",
@@ -53,19 +53,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 5,
    "share_of_confirmed_pct": 33.3,
-   "allocated_unknown": 12.0,
-   "estimated_members": 17.0,
+   "allocated_unknown": 11.3,
+   "estimated_members": 16.3,
    "monthly_net_confirmed": 1559,
-   "monthly_net_estimated": 5301
+   "monthly_net_estimated": 5093
   }
  ],
  "revenue": {
-  "monthly_low": 15903,
-  "monthly_est": 15903,
+  "monthly_low": 15279,
+  "monthly_est": 15279,
   "gift_once": 312,
-  "total_low": 16215,
-  "total_est": 16215,
-  "paying_members": 51,
+  "total_low": 15591,
+  "total_est": 15591,
+  "paying_members": 49,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -74,16 +74,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Vff8dxWsgIU",
-   "start": "2026-11-14 22:45",
-   "title": "[skate.] Doing missions",
-   "kind": "配信",
-   "chatters": 34,
-   "member_chatters": 21,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "pWixBd_DMiY",
    "start": "2026-11-15 23:01",
@@ -187,6 +177,18 @@
    "members_level": "",
    "like_count": 20,
    "view_count": null
+  },
+  {
+   "video_id": "LPaInQ2g-Uc",
+   "start": "2026-12-14 00:00",
+   "title": "ベースかっこいい",
+   "kind": "live",
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 165,
+   "view_count": 1615
   }
  ],
  "members_only_content": [
@@ -350,10 +352,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
    },
    "streams_analyzed": 1,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 31,
    "members_confirmed": 21,
    "member_classes": {

@@ -1559,8 +1559,8 @@
    "checked_at": "2026-11-14 05:21",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797193396.8470676,
-   "likes_checked_at": "2026-12-14 05:23"
+   "likes_checked_ts": 1797279644.4036238,
+   "likes_checked_at": "2026-12-15 05:20"
   },
   "MiJKgjViHTE": {
    "id": "MiJKgjViHTE",
@@ -1777,8 +1777,8 @@
    "checked_at": "2026-11-26 05:21",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797193396.8470676,
-   "likes_checked_at": "2026-12-14 05:23"
+   "likes_checked_ts": 1797279644.4036238,
+   "likes_checked_at": "2026-12-15 05:20"
   },
   "vKAOf5ZBCjQ": {
    "id": "vKAOf5ZBCjQ",
@@ -2078,23 +2078,19 @@
   "-1Y9Ms68pHs": {
    "id": "-1Y9Ms68pHs",
    "title": "ARK最新マップ「ドラゴントピア」を最速でガチ勢のみんなと遊ぶぞ！！『 ARK: Survival Ascended 』＃4【 エビオ/にじさんじ 】",
-   "kind": "video",
+   "kind": "live",
    "start_ts": 1797001200.0,
    "start_jst": "2026-12-12 00:00",
-   "duration_sec": null,
-   "view_count": 109800,
-   "like_count": 1229,
-   "live_status": null,
+   "duration_sec": 15203,
+   "view_count": 110416,
+   "like_count": 1234,
+   "live_status": "post_live",
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-14 18:59",
-   "info_limited": true,
+   "checked_at": "2026-12-15 05:20",
    "seen_live_at": "2026-12-13 05:22",
    "was_public_when_live": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
-   "tab": "live",
-   "status": "error",
-   "failed_since_ts": 1797154810.5377455
+   "status": "processing"
   },
   "mZ1j_TiJ2lg": {
    "id": "mZ1j_TiJ2lg",
@@ -2118,17 +2114,19 @@
   "VJwvbZaxQhU": {
    "id": "VJwvbZaxQhU",
    "title": "あの日を乗り越えてギャングになる覚悟が決まる日！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 18:59",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279644.4036238
   }
  },
  "channel": "エクス・アルビオ -Ex Albio-",
  "channel_id": "UCIytNcoz4pWzXfLda0DoULQ",
  "handle": "@ExAlbio",
  "subscribers": 597000,
- "fetched_at": "2026-12-14 18:59",
- "fetched_at_ts": 1797242394.087253,
- "checked_from": "2026-12-07 18:59",
+ "fetched_at": "2026-12-15 05:20",
+ "fetched_at_ts": 1797279644.4036238,
+ "checked_from": "2026-12-08 05:20",
  "initial_fetch_done": true
 }

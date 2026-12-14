@@ -1531,15 +1531,15 @@
    "start_jst": "2026-11-30 22:03",
    "duration_sec": 4216,
    "view_count": null,
-   "like_count": 1241,
+   "like_count": 1242,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-01 05:27",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797194176.1977847,
-   "likes_checked_at": "2026-12-14 05:36"
+   "likes_checked_ts": 1797279834.8056836,
+   "likes_checked_at": "2026-12-15 05:23"
   },
   "W6HZn5OSdjw": {
    "id": "W6HZn5OSdjw",
@@ -1750,17 +1750,19 @@
   "7ux4he6mvaU": {
    "id": "7ux4he6mvaU",
    "title": "【VCR STORY】今日は何の日 day2【叢雲カゲツ/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:01",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279834.8056836
   }
  },
  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
  "channel_id": "UChdY64fJb14Nfnbs8EGdQig",
  "handle": "@MurakumoKagetsu",
  "subscribers": 395000,
- "fetched_at": "2026-12-14 19:01",
- "fetched_at_ts": 1797242478.5192368,
- "checked_from": "2026-12-07 19:01",
+ "fetched_at": "2026-12-15 05:23",
+ "fetched_at_ts": 1797279834.8056836,
+ "checked_from": "2026-12-08 05:23",
  "initial_fetch_done": true
 }

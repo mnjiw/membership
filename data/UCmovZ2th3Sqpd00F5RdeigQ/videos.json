@@ -1234,15 +1234,15 @@
    "start_jst": "2026-11-27 00:15",
    "duration_sec": 10142,
    "view_count": null,
-   "like_count": 1020,
+   "like_count": 1022,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-27 05:25",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797193419.9862797,
-   "likes_checked_at": "2026-12-14 05:23"
+   "likes_checked_ts": 1797279657.1985936,
+   "likes_checked_at": "2026-12-15 05:20"
   },
   "xpKIZqK2DPc": {
    "id": "xpKIZqK2DPc",
@@ -1466,17 +1466,26 @@
   "GtgSssUrFJU": {
    "id": "GtgSssUrFJU",
    "title": "【デジモンアリシオン】デジカの世界で最強へ。【にじさんじ/加賀美ハヤト】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:00",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279657.1985936
+  },
+  "KtPs7maJc7M": {
+   "id": "KtPs7maJc7M",
+   "title": "【デジモンストーリー タイムストレンジャー】　いわば… デジタルモンスター か ＃３【にじさんじ/加賀美ハヤト】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279657.1985936
   }
  },
  "channel": "加賀美 ハヤト/Hayato Kagami",
  "channel_id": "UCmovZ2th3Sqpd00F5RdeigQ",
  "handle": "@KagamiHayato",
  "subscribers": 971000,
- "fetched_at": "2026-12-14 19:00",
- "fetched_at_ts": 1797242400.5102212,
- "checked_from": "2026-12-07 19:00",
+ "fetched_at": "2026-12-15 05:20",
+ "fetched_at_ts": 1797279657.1985936,
+ "checked_from": "2026-12-08 05:20",
  "initial_fetch_done": true
 }

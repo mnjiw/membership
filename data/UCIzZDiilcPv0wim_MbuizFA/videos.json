@@ -853,7 +853,7 @@
    "has_chat": false,
    "checked_at": "2026-12-14 19:02",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797242570.8299458
@@ -863,8 +863,8 @@
  "channel_id": "UCIzZDiilcPv0wim_MbuizFA",
  "handle": "@RyomaBarrenwort",
  "subscribers": 81800,
- "fetched_at": "2026-12-14 19:02",
- "fetched_at_ts": 1797242570.8299458,
- "checked_from": "2026-12-07 19:02",
+ "fetched_at": "2026-12-15 05:26",
+ "fetched_at_ts": 1797279965.227291,
+ "checked_from": "2026-12-08 05:26",
  "initial_fetch_done": true
 }

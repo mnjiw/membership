@@ -1298,17 +1298,19 @@
   "DU3d3Murhlk": {
    "id": "DU3d3Murhlk",
    "title": "【VCR STORY│GTA】様子見していこう②【イブラヒム/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:00",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279702.6396875
   }
  },
  "channel": "イブラヒム【にじさんじ】",
  "channel_id": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
  "handle": "@Ibrahim",
  "subscribers": 934000,
- "fetched_at": "2026-12-14 19:00",
- "fetched_at_ts": 1797242423.230509,
- "checked_from": "2026-12-07 19:00",
+ "fetched_at": "2026-12-15 05:21",
+ "fetched_at_ts": 1797279702.6396875,
+ "checked_from": "2026-12-08 05:21",
  "initial_fetch_done": true
 }

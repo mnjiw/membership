@@ -1071,8 +1071,8 @@
    "checked_at": "2026-11-29 05:36",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797194596.1255052,
-   "likes_checked_at": "2026-12-14 05:43"
+   "likes_checked_ts": 1797279957.0349631,
+   "likes_checked_at": "2026-12-15 05:25"
   },
   "2Ja81hb5MIQ": {
    "id": "2Ja81hb5MIQ",
@@ -1236,17 +1236,19 @@
   "vKxU4VtxNlY": {
    "id": "vKxU4VtxNlY",
    "title": "【VCR STORY】明日は何を思う【NIJISANJI EN￤Meloco Kyoran】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:02",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279957.0349631
   }
  },
  "channel": "Meloco Kyoran【NIJISANJI EN】",
  "channel_id": "UChKXd7oqD18qiIYBoRIHTlw",
  "handle": "@MelocoKyoran",
  "subscribers": 738000,
- "fetched_at": "2026-12-14 19:02",
- "fetched_at_ts": 1797242561.4838471,
- "checked_from": "2026-12-07 19:02",
+ "fetched_at": "2026-12-15 05:25",
+ "fetched_at_ts": 1797279957.0349631,
+ "checked_from": "2026-12-08 05:25",
  "initial_fetch_done": true
 }

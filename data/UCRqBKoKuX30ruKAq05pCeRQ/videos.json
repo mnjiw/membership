@@ -695,8 +695,8 @@
    "checked_at": "2026-11-11 05:26",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797193830.4055376,
-   "likes_checked_at": "2026-12-14 05:30"
+   "likes_checked_ts": 1797279723.9673178,
+   "likes_checked_at": "2026-12-15 05:22"
   },
   "9T2L4x5dieI": {
    "id": "9T2L4x5dieI",
@@ -764,8 +764,8 @@
    "checked_at": "2026-11-17 13:29",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797193830.4055376,
-   "likes_checked_at": "2026-12-14 05:30"
+   "likes_checked_ts": 1797279723.9673178,
+   "likes_checked_at": "2026-12-15 05:22"
   },
   "3zEQ6dxeLb0": {
    "id": "3zEQ6dxeLb0",
@@ -959,17 +959,19 @@
   "Bg_rDpGdZPA": {
    "id": "Bg_rDpGdZPA",
    "title": "【 プチプラネット 】イベント住民と出会いたい🌱4日目?【北小路ヒスイ/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:00",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279723.9673178
   }
  },
  "channel": "北小路ヒスイ / Kitakoji Hisui 【にじさんじ】",
  "channel_id": "UCRqBKoKuX30ruKAq05pCeRQ",
  "handle": "@KitakojiHisui",
  "subscribers": 332000,
- "fetched_at": "2026-12-14 19:00",
- "fetched_at_ts": 1797242430.5535684,
- "checked_from": "2026-12-07 19:00",
+ "fetched_at": "2026-12-15 05:22",
+ "fetched_at_ts": 1797279723.9673178,
+ "checked_from": "2026-12-08 05:22",
  "initial_fetch_done": true
 }

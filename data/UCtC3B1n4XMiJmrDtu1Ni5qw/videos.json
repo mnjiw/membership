@@ -2329,9 +2329,11 @@
   "imMDk41qz5w": {
    "id": "imMDk41qz5w",
    "title": "【 #2 】ラジオ企画「ナナななちゅ～ん」ロケあり歌あり料理あり🎄【にじさんじ/珠乃井ナナ/七瀬すず菜】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-14 19:01",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797279863.3775778
   },
   "lthZzvC0JeU": {
    "id": "lthZzvC0JeU",
@@ -2355,8 +2357,8 @@
  "channel_id": "UCtC3B1n4XMiJmrDtu1Ni5qw",
  "handle": "@NanaseSuzuna",
  "subscribers": 326000,
- "fetched_at": "2026-12-14 19:01",
- "fetched_at_ts": 1797242496.4823694,
- "checked_from": "2026-12-07 19:01",
+ "fetched_at": "2026-12-15 05:24",
+ "fetched_at_ts": 1797279863.3775778,
+ "checked_from": "2026-12-08 05:24",
  "initial_fetch_done": true
 }
