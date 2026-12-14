@@ -3,27 +3,27 @@
  "channel_id": "UC_WOBIopwUih0rytRnr_1Ag",
  "handle": "@Rui_Seshima",
  "subscribers": 60200,
- "fetched_at": "2026-12-14 19:05",
- "generated_at": "2026-12-14 19:05",
+ "fetched_at": "2026-12-15 06:27",
+ "generated_at": "2026-12-15 06:27",
  "period": {
-  "from": "2026-11-14 19:05",
-  "to": "2026-12-14 19:05",
+  "from": "2026-11-15 06:27",
+  "to": "2026-12-15 06:27",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 517,
- "members_confirmed": 134,
+ "unique_chatters": 474,
+ "members_confirmed": 129,
  "member_classes": {
-  "unknown": 88,
   "known": 38,
-  "gift": 8
+  "unknown": 84,
+  "gift": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 16
+   "members": 15
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 16
+   "members": 15
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 14
+   "members": 13
   },
   {
    "months": 12,
@@ -48,31 +48,31 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 10
+   "members": 11
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 13
+   "members": 12
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 12
+   "members": 11
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 35
+   "members": 34
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 2,
-  "milestones": 14,
-  "gift_purchases": 4,
-  "gifted_total": 8,
-  "gift_redemptions": 8
+  "milestones": 12,
+  "gift_purchases": 3,
+  "gifted_total": 7,
+  "gift_redemptions": 7
  },
  "tiers_configured": true,
  "tiers": [
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 38,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 88.0,
-   "estimated_members": 126.0,
+   "allocated_unknown": 84.0,
+   "estimated_members": 122.0,
    "monthly_net_confirmed": 11849,
-   "monthly_net_estimated": 39289
+   "monthly_net_estimated": 38042
   }
  ],
  "revenue": {
-  "monthly_low": 39289,
-  "monthly_est": 39289,
-  "gift_once": 2495,
-  "total_low": 41784,
-  "total_est": 41784,
-  "paying_members": 126,
+  "monthly_low": 38042,
+  "monthly_est": 38042,
+  "gift_once": 2183,
+  "total_low": 40225,
+  "total_est": 40225,
+  "paying_members": 122,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "fanWeSYG4_E",
-   "start": "2026-11-15 01:23",
-   "title": "ゲリラ　夜更かし配信ってなんか背徳感あるよね【 瀬島るい┋ななしいんく】",
-   "kind": "配信",
-   "chatters": 143,
-   "member_chatters": 50,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "Qkri9hPJjn8",
    "start": "2026-11-15 22:38",
@@ -280,6 +270,16 @@
    "kind": "配信",
    "chatters": 130,
    "member_chatters": 43,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "0QjdG-xHmVA",
+   "start": "2026-12-14 17:00",
+   "title": "【 Minecraft 】初ソロエンドラ討伐に挑戦🔥全ロス実績解除しました #04【 瀬島るい┋ななしいんく】",
+   "kind": "配信",
+   "chatters": 52,
+   "member_chatters": 27,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -538,18 +538,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
    },
-   "streams_analyzed": 7,
+   "streams_analyzed": 8,
    "streams_missed": 0,
-   "unique_chatters": 295,
-   "members_confirmed": 88,
+   "unique_chatters": 299,
+   "members_confirmed": 90,
    "member_classes": {
-    "unknown": 55,
+    "unknown": 57,
     "known": 31,
     "gift": 2
    },
-   "long_term_members": 59,
+   "long_term_members": 60,
    "badges": [
     {
      "months": 0,
@@ -561,7 +561,7 @@
     },
     {
      "months": 2,
-     "members": 11
+     "members": 12
     },
     {
      "months": 6,
@@ -573,7 +573,7 @@
     },
     {
      "months": 24,
-     "members": 7
+     "members": 8
     },
     {
      "months": 36,
@@ -599,15 +599,15 @@
      "tier": "ふぁみるい",
      "price": 490,
      "confirmed_members": 31,
-     "estimated_members": 86.0
+     "estimated_members": 88.0
     }
    ],
    "revenue": {
-    "monthly_low": 26816,
-    "monthly_est": 26816,
+    "monthly_low": 27440,
+    "monthly_est": 27440,
     "gift_once": 624
    },
-   "avg_member_chatters": 37.3,
+   "avg_member_chatters": 36,
    "partial": true,
    "finalized": false
   }

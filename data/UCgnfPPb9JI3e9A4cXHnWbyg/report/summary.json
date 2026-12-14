@@ -3,61 +3,61 @@
  "channel_id": "UCgnfPPb9JI3e9A4cXHnWbyg",
  "handle": "@ShioriNovella",
  "subscribers": 761000,
- "fetched_at": "2026-12-14 06:30",
- "generated_at": "2026-12-14 06:31",
+ "fetched_at": "2026-12-15 06:26",
+ "generated_at": "2026-12-15 06:27",
  "period": {
-  "from": "2026-11-14 06:30",
-  "to": "2026-12-14 06:30",
+  "from": "2026-11-15 06:26",
+  "to": "2026-12-15 06:26",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 9,
  "streams_missed": 3,
- "unique_chatters": 5300,
- "members_confirmed": 1860,
+ "unique_chatters": 5042,
+ "members_confirmed": 1781,
  "member_classes": {
-  "known": 627,
-  "unknown": 754,
-  "gift": 479
+  "known": 616,
+  "unknown": 745,
+  "gift": 420
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 516
+   "members": 457
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 36
+   "members": 34
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 134
+   "members": 133
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 164
+   "members": 162
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 308
+   "members": 303
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 702
+   "members": 692
   }
  ],
  "events": {
-  "new_members": 16,
-  "rejoins": 17,
-  "milestones": 385,
-  "gift_purchases": 127,
-  "gifted_total": 685,
-  "gift_redemptions": 479
+  "new_members": 15,
+  "rejoins": 16,
+  "milestones": 370,
+  "gift_purchases": 112,
+  "gifted_total": 645,
+  "gift_redemptions": 420
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,43 +65,43 @@
    "tier": "Page",
    "price": 390,
    "net_per_member": 248.2,
-   "confirmed_members": 60,
-   "share_of_confirmed_pct": 9.6,
-   "allocated_unknown": 72.2,
-   "estimated_members": 132.2,
-   "monthly_net_confirmed": 14891,
-   "monthly_net_estimated": 32798
+   "confirmed_members": 58,
+   "share_of_confirmed_pct": 9.4,
+   "allocated_unknown": 70.1,
+   "estimated_members": 128.1,
+   "monthly_net_confirmed": 14395,
+   "monthly_net_estimated": 31804
   },
   {
    "tier": "Bookwyrm",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 279,
-   "share_of_confirmed_pct": 44.5,
-   "allocated_unknown": 335.5,
-   "estimated_members": 614.5,
-   "monthly_net_confirmed": 122506,
-   "monthly_net_estimated": 269827
+   "confirmed_members": 276,
+   "share_of_confirmed_pct": 44.8,
+   "allocated_unknown": 333.8,
+   "estimated_members": 609.8,
+   "monthly_net_confirmed": 121189,
+   "monthly_net_estimated": 267757
   },
   {
    "tier": "Novelknights",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 288,
-   "share_of_confirmed_pct": 45.9,
-   "allocated_unknown": 346.3,
-   "estimated_members": 634.3,
-   "monthly_net_confirmed": 236422,
-   "monthly_net_estimated": 520731
+   "confirmed_members": 282,
+   "share_of_confirmed_pct": 45.8,
+   "allocated_unknown": 341.1,
+   "estimated_members": 623.1,
+   "monthly_net_confirmed": 231496,
+   "monthly_net_estimated": 511472
   }
  ],
  "revenue": {
-  "monthly_low": 560948,
-  "monthly_est": 823356,
-  "gift_once": 170005,
-  "total_low": 730953,
-  "total_est": 993360,
-  "paying_members": 1381,
+  "monthly_low": 551975,
+  "monthly_est": 811032,
+  "gift_once": 160077,
+  "total_low": 712053,
+  "total_est": 971110,
+  "paying_members": 1361,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4wP4ogdy814",
-   "start": "2026-11-14 08:55",
-   "title": "Framing your soul because it's so cute! 【Soulframe】#ad",
-   "kind": "配信",
-   "chatters": 923,
-   "member_chatters": 458,
-   "new_members": 1,
-   "gifted_total": 40
-  },
   {
    "video_id": "A7md2snxL6w",
    "start": "2026-11-15 06:57",
@@ -221,7 +211,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "Bookwyrm",
-   "like_count": 739,
+   "like_count": 741,
    "view_count": null
   },
   {
@@ -257,7 +247,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "Bookwyrm",
-   "like_count": 739,
+   "like_count": 741,
    "view_count": null
   },
   {
@@ -487,7 +477,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
    },
    "streams_analyzed": 5,
    "streams_missed": 0,

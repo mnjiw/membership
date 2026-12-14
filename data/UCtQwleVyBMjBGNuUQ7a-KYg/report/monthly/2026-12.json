@@ -2,55 +2,59 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-14"
+  "to": "2026-12-15"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 1,
- "unique_chatters": 272,
- "members_confirmed": 62,
+ "unique_chatters": 360,
+ "members_confirmed": 69,
  "member_classes": {
-  "known": 23,
-  "unknown": 39
+  "known": 27,
+  "unknown": 42
  },
- "long_term_members": 18,
+ "long_term_members": 20,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 3
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
-   "members": 23
+   "members": 24
   },
   {
    "months": 6,
-   "members": 19
+   "members": 21
   },
   {
    "months": 12,
-   "members": 18
+   "members": 20
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 1,
-  "milestones": 9,
+  "milestones": 12,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "雨夜騎士団",
    "price": 490,
-   "confirmed_members": 23,
-   "estimated_members": 62.0
+   "confirmed_members": 27,
+   "estimated_members": 69.0
   }
  ],
  "revenue": {
-  "monthly_low": 19333,
-  "monthly_est": 19333,
+  "monthly_low": 21515,
+  "monthly_est": 21515,
   "gift_once": 0
  },
- "avg_member_chatters": 43.5,
+ "avg_member_chatters": 42.3,
  "partial": true,
  "finalized": false
 }

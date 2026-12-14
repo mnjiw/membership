@@ -2,33 +2,34 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-14"
+  "to": "2026-12-15"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 3,
- "unique_chatters": 388,
- "members_confirmed": 129,
+ "unique_chatters": 451,
+ "members_confirmed": 149,
  "member_classes": {
-  "known": 63,
-  "unknown": 66
+  "known": 67,
+  "unknown": 81,
+  "gift": 1
  },
- "long_term_members": 53,
+ "long_term_members": 57,
  "badges": [
   {
    "months": 0,
-   "members": 8
+   "members": 10
   },
   {
    "months": 1,
-   "members": 21
+   "members": 24
   },
   {
    "months": 2,
-   "members": 34
+   "members": 43
   },
   {
    "months": 6,
-   "members": 13
+   "members": 15
   },
   {
    "months": 12,
@@ -36,35 +37,35 @@
   },
   {
    "months": 24,
-   "members": 43
+   "members": 47
   }
  ],
  "events": {
   "new_members": 3,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 2,
-  "gifted_total": 0
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "あまこも超親衛隊",
    "price": 490,
-   "confirmed_members": 55,
-   "estimated_members": 112.6
+   "confirmed_members": 59,
+   "estimated_members": 130.3
   },
   {
    "tier": "あまこも超絶親衛隊",
    "price": 3490,
    "confirmed_members": 8,
-   "estimated_members": 16.4
+   "estimated_members": 17.7
   }
  ],
  "revenue": {
-  "monthly_low": 55497,
-  "monthly_est": 71497,
-  "gift_once": 0
+  "monthly_low": 61422,
+  "monthly_est": 79886,
+  "gift_once": 312
  },
- "avg_member_chatters": 70,
+ "avg_member_chatters": 74.6,
  "partial": true,
  "finalized": false
 }

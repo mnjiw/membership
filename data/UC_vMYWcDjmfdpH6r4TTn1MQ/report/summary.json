@@ -3,62 +3,62 @@
  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
  "handle": "@kazamairoha",
  "subscribers": 1150000,
- "fetched_at": "2026-12-14 19:03",
- "generated_at": "2026-12-14 19:03",
+ "fetched_at": "2026-12-15 06:23",
+ "generated_at": "2026-12-15 06:23",
  "period": {
-  "from": "2026-11-14 19:03",
-  "to": "2026-12-14 19:03",
+  "from": "2026-11-15 06:23",
+  "to": "2026-12-15 06:23",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 22,
  "streams_missed": 4,
- "unique_chatters": 12177,
- "members_confirmed": 3110,
+ "unique_chatters": 11582,
+ "members_confirmed": 3039,
  "member_classes": {
-  "known": 1119,
-  "unknown": 1991
+  "unknown": 1923,
+  "known": 1116
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 74
+   "members": 71
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 61
+   "members": 60
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 193
+   "members": 188
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 261
+   "members": 255
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 688
+   "members": 671
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 411
+   "members": 400
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1422
+   "members": 1394
   }
  ],
  "events": {
   "new_members": 20,
-  "rejoins": 19,
-  "milestones": 857,
+  "rejoins": 18,
+  "milestones": 841,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,21 +69,21 @@
    "tier": "かざま隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1119,
+   "confirmed_members": 1116,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1991.0,
-   "estimated_members": 3110.0,
-   "monthly_net_confirmed": 348925,
-   "monthly_net_estimated": 969755
+   "allocated_unknown": 1923.0,
+   "estimated_members": 3039.0,
+   "monthly_net_confirmed": 347989,
+   "monthly_net_estimated": 947615
   }
  ],
  "revenue": {
-  "monthly_low": 969755,
-  "monthly_est": 969755,
+  "monthly_low": 947615,
+  "monthly_est": 947615,
   "gift_once": 0,
-  "total_low": 969755,
-  "total_est": 969755,
-  "paying_members": 3110,
+  "total_low": 947615,
+  "total_est": 947615,
+  "paying_members": 3039,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,26 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "uf-RnnFyX_E",
-   "start": "2026-11-14 20:00",
-   "title": "[#HoloDori] *creak*... eek... Roboco-senpai, please help me... [Kazama Iroha/Hololive]",
-   "kind": "配信",
-   "chatters": 623,
-   "member_chatters": 410,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "Rtv47UZkhmk",
-   "start": "2026-11-14 20:12",
-   "title": "【#HoloDream】I May Have Lost the Stream Gacha, But I'm Winning the HoloDream Gacha!【Kazama Iroha/h...",
-   "kind": "配信",
-   "chatters": 1851,
-   "member_chatters": 837,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "O4-DN5oHUGM",
    "start": "2026-11-16 00:30",
@@ -343,7 +323,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 1152,
+   "like_count": 1153,
    "view_count": null
   },
   {
@@ -355,7 +335,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 797,
+   "like_count": 799,
    "view_count": null
   },
   {
@@ -367,7 +347,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 1022,
+   "like_count": 1025,
    "view_count": null
   },
   {
@@ -379,7 +359,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 973,
+   "like_count": 1013,
    "view_count": null
   }
  ],
@@ -391,7 +371,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 1152,
+   "like_count": 1153,
    "view_count": null
   },
   {
@@ -401,7 +381,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 797,
+   "like_count": 799,
    "view_count": null
   },
   {
@@ -411,7 +391,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 1022,
+   "like_count": 1025,
    "view_count": null
   },
   {
@@ -421,7 +401,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 973,
+   "like_count": 1013,
    "view_count": null
   }
  ],
@@ -637,7 +617,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
    },
    "streams_analyzed": 13,
    "streams_missed": 2,

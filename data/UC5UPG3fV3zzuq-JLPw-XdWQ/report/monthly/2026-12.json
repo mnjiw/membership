@@ -2,25 +2,26 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-14"
+  "to": "2026-12-15"
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 0,
- "unique_chatters": 1951,
- "members_confirmed": 234,
+ "unique_chatters": 2023,
+ "members_confirmed": 239,
  "member_classes": {
-  "unknown": 194,
-  "known": 40
+  "unknown": 197,
+  "known": 41,
+  "gift": 1
  },
- "long_term_members": 169,
+ "long_term_members": 171,
  "badges": [
   {
    "months": 0,
-   "members": 14
+   "members": 16
   },
   {
    "months": 2,
-   "members": 18
+   "members": 19
   },
   {
    "months": 6,
@@ -28,7 +29,7 @@
   },
   {
    "months": 12,
-   "members": 80
+   "members": 82
   },
   {
    "months": 24,
@@ -36,25 +37,25 @@
   }
  ],
  "events": {
-  "new_members": 2,
+  "new_members": 3,
   "rejoins": 1,
   "milestones": 9,
-  "gifted_total": 0
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "ゲームセンターアジュール",
    "price": 490,
-   "confirmed_members": 40,
-   "estimated_members": 234.0
+   "confirmed_members": 41,
+   "estimated_members": 238.0
   }
  ],
  "revenue": {
-  "monthly_low": 72965,
-  "monthly_est": 72965,
-  "gift_once": 0
+  "monthly_low": 74213,
+  "monthly_est": 74213,
+  "gift_once": 312
  },
- "avg_member_chatters": 99,
+ "avg_member_chatters": 98.5,
  "partial": true,
  "finalized": false
 }

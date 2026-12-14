@@ -3,15 +3,15 @@
  "channel_id": "UC4Xuz67FNRr69ILv2b7ZRBA",
  "handle": "@eito_aogiri8",
  "subscribers": 50400,
- "fetched_at": "2026-12-14 06:40",
- "generated_at": "2026-12-14 06:40",
+ "fetched_at": "2026-12-15 06:34",
+ "generated_at": "2026-12-15 06:34",
  "period": {
-  "from": "2026-11-14 06:40",
-  "to": "2026-12-14 06:40",
+  "from": "2026-11-15 06:34",
+  "to": "2026-12-15 06:34",
   "days": 30
  },
  "streams_analyzed": 18,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 201,
  "members_confirmed": 68,
  "member_classes": {
@@ -268,7 +268,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "fTknd6NDlnM",
+   "start": "2026-12-14 00:00",
+   "title": "【VALORANT/デビクラ杯】練習をやる2 w/Biju zepher mittiii Clutch-Fi hnt",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 62,
+   "view_count": 3481
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -451,10 +464,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-14"
+    "to": "2026-12-15"
    },
    "streams_analyzed": 8,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 125,
    "members_confirmed": 50,
    "member_classes": {
