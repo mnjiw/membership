@@ -3,20 +3,20 @@
  "channel_id": "UCYTz3uIgwVY3ZU-IQJS8r3A",
  "handle": "@Charlotte_Shimamura",
  "subscribers": 98500,
- "fetched_at": "2026-12-16 01:37",
- "generated_at": "2026-12-16 01:37",
+ "fetched_at": "2026-12-16 06:20",
+ "generated_at": "2026-12-16 06:20",
  "period": {
-  "from": "2026-11-16 01:37",
-  "to": "2026-12-16 01:37",
+  "from": "2026-11-16 06:20",
+  "to": "2026-12-16 06:20",
   "days": 30
  },
- "streams_analyzed": 11,
- "streams_missed": 1,
- "unique_chatters": 281,
- "members_confirmed": 86,
+ "streams_analyzed": 12,
+ "streams_missed": 0,
+ "unique_chatters": 338,
+ "members_confirmed": 103,
  "member_classes": {
-  "unknown": 79,
-  "known": 7
+  "unknown": 94,
+  "known": 9
  },
  "badges": [
   {
@@ -32,28 +32,28 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 8
+   "members": 7
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 10
+   "members": 12
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 8
+   "members": 10
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 58
+   "members": 72
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 0,
-  "milestones": 3,
+  "milestones": 5,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -64,21 +64,21 @@
    "tier": "♣️島村建設のひろば",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 7,
+   "confirmed_members": 9,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 79.0,
-   "estimated_members": 86.0,
-   "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 26816
+   "allocated_unknown": 94.0,
+   "estimated_members": 103.0,
+   "monthly_net_confirmed": 2806,
+   "monthly_net_estimated": 32117
   }
  ],
  "revenue": {
-  "monthly_low": 26816,
-  "monthly_est": 26816,
+  "monthly_low": 32117,
+  "monthly_est": 32117,
   "gift_once": 0,
-  "total_low": 26816,
-  "total_est": 26816,
-  "paying_members": 86,
+  "total_low": 32117,
+  "total_est": 32117,
+  "paying_members": 103,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -196,22 +196,19 @@
    "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "EmNUJLWBtiM",
-   "start": "2026-12-15 00:00",
+   "start": "2026-12-15 23:04",
    "title": "【復活配信】長い休みすみません。しんみりしないように整地しながら～　#575　#シャルのひつじ【島村シャルロット / ななしいんく】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 617,
-   "view_count": 2258
+   "kind": "配信",
+   "chatters": 157,
+   "member_chatters": 77,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -415,6 +412,62 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-12-08 06:27"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-16"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 157,
+   "members_confirmed": 77,
+   "member_classes": {
+    "unknown": 69,
+    "known": 8
+   },
+   "long_term_members": 77,
+   "badges": [
+    {
+     "months": 12,
+     "members": 4
+    },
+    {
+     "months": 24,
+     "members": 7
+    },
+    {
+     "months": 36,
+     "members": 8
+    },
+    {
+     "months": 48,
+     "members": 58
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 2,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "♣️島村建設のひろば",
+     "price": 490,
+     "confirmed_members": 8,
+     "estimated_members": 77.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 24010,
+    "monthly_est": 24010,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 77,
+   "partial": true,
+   "finalized": false
   }
  ],
  "no_streams": false,
