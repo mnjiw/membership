@@ -3,15 +3,15 @@
  "channel_id": "UC9HYkiQZ1_b3J_F8gc12eaA",
  "handle": "@TsukaharaDaichi_Y4T4",
  "subscribers": 129000,
- "fetched_at": "2026-12-16 01:22",
- "generated_at": "2026-12-16 01:23",
+ "fetched_at": "2026-12-16 05:29",
+ "generated_at": "2026-12-16 05:29",
  "period": {
-  "from": "2026-11-16 01:22",
-  "to": "2026-12-16 01:22",
+  "from": "2026-11-16 05:29",
+  "to": "2026-12-16 05:29",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2467,
  "members_confirmed": 394,
  "member_classes": {
@@ -283,7 +283,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "0x8nXvD-NRs",
+   "start": "2026-12-15 00:00",
+   "title": "【VCR STORY】新たな目標に向けて稼ぐぞ【塚原大地 / にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1502,
+   "view_count": 112308
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -453,7 +466,7 @@
     "to": "2026-12-16"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1293,
    "members_confirmed": 244,
    "member_classes": {

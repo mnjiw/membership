@@ -4,61 +4,66 @@
   "from": "2026-12-01",
   "to": "2026-12-16"
  },
- "streams_analyzed": 5,
- "streams_missed": 1,
- "unique_chatters": 315,
- "members_confirmed": 99,
+ "streams_analyzed": 6,
+ "streams_missed": 0,
+ "unique_chatters": 348,
+ "members_confirmed": 110,
  "member_classes": {
-  "unknown": 86,
-  "known": 13
+  "unknown": 94,
+  "known": 15,
+  "gift": 1
  },
  "long_term_members": 0,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 3
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
-   "members": 7
+   "members": 9
   },
   {
    "months": 6,
-   "members": 90
+   "members": 97
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 1,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "ひみつの部屋🦈",
    "price": 490,
-   "confirmed_members": 11,
-   "estimated_members": 83.8
+   "confirmed_members": 13,
+   "estimated_members": 94.5
   },
   {
    "tier": "ひみつの部屋のクローゼット🦈",
    "price": 3490,
    "confirmed_members": 1,
-   "estimated_members": 7.6
+   "estimated_members": 7.3
   },
   {
    "tier": "わたしの部屋❇",
    "price": 14000,
    "confirmed_members": 1,
-   "estimated_members": 7.6
+   "estimated_members": 7.3
   }
  ],
  "revenue": {
-  "monthly_low": 41376,
-  "monthly_est": 110880,
-  "gift_once": 0
+  "monthly_low": 44495,
+  "monthly_est": 110334,
+  "gift_once": 312
  },
- "avg_member_chatters": 36.8,
+ "avg_member_chatters": 38.5,
  "partial": true,
  "finalized": false
 }

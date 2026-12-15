@@ -3,27 +3,27 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-16 01:15",
- "generated_at": "2026-12-16 01:15",
+ "fetched_at": "2026-12-16 05:26",
+ "generated_at": "2026-12-16 05:27",
  "period": {
-  "from": "2026-11-16 01:15",
-  "to": "2026-12-16 01:15",
+  "from": "2026-11-16 05:26",
+  "to": "2026-12-16 05:26",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 171,
- "members_confirmed": 114,
+ "unique_chatters": 253,
+ "members_confirmed": 125,
  "member_classes": {
-  "known": 27,
+  "known": 28,
   "unknown": 62,
-  "gift": 25
+  "gift": 35
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 29
+   "members": 39
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 49
+   "members": 50
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 2,
   "milestones": 3,
-  "gift_purchases": 4,
-  "gifted_total": 25,
-  "gift_redemptions": 25
+  "gift_purchases": 6,
+  "gifted_total": 35,
+  "gift_redemptions": 35
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "HaYun Membership",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 27,
+   "confirmed_members": 28,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 62.0,
-   "estimated_members": 89.0,
-   "monthly_net_confirmed": 8419,
-   "monthly_net_estimated": 27752
+   "estimated_members": 90.0,
+   "monthly_net_confirmed": 8731,
+   "monthly_net_estimated": 28064
   }
  ],
  "revenue": {
-  "monthly_low": 27752,
-  "monthly_est": 27752,
-  "gift_once": 7795,
-  "total_low": 35547,
-  "total_est": 35547,
-  "paying_members": 89,
+  "monthly_low": 28064,
+  "monthly_est": 28064,
+  "gift_once": 10914,
+  "total_low": 38977,
+  "total_est": 38977,
+  "paying_members": 90,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -227,6 +227,16 @@
    "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "4R7PJ9_7Alw",
+   "start": "2026-12-15 18:28",
+   "title": "【VCR STORY - Day3 】 うわ !  【ハユン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 129,
+   "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [],
@@ -432,20 +442,20 @@
     "from": "2026-12-01",
     "to": "2026-12-16"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 0,
-   "unique_chatters": 133,
-   "members_confirmed": 97,
+   "unique_chatters": 215,
+   "members_confirmed": 108,
    "member_classes": {
-    "known": 24,
+    "known": 25,
     "unknown": 48,
-    "gift": 25
+    "gift": 35
    },
-   "long_term_members": 48,
+   "long_term_members": 49,
    "badges": [
     {
      "months": 0,
-     "members": 29
+     "members": 39
     },
     {
      "months": 1,
@@ -465,29 +475,29 @@
     },
     {
      "months": 24,
-     "members": 40
+     "members": 41
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 2,
     "milestones": 2,
-    "gifted_total": 25
+    "gifted_total": 35
    },
    "tiers": [
     {
      "tier": "HaYun Membership",
      "price": 490,
-     "confirmed_members": 24,
-     "estimated_members": 72.0
+     "confirmed_members": 25,
+     "estimated_members": 73.0
     }
    ],
    "revenue": {
-    "monthly_low": 22451,
-    "monthly_est": 22451,
-    "gift_once": 7795
+    "monthly_low": 22763,
+    "monthly_est": 22763,
+    "gift_once": 10914
    },
-   "avg_member_chatters": 30.2,
+   "avg_member_chatters": 31.1,
    "partial": true,
    "finalized": false
   }
