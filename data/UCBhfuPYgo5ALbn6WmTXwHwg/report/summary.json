@@ -3,16 +3,16 @@
  "channel_id": "UCBhfuPYgo5ALbn6WmTXwHwg",
  "handle": "@Mashu_Hinata",
  "subscribers": 26600,
- "fetched_at": "2026-12-15 06:27",
- "generated_at": "2026-12-15 06:28",
+ "fetched_at": "2026-12-16 01:37",
+ "generated_at": "2026-12-16 01:37",
  "period": {
-  "from": "2026-11-15 06:27",
-  "to": "2026-12-15 06:27",
+  "from": "2026-11-16 01:37",
+  "to": "2026-12-16 01:37",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 0,
- "unique_chatters": 606,
+ "streams_analyzed": 14,
+ "streams_missed": 1,
+ "unique_chatters": 593,
  "members_confirmed": 118,
  "member_classes": {
   "unknown": 75,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "YopdXFSpCPk",
-   "start": "2026-11-15 08:01",
-   "title": "【 雑談 】ども、ましゅです【 日向ましゅ / ななしいんく 】",
-   "kind": "配信",
-   "chatters": 93,
-   "member_chatters": 33,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "CQEVn6T8th4",
    "start": "2026-11-19 21:01",
@@ -234,7 +224,20 @@
    "gifted_total": 21
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "OJ6PXmKhJAM",
+   "start": "2026-12-15 00:00",
+   "title": "【 雑談 】新衣装お披露目した自認わるいウォンナ【 日向ましゅ / ななしいんく 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 469,
+   "view_count": 3548
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -403,10 +406,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 484,
    "members_confirmed": 110,
    "member_classes": {

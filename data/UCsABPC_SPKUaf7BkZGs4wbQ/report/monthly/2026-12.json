@@ -2,17 +2,18 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
- "streams_analyzed": 17,
- "streams_missed": 2,
- "unique_chatters": 6524,
- "members_confirmed": 1454,
+ "streams_analyzed": 18,
+ "streams_missed": 3,
+ "unique_chatters": 6554,
+ "members_confirmed": 1463,
  "member_classes": {
-  "unknown": 1412,
-  "known": 42
+  "unknown": 1419,
+  "known": 43,
+  "gift": 1
  },
- "long_term_members": 1022,
+ "long_term_members": 1029,
  "badges": [
   {
    "months": 0,
@@ -20,7 +21,7 @@
   },
   {
    "months": 1,
-   "members": 36
+   "members": 38
   },
   {
    "months": 2,
@@ -32,7 +33,7 @@
   },
   {
    "months": 12,
-   "members": 659
+   "members": 666
   },
   {
    "months": 24,
@@ -40,37 +41,37 @@
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 5,
   "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "Youtubeプレミアプラン【先生の生活観察】",
    "price": 490,
    "confirmed_members": 31,
-   "estimated_members": 1073.2
+   "estimated_members": 1054.0
   },
   {
    "tier": "Barプラン【削除危機の動画＆豪華無料特典】",
    "price": 790,
-   "confirmed_members": 9,
-   "estimated_members": 311.6
+   "confirmed_members": 10,
+   "estimated_members": 340.0
   },
   {
    "tier": "やれるものならやってみろ（石油王プラン）",
    "price": 14000,
    "confirmed_members": 2,
-   "estimated_members": 69.2
+   "estimated_members": 68.0
   }
  ],
  "revenue": {
-  "monthly_low": 472296,
-  "monthly_est": 1108124,
-  "gift_once": 0
+  "monthly_low": 474982,
+  "monthly_est": 1105402,
+  "gift_once": 312
  },
- "avg_member_chatters": 360.3,
+ "avg_member_chatters": 348,
  "partial": true,
  "finalized": false
 }

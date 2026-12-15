@@ -3,27 +3,26 @@
  "channel_id": "UC_82HBGtvwN1hcGeOGHzUBQ",
  "handle": "@SorahoshiKirame",
  "subscribers": 208000,
- "fetched_at": "2026-12-15 05:21",
- "generated_at": "2026-12-15 05:22",
+ "fetched_at": "2026-12-16 01:10",
+ "generated_at": "2026-12-16 01:10",
  "period": {
-  "from": "2026-11-15 05:21",
-  "to": "2026-12-15 05:21",
+  "from": "2026-11-16 01:10",
+  "to": "2026-12-16 01:10",
   "days": 30
  },
- "streams_analyzed": 16,
- "streams_missed": 1,
- "unique_chatters": 650,
- "members_confirmed": 139,
+ "streams_analyzed": 15,
+ "streams_missed": 2,
+ "unique_chatters": 620,
+ "members_confirmed": 135,
  "member_classes": {
-  "known": 24,
-  "unknown": 114,
-  "gift": 1
+  "unknown": 111,
+  "known": 24
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2
+   "members": 1
   },
   {
    "months": 1,
@@ -48,16 +47,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 113
+   "members": 110
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 0,
   "milestones": 3,
-  "gift_purchases": 1,
-  "gifted_total": 1,
-  "gift_redemptions": 1
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 24,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 114.0,
-   "estimated_members": 138.0,
+   "allocated_unknown": 111.0,
+   "estimated_members": 135.0,
    "monthly_net_confirmed": 7484,
-   "monthly_net_estimated": 43031
+   "monthly_net_estimated": 42095
   }
  ],
  "revenue": {
-  "monthly_low": 43031,
-  "monthly_est": 43031,
-  "gift_once": 312,
-  "total_low": 43343,
-  "total_est": 43343,
-  "paying_members": 138,
+  "monthly_low": 42095,
+  "monthly_est": 42095,
+  "gift_once": 0,
+  "total_low": 42095,
+  "total_est": 42095,
+  "paying_members": 135,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2escJ0Jsp2A",
-   "start": "2026-11-15 18:13",
-   "title": "【雀魂公認プレイヤー争奪戦2026〜持たざる者の逆襲〜】持つ者です、なんですかこれは【にじさんじ／空星きらめ】",
-   "kind": "配信",
-   "chatters": 105,
-   "member_chatters": 53,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "KM4FJGgISYU",
    "start": "2026-11-16 20:00",
@@ -261,6 +250,18 @@
    "members_level": "",
    "like_count": 47,
    "view_count": null
+  },
+  {
+   "video_id": "2ar_g4dynq8",
+   "start": "2026-12-15 00:00",
+   "title": "【雑談】冬、寒、眠、三種の神器【にじさんじ／空星きらめ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 403,
+   "view_count": 5409
   }
  ],
  "members_only_content": [
@@ -478,10 +479,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 5,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 273,
    "members_confirmed": 95,
    "member_classes": {

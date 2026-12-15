@@ -3,15 +3,15 @@
  "channel_id": "UCZmUoMwjyuQ59sk5_7Tx07A",
  "handle": "@niu_yozuna",
  "subscribers": 459000,
- "fetched_at": "2026-12-15 06:34",
- "generated_at": "2026-12-15 06:34",
+ "fetched_at": "2026-12-16 01:42",
+ "generated_at": "2026-12-16 01:42",
  "period": {
-  "from": "2026-11-15 06:34",
-  "to": "2026-12-15 06:34",
+  "from": "2026-11-16 01:42",
+  "to": "2026-12-16 01:42",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 2,
+ "streams_missed": 3,
  "unique_chatters": 1039,
  "members_confirmed": 360,
  "member_classes": {
@@ -305,8 +305,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 533,
+   "like_count": 535,
    "view_count": null
+  },
+  {
+   "video_id": "BOFmG6_tbi0",
+   "start": "2026-12-15 00:00",
+   "title": "一旦エペ【APEX】【夜絆ニウ / NeoPorte (ネオポルテ) 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 307,
+   "view_count": 5795
   }
  ],
  "members_only_content": [
@@ -327,7 +339,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 533,
+   "like_count": 535,
    "view_count": null
   }
  ],
@@ -534,10 +546,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 10,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 513,
    "members_confirmed": 228,
    "member_classes": {

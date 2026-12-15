@@ -3,29 +3,44 @@
  "channel_id": "UCOlST3jJKEG3RIf_MYha58Q",
  "handle": "@FAC2RS",
  "subscribers": 188000,
- "fetched_at": "2026-12-15 05:26",
- "generated_at": "2026-12-15 05:26",
+ "fetched_at": "2026-12-16 01:46",
+ "generated_at": "2026-12-16 01:48",
  "period": {
-  "from": "2026-11-15 05:26",
-  "to": "2026-12-15 05:26",
+  "from": "2026-11-16 01:46",
+  "to": "2026-12-16 01:46",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 0,
- "unique_chatters": 15091,
- "members_confirmed": 0,
- "member_classes": {},
- "badges": [],
+ "streams_analyzed": 20,
+ "streams_missed": 1,
+ "unique_chatters": 16002,
+ "members_confirmed": 1780,
+ "member_classes": {
+  "known": 1746,
+  "unknown": 8,
+  "gift": 26
+ },
+ "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 1780
+  }
+ ],
  "events": {
-  "new_members": 0,
+  "new_members": 1746,
   "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "gift_purchases": 5,
+  "gifted_total": 26,
+  "gift_redemptions": 26
  },
  "tiers_configured": false,
- "tiers": [],
+ "tiers": [
+  {
+   "tier": "ファクファミ団欒",
+   "confirmed_members": 1746
+  }
+ ],
  "revenue": null,
  "streams": [
   {
@@ -217,10 +232,44 @@
    "member_chatters": 0,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Qrl6As_kwfk",
+   "start": "2026-12-15 20:00",
+   "title": "【収益化配信】メンバーシップ開設！！お試しメン限配信やります！【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "配信",
+   "chatters": 2026,
+   "member_chatters": 1780,
+   "new_members": 1746,
+   "gifted_total": 26
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "jzkfbDQhwtw",
+   "start": "2026-12-15 21:44",
+   "title": "【初メン限】双子で浮気判定シートの続きやっていく【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "ファクファミ団欒",
+   "like_count": 509,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "jzkfbDQhwtw",
+   "start": "2026-12-15 21:44",
+   "title": "【初メン限】双子で浮気判定シートの続きやっていく【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "ファクファミ団欒",
+   "like_count": 509,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-11",
@@ -252,24 +301,33 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 13,
-   "streams_missed": 0,
-   "unique_chatters": 6331,
-   "members_confirmed": 0,
-   "member_classes": {},
+   "streams_analyzed": 14,
+   "streams_missed": 1,
+   "unique_chatters": 7332,
+   "members_confirmed": 1780,
+   "member_classes": {
+    "known": 1746,
+    "unknown": 8,
+    "gift": 26
+   },
    "long_term_members": 0,
-   "badges": [],
+   "badges": [
+    {
+     "months": 0,
+     "members": 1780
+    }
+   ],
    "events": {
-    "new_members": 0,
+    "new_members": 1746,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 0
+    "gifted_total": 26
    },
    "tiers": [],
    "revenue": null,
-   "avg_member_chatters": 0,
+   "avg_member_chatters": 127.1,
    "partial": true,
    "finalized": false
   }

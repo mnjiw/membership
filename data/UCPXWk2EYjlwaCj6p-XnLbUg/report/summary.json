@@ -3,20 +3,20 @@
  "channel_id": "UCPXWk2EYjlwaCj6p-XnLbUg",
  "handle": "@lolo_orifice",
  "subscribers": 18900,
- "fetched_at": "2026-12-15 06:33",
- "generated_at": "2026-12-15 06:33",
+ "fetched_at": "2026-12-16 01:41",
+ "generated_at": "2026-12-16 01:42",
  "period": {
-  "from": "2026-11-15 06:33",
-  "to": "2026-12-15 06:33",
+  "from": "2026-11-16 01:41",
+  "to": "2026-12-16 01:41",
   "days": 30
  },
  "streams_analyzed": 35,
- "streams_missed": 2,
- "unique_chatters": 1403,
- "members_confirmed": 276,
+ "streams_missed": 3,
+ "unique_chatters": 1398,
+ "members_confirmed": 274,
  "member_classes": {
-  "unknown": 195,
   "known": 75,
+  "unknown": 193,
   "gift": 6
  },
  "badges": [
@@ -33,13 +33,13 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 200
+   "members": 198
   }
  ],
  "events": {
   "new_members": 6,
-  "rejoins": 4,
-  "milestones": 38,
+  "rejoins": 3,
+  "milestones": 37,
   "gift_purchases": 3,
   "gifted_total": 7,
   "gift_redemptions": 6
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 75,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 195.0,
-   "estimated_members": 270.0,
+   "allocated_unknown": 193.0,
+   "estimated_members": 268.0,
    "monthly_net_confirmed": 23386,
-   "monthly_net_estimated": 84191
+   "monthly_net_estimated": 83567
   }
  ],
  "revenue": {
-  "monthly_low": 84191,
-  "monthly_est": 84191,
+  "monthly_low": 83567,
+  "monthly_est": 83567,
   "gift_once": 2183,
-  "total_low": 86374,
-  "total_est": 86374,
-  "paying_members": 270,
+  "total_low": 85750,
+  "total_est": 85750,
+  "paying_members": 268,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "qH2Uv2OXYrs",
-   "start": "2026-11-15 13:01",
-   "title": "＃2【 The Last of Us Part I 】完全初見で名作ゲーをプレイ！絶対に生き残るぞ！【 ロロ・オリフィス / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 205,
-   "member_chatters": 104,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "rWuEL3IKeVo",
    "start": "2026-11-17 12:00",
@@ -422,6 +412,16 @@
    "member_chatters": 89,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "H0jb0OkSbgM",
+   "start": "2026-12-15 15:00",
+   "title": "【 ポケモンチャンピオンズ 】レート2000いくために今できること 修行【 ロロ・オリフィス / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 140,
+   "member_chatters": 44,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -448,6 +448,18 @@
    "members_level": "",
    "like_count": 84,
    "view_count": null
+  },
+  {
+   "video_id": "uBzvKsytrPk",
+   "start": "2026-12-15 00:00",
+   "title": "#8【 Bloodborne 】DLCの世界へ！！！！完全初見で最強の狩人目指してブラッドボーンをプレイ🔥【 ロロ・オリフィス / すぺしゃりて 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 232,
+   "view_count": 7556
   }
  ],
  "members_only_content": [
@@ -628,14 +640,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 14,
-   "streams_missed": 1,
-   "unique_chatters": 871,
-   "members_confirmed": 188,
+   "streams_analyzed": 15,
+   "streams_missed": 2,
+   "unique_chatters": 901,
+   "members_confirmed": 189,
    "member_classes": {
-    "unknown": 119,
+    "unknown": 120,
     "known": 67,
     "gift": 2
    },
@@ -651,7 +663,7 @@
     },
     {
      "months": 2,
-     "members": 160
+     "members": 161
     }
    ],
    "events": {
@@ -665,15 +677,15 @@
      "tier": "協力者",
      "price": 490,
      "confirmed_members": 67,
-     "estimated_members": 186.0
+     "estimated_members": 187.0
     }
    ],
    "revenue": {
-    "monthly_low": 57998,
-    "monthly_est": 57998,
+    "monthly_low": 58310,
+    "monthly_est": 58310,
     "gift_once": 624
    },
-   "avg_member_chatters": 69.4,
+   "avg_member_chatters": 67.7,
    "partial": true,
    "finalized": false
   }

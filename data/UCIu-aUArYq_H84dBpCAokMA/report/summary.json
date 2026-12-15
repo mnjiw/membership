@@ -3,19 +3,19 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 426000,
- "fetched_at": "2026-12-15 06:33",
- "generated_at": "2026-12-15 06:34",
+ "fetched_at": "2026-12-16 01:41",
+ "generated_at": "2026-12-16 01:42",
  "period": {
-  "from": "2026-11-15 06:33",
-  "to": "2026-12-15 06:33",
+  "from": "2026-11-16 01:41",
+  "to": "2026-12-16 01:41",
   "days": 30
  },
  "streams_analyzed": 33,
- "streams_missed": 1,
- "unique_chatters": 3925,
- "members_confirmed": 413,
+ "streams_missed": 2,
+ "unique_chatters": 3876,
+ "members_confirmed": 412,
  "member_classes": {
-  "unknown": 390,
+  "unknown": 389,
   "known": 8,
   "gift": 15
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 20
+   "members": 19
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 2,
@@ -53,7 +53,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 264
+   "members": 263
   }
  ],
  "events": {
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 390.0,
-   "estimated_members": 398.0,
+   "allocated_unknown": 389.0,
+   "estimated_members": 397.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 124104
+   "monthly_net_estimated": 123792
   }
  ],
  "revenue": {
-  "monthly_low": 124104,
-  "monthly_est": 124104,
+  "monthly_low": 123792,
+  "monthly_est": 123792,
   "gift_once": 4677,
-  "total_low": 128781,
-  "total_est": 128781,
-  "paying_members": 398,
+  "total_low": 128469,
+  "total_est": 128469,
+  "paying_members": 397,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "YY_b8xQDjv4",
-   "start": "2026-11-15 21:12",
-   "title": "【#雀魂】和了れ。 ー３連逆連帯強制終了ー【王座の間 ５分遅延】",
-   "kind": "配信",
-   "chatters": 281,
-   "member_chatters": 67,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "TCVLeYTzJmU",
    "start": "2026-11-16 20:03",
@@ -422,6 +412,16 @@
    "member_chatters": 142,
    "new_members": 0,
    "gifted_total": 15
+  },
+  {
+   "video_id": "3Ouj5Uu6qgw",
+   "start": "2026-12-15 20:00",
+   "title": "【#雀魂】初代アトラス同窓会【白雪レイド 歌衣メイカ ルイス・キャミー 村上監督】",
+   "kind": "配信",
+   "chatters": 124,
+   "member_chatters": 54,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -434,8 +434,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 395,
-   "view_count": 36452
+   "like_count": 472,
+   "view_count": 42609
+  },
+  {
+   "video_id": "SWxfLbcDBs8",
+   "start": "2026-12-15 00:00",
+   "title": "[VCR STORY] Raid ends up in the same group as a high school girl who knows way too much about the...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 285,
+   "view_count": 22800
   }
  ],
  "members_only_content": [],
@@ -641,26 +653,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 17,
-   "streams_missed": 1,
-   "unique_chatters": 2161,
-   "members_confirmed": 340,
+   "streams_analyzed": 18,
+   "streams_missed": 2,
+   "unique_chatters": 2185,
+   "members_confirmed": 344,
    "member_classes": {
-    "unknown": 319,
+    "unknown": 323,
     "known": 6,
     "gift": 15
    },
-   "long_term_members": 291,
+   "long_term_members": 294,
    "badges": [
     {
      "months": 0,
-     "members": 18
+     "members": 17
     },
     {
      "months": 1,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
@@ -668,7 +680,7 @@
     },
     {
      "months": 6,
-     "members": 15
+     "members": 16
     },
     {
      "months": 12,
@@ -676,11 +688,11 @@
     },
     {
      "months": 24,
-     "members": 42
+     "members": 43
     },
     {
      "months": 36,
-     "members": 216
+     "members": 218
     }
    ],
    "events": {
@@ -694,15 +706,15 @@
      "tier": "ホワ民",
      "price": 490,
      "confirmed_members": 6,
-     "estimated_members": 325.0
+     "estimated_members": 329.0
     }
    ],
    "revenue": {
-    "monthly_low": 101341,
-    "monthly_est": 101341,
+    "monthly_low": 102588,
+    "monthly_est": 102588,
     "gift_once": 4677
    },
-   "avg_member_chatters": 71.7,
+   "avg_member_chatters": 70.7,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCWz0CSYCxf4MhRKPDm220AQ",
  "handle": "@KandaShoichi",
  "subscribers": 269000,
- "fetched_at": "2026-12-15 05:19",
- "generated_at": "2026-12-15 05:19",
+ "fetched_at": "2026-12-16 01:03",
+ "generated_at": "2026-12-16 01:03",
  "period": {
-  "from": "2026-11-15 05:19",
-  "to": "2026-12-15 05:19",
+  "from": "2026-11-16 01:03",
+  "to": "2026-12-16 01:03",
   "days": 30
  },
- "streams_analyzed": 33,
- "streams_missed": 0,
- "unique_chatters": 1409,
+ "streams_analyzed": 31,
+ "streams_missed": 1,
+ "unique_chatters": 1375,
  "members_confirmed": 100,
  "member_classes": {
   "unknown": 73,
@@ -78,26 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "B36-nZpcU-o",
-   "start": "2026-11-15 08:27",
-   "title": "【 #shorts 】 プリキュア＆仮面ライダーマイス＆オメガホーン同時視聴！ 【 ニチアサ / 神田笑一 / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 7,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "cSUr1oxOcfw",
-   "start": "2026-11-15 08:27",
-   "title": "【 ニチアサ同時視聴 】 プリキュア＆仮面ライダーマイス＆オメガホーン同時視聴！ 【 ニチアサ / 神田笑一 / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 145,
-   "member_chatters": 11,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "PwzK1IKeBBc",
    "start": "2026-11-16 22:02",
@@ -409,7 +389,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "9IjOLrDin2U",
+   "start": "2026-12-15 00:00",
+   "title": "【 FF14 】 まったり採掘師レベリングです 【 ファイナルファンタジー14 / にじさんじ / 神田笑一 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 103,
+   "view_count": 1860
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -584,10 +577,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1195,
    "members_confirmed": 78,
    "member_classes": {

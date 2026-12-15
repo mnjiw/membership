@@ -3,16 +3,16 @@
  "channel_id": "UCrt4cTM_sWH0iySLMkwwYLQ",
  "handle": "@Tier_Hebiyoi",
  "subscribers": 96300,
- "fetched_at": "2026-12-15 06:27",
- "generated_at": "2026-12-15 06:27",
+ "fetched_at": "2026-12-16 01:37",
+ "generated_at": "2026-12-16 01:37",
  "period": {
-  "from": "2026-11-15 06:27",
-  "to": "2026-12-15 06:27",
+  "from": "2026-11-16 01:37",
+  "to": "2026-12-16 01:37",
   "days": 30
  },
- "streams_analyzed": 36,
- "streams_missed": 0,
- "unique_chatters": 943,
+ "streams_analyzed": 35,
+ "streams_missed": 1,
+ "unique_chatters": 930,
  "members_confirmed": 127,
  "member_classes": {
   "unknown": 76,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "gOSc6NQQP4w",
-   "start": "2026-11-15 07:00",
-   "title": "【おは宵31時 】寒い冬がやってくるので引きこもろう【 蛇宵ティア / ななしいんく 】",
-   "kind": "配信",
-   "chatters": 127,
-   "member_chatters": 42,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "qjHiEL1Mnoc",
    "start": "2026-11-16 17:00",
@@ -449,7 +439,20 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "RPmqxpa_1vM",
+   "start": "2026-12-15 00:00",
+   "title": "【 7Days to Die #1 】お久しぶりの世紀末、生きれるかな【 蛇宵ティア / ななしいんく 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 589,
+   "view_count": 14085
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -643,10 +646,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 16,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 600,
    "members_confirmed": 100,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UC4Xuz67FNRr69ILv2b7ZRBA",
  "handle": "@eito_aogiri8",
  "subscribers": 50400,
- "fetched_at": "2026-12-15 06:34",
- "generated_at": "2026-12-15 06:34",
+ "fetched_at": "2026-12-16 01:42",
+ "generated_at": "2026-12-16 01:42",
  "period": {
-  "from": "2026-11-15 06:34",
-  "to": "2026-12-15 06:34",
+  "from": "2026-11-16 01:42",
+  "to": "2026-12-16 01:42",
   "days": 30
  },
  "streams_analyzed": 18,
- "streams_missed": 1,
- "unique_chatters": 201,
- "members_confirmed": 68,
+ "streams_missed": 0,
+ "unique_chatters": 199,
+ "members_confirmed": 66,
  "member_classes": {
-  "unknown": 61,
+  "unknown": 59,
   "known": 7
  },
  "badges": [
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 36
+   "members": 34
   }
  ],
  "events": {
@@ -66,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 61.0,
-   "estimated_members": 68.0,
+   "allocated_unknown": 59.0,
+   "estimated_members": 66.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 21204
+   "monthly_net_estimated": 20580
   }
  ],
  "revenue": {
-  "monthly_low": 21204,
-  "monthly_est": 21204,
+  "monthly_low": 20580,
+  "monthly_est": 20580,
   "gift_once": 0,
-  "total_low": 21204,
-  "total_est": 21204,
-  "paying_members": 68,
+  "total_low": 20580,
+  "total_est": 20580,
+  "paying_members": 66,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -87,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Pe7kakzM5Ko",
-   "start": "2026-11-15 18:04",
-   "title": "【VALORANT＆LOL】カスタムをやろう w/Eugeo yue えるの りする ザクレイ 青桐エイト 陵本なぎ じょんそん 京VALO 天神れい【青桐エイト/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 18,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Lvv-Grug7PQ",
    "start": "2026-11-18 00:31",
@@ -266,22 +256,19 @@
    "member_chatters": 8,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "fTknd6NDlnM",
-   "start": "2026-12-14 00:00",
+   "start": "2026-12-14 20:11",
    "title": "【VALORANT/デビクラ杯】練習をやる2 w/Biju zepher mittiii Clutch-Fi hnt",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 62,
-   "view_count": 3481
+   "kind": "配信",
+   "chatters": 15,
+   "member_chatters": 8,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -464,17 +451,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 8,
-   "streams_missed": 1,
-   "unique_chatters": 125,
-   "members_confirmed": 50,
+   "streams_analyzed": 9,
+   "streams_missed": 0,
+   "unique_chatters": 128,
+   "members_confirmed": 51,
    "member_classes": {
-    "unknown": 46,
+    "unknown": 47,
     "known": 4
    },
-   "long_term_members": 42,
+   "long_term_members": 43,
    "badges": [
     {
      "months": 2,
@@ -486,7 +473,7 @@
     },
     {
      "months": 12,
-     "members": 16
+     "members": 17
     },
     {
      "months": 24,
@@ -504,15 +491,15 @@
      "tier": "8ジェント",
      "price": 490,
      "confirmed_members": 4,
-     "estimated_members": 50.0
+     "estimated_members": 51.0
     }
    ],
    "revenue": {
-    "monthly_low": 15591,
-    "monthly_est": 15591,
+    "monthly_low": 15903,
+    "monthly_est": 15903,
     "gift_once": 0
    },
-   "avg_member_chatters": 17.4,
+   "avg_member_chatters": 16.3,
    "partial": true,
    "finalized": false
   }

@@ -3,37 +3,37 @@
  "channel_id": "UCKSpM183c85d5V2cW5qaUjA",
  "handle": "@narinmikure",
  "subscribers": 67100,
- "fetched_at": "2026-12-15 06:31",
- "generated_at": "2026-12-15 06:31",
+ "fetched_at": "2026-12-16 01:39",
+ "generated_at": "2026-12-16 01:39",
  "period": {
-  "from": "2026-11-15 06:31",
-  "to": "2026-12-15 06:31",
+  "from": "2026-11-16 01:39",
+  "to": "2026-12-16 01:39",
   "days": 30
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 7,
  "streams_missed": 4,
- "unique_chatters": 431,
- "members_confirmed": 236,
+ "unique_chatters": 452,
+ "members_confirmed": 245,
  "member_classes": {
-  "unknown": 80,
-  "known": 58,
-  "gift": 98
+  "unknown": 85,
+  "known": 61,
+  "gift": 99
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 106
+   "members": 108
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 9
+   "members": 8
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 12
+   "members": 14
   },
   {
    "months": 6,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 68
+   "members": 74
   }
  ],
  "events": {
   "new_members": 6,
   "rejoins": 4,
-  "milestones": 29,
-  "gift_purchases": 15,
-  "gifted_total": 145,
-  "gift_redemptions": 98
+  "milestones": 31,
+  "gift_purchases": 16,
+  "gifted_total": 146,
+  "gift_redemptions": 99
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Kuremon",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 58,
+   "confirmed_members": 61,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 80.0,
-   "estimated_members": 138.0,
-   "monthly_net_confirmed": 18085,
-   "monthly_net_estimated": 43031
+   "allocated_unknown": 85.0,
+   "estimated_members": 146.0,
+   "monthly_net_confirmed": 19021,
+   "monthly_net_estimated": 45525
   }
  ],
  "revenue": {
-  "monthly_low": 43031,
-  "monthly_est": 43031,
-  "gift_once": 45214,
-  "total_low": 88245,
-  "total_est": 88245,
-  "paying_members": 138,
+  "monthly_low": 45525,
+  "monthly_est": 45525,
+  "gift_once": 45525,
+  "total_low": 91051,
+  "total_est": 91051,
+  "paying_members": 146,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -145,6 +145,16 @@
    "kind": "配信",
    "chatters": 95,
    "member_chatters": 53,
+   "new_members": 0,
+   "gifted_total": 1
+  },
+  {
+   "video_id": "tM0oo-CURqw",
+   "start": "2026-12-15 12:31",
+   "title": "【Zatsudan 雑談】 ittekiiii ☃️☃️☃️ 【#VSPOEN #NarinMikure】",
+   "kind": "配信",
+   "chatters": 92,
+   "member_chatters": 52,
    "new_members": 0,
    "gifted_total": 1
   }
@@ -430,30 +440,30 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 4,
+   "streams_analyzed": 5,
    "streams_missed": 2,
-   "unique_chatters": 331,
-   "members_confirmed": 218,
+   "unique_chatters": 355,
+   "members_confirmed": 227,
    "member_classes": {
-    "known": 56,
-    "unknown": 71,
-    "gift": 91
+    "known": 59,
+    "unknown": 76,
+    "gift": 92
    },
-   "long_term_members": 90,
+   "long_term_members": 96,
    "badges": [
     {
      "months": 0,
-     "members": 99
+     "members": 101
     },
     {
      "months": 1,
-     "members": 8
+     "members": 7
     },
     {
      "months": 2,
-     "members": 10
+     "members": 12
     },
     {
      "months": 6,
@@ -465,29 +475,29 @@
     },
     {
      "months": 24,
-     "members": 65
+     "members": 71
     }
    ],
    "events": {
     "new_members": 6,
     "rejoins": 4,
-    "milestones": 28,
-    "gifted_total": 138
+    "milestones": 30,
+    "gifted_total": 139
    },
    "tiers": [
     {
      "tier": "Kuremon",
      "price": 490,
-     "confirmed_members": 56,
-     "estimated_members": 127.0
+     "confirmed_members": 59,
+     "estimated_members": 135.0
     }
    ],
    "revenue": {
-    "monthly_low": 39601,
-    "monthly_est": 39601,
-    "gift_once": 43031
+    "monthly_low": 42095,
+    "monthly_est": 42095,
+    "gift_once": 43343
    },
-   "avg_member_chatters": 85,
+   "avg_member_chatters": 78.4,
    "partial": true,
    "finalized": false
   }

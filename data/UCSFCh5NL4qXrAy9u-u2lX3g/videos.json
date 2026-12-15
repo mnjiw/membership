@@ -2728,9 +2728,19 @@
   "GKXE3EquKLY": {
    "id": "GKXE3EquKLY",
    "title": "音のセテリティ",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279568.2171464
+   "kind": "live",
+   "start_ts": 1797258638.28478,
+   "start_jst": "2026-12-14 23:30",
+   "duration_sec": 4805,
+   "view_count": 463237,
+   "like_count": 6817,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:01",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   },
   "GJVxGFuESVw": {
    "id": "GJVxGFuESVw",
@@ -2746,14 +2756,21 @@
    "has_chat": false,
    "checked_at": "2026-12-15 05:19",
    "status": "skip_not_stream"
+  },
+  "sc3dP89YT1M": {
+   "id": "sc3dP89YT1M",
+   "title": "【VCR STORY】出発【職探し】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-16 01:01",
+   "was_public_when_live": true
   }
  },
  "channel": "Kuzuha Channel",
  "channel_id": "UCSFCh5NL4qXrAy9u-u2lX3g",
  "handle": "@Kuzuha",
  "subscribers": 2260000,
- "fetched_at": "2026-12-15 05:19",
- "fetched_at_ts": 1797279568.2171464,
- "checked_from": "2026-12-08 05:19",
+ "fetched_at": "2026-12-16 01:01",
+ "fetched_at_ts": 1797350497.7072394,
+ "checked_from": "2026-12-09 01:01",
  "initial_fetch_done": true
 }

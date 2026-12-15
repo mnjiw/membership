@@ -3,56 +3,56 @@
  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
  "handle": "@KosekiBijou",
  "subscribers": 1010000,
- "fetched_at": "2026-12-15 06:26",
- "generated_at": "2026-12-15 06:26",
+ "fetched_at": "2026-12-16 01:36",
+ "generated_at": "2026-12-16 01:37",
  "period": {
-  "from": "2026-11-15 06:26",
-  "to": "2026-12-15 06:26",
+  "from": "2026-11-16 01:36",
+  "to": "2026-12-16 01:36",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 0,
- "unique_chatters": 27001,
- "members_confirmed": 2780,
+ "unique_chatters": 26753,
+ "members_confirmed": 2787,
  "member_classes": {
-  "known": 1035,
-  "unknown": 1393,
-  "gift": 352
+  "known": 1034,
+  "unknown": 1380,
+  "gift": 373
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 434
+   "members": 453
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 69
+   "members": 66
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 169
+   "members": 171
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 199
+   "members": 196
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1909
+   "members": 1901
   }
  ],
  "events": {
-  "new_members": 26,
+  "new_members": 25,
   "rejoins": 26,
-  "milestones": 327,
-  "gift_purchases": 45,
-  "gifted_total": 357,
-  "gift_redemptions": 355
+  "milestones": 321,
+  "gift_purchases": 46,
+  "gifted_total": 377,
+  "gift_redemptions": 375
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,23 +60,23 @@
    "tier": "Gemlins",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 1008,
-   "share_of_confirmed_pct": 97.4,
-   "allocated_unknown": 1356.7,
-   "estimated_members": 2364.7,
-   "monthly_net_confirmed": 442604,
-   "monthly_net_estimated": 1038301
+   "confirmed_members": 1006,
+   "share_of_confirmed_pct": 97.3,
+   "allocated_unknown": 1342.6,
+   "estimated_members": 2348.6,
+   "monthly_net_confirmed": 441725,
+   "monthly_net_estimated": 1031262
   },
   {
    "tier": "The Boulders",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 6,
-   "share_of_confirmed_pct": 0.6,
-   "allocated_unknown": 8.1,
-   "estimated_members": 14.1,
-   "monthly_net_confirmed": 7598,
-   "monthly_net_estimated": 17825
+   "confirmed_members": 7,
+   "share_of_confirmed_pct": 0.7,
+   "allocated_unknown": 9.3,
+   "estimated_members": 16.3,
+   "monthly_net_confirmed": 8865,
+   "monthly_net_estimated": 20695
   },
   {
    "tier": "Moai Moai Kyun",
@@ -84,19 +84,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 21,
    "share_of_confirmed_pct": 2.0,
-   "allocated_unknown": 28.3,
-   "estimated_members": 49.3,
+   "allocated_unknown": 28.0,
+   "estimated_members": 49.0,
    "monthly_net_confirmed": 46639,
-   "monthly_net_estimated": 109410
+   "monthly_net_estimated": 108885
   }
  ],
  "revenue": {
-  "monthly_low": 1108495,
-  "monthly_est": 1165536,
-  "gift_once": 156755,
-  "total_low": 1265250,
-  "total_est": 1322291,
-  "paying_members": 2428,
+  "monthly_low": 1103175,
+  "monthly_est": 1160842,
+  "gift_once": 165537,
+  "total_low": 1268712,
+  "total_est": 1326380,
+  "paying_members": 2414,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -105,16 +105,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "lZUwwHkYW7I",
-   "start": "2026-11-15 08:59",
-   "title": "【The Legend of Zelda: Ocarina of Time Remake】Janondorf of the Jerudo",
-   "kind": "配信",
-   "chatters": 3009,
-   "member_chatters": 783,
-   "new_members": 2,
-   "gifted_total": 1
-  },
   {
    "video_id": "CrIEIMzlt1s",
    "start": "2026-11-16 12:30",
@@ -394,6 +384,16 @@
    "member_chatters": 485,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "QaBFa1KrIc0",
+   "start": "2026-12-15 09:00",
+   "title": "【Monster Hunter Wilds: Ascendance Beta test】LET'S HUNT A TOASTER",
+   "kind": "配信",
+   "chatters": 2071,
+   "member_chatters": 631,
+   "new_members": 1,
+   "gifted_total": 21
   }
  ],
  "missed_streams": [],
@@ -602,22 +602,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 0,
-   "unique_chatters": 14722,
-   "members_confirmed": 1909,
+   "unique_chatters": 15379,
+   "members_confirmed": 1975,
    "member_classes": {
-    "known": 824,
-    "unknown": 984,
-    "gift": 101
+    "known": 836,
+    "unknown": 1017,
+    "gift": 122
    },
-   "long_term_members": 1459,
+   "long_term_members": 1494,
    "badges": [
     {
      "months": 0,
-     "members": 150
+     "members": 174
     },
     {
      "months": 1,
@@ -625,49 +625,49 @@
     },
     {
      "months": 2,
-     "members": 120
+     "members": 125
     },
     {
      "months": 6,
-     "members": 144
+     "members": 146
     },
     {
      "months": 12,
-     "members": 1459
+     "members": 1494
     }
    ],
    "events": {
-    "new_members": 10,
-    "rejoins": 12,
-    "milestones": 141,
-    "gifted_total": 102
+    "new_members": 11,
+    "rejoins": 14,
+    "milestones": 150,
+    "gifted_total": 123
    },
    "tiers": [
     {
      "tier": "Gemlins",
      "price": 690,
-     "confirmed_members": 802,
-     "estimated_members": 1759.7
+     "confirmed_members": 813,
+     "estimated_members": 1802.0
     },
     {
      "tier": "The Boulders",
      "price": 1990,
-     "confirmed_members": 3,
-     "estimated_members": 6.6
+     "confirmed_members": 4,
+     "estimated_members": 8.9
     },
     {
      "tier": "Moai Moai Kyun",
      "price": 3490,
      "confirmed_members": 19,
-     "estimated_members": 41.7
+     "estimated_members": 42.1
     }
    ],
    "revenue": {
-    "monthly_low": 830213,
-    "monthly_est": 873605,
-    "gift_once": 44787
+    "monthly_low": 850799,
+    "monthly_est": 896009,
+    "gift_once": 54008
    },
-   "avg_member_chatters": 613.2,
+   "avg_member_chatters": 614.5,
    "partial": true,
    "finalized": false
   }

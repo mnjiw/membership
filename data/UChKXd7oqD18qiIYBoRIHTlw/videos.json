@@ -1071,8 +1071,8 @@
    "checked_at": "2026-11-29 05:36",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797279957.0349631,
-   "likes_checked_at": "2026-12-15 05:25"
+   "likes_checked_ts": 1797351880.9508862,
+   "likes_checked_at": "2026-12-16 01:24"
   },
   "2Ja81hb5MIQ": {
    "id": "2Ja81hb5MIQ",
@@ -1236,19 +1236,36 @@
   "vKxU4VtxNlY": {
    "id": "vKxU4VtxNlY",
    "title": "【VCR STORY】明日は何を思う【NIJISANJI EN￤Meloco Kyoran】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797239814.936344,
+   "start_jst": "2026-12-14 18:16",
+   "duration_sec": 32180,
+   "view_count": 289944,
+   "like_count": 3388,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:24",
+   "info_limited": true,
    "seen_live_at": "2026-12-14 19:02",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279957.0349631
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "xMKWfMQHsPU": {
+   "id": "xMKWfMQHsPU",
+   "title": "【VCR STORY】運命【NIJISANJI EN￤Meloco Kyoran】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-16 01:24",
+   "was_public_when_live": true
   }
  },
  "channel": "Meloco Kyoran【NIJISANJI EN】",
  "channel_id": "UChKXd7oqD18qiIYBoRIHTlw",
  "handle": "@MelocoKyoran",
  "subscribers": 738000,
- "fetched_at": "2026-12-15 05:25",
- "fetched_at_ts": 1797279957.0349631,
- "checked_from": "2026-12-08 05:25",
+ "fetched_at": "2026-12-16 01:24",
+ "fetched_at_ts": 1797351880.9508862,
+ "checked_from": "2026-12-09 01:24",
  "initial_fetch_done": true
 }

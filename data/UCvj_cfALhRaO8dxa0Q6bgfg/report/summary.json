@@ -3,32 +3,32 @@
  "channel_id": "UCvj_cfALhRaO8dxa0Q6bgfg",
  "handle": "@ArcanaGrimmybear",
  "subscribers": 32100,
- "fetched_at": "2026-12-15 06:36",
- "generated_at": "2026-12-15 06:37",
+ "fetched_at": "2026-12-16 01:44",
+ "generated_at": "2026-12-16 01:44",
  "period": {
-  "from": "2026-11-15 06:36",
-  "to": "2026-12-15 06:36",
+  "from": "2026-11-16 01:44",
+  "to": "2026-12-16 01:44",
   "days": 30
  },
- "streams_analyzed": 27,
+ "streams_analyzed": 26,
  "streams_missed": 4,
- "unique_chatters": 1264,
- "members_confirmed": 751,
+ "unique_chatters": 1254,
+ "members_confirmed": 742,
  "member_classes": {
   "unknown": 283,
   "known": 22,
-  "gift": 446
+  "gift": 437
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 456
+   "members": 449
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 71
+   "members": 69
   },
   {
    "months": 2,
@@ -40,9 +40,9 @@
   "new_members": 8,
   "rejoins": 5,
   "milestones": 0,
-  "gift_purchases": 28,
-  "gifted_total": 452,
-  "gift_redemptions": 447
+  "gift_purchases": 26,
+  "gifted_total": 442,
+  "gift_redemptions": 438
  },
  "tiers_configured": true,
  "tiers": [
@@ -94,9 +94,9 @@
  "revenue": {
   "monthly_low": 95105,
   "monthly_est": 95105,
-  "gift_once": 140942,
-  "total_low": 236046,
-  "total_est": 236046,
+  "gift_once": 137824,
+  "total_low": 232928,
+  "total_est": 232928,
   "paying_members": 305,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "wij89RrOCwE",
-   "start": "2026-11-15 22:01",
-   "title": "11/15【 雑談 】くまねびとさん通信と振り返りのお時間です.ᐟ✨【 アルカナ・グリミィベア/Varium 】",
-   "kind": "配信",
-   "chatters": 207,
-   "member_chatters": 135,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "VfitRPED9MY",
    "start": "2026-11-16 23:01",
@@ -379,18 +369,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "KSTVgzy4vus",
-   "start": "2026-11-15 08:02",
-   "title": "【 超時空要塞マクロス 】PS2実機でマクロス完全初見プレイ.ᐟ 配属先はアームド1.ᐟ マクロスを全力で守って見せます🤖 【アルカナ・グリミィベア/Varium】",
-   "kind": "live",
-   "status": "no_chat",
-   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 635,
-   "view_count": 14582
-  },
-  {
    "video_id": "olqTwzyHzUQ",
    "start": "2026-11-18 21:02",
    "title": "【 メンバーシップ限定 】マクロスフロンティアを一緒に見よう👀✨【 アルカナ・グリミィベア/Varium 】",
@@ -423,8 +401,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 172,
+   "like_count": 173,
    "view_count": null
+  },
+  {
+   "video_id": "KsdmgpmCbEo",
+   "start": "2026-12-15 00:00",
+   "title": "【#ASMR/広告OFF】耳壁から耳垢を擦りとるゴッソリ耳かき🤍手前から耳奥までゴリゴリ耳掃除。作業/睡眠導入/Ear Cleaning/Whispering【アルカナ・グリミィベア/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 405,
+   "view_count": 2579
   }
  ],
  "members_only_content": [
@@ -455,7 +445,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 172,
+   "like_count": 173,
    "view_count": null
   }
  ],
@@ -651,10 +641,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 13,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 940,
    "members_confirmed": 501,
    "member_classes": {

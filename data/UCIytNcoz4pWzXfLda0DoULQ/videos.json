@@ -1559,8 +1559,8 @@
    "checked_at": "2026-11-14 05:21",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797279644.4036238,
-   "likes_checked_at": "2026-12-15 05:20"
+   "likes_checked_ts": 1797350673.5504594,
+   "likes_checked_at": "2026-12-16 01:04"
   },
   "MiJKgjViHTE": {
    "id": "MiJKgjViHTE",
@@ -1777,8 +1777,8 @@
    "checked_at": "2026-11-26 05:21",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797279644.4036238,
-   "likes_checked_at": "2026-12-15 05:20"
+   "likes_checked_ts": 1797350673.5504594,
+   "likes_checked_at": "2026-12-16 01:04"
   },
   "vKAOf5ZBCjQ": {
    "id": "vKAOf5ZBCjQ",
@@ -2078,19 +2078,23 @@
   "-1Y9Ms68pHs": {
    "id": "-1Y9Ms68pHs",
    "title": "ARK最新マップ「ドラゴントピア」を最速でガチ勢のみんなと遊ぶぞ！！『 ARK: Survival Ascended 』＃4【 エビオ/にじさんじ 】",
-   "kind": "live",
+   "kind": "video",
    "start_ts": 1797001200.0,
    "start_jst": "2026-12-12 00:00",
-   "duration_sec": 15203,
-   "view_count": 110416,
-   "like_count": 1234,
-   "live_status": "post_live",
+   "duration_sec": null,
+   "view_count": 111431,
+   "like_count": 1243,
+   "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-15 05:20",
+   "checked_at": "2026-12-16 01:08",
+   "info_limited": true,
    "seen_live_at": "2026-12-13 05:22",
    "was_public_when_live": true,
-   "status": "processing"
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "live",
+   "status": "error",
+   "failed_since_ts": 1797350673.5504594
   },
   "mZ1j_TiJ2lg": {
    "id": "mZ1j_TiJ2lg",
@@ -2114,19 +2118,36 @@
   "VJwvbZaxQhU": {
    "id": "VJwvbZaxQhU",
    "title": "あの日を乗り越えてギャングになる覚悟が決まる日！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797239296.325012,
+   "start_jst": "2026-12-14 18:08",
+   "duration_sec": 32184,
+   "view_count": 633969,
+   "like_count": 5315,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:04",
+   "info_limited": true,
    "seen_live_at": "2026-12-14 18:59",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279644.4036238
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "I2JYdDsDKqk": {
+   "id": "I2JYdDsDKqk",
+   "title": "今日この街のギャングが決まる！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-16 01:04",
+   "was_public_when_live": true
   }
  },
  "channel": "エクス・アルビオ -Ex Albio-",
  "channel_id": "UCIytNcoz4pWzXfLda0DoULQ",
  "handle": "@ExAlbio",
  "subscribers": 597000,
- "fetched_at": "2026-12-15 05:20",
- "fetched_at_ts": 1797279644.4036238,
- "checked_from": "2026-12-08 05:20",
+ "fetched_at": "2026-12-16 01:04",
+ "fetched_at_ts": 1797350673.5504594,
+ "checked_from": "2026-12-09 01:04",
  "initial_fetch_done": true
 }

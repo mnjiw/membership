@@ -778,8 +778,8 @@
    "checked_at": "2026-11-24 05:30",
    "members_level": "수하쿠아(Suhaqua)",
    "status": "members_only",
-   "likes_checked_ts": 1797279779.691868,
-   "likes_checked_at": "2026-12-15 05:22"
+   "likes_checked_ts": 1797351266.8165898,
+   "likes_checked_at": "2026-12-16 01:14"
   },
   "4cJyEYSIxPA": {
    "id": "4cJyEYSIxPA",
@@ -901,19 +901,36 @@
   "lJKfoxI6Guo": {
    "id": "lJKfoxI6Guo",
    "title": "🌊【#vcrstory】白衣のメカニックさん・DAY2【NIJISANJI】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797238869.0907378,
+   "start_jst": "2026-12-14 18:01",
+   "duration_sec": 31146,
+   "view_count": 12302,
+   "like_count": 347,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:14",
+   "info_limited": true,
    "seen_live_at": "2026-12-14 19:00",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279779.691868
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "VLAfQheyvTM": {
+   "id": "VLAfQheyvTM",
+   "title": "🌊【#vcrstory】ギャングの担当メカニックになりたい・DAY3【NIJISANJI】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-16 01:14",
+   "was_public_when_live": true
   }
  },
  "channel": "Suha Channel 【NIJISANJI】",
  "channel_id": "UCUtKkGKef8BYMs3h-3zQm9A",
  "handle": "@MinSuha",
  "subscribers": 186000,
- "fetched_at": "2026-12-15 05:22",
- "fetched_at_ts": 1797279779.691868,
- "checked_from": "2026-12-08 05:22",
+ "fetched_at": "2026-12-16 01:14",
+ "fetched_at_ts": 1797351266.8165898,
+ "checked_from": "2026-12-09 01:14",
  "initial_fetch_done": true
 }

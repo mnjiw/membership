@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
- "streams_analyzed": 11,
- "streams_missed": 1,
- "unique_chatters": 1157,
- "members_confirmed": 109,
+ "streams_analyzed": 13,
+ "streams_missed": 0,
+ "unique_chatters": 1202,
+ "members_confirmed": 124,
  "member_classes": {
-  "unknown": 106,
-  "known": 3
+  "unknown": 110,
+  "known": 4,
+  "gift": 10
  },
- "long_term_members": 85,
+ "long_term_members": 88,
  "badges": [
   {
    "months": 0,
-   "members": 6
+   "members": 18
   },
   {
    "months": 1,
@@ -32,25 +33,25 @@
   },
   {
    "months": 12,
-   "members": 19
+   "members": 20
   },
   {
    "months": 24,
-   "members": 66
+   "members": 68
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "スサノオ",
    "price": 290,
    "confirmed_members": 1,
-   "estimated_members": 36.3
+   "estimated_members": 28.5
   },
   {
    "tier": "ツクヨミ",
@@ -61,22 +62,22 @@
   {
    "tier": "ワダツミ",
    "price": 490,
-   "confirmed_members": 1,
-   "estimated_members": 36.3
+   "confirmed_members": 2,
+   "estimated_members": 57.0
   },
   {
    "tier": "アマテラス",
    "price": 690,
    "confirmed_members": 1,
-   "estimated_members": 36.3
+   "estimated_members": 28.5
   }
  ],
  "revenue": {
-  "monthly_low": 20497,
-  "monthly_est": 33988,
-  "gift_once": 0
+  "monthly_low": 21547,
+  "monthly_est": 35547,
+  "gift_once": 1845
  },
- "avg_member_chatters": 42.5,
+ "avg_member_chatters": 41.9,
  "partial": true,
  "finalized": false
 }

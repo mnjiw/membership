@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 2,
- "unique_chatters": 586,
- "members_confirmed": 263,
+ "unique_chatters": 721,
+ "members_confirmed": 359,
  "member_classes": {
-  "unknown": 241,
-  "known": 22
+  "unknown": 317,
+  "known": 24,
+  "gift": 18
  },
- "long_term_members": 246,
+ "long_term_members": 320,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 19
   },
   {
    "months": 1,
@@ -24,47 +25,47 @@
   },
   {
    "months": 2,
-   "members": 4
+   "members": 7
   },
   {
    "months": 6,
-   "members": 10
+   "members": 12
   },
   {
    "months": 12,
-   "members": 39
+   "members": 52
   },
   {
    "months": 24,
-   "members": 207
+   "members": 268
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 3,
-  "gifted_total": 0
+  "gifted_total": 20
  },
  "tiers": [
   {
    "tier": "崇拝",
    "price": 490,
-   "confirmed_members": 18,
-   "estimated_members": 215.2
+   "confirmed_members": 19,
+   "estimated_members": 270.0
   },
   {
    "tier": "アイスつき崇拝",
    "price": 990,
-   "confirmed_members": 4,
-   "estimated_members": 47.8
+   "confirmed_members": 5,
+   "estimated_members": 71.0
   }
  ],
  "revenue": {
-  "monthly_low": 83281,
-  "monthly_est": 97223,
-  "gift_once": 0
+  "monthly_low": 107921,
+  "monthly_est": 128934,
+  "gift_once": 6236
  },
- "avg_member_chatters": 117.8,
+ "avg_member_chatters": 143.2,
  "partial": true,
  "finalized": false
 }

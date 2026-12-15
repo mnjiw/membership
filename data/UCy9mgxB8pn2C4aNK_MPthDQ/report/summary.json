@@ -3,27 +3,27 @@
  "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
  "handle": "@SuzunaTsuzuri",
  "subscribers": 395000,
- "fetched_at": "2026-12-15 06:25",
- "generated_at": "2026-12-15 06:25",
+ "fetched_at": "2026-12-16 01:35",
+ "generated_at": "2026-12-16 01:35",
  "period": {
-  "from": "2026-11-15 06:25",
-  "to": "2026-12-15 06:25",
+  "from": "2026-11-16 01:35",
+  "to": "2026-12-16 01:35",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 3,
- "unique_chatters": 11985,
- "members_confirmed": 3613,
+ "streams_analyzed": 17,
+ "streams_missed": 4,
+ "unique_chatters": 11666,
+ "members_confirmed": 3567,
  "member_classes": {
-  "unknown": 2038,
-  "known": 1427,
+  "known": 1405,
+  "unknown": 2014,
   "gift": 148
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 969
+   "members": 923
   },
   {
    "months": 1,
@@ -32,7 +32,7 @@
   }
  ],
  "events": {
-  "new_members": 177,
+  "new_members": 164,
   "rejoins": 0,
   "milestones": 210,
   "gift_purchases": 26,
@@ -45,21 +45,21 @@
    "tier": "つづり郵便局",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1427,
+   "confirmed_members": 1405,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2038.0,
-   "estimated_members": 3465.0,
-   "monthly_net_confirmed": 444965,
-   "monthly_net_estimated": 1080450
+   "allocated_unknown": 2014.0,
+   "estimated_members": 3419.0,
+   "monthly_net_confirmed": 438105,
+   "monthly_net_estimated": 1066106
   }
  ],
  "revenue": {
-  "monthly_low": 1080450,
-  "monthly_est": 1080450,
+  "monthly_low": 1066106,
+  "monthly_est": 1066106,
   "gift_once": 55815,
-  "total_low": 1136265,
-  "total_est": 1136265,
-  "paying_members": 3465,
+  "total_low": 1121922,
+  "total_est": 1121922,
+  "paying_members": 3419,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "31Tfc9rz8mQ",
-   "start": "2026-11-15 22:14",
-   "title": "【時のオカリナ  リメイク】#ゼルダの伝説　#５  ストーリー進めるぞ！！！【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-   "kind": "配信",
-   "chatters": 1990,
-   "member_chatters": 987,
-   "new_members": 13,
-   "gifted_total": 0
-  },
   {
    "video_id": "bQh2bdQkd5c",
    "start": "2026-11-16 22:01",
@@ -283,7 +273,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つづり郵便局",
-   "like_count": 1581,
+   "like_count": 1582,
+   "view_count": null
+  },
+  {
+   "video_id": "YS_Jxm7FImw",
+   "start": "2026-12-15 21:59",
+   "title": "【雑談】みんなに相談させて!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "つづり郵便局",
+   "like_count": 1498,
    "view_count": null
   }
  ],
@@ -305,7 +307,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つづり郵便局",
-   "like_count": 1581,
+   "like_count": 1582,
+   "view_count": null
+  },
+  {
+   "video_id": "YS_Jxm7FImw",
+   "start": "2026-12-15 21:59",
+   "title": "【雑談】みんなに相談させて!!【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "つづり郵便局",
+   "like_count": 1498,
    "view_count": null
   }
  ],
@@ -436,10 +448,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 8,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 7674,
    "members_confirmed": 2600,
    "member_classes": {

@@ -2317,19 +2317,36 @@
   "U8NPJZ4Xhm0": {
    "id": "U8NPJZ4Xhm0",
    "title": "【VCR STORY】初雪【小柳ロウ/にじさんじ】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797239146.722161,
+   "start_jst": "2026-12-14 18:05",
+   "duration_sec": 32137,
+   "view_count": 344925,
+   "like_count": 5223,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:17",
+   "info_limited": true,
    "seen_live_at": "2026-12-14 19:01",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279839.0689042
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "_2G-XjH3GLU": {
+   "id": "_2G-XjH3GLU",
+   "title": "【VCR STORY】吹雪【小柳ロウ/にじさんじ】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-16 01:17",
+   "was_public_when_live": true
   }
  },
  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
  "handle": "@KoyanagiRou",
  "subscribers": 511000,
- "fetched_at": "2026-12-15 05:23",
- "fetched_at_ts": 1797279839.0689042,
- "checked_from": "2026-12-08 05:23",
+ "fetched_at": "2026-12-16 01:17",
+ "fetched_at_ts": 1797351451.0647876,
+ "checked_from": "2026-12-09 01:17",
  "initial_fetch_done": true
 }

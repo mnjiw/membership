@@ -3,27 +3,27 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-15 05:23",
- "generated_at": "2026-12-15 05:23",
+ "fetched_at": "2026-12-16 01:14",
+ "generated_at": "2026-12-16 01:14",
  "period": {
-  "from": "2026-11-15 05:23",
-  "to": "2026-12-15 05:23",
+  "from": "2026-11-16 01:14",
+  "to": "2026-12-16 01:14",
   "days": 30
  },
  "streams_analyzed": 12,
- "streams_missed": 0,
- "unique_chatters": 2920,
- "members_confirmed": 105,
+ "streams_missed": 1,
+ "unique_chatters": 2917,
+ "members_confirmed": 109,
  "member_classes": {
-  "unknown": 69,
+  "unknown": 68,
   "known": 30,
-  "gift": 6
+  "gift": 11
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 38
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 14
+   "members": 13
   },
   {
    "months": 60,
@@ -55,9 +55,9 @@
   "new_members": 10,
   "rejoins": 4,
   "milestones": 10,
-  "gift_purchases": 2,
-  "gifted_total": 6,
-  "gift_redemptions": 6
+  "gift_purchases": 3,
+  "gifted_total": 11,
+  "gift_redemptions": 11
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 19,
    "share_of_confirmed_pct": 63.3,
-   "allocated_unknown": 43.7,
-   "estimated_members": 62.7,
+   "allocated_unknown": 43.1,
+   "estimated_members": 62.1,
    "monthly_net_confirmed": 5925,
-   "monthly_net_estimated": 19551
+   "monthly_net_estimated": 19354
   },
   {
    "tier": "🅑🅘🅖宇宙アイドル応援パック",
@@ -78,19 +78,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 36.7,
-   "allocated_unknown": 25.3,
-   "estimated_members": 36.3,
+   "allocated_unknown": 24.9,
+   "estimated_members": 35.9,
    "monthly_net_confirmed": 4830,
-   "monthly_net_estimated": 15939
+   "monthly_net_estimated": 15778
   }
  ],
  "revenue": {
-  "monthly_low": 32270,
-  "monthly_est": 35490,
-  "gift_once": 1871,
-  "total_low": 34141,
-  "total_est": 37361,
-  "paying_members": 99,
+  "monthly_low": 31958,
+  "monthly_est": 35132,
+  "gift_once": 3430,
+  "total_low": 35388,
+  "total_est": 38562,
+  "paying_members": 98,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "t4Q8XJqFm6E",
-   "start": "2026-11-15 19:04",
-   "title": "【Human Fall Flat】チョア氏～  2次会 🥳  [にじさんじ/イロハ]",
-   "kind": "配信",
-   "chatters": 121,
-   "member_chatters": 29,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "t9OAtVJhXkw",
    "start": "2026-11-17 19:48",
@@ -218,9 +208,32 @@
    "member_chatters": 14,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "TK8eVhqYykU",
+   "start": "2026-12-14 23:05",
+   "title": "⧛ Potato Please  ⧚  ジャガイモ vs 宇宙アイドる〖 にじさんじ / イロハ 〗",
+   "kind": "配信",
+   "chatters": 51,
+   "member_chatters": 19,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Jvm_kOdjhMY",
+   "start": "2026-12-15 00:00",
+   "title": "⧛ VCR STORY  ⧚  冬の町に行ってみよ〖 にじさんじ / イロハ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 794,
+   "view_count": 16360
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -443,22 +456,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
-   "streams_analyzed": 5,
-   "streams_missed": 0,
-   "unique_chatters": 263,
-   "members_confirmed": 56,
+   "streams_analyzed": 6,
+   "streams_missed": 1,
+   "unique_chatters": 282,
+   "members_confirmed": 63,
    "member_classes": {
-    "unknown": 35,
-    "known": 16,
-    "gift": 5
+    "unknown": 36,
+    "known": 17,
+    "gift": 10
    },
-   "long_term_members": 32,
+   "long_term_members": 33,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 19
     },
     {
      "months": 1,
@@ -474,7 +487,7 @@
     },
     {
      "months": 36,
-     "members": 8
+     "members": 9
     },
     {
      "months": 60,
@@ -485,28 +498,28 @@
     "new_members": 2,
     "rejoins": 1,
     "milestones": 4,
-    "gifted_total": 5
+    "gifted_total": 10
    },
    "tiers": [
     {
      "tier": "宇宙アイドル応援パック",
      "price": 490,
-     "confirmed_members": 9,
-     "estimated_members": 28.7
+     "confirmed_members": 10,
+     "estimated_members": 31.2
     },
     {
      "tier": "🅑🅘🅖宇宙アイドル応援パック",
      "price": 690,
      "confirmed_members": 7,
-     "estimated_members": 22.3
+     "estimated_members": 21.8
     }
    ],
    "revenue": {
-    "monthly_low": 16794,
-    "monthly_est": 18742,
-    "gift_once": 1559
+    "monthly_low": 17417,
+    "monthly_est": 19304,
+    "gift_once": 3118
    },
-   "avg_member_chatters": 23,
+   "avg_member_chatters": 22.3,
    "partial": true,
    "finalized": false
   }

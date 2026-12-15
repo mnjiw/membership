@@ -1288,15 +1288,15 @@
    "start_jst": "2026-11-30 12:44",
    "duration_sec": 6138,
    "view_count": null,
-   "like_count": 849,
+   "like_count": 850,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-01 05:26",
    "members_level": "仲磨強化プログラム🤝",
    "status": "members_only",
-   "likes_checked_ts": 1797279824.0224934,
-   "likes_checked_at": "2026-12-15 05:23"
+   "likes_checked_ts": 1797351369.7700338,
+   "likes_checked_at": "2026-12-16 01:16"
   },
   "lLggTjnRo8c": {
    "id": "lLggTjnRo8c",
@@ -1471,17 +1471,27 @@
   "CgYcURPhnTw": {
    "id": "CgYcURPhnTw",
    "title": "【RATSHAKER™】Grab the Rat! Shake it!!!【NIJISANJI / Saiki Ittetsu】",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797279824.0224934
+   "kind": "live",
+   "start_ts": 1797247762.614312,
+   "start_jst": "2026-12-14 20:29",
+   "duration_sec": 3977,
+   "view_count": 32531,
+   "like_count": 1509,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-16 01:16",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
  "channel_id": "UCy8P3o5XlMpJGQY4WugzdNA",
  "handle": "@SaikiIttetsu",
  "subscribers": 418000,
- "fetched_at": "2026-12-15 05:23",
- "fetched_at_ts": 1797279824.0224934,
- "checked_from": "2026-12-08 05:23",
+ "fetched_at": "2026-12-16 01:16",
+ "fetched_at_ts": 1797351369.7700338,
+ "checked_from": "2026-12-09 01:16",
  "initial_fetch_done": true
 }

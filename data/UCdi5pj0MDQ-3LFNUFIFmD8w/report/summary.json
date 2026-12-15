@@ -3,16 +3,16 @@
  "channel_id": "UCdi5pj0MDQ-3LFNUFIFmD8w",
  "handle": "@urutoragaru0831",
  "subscribers": 102000,
- "fetched_at": "2026-12-15 06:31",
- "generated_at": "2026-12-15 06:31",
+ "fetched_at": "2026-12-16 01:40",
+ "generated_at": "2026-12-16 01:40",
  "period": {
-  "from": "2026-11-15 06:31",
-  "to": "2026-12-15 06:31",
+  "from": "2026-11-16 01:40",
+  "to": "2026-12-16 01:40",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 0,
- "unique_chatters": 791,
+ "streams_analyzed": 19,
+ "streams_missed": 1,
+ "unique_chatters": 766,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -28,16 +28,6 @@
  "tiers": [],
  "revenue": null,
  "streams": [
-  {
-   "video_id": "hkUYzdjeEsM",
-   "start": "2026-11-15 14:00",
-   "title": "【 トルネコの大冒険 】完全初見でトルネコやるトラァァァァ！！※ネタバレ注意　#3【 うる虎がーる / あおぎり高校 】",
-   "kind": "配信",
-   "chatters": 137,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "xDItTAlCLdE",
    "start": "2026-11-16 21:01",
@@ -229,7 +219,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "dPag9U-omUY",
+   "start": "2026-12-15 00:00",
+   "title": "あおぎりメンバーから依頼をもらってサムネ練習する企画第二弾！！【 うる虎がーる / あおぎり高校】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 498,
+   "view_count": 12649
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -314,10 +317,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-15"
+    "to": "2026-12-16"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 323,
    "members_confirmed": 0,
    "member_classes": {},
