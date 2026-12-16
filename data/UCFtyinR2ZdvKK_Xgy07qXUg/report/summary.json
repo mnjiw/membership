@@ -3,20 +3,20 @@
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 316000,
- "fetched_at": "2026-12-16 05:28",
- "generated_at": "2026-12-16 05:29",
+ "fetched_at": "2026-12-17 05:32",
+ "generated_at": "2026-12-17 05:33",
  "period": {
-  "from": "2026-11-16 05:28",
-  "to": "2026-12-16 05:28",
+  "from": "2026-11-17 05:32",
+  "to": "2026-12-17 05:32",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 0,
- "unique_chatters": 2295,
- "members_confirmed": 968,
+ "unique_chatters": 2301,
+ "members_confirmed": 963,
  "member_classes": {
-  "known": 72,
-  "unknown": 882,
+  "unknown": 876,
+  "known": 73,
   "gift": 14
  },
  "badges": [
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 41
+   "members": 40
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 107
+   "members": 109
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 501
+   "members": 495
   }
  ],
  "events": {
@@ -60,21 +60,21 @@
    "tier": "魔道の入門書",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 72,
+   "confirmed_members": 73,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 882.0,
-   "estimated_members": 954.0,
-   "monthly_net_confirmed": 22451,
-   "monthly_net_estimated": 297475
+   "allocated_unknown": 876.0,
+   "estimated_members": 949.0,
+   "monthly_net_confirmed": 22763,
+   "monthly_net_estimated": 295915
   }
  ],
  "revenue": {
-  "monthly_low": 297475,
-  "monthly_est": 297475,
+  "monthly_low": 295915,
+  "monthly_est": 295915,
   "gift_once": 4677,
-  "total_low": 302152,
-  "total_est": 302152,
-  "paying_members": 954,
+  "total_low": 300593,
+  "total_est": 300593,
+  "paying_members": 949,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "GPSdVtYyysk",
-   "start": "2026-11-16 20:59",
-   "title": "【#まいにちにじまつ毛】まつ毛美容、学びます。【にじさんじ/ミラン・ケストレル】",
-   "kind": "配信",
-   "chatters": 310,
-   "member_chatters": 249,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "OQQnbRwzec8",
    "start": "2026-11-18 20:59",
@@ -372,6 +362,16 @@
    "member_chatters": 324,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "XgVPiRK_00M",
+   "start": "2026-12-16 20:07",
+   "title": "【VCR STORY｜DAY4】不動産、おそらく最終日。　ありがとう、みんな。【 にじさんじ / ミラン・ケストレル】",
+   "kind": "配信",
+   "chatters": 437,
+   "member_chatters": 309,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -567,18 +567,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 1618,
-   "members_confirmed": 756,
+   "unique_chatters": 1661,
+   "members_confirmed": 769,
    "member_classes": {
-    "unknown": 701,
-    "known": 51,
+    "unknown": 713,
+    "known": 52,
     "gift": 4
    },
-   "long_term_members": 392,
+   "long_term_members": 401,
    "badges": [
     {
      "months": 0,
@@ -586,19 +586,19 @@
     },
     {
      "months": 1,
-     "members": 29
+     "members": 30
     },
     {
      "months": 2,
-     "members": 87
+     "members": 89
     },
     {
      "months": 6,
-     "members": 205
+     "members": 206
     },
     {
      "months": 12,
-     "members": 392
+     "members": 401
     }
    ],
    "events": {
@@ -611,16 +611,16 @@
     {
      "tier": "魔道の入門書",
      "price": 490,
-     "confirmed_members": 51,
-     "estimated_members": 752.0
+     "confirmed_members": 52,
+     "estimated_members": 765.0
     }
    ],
    "revenue": {
-    "monthly_low": 234487,
-    "monthly_est": 234487,
+    "monthly_low": 238541,
+    "monthly_est": 238541,
     "gift_once": 1559
    },
-   "avg_member_chatters": 267.1,
+   "avg_member_chatters": 269.9,
    "partial": true,
    "finalized": false
   }

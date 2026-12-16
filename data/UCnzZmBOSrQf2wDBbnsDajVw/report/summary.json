@@ -3,15 +3,15 @@
  "channel_id": "UCnzZmBOSrQf2wDBbnsDajVw",
  "handle": "@OhJiyu",
  "subscribers": 61200,
- "fetched_at": "2026-12-16 01:14",
- "generated_at": "2026-12-16 01:15",
+ "fetched_at": "2026-12-17 05:29",
+ "generated_at": "2026-12-17 05:30",
  "period": {
-  "from": "2026-11-16 01:14",
-  "to": "2026-12-16 01:14",
+  "from": "2026-11-17 05:29",
+  "to": "2026-12-17 05:29",
   "days": 30
  },
  "streams_analyzed": 10,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 126,
  "members_confirmed": 38,
  "member_classes": {
@@ -184,7 +184,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "7ws_5sMvyTk",
+   "start": "2026-12-16 00:00",
+   "title": "【 #にじクラおにごっこ 】全てから全力で逃げる！！！ 【にじさんじ／ジユ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": null,
+   "view_count": 1448
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -381,10 +394,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
    "streams_analyzed": 2,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 69,
    "members_confirmed": 26,
    "member_classes": {

@@ -3,52 +3,52 @@
  "channel_id": "UCv1fFr156jc65EMiLbaLImw",
  "handle": "@KenmochiToya",
  "subscribers": 1260000,
- "fetched_at": "2026-12-16 01:01",
- "generated_at": "2026-12-16 01:01",
+ "fetched_at": "2026-12-17 05:18",
+ "generated_at": "2026-12-17 05:18",
  "period": {
-  "from": "2026-11-16 01:01",
-  "to": "2026-12-16 01:01",
+  "from": "2026-11-17 05:18",
+  "to": "2026-12-17 05:18",
   "days": 30
  },
- "streams_analyzed": 6,
- "streams_missed": 0,
- "unique_chatters": 8974,
- "members_confirmed": 3108,
+ "streams_analyzed": 5,
+ "streams_missed": 1,
+ "unique_chatters": 7508,
+ "members_confirmed": 2729,
  "member_classes": {
-  "unknown": 3042,
-  "known": 60,
+  "unknown": 2670,
+  "known": 53,
   "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 142
+   "members": 121
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 80
+   "members": 71
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 254
+   "members": 204
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 398
+   "members": 358
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2234
+   "members": 1975
   }
  ],
  "events": {
-  "new_members": 12,
-  "rejoins": 4,
+  "new_members": 7,
+  "rejoins": 2,
   "milestones": 0,
   "gift_purchases": 2,
   "gifted_total": 6,
@@ -60,21 +60,21 @@
    "tier": "虚空教",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 60,
+   "confirmed_members": 53,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3042.0,
-   "estimated_members": 3102.0,
-   "monthly_net_confirmed": 18709,
-   "monthly_net_estimated": 967260
+   "allocated_unknown": 2670.0,
+   "estimated_members": 2723.0,
+   "monthly_net_confirmed": 16526,
+   "monthly_net_estimated": 849081
   }
  ],
  "revenue": {
-  "monthly_low": 967260,
-  "monthly_est": 967260,
+  "monthly_low": 849081,
+  "monthly_est": 849081,
   "gift_once": 1871,
-  "total_low": 969131,
-  "total_est": 969131,
-  "paying_members": 3102,
+  "total_low": 850952,
+  "total_est": 850952,
+  "paying_members": 2723,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "o0ISYxRr6Zc",
-   "start": "2026-11-17 00:04",
-   "title": "こんにちは【剣持刀也】",
-   "kind": "配信",
-   "chatters": 3853,
-   "member_chatters": 1742,
-   "new_members": 5,
-   "gifted_total": 0
-  },
   {
    "video_id": "oipeYI02Ut0",
    "start": "2026-11-26 00:00",
@@ -144,7 +134,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "uHQyQs0F5bs",
+   "start": "2026-12-16 00:00",
+   "title": "剣持刀也です【剣持刀也】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 6052,
+   "view_count": 148888
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -336,10 +339,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5947,
    "members_confirmed": 2285,
    "member_classes": {

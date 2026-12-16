@@ -3,19 +3,19 @@
  "channel_id": "UCy8P3o5XlMpJGQY4WugzdNA",
  "handle": "@SaikiIttetsu",
  "subscribers": 418000,
- "fetched_at": "2026-12-16 01:16",
- "generated_at": "2026-12-16 01:17",
+ "fetched_at": "2026-12-17 05:30",
+ "generated_at": "2026-12-17 05:31",
  "period": {
-  "from": "2026-11-16 01:16",
-  "to": "2026-12-16 01:16",
+  "from": "2026-11-17 05:30",
+  "to": "2026-12-17 05:30",
   "days": 30
  },
- "streams_analyzed": 21,
+ "streams_analyzed": 22,
  "streams_missed": 1,
- "unique_chatters": 7010,
- "members_confirmed": 2874,
+ "unique_chatters": 7055,
+ "members_confirmed": 2887,
  "member_classes": {
-  "unknown": 2713,
+  "unknown": 2726,
   "known": 132,
   "gift": 29
  },
@@ -23,32 +23,32 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 168
+   "members": 169
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 110
+   "members": 109
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 296
+   "members": 298
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 394
+   "members": 395
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 999
+   "members": 1007
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 907
+   "members": 909
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 132,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2713.0,
-   "estimated_members": 2845.0,
+   "allocated_unknown": 2726.0,
+   "estimated_members": 2858.0,
    "monthly_net_confirmed": 41160,
-   "monthly_net_estimated": 887123
+   "monthly_net_estimated": 891176
   }
  ],
  "revenue": {
-  "monthly_low": 887123,
-  "monthly_est": 887123,
+  "monthly_low": 891176,
+  "monthly_est": 891176,
   "gift_once": 10914,
-  "total_low": 898036,
-  "total_est": 898036,
-  "paying_members": 2845,
+  "total_low": 902090,
+  "total_est": 902090,
+  "paying_members": 2858,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -295,6 +295,16 @@
    "kind": "配信",
    "chatters": 781,
    "member_chatters": 633,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "dZOInZ12sIQ",
+   "start": "2026-12-16 21:59",
+   "title": "【#白銀の城  】謎のにおいがプンプンするぜ！【にじさんじ／佐伯イッテツ】",
+   "kind": "配信",
+   "chatters": 640,
+   "member_chatters": 524,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -528,42 +538,42 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 0,
-   "unique_chatters": 5895,
-   "members_confirmed": 2622,
+   "unique_chatters": 5950,
+   "members_confirmed": 2642,
    "member_classes": {
-    "unknown": 2490,
-    "known": 110,
+    "unknown": 2509,
+    "known": 111,
     "gift": 22
    },
-   "long_term_members": 1758,
+   "long_term_members": 1772,
    "badges": [
     {
      "months": 0,
-     "members": 138
+     "members": 140
     },
     {
      "months": 1,
-     "members": 96
+     "members": 95
     },
     {
      "months": 2,
-     "members": 266
+     "members": 269
     },
     {
      "months": 6,
-     "members": 364
+     "members": 366
     },
     {
      "months": 12,
-     "members": 915
+     "members": 925
     },
     {
      "months": 24,
-     "members": 843
+     "members": 847
     }
    ],
    "events": {
@@ -576,16 +586,16 @@
     {
      "tier": "仲磨強化プログラム🤝",
      "price": 490,
-     "confirmed_members": 110,
-     "estimated_members": 2600.0
+     "confirmed_members": 111,
+     "estimated_members": 2620.0
     }
    ],
    "revenue": {
-    "monthly_low": 810727,
-    "monthly_est": 810727,
+    "monthly_low": 816964,
+    "monthly_est": 816964,
     "gift_once": 8419
    },
-   "avg_member_chatters": 762.9,
+   "avg_member_chatters": 743,
    "partial": true,
    "finalized": false
   }

@@ -3,15 +3,15 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-16 18:51",
- "generated_at": "2026-12-16 18:51",
+ "fetched_at": "2026-12-17 05:29",
+ "generated_at": "2026-12-17 05:29",
  "period": {
-  "from": "2026-11-16 18:51",
-  "to": "2026-12-16 18:51",
+  "from": "2026-11-17 05:29",
+  "to": "2026-12-17 05:29",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2952,
  "members_confirmed": 110,
  "member_classes": {
@@ -230,7 +230,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "RINUBSjzlwc",
+   "start": "2026-12-16 00:00",
+   "title": "⧛ VCR STORY  ⧚  自由に動くよ～＃２〖 にじさんじ / イロハ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 534,
+   "view_count": 14432
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -453,10 +466,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
    "streams_analyzed": 7,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 345,
    "members_confirmed": 64,
    "member_classes": {
