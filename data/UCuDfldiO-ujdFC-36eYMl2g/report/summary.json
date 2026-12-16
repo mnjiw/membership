@@ -3,19 +3,19 @@
  "channel_id": "UCuDfldiO-ujdFC-36eYMl2g",
  "handle": "@Coco_Jester",
  "subscribers": 16900,
- "fetched_at": "2026-12-16 01:38",
- "generated_at": "2026-12-16 01:38",
+ "fetched_at": "2026-12-17 06:35",
+ "generated_at": "2026-12-17 06:35",
  "period": {
-  "from": "2026-11-16 01:38",
-  "to": "2026-12-16 01:38",
+  "from": "2026-11-17 06:35",
+  "to": "2026-12-17 06:35",
   "days": 30
  },
  "streams_analyzed": 22,
  "streams_missed": 3,
- "unique_chatters": 619,
- "members_confirmed": 166,
+ "unique_chatters": 612,
+ "members_confirmed": 164,
  "member_classes": {
-  "unknown": 108,
+  "unknown": 106,
   "known": 35,
   "gift": 23
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 121
+   "members": 120
   }
  ],
  "events": {
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 35,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 108.0,
-   "estimated_members": 143.0,
+   "allocated_unknown": 106.0,
+   "estimated_members": 141.0,
    "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 44590
+   "monthly_net_estimated": 43966
   }
  ],
  "revenue": {
-  "monthly_low": 44590,
-  "monthly_est": 44590,
+  "monthly_low": 43966,
+  "monthly_est": 43966,
   "gift_once": 7484,
-  "total_low": 52074,
-  "total_est": 52074,
-  "paying_members": 143,
+  "total_low": 51450,
+  "total_est": 51450,
+  "paying_members": 141,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4EFy9M0Kv4I",
-   "start": "2026-11-16 06:00",
-   "title": "ごきげんよう。とても良い朝ですわねっ ＃ここモニコ【ここ・じぇす汰 / ななしいんく】",
-   "kind": "配信",
-   "chatters": 86,
-   "member_chatters": 41,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Hc3wx7qeqLQ",
    "start": "2026-11-18 18:59",
@@ -292,6 +282,16 @@
    "member_chatters": 49,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "kZiNZ2oDGBo",
+   "start": "2026-12-16 20:00",
+   "title": "【escape the backrooms】この不思議な空間から逃げろ。【 アズリ / ここ・じぇす汰 / ななしいんく】",
+   "kind": "配信",
+   "chatters": 66,
+   "member_chatters": 33,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -328,7 +328,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "じぇす汰のおやつ",
-   "like_count": 47,
+   "like_count": 50,
    "view_count": null
   }
  ],
@@ -360,7 +360,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "じぇす汰のおやつ",
-   "like_count": 47,
+   "like_count": 50,
    "view_count": null
   }
  ],
@@ -520,11 +520,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 2,
-   "unique_chatters": 383,
+   "unique_chatters": 388,
    "members_confirmed": 129,
    "member_classes": {
     "known": 30,
@@ -565,7 +565,7 @@
     "monthly_est": 35235,
     "gift_once": 4989
    },
-   "avg_member_chatters": 50.1,
+   "avg_member_chatters": 48.5,
    "partial": true,
    "finalized": false
   }

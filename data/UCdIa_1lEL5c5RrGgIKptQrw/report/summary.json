@@ -3,15 +3,15 @@
  "channel_id": "UCdIa_1lEL5c5RrGgIKptQrw",
  "handle": "@LinonAmakomo",
  "subscribers": 89500,
- "fetched_at": "2026-12-16 19:01",
- "generated_at": "2026-12-16 19:01",
+ "fetched_at": "2026-12-17 06:41",
+ "generated_at": "2026-12-17 06:41",
  "period": {
-  "from": "2026-11-16 19:01",
-  "to": "2026-12-16 19:01",
+  "from": "2026-11-17 06:41",
+  "to": "2026-12-17 06:41",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 5,
+ "streams_missed": 4,
  "unique_chatters": 895,
  "members_confirmed": 295,
  "member_classes": {
@@ -252,18 +252,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "5_fWuA9LdfU",
-   "start": "2026-11-16 23:16",
-   "title": "【 メン限 】とっても賢い♡バイノーラル雑談【 天籠りのん/すぺしゃりて 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 185,
-   "view_count": null
-  },
-  {
    "video_id": "OD3m0G_42mE",
    "start": "2026-11-19 22:00",
    "title": "【 絶対遵守 】ルール違反は即死のデスゲーム！？【 天籠りのん/すぺしゃりて 】",
@@ -303,26 +291,16 @@
    "video_id": "WWKnYp1hYj8",
    "start": "2026-12-13 00:00",
    "title": "お話があります。今後の活動のこととかとか。【 天籠りのん/すぺしゃりて 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
+   "kind": "live",
+   "status": "no_chat",
+   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
    "members_only": false,
    "members_level": "",
-   "like_count": 1222,
-   "view_count": 29978
+   "like_count": 1231,
+   "view_count": 30338
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "5_fWuA9LdfU",
-   "start": "2026-11-16 23:16",
-   "title": "【 メン限 】とっても賢い♡バイノーラル雑談【 天籠りのん/すぺしゃりて 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 185,
-   "view_count": null
-  },
   {
    "video_id": "OD3m0G_42mE",
    "start": "2026-11-19 22:00",
@@ -548,7 +526,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
    "streams_analyzed": 5,
    "streams_missed": 3,

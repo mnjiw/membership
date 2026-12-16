@@ -3,15 +3,15 @@
  "channel_id": "UCEy9cYULQrC2cRlVqJPCcSw",
  "handle": "@minase9505",
  "subscribers": 180000,
- "fetched_at": "2026-12-16 06:24",
- "generated_at": "2026-12-16 06:24",
+ "fetched_at": "2026-12-17 06:41",
+ "generated_at": "2026-12-17 06:42",
  "period": {
-  "from": "2026-11-16 06:24",
-  "to": "2026-12-16 06:24",
+  "from": "2026-11-17 06:41",
+  "to": "2026-12-17 06:41",
   "days": 30
  },
  "streams_analyzed": 6,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 115,
  "members_confirmed": 52,
  "member_classes": {
@@ -143,7 +143,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "_709VY3W9JU",
+   "start": "2026-12-16 00:00",
+   "title": "【 RTA 】本気で600万本の干し草のなかから一本の針を探す￤Small All Needles％【 Find The Needle 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 135,
+   "view_count": 4610
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -334,10 +347,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-16"
+    "to": "2026-12-17"
    },
    "streams_analyzed": 3,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 88,
    "members_confirmed": 47,
    "member_classes": {
