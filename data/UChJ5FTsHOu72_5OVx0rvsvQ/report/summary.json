@@ -3,15 +3,15 @@
  "channel_id": "UChJ5FTsHOu72_5OVx0rvsvQ",
  "handle": "@UkiVioleta",
  "subscribers": 672000,
- "fetched_at": "2026-12-16 01:24",
- "generated_at": "2026-12-16 01:24",
+ "fetched_at": "2026-12-16 18:54",
+ "generated_at": "2026-12-16 18:54",
  "period": {
-  "from": "2026-11-16 01:24",
-  "to": "2026-12-16 01:24",
+  "from": "2026-11-16 18:54",
+  "to": "2026-12-16 18:54",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2182,
  "members_confirmed": 619,
  "member_classes": {
@@ -299,7 +299,20 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "lmcEC__Vm1k",
+   "start": "2026-12-16 00:00",
+   "title": "【DEADLOCK】wake up, deadlock, before I sleep, deadlock 👁️",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 524,
+   "view_count": 9780
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -531,7 +544,7 @@
     "to": "2026-12-16"
    },
    "streams_analyzed": 11,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1831,
    "members_confirmed": 534,
    "member_classes": {

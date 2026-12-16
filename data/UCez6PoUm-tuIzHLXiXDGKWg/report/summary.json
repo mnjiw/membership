@@ -3,19 +3,19 @@
  "channel_id": "UCez6PoUm-tuIzHLXiXDGKWg",
  "handle": "@PlaneiHoshikuzu",
  "subscribers": 37300,
- "fetched_at": "2026-12-16 06:23",
- "generated_at": "2026-12-16 06:23",
+ "fetched_at": "2026-12-16 19:01",
+ "generated_at": "2026-12-16 19:01",
  "period": {
-  "from": "2026-11-16 06:23",
-  "to": "2026-12-16 06:23",
+  "from": "2026-11-16 19:01",
+  "to": "2026-12-16 19:01",
   "days": 30
  },
- "streams_analyzed": 22,
- "streams_missed": 5,
- "unique_chatters": 759,
- "members_confirmed": 143,
+ "streams_analyzed": 23,
+ "streams_missed": 4,
+ "unique_chatters": 766,
+ "members_confirmed": 144,
  "member_classes": {
-  "unknown": 99,
+  "unknown": 100,
   "known": 33,
   "gift": 11
  },
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 19
   },
   {
    "months": 12,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 33,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 99.0,
-   "estimated_members": 132.0,
+   "allocated_unknown": 100.0,
+   "estimated_members": 133.0,
    "monthly_net_confirmed": 10290,
-   "monthly_net_estimated": 41160
+   "monthly_net_estimated": 41472
   }
  ],
  "revenue": {
-  "monthly_low": 41160,
-  "monthly_est": 41160,
+  "monthly_low": 41472,
+  "monthly_est": 41472,
   "gift_once": 3430,
-  "total_low": 44590,
-  "total_est": 44590,
-  "paying_members": 132,
+  "total_low": 44902,
+  "total_est": 44902,
+  "paying_members": 133,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -307,6 +307,16 @@
    "member_chatters": 42,
    "new_members": 0,
    "gifted_total": 9
+  },
+  {
+   "video_id": "xxjInBPRUVA",
+   "start": "2026-12-15 21:00",
+   "title": "【ポーカーチェイス】ドキドキ!?ななしいんくポカチェ交流会に参加しちゃうよ✨【星屑ぷらね/すぺしゃりて】#すぺしゃりて #ポーカーチェイス",
+   "kind": "配信",
+   "chatters": 47,
+   "member_chatters": 33,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -357,18 +367,6 @@
    "members_level": "",
    "like_count": 48,
    "view_count": null
-  },
-  {
-   "video_id": "xxjInBPRUVA",
-   "start": "2026-12-15 00:00",
-   "title": "【ポーカーチェイス】ドキドキ!?ななしいんくポカチェ交流会に参加しちゃうよ✨【星屑ぷらね/すぺしゃりて】#すぺしゃりて #ポーカーチェイス",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 215,
-   "view_count": 2977
   }
  ],
  "members_only_content": [
@@ -607,16 +605,16 @@
     "from": "2026-12-01",
     "to": "2026-12-16"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 3,
-   "unique_chatters": 368,
-   "members_confirmed": 98,
+   "streams_analyzed": 11,
+   "streams_missed": 2,
+   "unique_chatters": 376,
+   "members_confirmed": 100,
    "member_classes": {
-    "unknown": 57,
+    "unknown": 59,
     "known": 30,
     "gift": 11
    },
-   "long_term_members": 63,
+   "long_term_members": 64,
    "badges": [
     {
      "months": 0,
@@ -632,7 +630,7 @@
     },
     {
      "months": 6,
-     "members": 10
+     "members": 11
     },
     {
      "months": 12,
@@ -640,7 +638,7 @@
     },
     {
      "months": 24,
-     "members": 40
+     "members": 41
     }
    ],
    "events": {
@@ -654,15 +652,15 @@
      "tier": "ぷらねの侵略会議室",
      "price": 490,
      "confirmed_members": 30,
-     "estimated_members": 87.0
+     "estimated_members": 89.0
     }
    ],
    "revenue": {
-    "monthly_low": 27128,
-    "monthly_est": 27128,
+    "monthly_low": 27752,
+    "monthly_est": 27752,
     "gift_once": 3430
    },
-   "avg_member_chatters": 37.1,
+   "avg_member_chatters": 36.7,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCcswLVd6KGBf5mIdzeO83bA",
  "handle": "@HanakagoTsubasa",
  "subscribers": 137000,
- "fetched_at": "2026-12-16 05:29",
- "generated_at": "2026-12-16 05:29",
+ "fetched_at": "2026-12-16 18:53",
+ "generated_at": "2026-12-16 18:53",
  "period": {
-  "from": "2026-11-16 05:29",
-  "to": "2026-12-16 05:29",
+  "from": "2026-11-16 18:53",
+  "to": "2026-12-16 18:53",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 1,
- "unique_chatters": 1691,
+ "streams_analyzed": 24,
+ "streams_missed": 0,
+ "unique_chatters": 1694,
  "members_confirmed": 302,
  "member_classes": {
   "unknown": 261,
@@ -304,6 +304,16 @@
    "gifted_total": 0
   },
   {
+   "video_id": "1VLKprAmj4g",
+   "start": "2026-12-15 21:14",
+   "title": "【OUTLIER】私は嘘をつくタイプのNPCです。【花籠つばさ / にじさんじ】",
+   "kind": "配信",
+   "chatters": 93,
+   "member_chatters": 80,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
    "video_id": "MVafKMEoCfA",
    "start": "2026-12-15 23:41",
    "title": "【VCR STORY】#2 俺、仲間が欲しいよ…【花籠つばさ / にじさんじ】",
@@ -314,20 +324,7 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [
-  {
-   "video_id": "1VLKprAmj4g",
-   "start": "2026-12-15 00:00",
-   "title": "【OUTLIER】私は嘘をつくタイプのNPCです。【花籠つばさ / にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 298,
-   "view_count": 5457
-  }
- ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -518,16 +515,16 @@
     "from": "2026-12-01",
     "to": "2026-12-16"
    },
-   "streams_analyzed": 12,
-   "streams_missed": 1,
-   "unique_chatters": 947,
-   "members_confirmed": 252,
+   "streams_analyzed": 13,
+   "streams_missed": 0,
+   "unique_chatters": 953,
+   "members_confirmed": 253,
    "member_classes": {
-    "unknown": 219,
+    "unknown": 220,
     "known": 28,
     "gift": 5
    },
-   "long_term_members": 85,
+   "long_term_members": 86,
    "badges": [
     {
      "months": 0,
@@ -547,7 +544,7 @@
     },
     {
      "months": 12,
-     "members": 85
+     "members": 86
     }
    ],
    "events": {
@@ -561,15 +558,15 @@
      "tier": "翼推部 子つ葉班",
      "price": 490,
      "confirmed_members": 28,
-     "estimated_members": 247.0
+     "estimated_members": 248.0
     }
    ],
    "revenue": {
-    "monthly_low": 77019,
-    "monthly_est": 77019,
+    "monthly_low": 77331,
+    "monthly_est": 77331,
     "gift_once": 1559
    },
-   "avg_member_chatters": 87.8,
+   "avg_member_chatters": 87.2,
    "partial": true,
    "finalized": false
   }

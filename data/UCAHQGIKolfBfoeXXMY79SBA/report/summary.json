@@ -3,20 +3,20 @@
  "channel_id": "UCAHQGIKolfBfoeXXMY79SBA",
  "handle": "@ShironaShizuku",
  "subscribers": 152000,
- "fetched_at": "2026-12-16 01:42",
- "generated_at": "2026-12-16 01:42",
+ "fetched_at": "2026-12-16 19:01",
+ "generated_at": "2026-12-16 19:02",
  "period": {
-  "from": "2026-11-16 01:42",
-  "to": "2026-12-16 01:42",
+  "from": "2026-11-16 19:01",
+  "to": "2026-12-16 19:01",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 1453,
- "members_confirmed": 254,
+ "unique_chatters": 1497,
+ "members_confirmed": 256,
  "member_classes": {
-  "known": 107,
-  "unknown": 126,
+  "known": 108,
+  "unknown": 127,
   "gift": 21
  },
  "badges": [
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 57
+   "members": 58
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 69
+   "members": 70
   }
  ],
  "events": {
@@ -65,21 +65,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 107,
+   "confirmed_members": 108,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 126.0,
-   "estimated_members": 233.0,
-   "monthly_net_confirmed": 33365,
-   "monthly_net_estimated": 72654
+   "allocated_unknown": 127.0,
+   "estimated_members": 235.0,
+   "monthly_net_confirmed": 33676,
+   "monthly_net_estimated": 73277
   }
  ],
  "revenue": {
-  "monthly_low": 72654,
-  "monthly_est": 72654,
+  "monthly_low": 73277,
+  "monthly_est": 73277,
   "gift_once": 6548,
-  "total_low": 79202,
-  "total_est": 79202,
-  "paying_members": 233,
+  "total_low": 79825,
+  "total_est": 79825,
+  "paying_members": 235,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -285,6 +285,16 @@
    "kind": "配信",
    "chatters": 210,
    "member_chatters": 48,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "Yv89ENMejd8",
+   "start": "2026-12-16 10:00",
+   "title": "ありえすぎる時間からのTFT【白那しずく / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 175,
+   "member_chatters": 36,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -508,16 +518,16 @@
     "from": "2026-12-01",
     "to": "2026-12-16"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 1314,
-   "members_confirmed": 229,
+   "unique_chatters": 1360,
+   "members_confirmed": 232,
    "member_classes": {
-    "known": 99,
-    "unknown": 109,
+    "known": 100,
+    "unknown": 111,
     "gift": 21
    },
-   "long_term_members": 112,
+   "long_term_members": 115,
    "badges": [
     {
      "months": 0,
@@ -537,11 +547,11 @@
     },
     {
      "months": 12,
-     "members": 52
+     "members": 53
     },
     {
      "months": 24,
-     "members": 60
+     "members": 62
     }
    ],
    "events": {
@@ -554,16 +564,16 @@
     {
      "tier": "メンバーシップ",
      "price": 490,
-     "confirmed_members": 99,
-     "estimated_members": 208.0
+     "confirmed_members": 100,
+     "estimated_members": 211.0
     }
    ],
    "revenue": {
-    "monthly_low": 64858,
-    "monthly_est": 64858,
+    "monthly_low": 65794,
+    "monthly_est": 65794,
     "gift_once": 6548
    },
-   "avg_member_chatters": 56.2,
+   "avg_member_chatters": 54.9,
    "partial": true,
    "finalized": false
   }

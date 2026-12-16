@@ -3,16 +3,16 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-16 05:18",
- "generated_at": "2026-12-16 05:18",
+ "fetched_at": "2026-12-16 18:49",
+ "generated_at": "2026-12-16 18:49",
  "period": {
-  "from": "2026-11-16 05:18",
-  "to": "2026-12-16 05:18",
+  "from": "2026-11-16 18:49",
+  "to": "2026-12-16 18:49",
   "days": 30
  },
  "streams_analyzed": 33,
- "streams_missed": 8,
- "unique_chatters": 714,
+ "streams_missed": 7,
+ "unique_chatters": 716,
  "members_confirmed": 225,
  "member_classes": {
   "unknown": 177,
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3
+   "members": 2
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 9
+   "members": 10
   },
   {
    "months": 6,
@@ -63,7 +63,7 @@
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 14,
   "gift_purchases": 5,
   "gifted_total": 13,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Gvsp460CBrI",
-   "start": "2026-11-16 10:44",
-   "title": "超みじかめアプデスレスパ | Slay the Spire 2【静凛/にじさんじ】",
-   "kind": "配信",
-   "chatters": 83,
-   "member_chatters": 46,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "nLBoVuJjBvE",
    "start": "2026-11-16 19:55",
@@ -427,6 +417,16 @@
    "member_chatters": 69,
    "new_members": 0,
    "gifted_total": 2
+  },
+  {
+   "video_id": "qMey4_GAOiY",
+   "start": "2026-12-15 21:09",
+   "title": "POE2 05 | 1.0 正式リリースだ～～❗️| #pathofexile2【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 106,
+   "member_chatters": 63,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -513,18 +513,6 @@
    "members_level": "",
    "like_count": 59,
    "view_count": null
-  },
-  {
-   "video_id": "qMey4_GAOiY",
-   "start": "2026-12-15 00:00",
-   "title": "POE2 05 | 1.0 正式リリースだ～～❗️| #pathofexile2【静凛/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 515,
-   "view_count": 21800
   }
  ],
  "members_only_content": [
@@ -828,16 +816,16 @@
     "from": "2026-12-01",
     "to": "2026-12-16"
    },
-   "streams_analyzed": 12,
-   "streams_missed": 5,
-   "unique_chatters": 544,
-   "members_confirmed": 191,
+   "streams_analyzed": 13,
+   "streams_missed": 4,
+   "unique_chatters": 557,
+   "members_confirmed": 193,
    "member_classes": {
-    "unknown": 156,
-    "known": 32,
+    "unknown": 157,
+    "known": 33,
     "gift": 3
    },
-   "long_term_members": 165,
+   "long_term_members": 166,
    "badges": [
     {
      "months": 0,
@@ -849,7 +837,7 @@
     },
     {
      "months": 2,
-     "members": 5
+     "members": 6
     },
     {
      "months": 6,
@@ -869,12 +857,12 @@
     },
     {
      "months": 48,
-     "members": 122
+     "members": 123
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 1,
+    "rejoins": 2,
     "milestones": 10,
     "gifted_total": 3
    },
@@ -882,16 +870,16 @@
     {
      "tier": "しずりんのメンバーシップだよ！",
      "price": 490,
-     "confirmed_members": 32,
-     "estimated_members": 188.0
+     "confirmed_members": 33,
+     "estimated_members": 190.0
     }
    ],
    "revenue": {
-    "monthly_low": 58622,
-    "monthly_est": 58622,
+    "monthly_low": 59245,
+    "monthly_est": 59245,
     "gift_once": 935
    },
-   "avg_member_chatters": 74.8,
+   "avg_member_chatters": 73.8,
    "partial": true,
    "finalized": false
   }
