@@ -3,11 +3,11 @@
  "channel_id": "UCyVypf7vg9KqoDiXkDIvetg",
  "handle": "@mishiomolf",
  "subscribers": 49300,
- "fetched_at": "2026-12-17 11:25",
- "generated_at": "2026-12-17 11:25",
+ "fetched_at": "2026-12-18 06:27",
+ "generated_at": "2026-12-18 06:27",
  "period": {
-  "from": "2026-11-17 11:25",
-  "to": "2026-12-17 11:25",
+  "from": "2026-11-18 06:27",
+  "to": "2026-12-18 06:27",
   "days": 30
  },
  "streams_analyzed": 22,
@@ -344,18 +344,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Ttg-w23V608",
-   "start": "2026-11-17 23:00",
-   "title": "【メン限ASMR】あまあまに甘やかして看病してあげるASMR♡ 【海汐もるふ/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 117,
-   "view_count": null
-  },
-  {
    "video_id": "z5Ltj1dndcE",
    "start": "2026-11-29 23:02",
    "title": "【メン限ASMR】温泉旅行でぽかぽかにとろけちゃうASMR♡ 【海汐もるふ/Varium】",
@@ -402,19 +390,21 @@
    "members_level": "",
    "like_count": 398,
    "view_count": 5688
+  },
+  {
+   "video_id": "1pKtclbaQJ8",
+   "start": "2026-12-17 00:00",
+   "title": "【Minecraft】クリスマスマーケットのクッキー屋さん作り開始っ！【海汐もるふ/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 284,
+   "view_count": 4283
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "Ttg-w23V608",
-   "start": "2026-11-17 23:00",
-   "title": "【メン限ASMR】あまあまに甘やかして看病してあげるASMR♡ 【海汐もるふ/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 117,
-   "view_count": null
-  },
   {
    "video_id": "z5Ltj1dndcE",
    "start": "2026-11-29 23:02",
@@ -674,10 +664,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
    "streams_analyzed": 12,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 426,
    "members_confirmed": 329,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91200,
- "fetched_at": "2026-12-17 06:43",
- "generated_at": "2026-12-17 06:44",
+ "fetched_at": "2026-12-18 06:26",
+ "generated_at": "2026-12-18 06:27",
  "period": {
-  "from": "2026-11-17 06:43",
-  "to": "2026-12-17 06:43",
+  "from": "2026-11-18 06:26",
+  "to": "2026-12-18 06:26",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 1,
- "unique_chatters": 1115,
- "members_confirmed": 367,
+ "streams_analyzed": 19,
+ "streams_missed": 2,
+ "unique_chatters": 1091,
+ "members_confirmed": 363,
  "member_classes": {
-  "unknown": 216,
+  "unknown": 212,
   "known": 16,
   "gift": 135
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 109
+   "members": 108
   },
   {
    "months": 1,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 62
+   "members": 61
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 105
+   "members": 103
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 216.0,
-   "estimated_members": 232.0,
+   "allocated_unknown": 212.0,
+   "estimated_members": 228.0,
    "monthly_net_confirmed": 4989,
-   "monthly_net_estimated": 72342
+   "monthly_net_estimated": 71095
   },
   {
    "tier": "狛犬監獄（おりこう仔うめ)",
@@ -107,12 +107,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 72342,
-  "monthly_est": 72342,
+  "monthly_low": 71095,
+  "monthly_est": 71095,
   "gift_once": 42407,
-  "total_low": 114749,
-  "total_est": 114749,
-  "paying_members": 232,
+  "total_low": 113502,
+  "total_est": 113502,
+  "paying_members": 228,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "rsbI8Ct2qOk",
-   "start": "2026-11-17 22:02",
-   "title": "【ゆけむり温泉郷2】温泉屋さんはじめます、泊ってください。【狛犬うめ/Varium】",
-   "kind": "配信",
-   "chatters": 200,
-   "member_chatters": 92,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "QJ7q7vxl6JI",
    "start": "2026-11-19 21:02",
@@ -334,6 +324,18 @@
    "members_level": "狛犬監獄（仔うめ)",
    "like_count": 70,
    "view_count": null
+  },
+  {
+   "video_id": "cs-o6LDIKG8",
+   "start": "2026-12-17 00:00",
+   "title": "【メン限】黒3Dio┆メンバーシップ限定🌸ASMR配信【狛犬うめ/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 136,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -345,6 +347,16 @@
    "status": "members_only",
    "members_level": "狛犬監獄（仔うめ)",
    "like_count": 70,
+   "view_count": null
+  },
+  {
+   "video_id": "cs-o6LDIKG8",
+   "start": "2026-12-17 00:00",
+   "title": "【メン限】黒3Dio┆メンバーシップ限定🌸ASMR配信【狛犬うめ/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 136,
    "view_count": null
   }
  ],
@@ -521,10 +533,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 525,
    "members_confirmed": 204,
    "member_classes": {

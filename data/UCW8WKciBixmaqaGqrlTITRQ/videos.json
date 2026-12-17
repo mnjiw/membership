@@ -1717,8 +1717,8 @@
    "checked_at": "2026-11-21 06:30",
    "members_level": "柚原温泉街♨🐾",
    "status": "members_only",
-   "likes_checked_ts": 1797456861.7121222,
-   "likes_checked_at": "2026-12-17 06:34"
+   "likes_checked_ts": 1797542481.5660405,
+   "likes_checked_at": "2026-12-18 06:21"
   },
   "AY-tDtJ6flE": {
    "id": "AY-tDtJ6flE",
@@ -2095,18 +2095,44 @@
    "has_chat": false,
    "checked_at": "2026-12-17 11:23",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797456861.7121222
+  },
+  "he3aEFGFkYA": {
+   "id": "he3aEFGFkYA",
+   "title": "【雀魂】#あきひろ幼稚園 開園2周年＆忘年会 二次会！w/ あきら / 咲乃もこ / 空星きらめ / 龍惺ろたん【柚原いづみ / ななしいんく】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542481.5660405
+  },
+  "dCuFfafP70w": {
+   "id": "dCuFfafP70w",
+   "title": "【ストリートファイター6】#あきひろ幼稚園 開園2周年＆忘年会！w/ あきら / 咲乃もこ / 空星きらめ / 龍惺ろたん【柚原いづみ / ななしいんく】",
+   "kind": "video",
+   "start_ts": 1797433200.0,
+   "start_jst": "2026-12-17 00:00",
+   "duration_sec": null,
+   "view_count": 5063,
+   "like_count": 323,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-18 06:21",
+   "info_limited": true,
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "live",
+   "status": "error",
+   "failed_since_ts": 1797542481.5660405
   }
  },
  "channel": "柚原いづみ / Izumi Channel 【ななしいんく】",
  "channel_id": "UCW8WKciBixmaqaGqrlTITRQ",
  "handle": "@Izumi_Yunohara",
  "subscribers": 132000,
- "fetched_at": "2026-12-17 11:23",
- "fetched_at_ts": 1797474228.4875681,
- "checked_from": "2026-12-10 11:23",
+ "fetched_at": "2026-12-18 06:21",
+ "fetched_at_ts": 1797542481.5660405,
+ "checked_from": "2026-12-11 06:21",
  "initial_fetch_done": true
 }

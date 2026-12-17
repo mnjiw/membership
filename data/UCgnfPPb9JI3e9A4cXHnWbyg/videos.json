@@ -816,15 +816,15 @@
    "start_jst": "2026-11-18 06:57",
    "duration_sec": 14223,
    "view_count": null,
-   "like_count": 740,
+   "like_count": 741,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-18 12:48",
    "members_level": "Bookwyrm",
    "status": "members_only",
-   "likes_checked_ts": 1797456797.9008915,
-   "likes_checked_at": "2026-12-17 06:33"
+   "likes_checked_ts": 1797542448.7180321,
+   "likes_checked_at": "2026-12-18 06:20"
   },
   "ZhwssVc0az0": {
    "id": "ZhwssVc0az0",
@@ -853,15 +853,15 @@
    "start_jst": "2026-11-20 06:58",
    "duration_sec": 10911,
    "view_count": null,
-   "like_count": 572,
+   "like_count": 573,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-11-20 12:12",
    "members_level": "Bookwyrm",
    "status": "members_only",
-   "likes_checked_ts": 1797456797.9008915,
-   "likes_checked_at": "2026-12-17 06:33"
+   "likes_checked_ts": 1797542448.7180321,
+   "likes_checked_at": "2026-12-18 06:20"
   },
   "2HSZnGnZK6s": {
    "id": "2HSZnGnZK6s",
@@ -1004,17 +1004,19 @@
   "jqirutTKq3g": {
    "id": "jqirutTKq3g",
    "title": "Teaching my cat to cook 【Overcooked 2】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 11:23",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542448.7180321
   }
  },
  "channel": "Shiori Novella Ch. hololive",
  "channel_id": "UCgnfPPb9JI3e9A4cXHnWbyg",
  "handle": "@ShioriNovella",
  "subscribers": 761000,
- "fetched_at": "2026-12-17 11:23",
- "fetched_at_ts": 1797474215.8418295,
- "checked_from": "2026-12-10 11:23",
+ "fetched_at": "2026-12-18 06:20",
+ "fetched_at_ts": 1797542448.7180321,
+ "checked_from": "2026-12-11 06:20",
  "initial_fetch_done": true
 }

@@ -3,32 +3,32 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42800,
- "fetched_at": "2026-12-17 06:44",
- "generated_at": "2026-12-17 06:45",
+ "fetched_at": "2026-12-18 06:27",
+ "generated_at": "2026-12-18 06:27",
  "period": {
-  "from": "2026-11-17 06:44",
-  "to": "2026-12-17 06:44",
+  "from": "2026-11-18 06:27",
+  "to": "2026-12-18 06:27",
   "days": 30
  },
- "streams_analyzed": 27,
- "streams_missed": 5,
- "unique_chatters": 1942,
- "members_confirmed": 403,
+ "streams_analyzed": 26,
+ "streams_missed": 6,
+ "unique_chatters": 1902,
+ "members_confirmed": 392,
  "member_classes": {
   "unknown": 309,
-  "known": 14,
-  "gift": 80
+  "known": 13,
+  "gift": 70
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 104
+   "members": 95
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 40
+   "members": 38
   },
   {
    "months": 2,
@@ -47,12 +47,12 @@
   }
  ],
  "events": {
-  "new_members": 6,
+  "new_members": 5,
   "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 7,
-  "gifted_total": 131,
-  "gift_redemptions": 80
+  "gift_purchases": 6,
+  "gifted_total": 121,
+  "gift_redemptions": 70
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,12 +60,12 @@
    "tier": "花束ちゃん",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 14,
+   "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 309.0,
-   "estimated_members": 323.0,
-   "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 100717
+   "estimated_members": 322.0,
+   "monthly_net_confirmed": 4054,
+   "monthly_net_estimated": 100405
   },
   {
    "tier": "花束ちゃま",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 100717,
-  "monthly_est": 100717,
-  "gift_once": 40848,
-  "total_low": 141565,
-  "total_est": 141565,
-  "paying_members": 323,
+  "monthly_low": 100405,
+  "monthly_est": 100405,
+  "gift_once": 37730,
+  "total_low": 138135,
+  "total_est": 138135,
+  "paying_members": 322,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zI_yU_78I6M",
-   "start": "2026-11-17 16:59",
-   "title": "【FF8】完全初見でファイナルファンタジー8の世界を冒険です…！【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 361,
-   "member_chatters": 117,
-   "new_members": 1,
-   "gifted_total": 10
-  },
   {
    "video_id": "M-x4AnabgOU",
    "start": "2026-11-18 17:00",
@@ -447,6 +437,18 @@
    "members_level": "",
    "like_count": 157,
    "view_count": null
+  },
+  {
+   "video_id": "AvfFV2-fEEQ",
+   "start": "2026-12-17 00:00",
+   "title": "【マイクラ】ののれむでクリスマスの準備をします！！【兎ノ花ののち/綺音れむ/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 529,
+   "view_count": 8974
   }
  ],
  "members_only_content": [
@@ -717,10 +719,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
    "streams_analyzed": 14,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1350,
    "members_confirmed": 311,
    "member_classes": {

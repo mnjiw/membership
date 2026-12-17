@@ -578,8 +578,8 @@
    "checked_at": "2026-11-15 06:48",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797457438.4343357,
-   "likes_checked_at": "2026-12-17 06:43"
+   "likes_checked_ts": 1797542822.3607817,
+   "likes_checked_at": "2026-12-18 06:27"
   },
   "OVIydLV8ADc": {
    "id": "OVIydLV8ADc",
@@ -700,8 +700,8 @@
    "checked_at": "2026-11-29 06:46",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797457438.4343357,
-   "likes_checked_at": "2026-12-17 06:43"
+   "likes_checked_ts": 1797542822.3607817,
+   "likes_checked_at": "2026-12-18 06:27"
   },
   "9nKzVrYALxs": {
    "id": "9nKzVrYALxs",
@@ -845,8 +845,8 @@
    "checked_at": "2026-12-11 06:25",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797457438.4343357,
-   "likes_checked_at": "2026-12-17 06:43"
+   "likes_checked_ts": 1797542822.3607817,
+   "likes_checked_at": "2026-12-18 06:27"
   },
   "AxBirl0Rtqw": {
    "id": "AxBirl0Rtqw",
@@ -919,18 +919,25 @@
    "info_limited": true,
    "seen_live_at": "2026-12-17 06:43",
    "was_public_when_live": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797474324.530297
+  },
+  "tN3TOeEbtJQ": {
+   "id": "tN3TOeEbtJQ",
+   "title": "#綿宮あひる新衣装┊こ、この新衣装は･･･何が生えてるんだ～～.ᐣ.ᐣ【綿宮あひる / Varium】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542822.3607817
   }
  },
  "channel": "Ahiru Ch. 綿宮あひる",
  "channel_id": "UC_1Gq60351AILDqzA7R9wFw",
  "handle": "@WatamiyaAhiru",
  "subscribers": 109000,
- "fetched_at": "2026-12-17 11:25",
- "fetched_at_ts": 1797474324.530297,
- "checked_from": "2026-12-10 11:25",
+ "fetched_at": "2026-12-18 06:27",
+ "fetched_at_ts": 1797542822.3607817,
+ "checked_from": "2026-12-11 06:27",
  "initial_fetch_done": true
 }

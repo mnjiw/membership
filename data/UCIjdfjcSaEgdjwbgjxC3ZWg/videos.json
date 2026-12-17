@@ -1466,8 +1466,8 @@
    "checked_at": "2026-11-26 06:34",
    "members_level": "つな友",
    "status": "members_only",
-   "likes_checked_ts": 1797457009.0991178,
-   "likes_checked_at": "2026-12-17 06:36"
+   "likes_checked_ts": 1797542549.5611336,
+   "likes_checked_at": "2026-12-18 06:22"
   },
   "k6s3-jrCg6Y": {
    "id": "k6s3-jrCg6Y",
@@ -1808,14 +1808,28 @@
    "was_public_when_live": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "4J_L4wmvRoo": {
+   "id": "4J_L4wmvRoo",
+   "title": "【APEX】帰ってきた渋ハルカスタム♪今回のチームはこちら　w/トワ、ras　【ぶいすぽ / 猫汰つな】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542549.5611336
+  },
+  "Kl0FB1ryCak": {
+   "id": "Kl0FB1ryCak",
+   "title": "【APEX】ジム帰りののあつなです　【ぶいすぽ / 猫汰つな】",
+   "status": "error",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542549.5611336
   }
  },
  "channel": "猫汰つな / Nekota Tsuna",
  "channel_id": "UCIjdfjcSaEgdjwbgjxC3ZWg",
  "handle": "@tsuna_nekota",
  "subscribers": 674000,
- "fetched_at": "2026-12-17 06:36",
- "fetched_at_ts": 1797457009.0991178,
- "checked_from": "2026-12-10 06:36",
+ "fetched_at": "2026-12-18 06:22",
+ "fetched_at_ts": 1797542549.5611336,
+ "checked_from": "2026-12-11 06:22",
  "initial_fetch_done": true
 }

@@ -3,27 +3,27 @@
  "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
  "handle": "@SorashinaSopia",
  "subscribers": 353000,
- "fetched_at": "2026-12-17 06:30",
- "generated_at": "2026-12-17 06:33",
+ "fetched_at": "2026-12-18 06:20",
+ "generated_at": "2026-12-18 06:20",
  "period": {
-  "from": "2026-11-17 06:30",
-  "to": "2026-12-17 06:30",
+  "from": "2026-11-18 06:20",
+  "to": "2026-12-18 06:20",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 2,
- "unique_chatters": 15284,
- "members_confirmed": 3037,
+ "streams_analyzed": 16,
+ "streams_missed": 3,
+ "unique_chatters": 15094,
+ "members_confirmed": 3006,
  "member_classes": {
-  "unknown": 1515,
-  "known": 1250,
+  "unknown": 1494,
+  "known": 1240,
   "gift": 272
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1003
+   "members": 972
   },
   {
    "months": 1,
@@ -32,7 +32,7 @@
   }
  ],
  "events": {
-  "new_members": 107,
+  "new_members": 106,
   "rejoins": 0,
   "milestones": 0,
   "gift_purchases": 68,
@@ -45,21 +45,21 @@
    "tier": "そぴあの秘密基地",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1250,
+   "confirmed_members": 1240,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1515.0,
-   "estimated_members": 2765.0,
-   "monthly_net_confirmed": 389773,
-   "monthly_net_estimated": 862177
+   "allocated_unknown": 1494.0,
+   "estimated_members": 2734.0,
+   "monthly_net_confirmed": 386655,
+   "monthly_net_estimated": 852511
   }
  ],
  "revenue": {
-  "monthly_low": 862177,
-  "monthly_est": 862177,
+  "monthly_low": 852511,
+  "monthly_est": 852511,
   "gift_once": 118491,
-  "total_low": 980668,
-  "total_est": 980668,
-  "paying_members": 2765,
+  "total_low": 971002,
+  "total_est": 971002,
+  "paying_members": 2734,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4VuHSX-Dp7g",
-   "start": "2026-11-17 21:59",
-   "title": "【BOMBANANA】この3人なら爆弾解除も余裕では？？【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
-   "kind": "配信",
-   "chatters": 1459,
-   "member_chatters": 756,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "vWZGK_nD5bY",
    "start": "2026-11-19 20:00",
@@ -249,7 +239,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "そぴあの秘密基地",
-   "like_count": 1128,
+   "like_count": 1129,
    "view_count": null
   },
   {
@@ -261,7 +251,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "そぴあの秘密基地",
-   "like_count": 1294,
+   "like_count": 1296,
+   "view_count": null
+  },
+  {
+   "video_id": "-_T-WM_q0fs",
+   "start": "2026-12-17 00:00",
+   "title": "【メン限】視聴者参加型 ホロじゃん【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 895,
    "view_count": null
   }
  ],
@@ -273,7 +275,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "そぴあの秘密基地",
-   "like_count": 1128,
+   "like_count": 1129,
    "view_count": null
   },
   {
@@ -283,7 +285,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "そぴあの秘密基地",
-   "like_count": 1294,
+   "like_count": 1296,
+   "view_count": null
+  },
+  {
+   "video_id": "-_T-WM_q0fs",
+   "start": "2026-12-17 00:00",
+   "title": "【メン限】視聴者参加型 ホロじゃん【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 895,
    "view_count": null
   }
  ],
@@ -414,10 +426,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
    "streams_analyzed": 8,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 9575,
    "members_confirmed": 2316,
    "member_classes": {

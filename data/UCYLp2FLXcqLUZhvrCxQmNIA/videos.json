@@ -2035,8 +2035,8 @@
    "checked_at": "2026-11-30 06:52",
    "members_level": "めろんそーだ",
    "status": "members_only",
-   "likes_checked_ts": 1797457610.4529326,
-   "likes_checked_at": "2026-12-17 06:46"
+   "likes_checked_ts": 1797542912.155735,
+   "likes_checked_at": "2026-12-18 06:28"
   },
   "R0_Q8vp5EaE": {
    "id": "R0_Q8vp5EaE",
@@ -2377,8 +2377,17 @@
   "65LPCxB06DE": {
    "id": "65LPCxB06DE",
    "title": "※【ウォチパ】「ROCKMAN Anniversary Special」を含む【ロックマンメガワールド ROCKMAN MEGAWORLD】メガドライブのロックマンやるぞ！！【胡桃沢りりか】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 06:46",
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797542912.155735
+  },
+  "uFZ7uCogibM": {
+   "id": "uFZ7uCogibM",
+   "title": "【戦国BASARA】いろんなキャラで天下統一するぞ！！【胡桃沢りりか】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-18 06:28",
    "was_public_when_live": true
   }
  },
@@ -2386,8 +2395,8 @@
  "channel_id": "UCYLp2FLXcqLUZhvrCxQmNIA",
  "handle": "@Ririka_krmzw0707",
  "subscribers": 120000,
- "fetched_at": "2026-12-17 06:46",
- "fetched_at_ts": 1797457610.4529326,
- "checked_from": "2026-12-10 06:46",
+ "fetched_at": "2026-12-18 06:28",
+ "fetched_at_ts": 1797542912.155735,
+ "checked_from": "2026-12-11 06:28",
  "initial_fetch_done": true
 }
