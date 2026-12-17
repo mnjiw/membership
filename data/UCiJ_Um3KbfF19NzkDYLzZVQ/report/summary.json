@@ -3,27 +3,27 @@
  "channel_id": "UCiJ_Um3KbfF19NzkDYLzZVQ",
  "handle": "@Kisara_nijisanji",
  "subscribers": 235000,
- "fetched_at": "2026-12-17 05:33",
- "generated_at": "2026-12-17 05:33",
+ "fetched_at": "2026-12-18 05:51",
+ "generated_at": "2026-12-18 05:52",
  "period": {
-  "from": "2026-11-17 05:33",
-  "to": "2026-12-17 05:33",
+  "from": "2026-11-18 05:51",
+  "to": "2026-12-18 05:51",
   "days": 30
  },
- "streams_analyzed": 29,
+ "streams_analyzed": 30,
  "streams_missed": 1,
- "unique_chatters": 3251,
- "members_confirmed": 439,
+ "unique_chatters": 3283,
+ "members_confirmed": 442,
  "member_classes": {
   "known": 141,
-  "unknown": 294,
+  "unknown": 297,
   "gift": 4
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 52
+   "members": 53
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 83
+   "members": 84
   },
   {
    "months": 12,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 109
+   "members": 110
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 141,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 294.0,
-   "estimated_members": 435.0,
+   "allocated_unknown": 297.0,
+   "estimated_members": 438.0,
    "monthly_net_confirmed": 43966,
-   "monthly_net_estimated": 135641
+   "monthly_net_estimated": 136576
   }
  ],
  "revenue": {
-  "monthly_low": 135641,
-  "monthly_est": 135641,
+  "monthly_low": 136576,
+  "monthly_est": 136576,
   "gift_once": 1559,
-  "total_low": 137200,
-  "total_est": 137200,
-  "paying_members": 435,
+  "total_low": 138135,
+  "total_est": 138135,
+  "paying_members": 438,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -377,6 +377,16 @@
    "member_chatters": 94,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-UxTk0DMb0c",
+   "start": "2026-12-17 23:00",
+   "title": "大人の夜は自由があって好きです【綺沙良/にじさんじ】",
+   "kind": "配信",
+   "chatters": 198,
+   "member_chatters": 73,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -608,21 +618,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
-   "streams_analyzed": 16,
+   "streams_analyzed": 17,
    "streams_missed": 1,
-   "unique_chatters": 2034,
-   "members_confirmed": 370,
+   "unique_chatters": 2078,
+   "members_confirmed": 374,
    "member_classes": {
-    "known": 126,
-    "unknown": 244
+    "known": 127,
+    "unknown": 247
    },
-   "long_term_members": 192,
+   "long_term_members": 194,
    "badges": [
     {
      "months": 0,
-     "members": 35
+     "members": 36
     },
     {
      "months": 1,
@@ -634,15 +644,15 @@
     },
     {
      "months": 6,
-     "members": 71
+     "members": 72
     },
     {
      "months": 12,
-     "members": 97
+     "members": 98
     },
     {
      "months": 24,
-     "members": 95
+     "members": 96
     }
    ],
    "events": {
@@ -655,16 +665,16 @@
     {
      "tier": "うちの常連さん",
      "price": 490,
-     "confirmed_members": 126,
-     "estimated_members": 370.0
+     "confirmed_members": 127,
+     "estimated_members": 374.0
     }
    ],
    "revenue": {
-    "monthly_low": 115373,
-    "monthly_est": 115373,
+    "monthly_low": 116620,
+    "monthly_est": 116620,
     "gift_once": 0
    },
-   "avg_member_chatters": 80.1,
+   "avg_member_chatters": 79.7,
    "partial": true,
    "finalized": false
   }

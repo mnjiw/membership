@@ -3,42 +3,42 @@
  "channel_id": "UCpjypWF_wNRs9_TrjjWngpQ",
  "handle": "@NagisaTrout",
  "subscribers": 334000,
- "fetched_at": "2026-12-17 05:33",
- "generated_at": "2026-12-17 05:34",
+ "fetched_at": "2026-12-18 05:53",
+ "generated_at": "2026-12-18 05:54",
  "period": {
-  "from": "2026-11-17 05:33",
-  "to": "2026-12-17 05:33",
+  "from": "2026-11-18 05:53",
+  "to": "2026-12-18 05:53",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 0,
- "unique_chatters": 4240,
- "members_confirmed": 688,
+ "unique_chatters": 4304,
+ "members_confirmed": 681,
  "member_classes": {
-  "unknown": 641,
+  "unknown": 635,
   "known": 31,
-  "gift": 16
+  "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 48
+   "members": 47
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 125
+   "members": 123
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 163
+   "members": 161
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 273
+   "members": 271
   },
   {
    "months": 24,
@@ -50,9 +50,9 @@
   "new_members": 11,
   "rejoins": 8,
   "milestones": 0,
-  "gift_purchases": 3,
-  "gifted_total": 16,
-  "gift_redemptions": 16
+  "gift_purchases": 2,
+  "gifted_total": 15,
+  "gift_redemptions": 15
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 248.2,
    "confirmed_members": 31,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 641.0,
-   "estimated_members": 672.0,
+   "allocated_unknown": 635.0,
+   "estimated_members": 666.0,
    "monthly_net_confirmed": 7694,
-   "monthly_net_estimated": 166778
+   "monthly_net_estimated": 165289
   }
  ],
  "revenue": {
-  "monthly_low": 166778,
-  "monthly_est": 166778,
-  "gift_once": 3971,
-  "total_low": 170749,
-  "total_est": 170749,
-  "paying_members": 672,
+  "monthly_low": 165289,
+  "monthly_est": 165289,
+  "gift_once": 3723,
+  "total_low": 169012,
+  "total_est": 169012,
+  "paying_members": 666,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "tRBIlMa4OTA",
-   "start": "2026-11-17 19:00",
-   "title": "【Minecraft】灯台もっと明るい【渚トラウト/にじさんじ】",
-   "kind": "配信",
-   "chatters": 391,
-   "member_chatters": 211,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "9Itp_a4TLDY",
    "start": "2026-11-20 19:02",
@@ -292,6 +282,16 @@
    "member_chatters": 146,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "SmXUFlLJCvE",
+   "start": "2026-12-17 19:00",
+   "title": "【デュエプレ】7周年！クロニクルパック剥くぞ！！【渚トラウト/にじさんじ】",
+   "kind": "配信",
+   "chatters": 369,
+   "member_chatters": 105,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -482,18 +482,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 0,
-   "unique_chatters": 2416,
-   "members_confirmed": 570,
+   "unique_chatters": 2549,
+   "members_confirmed": 574,
    "member_classes": {
-    "unknown": 534,
-    "known": 26,
+    "unknown": 537,
+    "known": 27,
     "gift": 10
    },
-   "long_term_members": 306,
+   "long_term_members": 308,
    "badges": [
     {
      "months": 0,
@@ -501,7 +501,7 @@
     },
     {
      "months": 1,
-     "members": 92
+     "members": 94
     },
     {
      "months": 6,
@@ -509,7 +509,7 @@
     },
     {
      "months": 12,
-     "members": 227
+     "members": 229
     },
     {
      "months": 24,
@@ -526,16 +526,16 @@
     {
      "tier": "とれたていくラ～",
      "price": 390,
-     "confirmed_members": 26,
-     "estimated_members": 560.0
+     "confirmed_members": 27,
+     "estimated_members": 564.0
     }
    ],
    "revenue": {
-    "monthly_low": 138982,
-    "monthly_est": 138982,
+    "monthly_low": 139975,
+    "monthly_est": 139975,
     "gift_once": 2482
    },
-   "avg_member_chatters": 170.9,
+   "avg_member_chatters": 165.8,
    "partial": true,
    "finalized": false
   }

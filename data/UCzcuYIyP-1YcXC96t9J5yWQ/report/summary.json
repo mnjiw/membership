@@ -3,20 +3,20 @@
  "channel_id": "UCzcuYIyP-1YcXC96t9J5yWQ",
  "handle": "@KuriEita_Y4T4",
  "subscribers": 80300,
- "fetched_at": "2026-12-17 11:22",
- "generated_at": "2026-12-17 11:22",
+ "fetched_at": "2026-12-18 05:56",
+ "generated_at": "2026-12-18 05:57",
  "period": {
-  "from": "2026-11-17 11:22",
-  "to": "2026-12-17 11:22",
+  "from": "2026-11-18 05:56",
+  "to": "2026-12-18 05:56",
   "days": 30
  },
  "streams_analyzed": 30,
  "streams_missed": 2,
- "unique_chatters": 1473,
+ "unique_chatters": 1510,
  "members_confirmed": 129,
  "member_classes": {
-  "unknown": 105,
   "known": 23,
+  "unknown": 105,
   "gift": 1
  },
  "badges": [
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 45
+   "members": 44
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 48
+   "members": 49
   }
  ],
  "events": {
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "z_lEYg1prX0",
-   "start": "2026-11-17 22:04",
-   "title": "【Apex】新シーズンフルパランク w / 渡会先輩、伊波先輩【九里詠太 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 75,
-   "member_chatters": 40,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "PDP8nlUNo6U",
    "start": "2026-11-18 15:40",
@@ -377,6 +367,16 @@
    "member_chatters": 41,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "gFPMzlgAb0Q",
+   "start": "2026-12-17 17:59",
+   "title": "【VCR STORY】この街の闇はもっと深いらしい 5日目【九里詠太 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 149,
+   "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -402,7 +402,7 @@
    "members_only": false,
    "members_level": "",
    "like_count": 1051,
-   "view_count": 64179
+   "view_count": 64400
   }
  ],
  "members_only_content": [
@@ -584,14 +584,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
-   "streams_analyzed": 18,
+   "streams_analyzed": 19,
    "streams_missed": 1,
-   "unique_chatters": 1015,
-   "members_confirmed": 119,
+   "unique_chatters": 1062,
+   "members_confirmed": 120,
    "member_classes": {
-    "unknown": 97,
+    "unknown": 98,
     "known": 21,
     "gift": 1
    },
@@ -611,7 +611,7 @@
     },
     {
      "months": 6,
-     "members": 48
+     "members": 49
     }
    ],
    "events": {
@@ -625,12 +625,12 @@
      "tier": "便利屋会員",
      "price": 490,
      "confirmed_members": 21,
-     "estimated_members": 118.0
+     "estimated_members": 119.0
     }
    ],
    "revenue": {
-    "monthly_low": 36795,
-    "monthly_est": 36795,
+    "monthly_low": 37106,
+    "monthly_est": 37106,
     "gift_once": 312
    },
    "avg_member_chatters": 39.6,

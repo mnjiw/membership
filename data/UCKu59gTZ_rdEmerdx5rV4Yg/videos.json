@@ -523,18 +523,25 @@
    "has_chat": false,
    "checked_at": "2026-12-17 11:22",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: [youtube] Iqx8BtbWus8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "tab": "video",
    "status": "error",
    "failed_since_ts": 1797414859.0976677
+  },
+  "WKmUyZ1NQOs": {
+   "id": "WKmUyZ1NQOs",
+   "title": "【LEGEND OF ZELDA: FOUR SWORDS】 w/NØVA 【NIJISANJI EN | Ren Zotto】",
+   "status": "error",
+   "error": "ERROR: [youtube] WKmUyZ1NQOs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1797541336.034308
   }
  },
  "channel": "Ren Zotto 【NIJISANJI EN】",
  "channel_id": "UCKu59gTZ_rdEmerdx5rV4Yg",
  "handle": "@RenZotto",
  "subscribers": 551000,
- "fetched_at": "2026-12-17 11:22",
- "fetched_at_ts": 1797474162.8096788,
- "checked_from": "2026-12-10 11:22",
+ "fetched_at": "2026-12-18 06:02",
+ "fetched_at_ts": 1797541336.034308,
+ "checked_from": "2026-12-11 06:02",
  "initial_fetch_done": true
 }

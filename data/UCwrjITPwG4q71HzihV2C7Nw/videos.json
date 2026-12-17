@@ -1773,18 +1773,25 @@
    "has_chat": false,
    "checked_at": "2026-12-17 05:24",
    "info_limited": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "error": "ERROR: [youtube] ZaxDVrjzr5M: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797452686.3040564
+  },
+  "dyi5ViNqT-I": {
+   "id": "dyi5ViNqT-I",
+   "title": "【メンバー限定】同時視聴前にマンガよむぞ【 にじさんじフミ 】",
+   "status": "error",
+   "error": "ERROR: [youtube] dyi5ViNqT-I: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1797539556.8620462
   }
  },
  "channel": "フミ/にじさんじ",
  "channel_id": "UCwrjITPwG4q71HzihV2C7Nw",
  "handle": "@Fumi",
  "subscribers": 280000,
- "fetched_at": "2026-12-17 11:21",
- "fetched_at_ts": 1797474083.4033375,
- "checked_from": "2026-12-10 11:21",
+ "fetched_at": "2026-12-18 05:32",
+ "fetched_at_ts": 1797539556.8620462,
+ "checked_from": "2026-12-11 05:32",
  "initial_fetch_done": true
 }

@@ -3,19 +3,19 @@
  "channel_id": "UCHVSA2OScyef9W7OwPGgJ9w",
  "handle": "@ShiroseIsumi",
  "subscribers": 152000,
- "fetched_at": "2026-12-17 05:34",
- "generated_at": "2026-12-17 05:34",
+ "fetched_at": "2026-12-18 05:55",
+ "generated_at": "2026-12-18 05:56",
  "period": {
-  "from": "2026-11-17 05:34",
-  "to": "2026-12-17 05:34",
+  "from": "2026-11-18 05:55",
+  "to": "2026-12-18 05:55",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 1467,
- "members_confirmed": 209,
+ "unique_chatters": 1423,
+ "members_confirmed": 203,
  "member_classes": {
-  "unknown": 171,
+  "unknown": 165,
   "known": 28,
   "gift": 10
  },
@@ -23,22 +23,22 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 38
+   "members": 36
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 20
+   "members": 18
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 44
+   "members": 43
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 46
+   "members": 45
   },
   {
    "months": 12,
@@ -48,7 +48,7 @@
  ],
  "events": {
   "new_members": 8,
-  "rejoins": 2,
+  "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 2,
   "gifted_total": 10,
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 28,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 171.0,
-   "estimated_members": 199.0,
+   "allocated_unknown": 165.0,
+   "estimated_members": 193.0,
    "monthly_net_confirmed": 8731,
-   "monthly_net_estimated": 62052
+   "monthly_net_estimated": 60181
   }
  ],
  "revenue": {
-  "monthly_low": 62052,
-  "monthly_est": 62052,
+  "monthly_low": 60181,
+  "monthly_est": 60181,
   "gift_once": 3118,
-  "total_low": 65170,
-  "total_est": 65170,
-  "paying_members": 199,
+  "total_low": 63299,
+  "total_est": 63299,
+  "paying_members": 193,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "HLsnJgcS6ZE",
-   "start": "2026-11-17 07:01",
-   "title": "[Morning Activity] We woke up to find ourselves in an unfamiliar land. Huh? I was supposed to be ...",
-   "kind": "配信",
-   "chatters": 172,
-   "member_chatters": 58,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "lBcVXvlf_-I",
    "start": "2026-11-18 21:33",
@@ -231,6 +221,16 @@
    "chatters": 204,
    "member_chatters": 65,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "DR6mMtydsOA",
+   "start": "2026-12-17 17:56",
+   "title": "【 VCR STORY / 二日目 】俺は伝説のアイス屋さんになる。ふわふわ～【城瀬いすみ / すぷれあ / にじさんじ】",
+   "kind": "配信",
+   "chatters": 125,
+   "member_chatters": 56,
+   "new_members": 1,
    "gifted_total": 0
   }
  ],
@@ -446,22 +446,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
-   "streams_analyzed": 7,
+   "streams_analyzed": 8,
    "streams_missed": 1,
-   "unique_chatters": 636,
-   "members_confirmed": 161,
+   "unique_chatters": 676,
+   "members_confirmed": 170,
    "member_classes": {
-    "unknown": 136,
-    "known": 20,
+    "unknown": 142,
+    "known": 23,
     "gift": 5
    },
-   "long_term_members": 49,
+   "long_term_members": 52,
    "badges": [
     {
      "months": 0,
-     "members": 27
+     "members": 28
     },
     {
      "months": 1,
@@ -469,20 +469,20 @@
     },
     {
      "months": 2,
-     "members": 33
+     "members": 35
     },
     {
      "months": 6,
-     "members": 37
+     "members": 40
     },
     {
      "months": 12,
-     "members": 49
+     "members": 52
     }
    ],
    "events": {
-    "new_members": 3,
-    "rejoins": 0,
+    "new_members": 4,
+    "rejoins": 1,
     "milestones": 0,
     "gifted_total": 5
    },
@@ -490,16 +490,16 @@
     {
      "tier": "くらすみゃいと",
      "price": 490,
-     "confirmed_members": 20,
-     "estimated_members": 156.0
+     "confirmed_members": 23,
+     "estimated_members": 165.0
     }
    ],
    "revenue": {
-    "monthly_low": 48644,
-    "monthly_est": 48644,
+    "monthly_low": 51450,
+    "monthly_est": 51450,
     "gift_once": 1559
    },
-   "avg_member_chatters": 58.1,
+   "avg_member_chatters": 57.9,
    "partial": true,
    "finalized": false
   }

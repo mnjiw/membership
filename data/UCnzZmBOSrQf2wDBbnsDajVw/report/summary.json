@@ -3,32 +3,37 @@
  "channel_id": "UCnzZmBOSrQf2wDBbnsDajVw",
  "handle": "@OhJiyu",
  "subscribers": 61200,
- "fetched_at": "2026-12-17 11:21",
- "generated_at": "2026-12-17 11:22",
+ "fetched_at": "2026-12-18 05:43",
+ "generated_at": "2026-12-18 05:44",
  "period": {
-  "from": "2026-11-17 11:21",
-  "to": "2026-12-17 11:21",
+  "from": "2026-11-18 05:43",
+  "to": "2026-12-18 05:43",
   "days": 30
  },
  "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 126,
- "members_confirmed": 38,
+ "unique_chatters": 128,
+ "members_confirmed": 39,
  "member_classes": {
+  "unknown": 24,
   "known": 9,
-  "unknown": 22,
-  "gift": 7
+  "gift": 6
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 8
+   "members": 7
   },
   {
    "months": 1,
    "label": "1ヶ月",
    "members": 2
+  },
+  {
+   "months": 2,
+   "label": "2ヶ月",
+   "members": 1
   },
   {
    "months": 6,
@@ -43,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 18
+   "members": 19
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 0,
-  "milestones": 3,
-  "gift_purchases": 3,
-  "gifted_total": 7,
-  "gift_redemptions": 7
+  "milestones": 4,
+  "gift_purchases": 2,
+  "gifted_total": 6,
+  "gift_redemptions": 6
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 22.0,
-   "estimated_members": 31.0,
+   "allocated_unknown": 24.0,
+   "estimated_members": 33.0,
    "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 9666
+   "monthly_net_estimated": 10290
   }
  ],
  "revenue": {
-  "monthly_low": 9666,
-  "monthly_est": 9666,
-  "gift_once": 2183,
-  "total_low": 11849,
-  "total_est": 11849,
-  "paying_members": 31,
+  "monthly_low": 10290,
+  "monthly_est": 10290,
+  "gift_once": 1871,
+  "total_low": 12161,
+  "total_est": 12161,
+  "paying_members": 33,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "7p_H2S83boM",
-   "start": "2026-11-17 23:02",
-   "title": "【Arknights】The Monster Hunter collab is here, so shouldn't we grind it?【NIJISANJI/Jiyu】",
-   "kind": "配信",
-   "chatters": 11,
-   "member_chatters": 4,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "DOJ_HUdUA-g",
    "start": "2026-11-19 22:33",
@@ -182,20 +177,30 @@
    "member_chatters": 24,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "7ws_5sMvyTk",
+   "start": "2026-12-16 21:28",
+   "title": "【 #NijiKuraTag 】 Running for my life from everything!!! 【NIJISANJI / Jiyu】",
+   "kind": "配信",
+   "chatters": 21,
+   "member_chatters": 9,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
   {
-   "video_id": "7ws_5sMvyTk",
-   "start": "2026-12-16 00:00",
-   "title": "【 #にじクラおにごっこ 】全てから全力で逃げる！！！ 【にじさんじ／ジユ】",
+   "video_id": "8wb_rOBZ_pY",
+   "start": "2026-12-17 00:00",
+   "title": "【 #Happy_PreeDay2026 】誕生日は終わったがタグ読みです！！！【にじさんじ／ジユ】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
    "like_count": null,
-   "view_count": 1620
+   "view_count": 1075
   }
  ],
  "members_only_content": [],
@@ -394,17 +399,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
    },
-   "streams_analyzed": 2,
+   "streams_analyzed": 3,
    "streams_missed": 1,
-   "unique_chatters": 69,
-   "members_confirmed": 26,
+   "unique_chatters": 78,
+   "members_confirmed": 29,
    "member_classes": {
-    "known": 7,
-    "unknown": 19
+    "known": 8,
+    "unknown": 21
    },
-   "long_term_members": 19,
+   "long_term_members": 21,
    "badges": [
     {
      "months": 0,
@@ -413,6 +418,10 @@
     {
      "months": 1,
      "members": 2
+    },
+    {
+     "months": 2,
+     "members": 1
     },
     {
      "months": 6,
@@ -424,29 +433,29 @@
     },
     {
      "months": 24,
-     "members": 14
+     "members": 16
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
-    "milestones": 1,
+    "milestones": 2,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "방안의 아기새냥이/部屋の中の子猫鳥",
      "price": 490,
-     "confirmed_members": 7,
-     "estimated_members": 26.0
+     "confirmed_members": 8,
+     "estimated_members": 29.0
     }
    ],
    "revenue": {
-    "monthly_low": 8107,
-    "monthly_est": 8107,
+    "monthly_low": 9043,
+    "monthly_est": 9043,
     "gift_once": 0
    },
-   "avg_member_chatters": 19,
+   "avg_member_chatters": 15.7,
    "partial": true,
    "finalized": false
   }

@@ -1041,17 +1041,26 @@
   "sXaGrLowHBc": {
    "id": "sXaGrLowHBc",
    "title": "こんな急なことはない【ラトナ・プティ/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 11:21",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: [youtube] sXaGrLowHBc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1797539548.0001743
+  },
+  "pUMjbIY4gRg": {
+   "id": "pUMjbIY4gRg",
+   "title": "【APEX】新スプリット！ランクいっくぞ～！ w/える【ラトナ・プティ/にじさんじ】",
+   "status": "error",
+   "error": "ERROR: [youtube] pUMjbIY4gRg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1797539548.0001743
   }
  },
  "channel": "ラトナ・プティ -Ratna Petit -にじさんじ所属",
  "channel_id": "UCIG9rDtgR45VCZmYnd-4DUw",
  "handle": "@RatnaPetit",
  "subscribers": 627000,
- "fetched_at": "2026-12-17 11:21",
- "fetched_at_ts": 1797474080.7676606,
- "checked_from": "2026-12-10 11:21",
+ "fetched_at": "2026-12-18 05:32",
+ "fetched_at_ts": 1797539548.0001743,
+ "checked_from": "2026-12-11 05:32",
  "initial_fetch_done": true
 }

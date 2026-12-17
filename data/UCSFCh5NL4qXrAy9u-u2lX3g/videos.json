@@ -2790,7 +2790,7 @@
    "has_chat": false,
    "checked_at": "2026-12-17 11:20",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: [youtube] kr47F-O9TNE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "tab": "video",
    "status": "error",
    "failed_since_ts": 1797414597.9076672
@@ -2811,14 +2811,38 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "da5mrjD3N78": {
+   "id": "da5mrjD3N78",
+   "title": "【VCR STORY】金集め【金欠GTA】#3",
+   "kind": "live",
+   "start_ts": 1797499102.5343082,
+   "start_jst": "2026-12-17 18:18",
+   "duration_sec": 31880,
+   "view_count": 1316143,
+   "like_count": 9758,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 05:23",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "wp5dbaM_iyU": {
+   "id": "wp5dbaM_iyU",
+   "title": "【VCR STORY】Day2｜伝説のマッチアップ再び！葛葉の冥封一閃によりザ・ポリス爆散【葛葉/にじさんじ/切り抜き】",
+   "status": "error",
+   "error": "ERROR: [youtube] wp5dbaM_iyU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1797538989.9505274
   }
  },
  "channel": "Kuzuha Channel",
  "channel_id": "UCSFCh5NL4qXrAy9u-u2lX3g",
  "handle": "@Kuzuha",
  "subscribers": 2260000,
- "fetched_at": "2026-12-17 11:20",
- "fetched_at_ts": 1797474048.358846,
- "checked_from": "2026-12-10 11:20",
+ "fetched_at": "2026-12-18 05:23",
+ "fetched_at_ts": 1797538989.9505274,
+ "checked_from": "2026-12-11 05:23",
  "initial_fetch_done": true
 }
