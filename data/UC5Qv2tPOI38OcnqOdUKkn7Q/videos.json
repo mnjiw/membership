@@ -3322,17 +3322,19 @@
   "WM5lrSleaHQ": {
    "id": "WM5lrSleaHQ",
    "title": "【 #VCRSTORY 】 Capella💎💫仲間と歩む覚悟。【 にじさんじ / 千凛あゆむ 】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 05:35",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797474147.0687263
   }
  },
  "channel": "千凛あゆむ / Senri Ayumu【にじさんじ】",
  "channel_id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
  "handle": "@SenriAyumu_Y4T4",
  "subscribers": 130000,
- "fetched_at": "2026-12-17 05:35",
- "fetched_at_ts": 1797453326.2517738,
- "checked_from": "2026-12-10 05:35",
+ "fetched_at": "2026-12-17 11:22",
+ "fetched_at_ts": 1797474147.0687263,
+ "checked_from": "2026-12-10 11:22",
  "initial_fetch_done": true
 }

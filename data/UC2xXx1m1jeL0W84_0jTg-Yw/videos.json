@@ -1857,17 +1857,19 @@
   "FLNUWfbBT5o": {
    "id": "FLNUWfbBT5o",
    "title": "【VCR STORY】犯罪のかほりがしますね #4【ぶいすぽっ！ #銀城サイネ 】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 06:37",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797474259.3732502
   }
  },
  "channel": "銀城サイネ / Ginjo Saine",
  "channel_id": "UC2xXx1m1jeL0W84_0jTg-Yw",
  "handle": "@Saine_Ginjo",
  "subscribers": 230000,
- "fetched_at": "2026-12-17 06:37",
- "fetched_at_ts": 1797457069.808195,
- "checked_from": "2026-12-10 06:37",
+ "fetched_at": "2026-12-17 11:24",
+ "fetched_at_ts": 1797474259.3732502,
+ "checked_from": "2026-12-10 11:24",
  "initial_fetch_done": true
 }

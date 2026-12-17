@@ -2059,17 +2059,19 @@
   "SiAt9DsIJrE": {
    "id": "SiAt9DsIJrE",
    "title": "【 APEX 】　やばいを禁止しますなエペ！！！！！！！！ 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 06:37",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797474257.9972339
   }
  },
  "channel": "蝶屋はなび / Choya Hanabi",
  "channel_id": "UCL9hJsdk9eQa0IlWbFB2oRg",
  "handle": "@HanabiChoya",
  "subscribers": 313000,
- "fetched_at": "2026-12-17 06:37",
- "fetched_at_ts": 1797457053.9511852,
- "checked_from": "2026-12-10 06:37",
+ "fetched_at": "2026-12-17 11:24",
+ "fetched_at_ts": 1797474257.9972339,
+ "checked_from": "2026-12-10 11:24",
  "initial_fetch_done": true
 }

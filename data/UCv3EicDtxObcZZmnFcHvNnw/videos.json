@@ -2991,7 +2991,7 @@
    "info_limited": true,
    "seen_live_at": "2026-12-16 19:02",
    "was_public_when_live": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797457368.0378091
@@ -3018,8 +3018,8 @@
  "channel_id": "UCv3EicDtxObcZZmnFcHvNnw",
  "handle": "@onigayaten0512",
  "subscribers": 88900,
- "fetched_at": "2026-12-17 06:42",
- "fetched_at_ts": 1797457368.0378091,
- "checked_from": "2026-12-10 06:42",
+ "fetched_at": "2026-12-17 11:25",
+ "fetched_at_ts": 1797474314.5918677,
+ "checked_from": "2026-12-10 11:25",
  "initial_fetch_done": true
 }

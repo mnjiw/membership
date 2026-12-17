@@ -1636,17 +1636,19 @@
   "VpzayMDtLos": {
    "id": "VpzayMDtLos",
    "title": "【Silver Palace】You could say I'm invested【NIJISANJI EN | Vezalius Bandage】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 05:37",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797474167.9891586
   }
  },
  "channel": "Vezalius Bandage 【NIJISANJI EN】",
  "channel_id": "UCK9l6rTwU3hiSZijIMq51Gw",
  "handle": "@VezaliusBandage",
  "subscribers": 238000,
- "fetched_at": "2026-12-17 05:37",
- "fetched_at_ts": 1797453457.9617348,
- "checked_from": "2026-12-10 05:37",
+ "fetched_at": "2026-12-17 11:22",
+ "fetched_at_ts": 1797474167.9891586,
+ "checked_from": "2026-12-10 11:22",
  "initial_fetch_done": true
 }

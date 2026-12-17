@@ -1023,7 +1023,7 @@
    "has_chat": false,
    "checked_at": "2026-12-17 06:41",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
    "tab": "live",
    "status": "error",
    "failed_since_ts": 1797457313.9582624
@@ -1033,8 +1033,8 @@
  "channel_id": "UCEy9cYULQrC2cRlVqJPCcSw",
  "handle": "@minase9505",
  "subscribers": 180000,
- "fetched_at": "2026-12-17 06:41",
- "fetched_at_ts": 1797457313.9582624,
- "checked_from": "2026-12-10 06:41",
+ "fetched_at": "2026-12-17 11:24",
+ "fetched_at_ts": 1797474298.3182251,
+ "checked_from": "2026-12-10 11:24",
  "initial_fetch_done": true
 }

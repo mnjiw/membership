@@ -2614,17 +2614,19 @@
   "1aGD6W72r04": {
    "id": "1aGD6W72r04",
    "title": "POE2 06 | 1.0 正式リリースだ～～❗️| #pathofexile2【静凛/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-17 05:18",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797474034.252528
   }
  },
  "channel": "Shizuka Rin Official",
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-17 05:18",
- "fetched_at_ts": 1797452311.8300838,
- "checked_from": "2026-12-10 05:18",
+ "fetched_at": "2026-12-17 11:20",
+ "fetched_at_ts": 1797474034.252528,
+ "checked_from": "2026-12-10 11:20",
  "initial_fetch_done": true
 }
