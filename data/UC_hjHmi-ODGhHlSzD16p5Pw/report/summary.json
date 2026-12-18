@@ -3,20 +3,20 @@
  "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
  "handle": "@Popo_Ieiri",
  "subscribers": 131000,
- "fetched_at": "2026-12-18 11:00",
- "generated_at": "2026-12-18 11:01",
+ "fetched_at": "2026-12-19 06:39",
+ "generated_at": "2026-12-19 06:39",
  "period": {
-  "from": "2026-11-18 11:00",
-  "to": "2026-12-18 11:00",
+  "from": "2026-11-19 06:39",
+  "to": "2026-12-19 06:39",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 684,
+ "unique_chatters": 683,
  "members_confirmed": 104,
  "member_classes": {
-  "unknown": 90,
-  "known": 14
+  "known": 14,
+  "unknown": 90
  },
  "badges": [
   {
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "xzVuE0BhvIU",
-   "start": "2026-11-18 21:00",
-   "title": "【#ガチグラ2 / 10日目】警察以外のお仕事を…！？【家入ポポ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 41,
-   "member_chatters": 22,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ahDDouu3QO4",
    "start": "2026-11-19 21:04",
@@ -279,6 +269,16 @@
    "kind": "配信",
    "chatters": 56,
    "member_chatters": 27,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "xZYVeurrIR0",
+   "start": "2026-12-18 18:02",
+   "title": "【VCRSTORY / 6日目】新メニューを開発したいポポ【家入ポポ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 62,
+   "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -512,17 +512,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
-   "streams_analyzed": 13,
+   "streams_analyzed": 14,
    "streams_missed": 0,
-   "unique_chatters": 548,
-   "members_confirmed": 96,
+   "unique_chatters": 553,
+   "members_confirmed": 97,
    "member_classes": {
-    "unknown": 83,
+    "unknown": 84,
     "known": 13
    },
-   "long_term_members": 71,
+   "long_term_members": 72,
    "badges": [
     {
      "months": 0,
@@ -550,7 +550,7 @@
     },
     {
      "months": 36,
-     "members": 47
+     "members": 48
     }
    ],
    "events": {
@@ -564,15 +564,15 @@
      "tier": "ポポパーク",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 96.0
+     "estimated_members": 97.0
     }
    ],
    "revenue": {
-    "monthly_low": 29935,
-    "monthly_est": 29935,
+    "monthly_low": 30246,
+    "monthly_est": 30246,
     "gift_once": 0
    },
-   "avg_member_chatters": 33.5,
+   "avg_member_chatters": 32.9,
    "partial": true,
    "finalized": false
   }

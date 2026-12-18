@@ -3,41 +3,41 @@
  "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
  "handle": "@HyakutoKyoko",
  "subscribers": 365000,
- "fetched_at": "2026-12-18 10:57",
- "generated_at": "2026-12-18 10:58",
+ "fetched_at": "2026-12-19 06:33",
+ "generated_at": "2026-12-19 06:35",
  "period": {
-  "from": "2026-11-18 10:57",
-  "to": "2026-12-18 10:57",
+  "from": "2026-11-19 06:33",
+  "to": "2026-12-19 06:33",
   "days": 30
  },
- "streams_analyzed": 43,
+ "streams_analyzed": 45,
  "streams_missed": 3,
- "unique_chatters": 17927,
- "members_confirmed": 2044,
+ "unique_chatters": 18175,
+ "members_confirmed": 2093,
  "member_classes": {
-  "known": 933,
-  "unknown": 712,
-  "gift": 399
+  "known": 945,
+  "unknown": 714,
+  "gift": 434
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 969
+   "members": 994
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1075
+   "members": 1099
   }
  ],
  "events": {
-  "new_members": 104,
+  "new_members": 105,
   "rejoins": 0,
-  "milestones": 144,
-  "gift_purchases": 84,
-  "gifted_total": 416,
-  "gift_redemptions": 399
+  "milestones": 153,
+  "gift_purchases": 90,
+  "gifted_total": 451,
+  "gift_redemptions": 434
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,21 +45,21 @@
    "tier": "百灯派出所 // Chembership",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 933,
+   "confirmed_members": 945,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 712.0,
-   "estimated_members": 1645.0,
-   "monthly_net_confirmed": 290926,
-   "monthly_net_estimated": 512941
+   "allocated_unknown": 714.0,
+   "estimated_members": 1659.0,
+   "monthly_net_confirmed": 294668,
+   "monthly_net_estimated": 517306
   }
  ],
  "revenue": {
-  "monthly_low": 512941,
-  "monthly_est": 512941,
-  "gift_once": 129716,
-  "total_low": 642657,
-  "total_est": 642657,
-  "paying_members": 1645,
+  "monthly_low": 517306,
+  "monthly_est": 517306,
+  "gift_once": 140630,
+  "total_low": 657936,
+  "total_est": 657936,
+  "paying_members": 1659,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -309,16 +309,6 @@
    "gifted_total": 0
   },
   {
-   "video_id": "d5qq9Ni6oZ0",
-   "start": "2026-12-05 00:00",
-   "title": "【EN】AMANDA ISN’T THE ONLY THING HERE...  | Amanda the Adventurer 2【Hyakuto Kyoko/Hololive】",
-   "kind": "配信",
-   "chatters": 859,
-   "member_chatters": 275,
-   "new_members": 0,
-   "gifted_total": 1
-  },
-  {
    "video_id": "MytjtWVj7Wk",
    "start": "2026-12-05 00:00",
    "title": "#9 レベル上げ禁止！死んだら最初から！の縛りでダークソウル！！※ネタバレ注意【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
@@ -327,6 +317,16 @@
    "member_chatters": 316,
    "new_members": 1,
    "gifted_total": 12
+  },
+  {
+   "video_id": "d5qq9Ni6oZ0",
+   "start": "2026-12-05 00:00",
+   "title": "【EN】AMANDA ISN’T THE ONLY THING HERE...  | Amanda the Adventurer 2【Hyakuto Kyoko/Hololive】",
+   "kind": "配信",
+   "chatters": 859,
+   "member_chatters": 275,
+   "new_members": 0,
+   "gifted_total": 1
   },
   {
    "video_id": "CS-t2qxugNA",
@@ -497,21 +497,29 @@
    "member_chatters": 351,
    "new_members": 4,
    "gifted_total": 15
+  },
+  {
+   "video_id": "dcx_-8n5Xzo",
+   "start": "2026-12-18 09:59",
+   "title": "【EN】It looks so nice and Scawy!!  | Scawy Game【Hyakuto Kyoko/Hololive】",
+   "kind": "配信",
+   "chatters": 831,
+   "member_chatters": 259,
+   "new_members": 1,
+   "gifted_total": 25
+  },
+  {
+   "video_id": "1Rnoo9epT7k",
+   "start": "2026-12-18 13:00",
+   "title": "【EN】#2 Let's see how this awesome story end!!  | Scawy Game【Hyakuto Kyoko/Hololive】",
+   "kind": "配信",
+   "chatters": 485,
+   "member_chatters": 192,
+   "new_members": 0,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "Me0R4otfPSk",
-   "start": "2026-11-18 11:59",
-   "title": "【EN】LET'S TALK!!! *Membership-only【Hyakuto Kyoko/Hololive】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 832,
-   "view_count": null
-  },
   {
    "video_id": "Cqx8KBSwyDA",
    "start": "2026-11-27 00:00",
@@ -533,21 +541,23 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 411,
+   "like_count": 420,
+   "view_count": null
+  },
+  {
+   "video_id": "oYDqxA0N4YQ",
+   "start": "2026-12-18 21:58",
+   "title": "【メン限】今後やるゲーム決めたりするチル雑【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "百灯派出所 // Chembership",
+   "like_count": 471,
    "view_count": null
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "Me0R4otfPSk",
-   "start": "2026-11-18 11:59",
-   "title": "【EN】LET'S TALK!!! *Membership-only【Hyakuto Kyoko/Hololive】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 832,
-   "view_count": null
-  },
   {
    "video_id": "opMAKWmx0Gk",
    "start": "2026-12-16 09:59",
@@ -555,7 +565,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 411,
+   "like_count": 420,
+   "view_count": null
+  },
+  {
+   "video_id": "oYDqxA0N4YQ",
+   "start": "2026-12-18 21:58",
+   "title": "【メン限】今後やるゲーム決めたりするチル雑【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "百灯派出所 // Chembership",
+   "like_count": 471,
    "view_count": null
   }
  ],
@@ -686,48 +706,48 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
-   "streams_analyzed": 26,
-   "streams_missed": 1,
-   "unique_chatters": 10578,
-   "members_confirmed": 1481,
+   "streams_analyzed": 28,
+   "streams_missed": 2,
+   "unique_chatters": 10910,
+   "members_confirmed": 1541,
    "member_classes": {
-    "known": 729,
-    "unknown": 571,
-    "gift": 181
+    "known": 748,
+    "unknown": 577,
+    "gift": 216
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 445
+     "members": 481
     },
     {
      "months": 1,
-     "members": 1036
+     "members": 1060
     }
    ],
    "events": {
-    "new_members": 49,
+    "new_members": 50,
     "rejoins": 0,
-    "milestones": 86,
-    "gifted_total": 183
+    "milestones": 95,
+    "gifted_total": 218
    },
    "tiers": [
     {
      "tier": "百灯派出所 // Chembership",
      "price": 490,
-     "confirmed_members": 729,
-     "estimated_members": 1300.0
+     "confirmed_members": 748,
+     "estimated_members": 1325.0
     }
    ],
    "revenue": {
-    "monthly_low": 405364,
-    "monthly_est": 405364,
-    "gift_once": 57063
+    "monthly_low": 413159,
+    "monthly_est": 413159,
+    "gift_once": 67976
    },
-   "avg_member_chatters": 256.7,
+   "avg_member_chatters": 254.5,
    "partial": true,
    "finalized": false
   }

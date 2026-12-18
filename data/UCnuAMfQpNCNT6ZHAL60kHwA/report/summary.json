@@ -3,16 +3,16 @@
  "channel_id": "UCnuAMfQpNCNT6ZHAL60kHwA",
  "handle": "@Pikamaru_NS-PT01",
  "subscribers": 17200,
- "fetched_at": "2026-12-18 06:22",
- "generated_at": "2026-12-18 06:22",
+ "fetched_at": "2026-12-19 06:40",
+ "generated_at": "2026-12-19 06:40",
  "period": {
-  "from": "2026-11-18 06:22",
-  "to": "2026-12-18 06:22",
+  "from": "2026-11-19 06:40",
+  "to": "2026-12-19 06:40",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 0,
- "unique_chatters": 278,
+ "streams_analyzed": 14,
+ "streams_missed": 1,
+ "unique_chatters": 265,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -28,16 +28,6 @@
  "tiers": [],
  "revenue": null,
  "streams": [
-  {
-   "video_id": "8YPxDIGegvM",
-   "start": "2026-11-18 20:01",
-   "title": "【BACK*SPACE】クセになってんです、リミナルスペースで気が狂うの【ぴかまる NS-PT01/ななしいんく】",
-   "kind": "配信",
-   "chatters": 74,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "vC5kOkKIKO0",
    "start": "2026-11-22 20:02",
@@ -179,7 +169,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "C0rw7ryvRkk",
+   "start": "2026-12-18 00:00",
+   "title": "[Pikamaru Learning Report] #2 I want to cast the Master’s image onto the moon [Pikamaru NS-PT01 /...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 422,
+   "view_count": 3294
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -264,10 +267,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 185,
    "members_confirmed": 0,
    "member_classes": {},

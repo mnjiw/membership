@@ -3,15 +3,15 @@
  "channel_id": "UCEy9cYULQrC2cRlVqJPCcSw",
  "handle": "@minase9505",
  "subscribers": 180000,
- "fetched_at": "2026-12-18 11:07",
- "generated_at": "2026-12-18 11:07",
+ "fetched_at": "2026-12-19 06:46",
+ "generated_at": "2026-12-19 06:46",
  "period": {
-  "from": "2026-11-18 11:07",
-  "to": "2026-12-18 11:07",
+  "from": "2026-11-19 06:46",
+  "to": "2026-12-19 06:46",
   "days": 30
  },
  "streams_analyzed": 6,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 130,
  "members_confirmed": 55,
  "member_classes": {
@@ -148,7 +148,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "PRM2-cq6VXM",
+   "start": "2026-12-18 00:00",
+   "title": "【 VALORANT → Apex Legends 】ついにあの3人がヴァロラントを触りますと思ったらいけなかったのでエペランクします @2してます【 Neo-Porte / 水無瀬 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 135,
+   "view_count": 7029
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -339,10 +352,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 4,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 105,
    "members_confirmed": 50,
    "member_classes": {

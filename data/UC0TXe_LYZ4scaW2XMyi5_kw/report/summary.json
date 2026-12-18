@@ -3,76 +3,76 @@
  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
  "handle": "@AZKi",
  "subscribers": 1350000,
- "fetched_at": "2026-12-18 06:18",
- "generated_at": "2026-12-18 06:19",
+ "fetched_at": "2026-12-19 06:18",
+ "generated_at": "2026-12-19 06:18",
  "period": {
-  "from": "2026-11-18 06:18",
-  "to": "2026-12-18 06:18",
+  "from": "2026-11-19 06:18",
+  "to": "2026-12-19 06:18",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 10,
  "streams_missed": 2,
- "unique_chatters": 7997,
- "members_confirmed": 3540,
+ "unique_chatters": 7260,
+ "members_confirmed": 3366,
  "member_classes": {
-  "unknown": 2456,
-  "known": 799,
-  "gift": 285
+  "unknown": 2324,
+  "known": 782,
+  "gift": 260
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 408
+   "members": 374
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 78
+   "members": 73
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 268
+   "members": 254
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 267
+   "members": 255
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 830
+   "members": 798
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 847
+   "members": 808
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 655
+   "members": 627
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 97
+   "members": 90
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 90
+   "members": 87
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 19,
-  "milestones": 69,
-  "gift_purchases": 34,
-  "gifted_total": 304,
-  "gift_redemptions": 286
+  "new_members": 17,
+  "rejoins": 18,
+  "milestones": 67,
+  "gift_purchases": 32,
+  "gifted_total": 279,
+  "gift_redemptions": 261
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "開拓者組合",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 799,
+   "confirmed_members": 782,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2456.0,
-   "estimated_members": 3255.0,
-   "monthly_net_confirmed": 249143,
-   "monthly_net_estimated": 1014968
+   "allocated_unknown": 2324.0,
+   "estimated_members": 3106.0,
+   "monthly_net_confirmed": 243842,
+   "monthly_net_estimated": 968507
   }
  ],
  "revenue": {
-  "monthly_low": 1014968,
-  "monthly_est": 1014968,
-  "gift_once": 94793,
-  "total_low": 1109761,
-  "total_est": 1109761,
-  "paying_members": 3255,
+  "monthly_low": 968507,
+  "monthly_est": 968507,
+  "gift_once": 86997,
+  "total_low": 1055505,
+  "total_est": 1055505,
+  "paying_members": 3106,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "nW5eNn-G3MA",
-   "start": "2026-11-18 19:02",
-   "title": "【ロケ企画】AZKi's LOCATION!  Vol.7 ～自然を満喫！あずのせで奏の森リゾートでゲスしてきた！～【#AZロケ】",
-   "kind": "プレミア",
-   "chatters": 1868,
-   "member_chatters": 998,
-   "new_members": 2,
-   "gifted_total": 25
-  },
   {
    "video_id": "vnOhAveMDB0",
    "start": "2026-11-19 21:01",
@@ -224,7 +214,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2458,
+   "like_count": 2459,
    "view_count": null
   },
   {
@@ -236,7 +226,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2473,
+   "like_count": 2475,
    "view_count": null
   }
  ],
@@ -248,7 +238,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2458,
+   "like_count": 2459,
    "view_count": null
   },
   {
@@ -258,7 +248,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2473,
+   "like_count": 2475,
    "view_count": null
   }
  ],
@@ -501,7 +491,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 6,
    "streams_missed": 1,
