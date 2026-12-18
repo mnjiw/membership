@@ -3,19 +3,19 @@
  "channel_id": "UCGGIGlgxXoVu1ZzbQ2XBxqQ",
  "handle": "@KokonamiIruka_Y4T4",
  "subscribers": 96600,
- "fetched_at": "2026-12-18 05:56",
- "generated_at": "2026-12-18 05:57",
+ "fetched_at": "2026-12-19 05:36",
+ "generated_at": "2026-12-19 05:37",
  "period": {
-  "from": "2026-11-18 05:56",
-  "to": "2026-12-18 05:56",
+  "from": "2026-11-19 05:36",
+  "to": "2026-12-19 05:36",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 2307,
- "members_confirmed": 171,
+ "unique_chatters": 2272,
+ "members_confirmed": 169,
  "member_classes": {
-  "unknown": 134,
+  "unknown": 132,
   "known": 27,
   "gift": 10
  },
@@ -28,17 +28,17 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 20
+   "members": 16
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 101
+   "members": 93
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 26
+   "members": 36
   }
  ],
  "events": {
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 134.0,
-   "estimated_members": 161.0,
+   "allocated_unknown": 132.0,
+   "estimated_members": 159.0,
    "monthly_net_confirmed": 8419,
-   "monthly_net_estimated": 50203
+   "monthly_net_estimated": 49579
   }
  ],
  "revenue": {
-  "monthly_low": 50203,
-  "monthly_est": 50203,
+  "monthly_low": 49579,
+  "monthly_est": 49579,
   "gift_once": 3118,
-  "total_low": 53321,
-  "total_est": 53321,
-  "paying_members": 161,
+  "total_low": 52697,
+  "total_est": 52697,
+  "paying_members": 159,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "hKQHbha0WVw",
-   "start": "2026-11-18 15:00",
-   "title": "【 雑談 】生活リズム鬼戻し委員会です【 にじさんじ  / 小々波いるか 】",
-   "kind": "配信",
-   "chatters": 284,
-   "member_chatters": 64,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "wk0hZSn5Mgw",
    "start": "2026-11-19 07:30",
@@ -287,6 +277,16 @@
    "member_chatters": 68,
    "new_members": 1,
    "gifted_total": 10
+  },
+  {
+   "video_id": "QJi_YVhxeT8",
+   "start": "2026-12-18 20:08",
+   "title": "【 格付けマリカ 】免許だけはいっちょまえ【 にじさんじ  / 小々波いるか 】",
+   "kind": "配信",
+   "chatters": 146,
+   "member_chatters": 51,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -482,14 +482,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 1,
-   "unique_chatters": 1360,
-   "members_confirmed": 139,
+   "unique_chatters": 1408,
+   "members_confirmed": 142,
    "member_classes": {
-    "unknown": 105,
+    "unknown": 108,
     "known": 24,
     "gift": 10
    },
@@ -501,15 +501,15 @@
     },
     {
      "months": 1,
-     "members": 16
+     "members": 14
     },
     {
      "months": 2,
-     "members": 77
+     "members": 72
     },
     {
      "months": 6,
-     "members": 26
+     "members": 36
     }
    ],
    "events": {
@@ -523,15 +523,15 @@
      "tier": "ここなみん",
      "price": 490,
      "confirmed_members": 24,
-     "estimated_members": 129.0
+     "estimated_members": 132.0
     }
    ],
    "revenue": {
-    "monthly_low": 40225,
-    "monthly_est": 40225,
+    "monthly_low": 41160,
+    "monthly_est": 41160,
     "gift_once": 3118
    },
-   "avg_member_chatters": 47.9,
+   "avg_member_chatters": 48.2,
    "partial": true,
    "finalized": false
   }

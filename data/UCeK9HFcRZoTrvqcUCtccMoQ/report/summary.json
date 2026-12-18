@@ -3,16 +3,16 @@
  "channel_id": "UCeK9HFcRZoTrvqcUCtccMoQ",
  "handle": "@ShibuyaHajime",
  "subscribers": 161000,
- "fetched_at": "2026-12-18 10:28",
- "generated_at": "2026-12-18 10:28",
+ "fetched_at": "2026-12-19 05:18",
+ "generated_at": "2026-12-19 05:18",
  "period": {
-  "from": "2026-11-18 10:28",
-  "to": "2026-12-18 10:28",
+  "from": "2026-11-19 05:18",
+  "to": "2026-12-19 05:18",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 0,
- "unique_chatters": 280,
+ "streams_analyzed": 17,
+ "streams_missed": 1,
+ "unique_chatters": 268,
  "members_confirmed": 54,
  "member_classes": {
   "unknown": 54
@@ -86,16 +86,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "F3q0gJXl8WE",
-   "start": "2026-11-18 21:37",
-   "title": "【Godzilla: Destroy All Monsters Melee Remastered】ゴジラアアアアアアア！！！！【にじさんじ/渋谷ハジメ】",
-   "kind": "配信",
-   "chatters": 52,
-   "member_chatters": 21,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "jWwklPllZ7Q",
    "start": "2026-11-21 22:34",
@@ -267,7 +257,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Csk0H3Iw7xA",
+   "start": "2026-12-18 00:00",
+   "title": "【遊戯王マスターデュエル】出遅れた！！！2ndいくぞ！【にじさんじ/渋谷ハジメ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 118,
+   "view_count": 2241
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -466,10 +469,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 115,
    "members_confirmed": 41,
    "member_classes": {

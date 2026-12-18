@@ -3,20 +3,20 @@
  "channel_id": "UCHVSA2OScyef9W7OwPGgJ9w",
  "handle": "@ShiroseIsumi",
  "subscribers": 152000,
- "fetched_at": "2026-12-18 05:55",
- "generated_at": "2026-12-18 05:56",
+ "fetched_at": "2026-12-19 05:36",
+ "generated_at": "2026-12-19 05:36",
  "period": {
-  "from": "2026-11-18 05:55",
-  "to": "2026-12-18 05:55",
+  "from": "2026-11-19 05:36",
+  "to": "2026-12-19 05:36",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 1423,
- "members_confirmed": 203,
+ "streams_analyzed": 14,
+ "streams_missed": 2,
+ "unique_chatters": 1408,
+ "members_confirmed": 202,
  "member_classes": {
-  "unknown": 165,
   "known": 28,
+  "unknown": 164,
   "gift": 10
  },
  "badges": [
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 2,
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 28,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 165.0,
-   "estimated_members": 193.0,
+   "allocated_unknown": 164.0,
+   "estimated_members": 192.0,
    "monthly_net_confirmed": 8731,
-   "monthly_net_estimated": 60181
+   "monthly_net_estimated": 59869
   }
  ],
  "revenue": {
-  "monthly_low": 60181,
-  "monthly_est": 60181,
+  "monthly_low": 59869,
+  "monthly_est": 59869,
   "gift_once": 3118,
-  "total_low": 63299,
-  "total_est": 63299,
-  "paying_members": 193,
+  "total_low": 62987,
+  "total_est": 62987,
+  "paying_members": 192,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "lBcVXvlf_-I",
-   "start": "2026-11-18 21:33",
-   "title": "【 スプラトゥーン3 】すぷれあフルパでぜんぶやる。【にじさんじ / 城瀬いすみ / すぷれあ 】",
-   "kind": "配信",
-   "chatters": 73,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "REcf9BP3adA",
    "start": "2026-11-21 23:00",
@@ -246,6 +236,18 @@
    "members_level": "",
    "like_count": 72,
    "view_count": null
+  },
+  {
+   "video_id": "XbOLJIqlfdg",
+   "start": "2026-12-18 00:00",
+   "title": "【 VCR STORY / ３日目 】看板息子。いきます。【城瀬いすみ / すぷれあ / にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 744,
+   "view_count": 34403
   }
  ],
  "members_only_content": [
@@ -446,10 +448,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 8,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 676,
    "members_confirmed": 170,
    "member_classes": {

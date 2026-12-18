@@ -3,15 +3,15 @@
  "channel_id": "UCtC3B1n4XMiJmrDtu1Ni5qw",
  "handle": "@NanaseSuzuna",
  "subscribers": 326000,
- "fetched_at": "2026-12-18 10:37",
- "generated_at": "2026-12-18 10:38",
+ "fetched_at": "2026-12-19 05:34",
+ "generated_at": "2026-12-19 05:34",
  "period": {
-  "from": "2026-11-18 10:37",
-  "to": "2026-12-18 10:37",
+  "from": "2026-11-19 05:34",
+  "to": "2026-12-19 05:34",
   "days": 30
  },
  "streams_analyzed": 29,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7863,
  "members_confirmed": 1172,
  "member_classes": {
@@ -374,8 +374,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "3TVNCqT0M4k",
+   "start": "2026-12-18 23:00",
+   "title": "【メン限】にじきみ行ってきます！！！！！！【七瀬すず菜/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "すずふぁーむ",
+   "like_count": 324,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "3TVNCqT0M4k",
+   "start": "2026-12-18 23:00",
+   "title": "【メン限】にじきみ行ってきます！！！！！！【七瀬すず菜/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "すずふぁーむ",
+   "like_count": 324,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -567,10 +591,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 16,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5990,
    "members_confirmed": 1005,
    "member_classes": {

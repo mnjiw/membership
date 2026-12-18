@@ -3,15 +3,15 @@
  "channel_id": "UCfQVs_KuXeNAlGa3fb8rlnQ",
  "handle": "@SakuraRitsuki",
  "subscribers": 281000,
- "fetched_at": "2026-12-18 10:29",
- "generated_at": "2026-12-18 10:29",
+ "fetched_at": "2026-12-19 05:21",
+ "generated_at": "2026-12-19 05:22",
  "period": {
-  "from": "2026-11-18 10:29",
-  "to": "2026-12-18 10:29",
+  "from": "2026-11-19 05:21",
+  "to": "2026-12-19 05:21",
   "days": 30
  },
  "streams_analyzed": 25,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 1138,
  "members_confirmed": 101,
  "member_classes": {
@@ -360,7 +360,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "CqMDCSFH5so",
+   "start": "2026-12-18 00:00",
+   "title": "【#Peace祭】Peace祭のカスタムに参加します！/w ユン君 まさのりさん【にじさんじ/桜凛月】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 214,
+   "view_count": 8604
+  }
+ ],
  "members_only_content": [
   {
    "video_id": "LlvzvlrCYhA",
@@ -617,10 +630,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 17,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 733,
    "members_confirmed": 85,
    "member_classes": {

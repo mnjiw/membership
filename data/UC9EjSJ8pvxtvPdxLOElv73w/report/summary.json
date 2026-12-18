@@ -3,15 +3,15 @@
  "channel_id": "UC9EjSJ8pvxtvPdxLOElv73w",
  "handle": "@MakainoRirimu",
  "subscribers": 608000,
- "fetched_at": "2026-12-18 10:28",
- "generated_at": "2026-12-18 10:29",
+ "fetched_at": "2026-12-19 05:19",
+ "generated_at": "2026-12-19 05:19",
  "period": {
-  "from": "2026-11-18 10:28",
-  "to": "2026-12-18 10:28",
+  "from": "2026-11-19 05:19",
+  "to": "2026-12-19 05:19",
   "days": 30
  },
  "streams_analyzed": 17,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2854,
  "members_confirmed": 499,
  "member_classes": {
@@ -274,7 +274,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "vkXTk89eeZs",
+   "start": "2026-12-18 00:00",
+   "title": "〖 VCR STORY 〗DAY6 : ヘリをとにかくがんばるッ！！！〖にじさんじ￤魔界ノりりむ〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1526,
+   "view_count": 152133
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -514,10 +527,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    },
    "streams_analyzed": 14,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2407,
    "members_confirmed": 430,
    "member_classes": {
