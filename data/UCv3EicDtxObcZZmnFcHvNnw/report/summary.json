@@ -3,27 +3,27 @@
  "channel_id": "UCv3EicDtxObcZZmnFcHvNnw",
  "handle": "@onigayaten0512",
  "subscribers": 88900,
- "fetched_at": "2026-12-18 06:26",
- "generated_at": "2026-12-18 06:26",
+ "fetched_at": "2026-12-18 11:08",
+ "generated_at": "2026-12-18 11:08",
  "period": {
-  "from": "2026-11-18 06:26",
-  "to": "2026-12-18 06:26",
+  "from": "2026-11-18 11:08",
+  "to": "2026-12-18 11:08",
   "days": 30
  },
- "streams_analyzed": 40,
- "streams_missed": 3,
- "unique_chatters": 814,
- "members_confirmed": 185,
+ "streams_analyzed": 41,
+ "streams_missed": 2,
+ "unique_chatters": 806,
+ "members_confirmed": 172,
  "member_classes": {
-  "unknown": 128,
-  "known": 28,
-  "gift": 29
+  "known": 29,
+  "unknown": 124,
+  "gift": 19
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 46
+   "members": 37
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 24
+   "members": 23
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 24
+   "members": 23
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 67
+   "members": 65
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 7,
+  "new_members": 8,
   "rejoins": 4,
-  "milestones": 9,
-  "gift_purchases": 3,
-  "gifted_total": 30,
-  "gift_redemptions": 30
+  "milestones": 7,
+  "gift_purchases": 2,
+  "gifted_total": 20,
+  "gift_redemptions": 20
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "鬼組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 28,
+   "confirmed_members": 29,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 128.0,
-   "estimated_members": 156.0,
-   "monthly_net_confirmed": 8731,
-   "monthly_net_estimated": 48644
+   "allocated_unknown": 124.0,
+   "estimated_members": 153.0,
+   "monthly_net_confirmed": 9043,
+   "monthly_net_estimated": 47708
   }
  ],
  "revenue": {
-  "monthly_low": 48644,
-  "monthly_est": 48644,
-  "gift_once": 9355,
-  "total_low": 57998,
-  "total_est": 57998,
-  "paying_members": 156,
+  "monthly_low": 47708,
+  "monthly_est": 47708,
+  "gift_once": 6236,
+  "total_low": 53945,
+  "total_est": 53945,
+  "paying_members": 153,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "E-MZL58xDIo",
-   "start": "2026-11-18 06:33",
-   "title": "【雑談】日に日に冬でﾔｽ【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 94,
-   "member_chatters": 65,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "xom2LXXStUM",
    "start": "2026-11-18 17:03",
@@ -479,12 +469,32 @@
    "gifted_total": 0
   },
   {
+   "video_id": "VybMK4LSzxo",
+   "start": "2026-12-16 17:01",
+   "title": "【スト6】今日も二時間ほど！【鬼ヶ谷テン/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 31,
+   "member_chatters": 23,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
    "video_id": "LxPwws8M9z4",
    "start": "2026-12-16 20:19",
    "title": "【#VCRSTORY day4】武士やってます！！！！【鬼ヶ谷テン/ネオポルテ】",
    "kind": "配信",
    "chatters": 64,
    "member_chatters": 42,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "s9AxUVDUgxg",
+   "start": "2026-12-17 18:03",
+   "title": "【#VCRSTORY day5】金色の武士（さすらい系）Vlog【鬼ヶ谷テン/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 58,
+   "member_chatters": 38,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -513,18 +523,6 @@
    "members_level": "",
    "like_count": 36,
    "view_count": null
-  },
-  {
-   "video_id": "VybMK4LSzxo",
-   "start": "2026-12-16 00:00",
-   "title": "【スト6】今日も二時間ほど！【鬼ヶ谷テン/ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 145,
-   "view_count": 11087
   }
  ],
  "members_only_content": [
@@ -763,20 +761,20 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 23,
-   "streams_missed": 2,
-   "unique_chatters": 403,
-   "members_confirmed": 137,
+   "streams_analyzed": 25,
+   "streams_missed": 1,
+   "unique_chatters": 408,
+   "members_confirmed": 138,
    "member_classes": {
     "unknown": 101,
-    "known": 26,
+    "known": 27,
     "gift": 10
    },
    "long_term_members": 74,
    "badges": [
     {
      "months": 0,
-     "members": 23
+     "members": 24
     },
     {
      "months": 1,
@@ -800,7 +798,7 @@
     }
    ],
    "events": {
-    "new_members": 4,
+    "new_members": 5,
     "rejoins": 4,
     "milestones": 5,
     "gifted_total": 10
@@ -809,16 +807,16 @@
     {
      "tier": "鬼組",
      "price": 490,
-     "confirmed_members": 26,
-     "estimated_members": 127.0
+     "confirmed_members": 27,
+     "estimated_members": 128.0
     }
    ],
    "revenue": {
-    "monthly_low": 39601,
-    "monthly_est": 39601,
+    "monthly_low": 39913,
+    "monthly_est": 39913,
     "gift_once": 3118
    },
-   "avg_member_chatters": 31.8,
+   "avg_member_chatters": 31.7,
    "partial": true,
    "finalized": false
   }

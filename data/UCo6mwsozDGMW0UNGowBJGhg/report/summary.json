@@ -3,32 +3,32 @@
  "channel_id": "UCo6mwsozDGMW0UNGowBJGhg",
  "handle": "@KonkonAria",
  "subscribers": 163000,
- "fetched_at": "2026-12-18 06:25",
- "generated_at": "2026-12-18 06:26",
+ "fetched_at": "2026-12-18 11:08",
+ "generated_at": "2026-12-18 11:08",
  "period": {
-  "from": "2026-11-18 06:25",
-  "to": "2026-12-18 06:25",
+  "from": "2026-11-18 11:08",
+  "to": "2026-12-18 11:08",
   "days": 30
  },
  "streams_analyzed": 24,
  "streams_missed": 1,
- "unique_chatters": 4610,
+ "unique_chatters": 4574,
  "members_confirmed": 1176,
  "member_classes": {
-  "unknown": 409,
   "known": 216,
-  "gift": 551
+  "unknown": 408,
+  "gift": 552
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 633
+   "members": 634
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 57
+   "members": 56
   },
   {
    "months": 2,
@@ -43,21 +43,21 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 159
+   "members": 158
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 143
+   "members": 144
   }
  ],
  "events": {
   "new_members": 49,
   "rejoins": 13,
   "milestones": 84,
-  "gift_purchases": 101,
-  "gifted_total": 570,
-  "gift_redemptions": 551
+  "gift_purchases": 102,
+  "gifted_total": 571,
+  "gift_redemptions": 552
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 216,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 409.0,
-   "estimated_members": 625.0,
+   "allocated_unknown": 408.0,
+   "estimated_members": 624.0,
    "monthly_net_confirmed": 67353,
-   "monthly_net_estimated": 194886
+   "monthly_net_estimated": 194575
   }
  ],
  "revenue": {
-  "monthly_low": 194886,
-  "monthly_est": 194886,
-  "gift_once": 177736,
+  "monthly_low": 194575,
+  "monthly_est": 194575,
+  "gift_once": 178048,
   "total_low": 372623,
   "total_est": 372623,
-  "paying_members": 625,
+  "paying_members": 624,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "l3bH6oygm9M",
-   "start": "2026-11-18 09:21",
-   "title": "【 #LTK 】CC COREスクリム #CCWIN【昏昏アリア/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 464,
-   "member_chatters": 183,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "eDiIT_WYwdc",
    "start": "2026-11-19 13:03",
@@ -327,6 +317,16 @@
    "member_chatters": 208,
    "new_members": 7,
    "gifted_total": 18
+  },
+  {
+   "video_id": "ZsaLNrB6Qvk",
+   "start": "2026-12-17 19:31",
+   "title": "【 #渋ハルカスタム 】あーたまや で渋ハルカスタムをは、かい【昏昏アリア/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 264,
+   "member_chatters": 149,
+   "new_members": 0,
+   "gifted_total": 6
   }
  ],
  "missed_streams": [
@@ -549,28 +549,28 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 1,
-   "unique_chatters": 2298,
-   "members_confirmed": 766,
+   "unique_chatters": 2330,
+   "members_confirmed": 772,
    "member_classes": {
     "unknown": 329,
     "known": 176,
-    "gift": 261
+    "gift": 267
    },
    "long_term_members": 263,
    "badges": [
     {
      "months": 0,
-     "members": 325
+     "members": 331
     },
     {
      "months": 1,
-     "members": 36
+     "members": 35
     },
     {
      "months": 2,
-     "members": 64
+     "members": 65
     },
     {
      "months": 6,
@@ -578,18 +578,18 @@
     },
     {
      "months": 12,
-     "members": 134
+     "members": 133
     },
     {
      "months": 24,
-     "members": 129
+     "members": 130
     }
    ],
    "events": {
     "new_members": 21,
     "rejoins": 3,
-    "milestones": 31,
-    "gifted_total": 262
+    "milestones": 32,
+    "gifted_total": 268
    },
    "tiers": [
     {
@@ -602,9 +602,9 @@
    "revenue": {
     "monthly_low": 157468,
     "monthly_est": 157468,
-    "gift_once": 81696
+    "gift_once": 83567
    },
-   "avg_member_chatters": 182.4,
+   "avg_member_chatters": 180.2,
    "partial": true,
    "finalized": false
   }

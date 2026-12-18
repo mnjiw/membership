@@ -1548,7 +1548,7 @@
    "has_chat": false,
    "checked_at": "2026-12-14 19:01",
    "info_limited": true,
-   "error": "ERROR: [youtube] QxG4Xwy24sI: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)",
+   "error": "ERROR: [youtube] QxG4Xwy24sI: One or more player clients are being asked to sign in; some (or all) formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to",
    "tab": "video",
    "status": "error",
    "failed_since_ts": 1797076456.6081965
@@ -1628,17 +1628,29 @@
   "htuyd3AjObU": {
    "id": "htuyd3AjObU",
    "title": "【 Escape From Tarkov 】Lv12！PVE🔰あさるのがやめられない助けて【小清水 透 / にじさんじ】",
-   "status": "live_now",
+   "kind": "live",
+   "start_ts": 1797519633.096368,
+   "start_jst": "2026-12-18 00:00",
+   "duration_sec": 34045,
+   "view_count": 119404,
+   "like_count": 1761,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 10:37",
+   "info_limited": true,
    "seen_live_at": "2026-12-18 05:44",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "小清水 透 / Koshimizu Toru【にじさんじ】",
  "channel_id": "UCUP8TmlO7NNra88AMqGU_vQ",
  "handle": "@KoshimizuToru",
  "subscribers": 396000,
- "fetched_at": "2026-12-18 05:44",
- "fetched_at_ts": 1797540258.7750146,
- "checked_from": "2026-12-11 05:44",
+ "fetched_at": "2026-12-18 10:37",
+ "fetched_at_ts": 1797557833.8163679,
+ "checked_from": "2026-12-11 10:37",
  "initial_fetch_done": true
 }

@@ -859,10 +859,22 @@
   "PhFau56Q6hI": {
    "id": "PhFau56Q6hI",
    "title": "pubguh |  [PUBG: BATTLEGROUNDS]",
-   "status": "error",
+   "kind": "video",
+   "start_ts": 1797433200.0,
+   "start_jst": "2026-12-17 00:00",
+   "duration_sec": null,
+   "view_count": 1813,
+   "like_count": 179,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-18 10:41",
+   "info_limited": true,
    "seen_live_at": "2026-12-17 11:22",
    "was_public_when_live": true,
-   "error": "ERROR: [youtube] PhFau56Q6hI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "live",
+   "status": "error",
    "failed_since_ts": 1797541421.9063215
   }
  },
@@ -870,8 +882,8 @@
  "channel_id": "UCIzZDiilcPv0wim_MbuizFA",
  "handle": "@RyomaBarrenwort",
  "subscribers": 81900,
- "fetched_at": "2026-12-18 06:03",
- "fetched_at_ts": 1797541421.9063215,
- "checked_from": "2026-12-11 06:03",
+ "fetched_at": "2026-12-18 10:41",
+ "fetched_at_ts": 1797558060.1980438,
+ "checked_from": "2026-12-11 10:41",
  "initial_fetch_done": true
 }

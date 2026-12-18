@@ -988,7 +988,7 @@
    "start_jst": "2026-12-01 19:12",
    "duration_sec": 9055,
    "view_count": null,
-   "like_count": 362,
+   "like_count": 364,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
@@ -997,8 +997,8 @@
    "was_public_when_live": false,
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797453396.6593046,
-   "likes_checked_at": "2026-12-17 05:36"
+   "likes_checked_ts": 1797557949.1783314,
+   "likes_checked_at": "2026-12-18 10:39"
   },
   "ZI3DHsvMbg8": {
    "id": "ZI3DHsvMbg8",
@@ -1122,17 +1122,27 @@
   "maPQyl5ODD8": {
    "id": "maPQyl5ODD8",
    "title": "【Shu Yamino POV】 NØVA plays The Legend of Zelda Four Swords!",
-   "status": "error",
-   "error": "ERROR: [youtube] maPQyl5ODD8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-   "failed_since_ts": 1797541200.576389
+   "kind": "live",
+   "start_ts": 1797476510.583397,
+   "start_jst": "2026-12-17 12:01",
+   "duration_sec": 11867,
+   "view_count": 21414,
+   "like_count": 1045,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 10:39",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Shu Yamino【NIJISANJI EN】",
  "channel_id": "UCG0rzBZV_QMP4MtWg6IjhEA",
  "handle": "@ShuYamino",
  "subscribers": 985000,
- "fetched_at": "2026-12-18 06:00",
- "fetched_at_ts": 1797541200.576389,
- "checked_from": "2026-12-11 06:00",
+ "fetched_at": "2026-12-18 10:39",
+ "fetched_at_ts": 1797557949.1783314,
+ "checked_from": "2026-12-11 10:39",
  "initial_fetch_done": true
 }

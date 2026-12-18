@@ -1078,17 +1078,27 @@
   "HSCs_VprDQM": {
    "id": "HSCs_VprDQM",
    "title": "【 VCR STORY 】まったりさん【 ぶいすぽっ！/紫宮るな 】",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797542548.0662653
+   "kind": "live",
+   "start_ts": 1797498284.361884,
+   "start_jst": "2026-12-17 18:04",
+   "duration_sec": 32260,
+   "view_count": 158293,
+   "like_count": 1867,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 11:03",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "紫宮るな /shinomiya runa",
  "channel_id": "UCD5W21JqNMv_tV9nfjvF9sw",
  "handle": "@shinomiyaruna",
  "subscribers": 480000,
- "fetched_at": "2026-12-18 06:22",
- "fetched_at_ts": 1797542548.0662653,
- "checked_from": "2026-12-11 06:22",
+ "fetched_at": "2026-12-18 11:03",
+ "fetched_at_ts": 1797559406.5067637,
+ "checked_from": "2026-12-11 11:03",
  "initial_fetch_done": true
 }

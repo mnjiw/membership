@@ -3,19 +3,19 @@
  "channel_id": "UCXU7YYxy_iQd3ulXyO-zC2w",
  "handle": "@FushimiGaku",
  "subscribers": 372000,
- "fetched_at": "2026-12-18 05:19",
- "generated_at": "2026-12-18 05:20",
+ "fetched_at": "2026-12-18 10:28",
+ "generated_at": "2026-12-18 10:28",
  "period": {
-  "from": "2026-11-18 05:19",
-  "to": "2026-12-18 05:19",
+  "from": "2026-11-18 10:28",
+  "to": "2026-12-18 10:28",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 3416,
- "members_confirmed": 999,
+ "unique_chatters": 3469,
+ "members_confirmed": 1014,
  "member_classes": {
-  "unknown": 930,
+  "unknown": 945,
   "known": 24,
   "gift": 45
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 57
+   "members": 55
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 52
+   "members": 54
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 73
+   "members": 74
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 804
+   "members": 818
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 89.1,
    "confirmed_members": 6,
    "share_of_confirmed_pct": 25.0,
-   "allocated_unknown": 232.5,
-   "estimated_members": 238.5,
+   "allocated_unknown": 236.2,
+   "estimated_members": 242.2,
    "monthly_net_confirmed": 535,
-   "monthly_net_estimated": 21248
+   "monthly_net_estimated": 21582
   },
   {
    "tier": "食卓！",
@@ -73,19 +73,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 18,
    "share_of_confirmed_pct": 75.0,
-   "allocated_unknown": 697.5,
-   "estimated_members": 715.5,
+   "allocated_unknown": 708.8,
+   "estimated_members": 726.8,
    "monthly_net_confirmed": 5613,
-   "monthly_net_estimated": 223106
+   "monthly_net_estimated": 226614
   }
  ],
  "revenue": {
-  "monthly_low": 89002,
-  "monthly_est": 244354,
+  "monthly_low": 90338,
+  "monthly_est": 248196,
   "gift_once": 4009,
-  "total_low": 93011,
-  "total_est": 248363,
-  "paying_members": 954,
+  "total_low": 94347,
+  "total_est": 252205,
+  "paying_members": 969,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -211,6 +211,16 @@
    "kind": "配信",
    "chatters": 451,
    "member_chatters": 314,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "I6lzWFZ7CNE",
+   "start": "2026-12-18 06:45",
+   "title": "【一緒に朝ごはん】朝から豪勢に！？あったかお鍋回【おはガク2026 #31】",
+   "kind": "配信",
+   "chatters": 374,
+   "member_chatters": 277,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -452,36 +462,36 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 3092,
-   "members_confirmed": 881,
+   "unique_chatters": 3165,
+   "members_confirmed": 906,
    "member_classes": {
-    "unknown": 820,
+    "unknown": 845,
     "known": 21,
     "gift": 40
    },
-   "long_term_members": 720,
+   "long_term_members": 741,
    "badges": [
     {
      "months": 0,
-     "members": 47
+     "members": 46
     },
     {
      "months": 1,
-     "members": 8
+     "members": 9
     },
     {
      "months": 2,
-     "members": 42
+     "members": 44
     },
     {
      "months": 6,
-     "members": 64
+     "members": 66
     },
     {
      "months": 12,
-     "members": 720
+     "members": 741
     }
    ],
    "events": {
@@ -495,21 +505,21 @@
      "tier": "食卓",
      "price": 140,
      "confirmed_members": 4,
-     "estimated_members": 160.2
+     "estimated_members": 165.0
     },
     {
      "tier": "食卓！",
      "price": 490,
      "confirmed_members": 17,
-     "estimated_members": 680.8
+     "estimated_members": 701.0
     }
    ],
    "revenue": {
-    "monthly_low": 78712,
-    "monthly_est": 226560,
+    "monthly_low": 80939,
+    "monthly_est": 233295,
     "gift_once": 3564
    },
-   "avg_member_chatters": 354.3,
+   "avg_member_chatters": 343.3,
    "partial": true,
    "finalized": false
   }

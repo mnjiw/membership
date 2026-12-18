@@ -1773,7 +1773,7 @@
    "status": "error",
    "seen_live_at": "2026-12-17 11:23",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': Expecting value: line 1 column 1 (char 0)",
    "failed_since_ts": 1797542452.64446
   }
  },
@@ -1781,8 +1781,8 @@
  "channel_id": "UC9p_lqQ0FEDz327Vgf5JwqA",
  "handle": "@KosekiBijou",
  "subscribers": 1010000,
- "fetched_at": "2026-12-18 06:20",
- "fetched_at_ts": 1797542452.64446,
- "checked_from": "2026-12-11 06:20",
+ "fetched_at": "2026-12-18 10:59",
+ "fetched_at_ts": 1797559159.0159426,
+ "checked_from": "2026-12-11 10:59",
  "initial_fetch_done": true
 }

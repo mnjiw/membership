@@ -694,17 +694,27 @@
   "yoro4FETwzU": {
    "id": "yoro4FETwzU",
    "title": "Just a quick update!!!",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797542614.5275235
+   "kind": "live",
+   "start_ts": 1797505254.465087,
+   "start_jst": "2026-12-17 20:00",
+   "duration_sec": 1437,
+   "view_count": 20487,
+   "like_count": 892,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 11:05",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Rieru Ch. 我部りえる /あおぎり高校",
  "channel_id": "UCFvEuP2EDkvrgJpHI6-pyNw",
  "handle": "@rieru0830",
  "subscribers": 229000,
- "fetched_at": "2026-12-18 06:23",
- "fetched_at_ts": 1797542614.5275235,
- "checked_from": "2026-12-11 06:23",
+ "fetched_at": "2026-12-18 11:05",
+ "fetched_at_ts": 1797559516.636316,
+ "checked_from": "2026-12-11 11:05",
  "initial_fetch_done": true
 }

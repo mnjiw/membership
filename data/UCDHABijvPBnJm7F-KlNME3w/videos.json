@@ -1319,17 +1319,27 @@
   "RbJYXHbpHt8": {
    "id": "RbJYXHbpHt8",
    "title": "【DEADLOCK】just 1...or 2 games....",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797474218.6533048
+   "kind": "live",
+   "start_ts": 1797465662.373482,
+   "start_jst": "2026-12-17 09:01",
+   "duration_sec": 7525,
+   "view_count": 66007,
+   "like_count": 3264,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 10:59",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Gigi Murin Ch. hololive",
  "channel_id": "UCDHABijvPBnJm7F-KlNME3w",
  "handle": "@holoen_gigimurin",
  "subscribers": 622000,
- "fetched_at": "2026-12-18 06:20",
- "fetched_at_ts": 1797542458.4041026,
- "checked_from": "2026-12-11 06:20",
+ "fetched_at": "2026-12-18 10:59",
+ "fetched_at_ts": 1797559172.1685586,
+ "checked_from": "2026-12-11 10:59",
  "initial_fetch_done": true
 }

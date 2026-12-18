@@ -1454,17 +1454,27 @@
   "_iWimKjxcfk": {
    "id": "_iWimKjxcfk",
    "title": "(until) MIDNIGHT TRUCK DRIVING ?!!?",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797542416.3673942
+   "kind": "live",
+   "start_ts": 1797521708.410325,
+   "start_jst": "2026-12-18 00:35",
+   "duration_sec": 11976,
+   "view_count": 35707,
+   "like_count": 2848,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 10:57",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Ayunda Risu Ch. hololive",
  "channel_id": "UCOyYb1c43VlX9rc_lT6NKQw",
  "handle": "@ayundarisu",
  "subscribers": 1020000,
- "fetched_at": "2026-12-18 06:20",
- "fetched_at_ts": 1797542416.3673942,
- "checked_from": "2026-12-11 06:20",
+ "fetched_at": "2026-12-18 10:57",
+ "fetched_at_ts": 1797559039.2063186,
+ "checked_from": "2026-12-11 10:57",
  "initial_fetch_done": true
 }

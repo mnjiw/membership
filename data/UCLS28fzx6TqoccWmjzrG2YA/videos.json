@@ -1347,23 +1347,33 @@
    "status": "error",
    "seen_live_at": "2026-12-14 19:07",
    "was_public_when_live": false,
-   "error": "ERROR: [youtube] D2R-iEB6kys: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+   "error": "ERROR: [youtube] D2R-iEB6kys: One or more player clients are being asked to sign in; some (or all) formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to",
    "failed_since_ts": 1797284171.5121114
   },
   "yDmapzBeMoQ": {
    "id": "yDmapzBeMoQ",
    "title": "#14￤魔界村®￤やるんだな!！？！？！今！ここで！【飴望にぃな/Varium】",
-   "status": "error",
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797542824.0574994
+   "kind": "live",
+   "start_ts": 1797476478.596095,
+   "start_jst": "2026-12-17 12:01",
+   "duration_sec": 18283,
+   "view_count": 17602,
+   "like_count": 830,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-18 11:09",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Nina Ch. 飴望にぃな",
  "channel_id": "UCLS28fzx6TqoccWmjzrG2YA",
  "handle": "@amemochinina",
  "subscribers": 106000,
- "fetched_at": "2026-12-18 06:27",
- "fetched_at_ts": 1797542824.0574994,
- "checked_from": "2026-12-11 06:27",
+ "fetched_at": "2026-12-18 11:09",
+ "fetched_at_ts": 1797559769.6727917,
+ "checked_from": "2026-12-11 11:09",
  "initial_fetch_done": true
 }

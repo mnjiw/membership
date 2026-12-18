@@ -3,19 +3,19 @@
  "channel_id": "UCANDOlYTJT7N5jlRC3zfzVA",
  "handle": "@YukokuRoberu",
  "subscribers": 389000,
- "fetched_at": "2026-12-18 06:28",
- "generated_at": "2026-12-18 06:28",
+ "fetched_at": "2026-12-18 11:13",
+ "generated_at": "2026-12-18 11:14",
  "period": {
-  "from": "2026-11-18 06:28",
-  "to": "2026-12-18 06:28",
+  "from": "2026-11-18 11:13",
+  "to": "2026-12-18 11:13",
   "days": 30
  },
- "streams_analyzed": 22,
- "streams_missed": 1,
- "unique_chatters": 5704,
- "members_confirmed": 409,
+ "streams_analyzed": 24,
+ "streams_missed": 0,
+ "unique_chatters": 5884,
+ "members_confirmed": 413,
  "member_classes": {
-  "unknown": 392,
+  "unknown": 396,
   "known": 11,
   "gift": 6
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 13
+   "members": 14
   },
   {
    "months": 1,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 231
+   "members": 234
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 10,
    "share_of_confirmed_pct": 90.9,
-   "allocated_unknown": 356.4,
-   "estimated_members": 366.4,
+   "allocated_unknown": 360.0,
+   "estimated_members": 370.0,
    "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 114239
+   "monthly_net_estimated": 115373
   },
   {
    "tier": "ダブル",
@@ -89,19 +89,19 @@
    "net_per_member": 2220.9,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 9.1,
-   "allocated_unknown": 35.6,
-   "estimated_members": 36.6,
+   "allocated_unknown": 36.0,
+   "estimated_members": 37.0,
    "monthly_net_confirmed": 2221,
-   "monthly_net_estimated": 81366
+   "monthly_net_estimated": 82174
   }
  ],
  "revenue": {
-  "monthly_low": 127572,
-  "monthly_est": 195605,
+  "monthly_low": 128819,
+  "monthly_est": 197546,
   "gift_once": 1871,
-  "total_low": 129443,
-  "total_est": 197476,
-  "paying_members": 403,
+  "total_low": 130690,
+  "total_est": 199417,
+  "paying_members": 407,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -329,22 +329,29 @@
    "member_chatters": 174,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "33edkgMeOsA",
-   "start": "2026-12-16 00:00",
+   "start": "2026-12-17 03:10",
    "title": "【Pokémon Champions】ぽけもんちゃんぴおんず　二次会【夕刻ロベル/ホロスターズ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 562,
-   "view_count": 20487
+   "kind": "配信",
+   "chatters": 114,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "tKyt_MxAshk",
+   "start": "2026-12-17 18:01",
+   "title": "【VCR STORY】めかにっく店長　4日目【夕刻ロベル/ホロスターズ】",
+   "kind": "配信",
+   "chatters": 1131,
+   "member_chatters": 177,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -563,20 +570,20 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 14,
-   "streams_missed": 1,
-   "unique_chatters": 4619,
-   "members_confirmed": 348,
+   "streams_analyzed": 16,
+   "streams_missed": 0,
+   "unique_chatters": 4810,
+   "members_confirmed": 354,
    "member_classes": {
-    "unknown": 332,
+    "unknown": 338,
     "known": 11,
     "gift": 5
    },
-   "long_term_members": 257,
+   "long_term_members": 261,
    "badges": [
     {
      "months": 0,
-     "members": 9
+     "members": 10
     },
     {
      "months": 1,
@@ -588,7 +595,7 @@
     },
     {
      "months": 6,
-     "members": 67
+     "members": 68
     },
     {
      "months": 12,
@@ -596,7 +603,7 @@
     },
     {
      "months": 24,
-     "members": 197
+     "members": 201
     }
    ],
    "events": {
@@ -610,7 +617,7 @@
      "tier": "シングル",
      "price": 490,
      "confirmed_members": 10,
-     "estimated_members": 311.8
+     "estimated_members": 317.3
     },
     {
      "tier": "ダブル",
@@ -622,15 +629,15 @@
      "tier": "ボトルキープ",
      "price": 3490,
      "confirmed_members": 1,
-     "estimated_members": 31.2
+     "estimated_members": 31.7
     }
    ],
    "revenue": {
-    "monthly_low": 108863,
-    "monthly_est": 166483,
+    "monthly_low": 110734,
+    "monthly_est": 169395,
     "gift_once": 1559
    },
-   "avg_member_chatters": 93.5,
+   "avg_member_chatters": 94.8,
    "partial": true,
    "finalized": false
   }

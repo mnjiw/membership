@@ -3,27 +3,27 @@
  "channel_id": "UCBEdGV537X2NTkiwz54DTnA",
  "handle": "@HinataCh.天晴ひなた",
  "subscribers": 213000,
- "fetched_at": "2026-12-18 06:28",
- "generated_at": "2026-12-18 06:28",
+ "fetched_at": "2026-12-18 11:11",
+ "generated_at": "2026-12-18 11:11",
  "period": {
-  "from": "2026-11-18 06:28",
-  "to": "2026-12-18 06:28",
+  "from": "2026-11-18 11:11",
+  "to": "2026-12-18 11:11",
   "days": 30
  },
- "streams_analyzed": 8,
- "streams_missed": 1,
- "unique_chatters": 1143,
- "members_confirmed": 622,
+ "streams_analyzed": 9,
+ "streams_missed": 0,
+ "unique_chatters": 1186,
+ "members_confirmed": 651,
  "member_classes": {
-  "known": 76,
-  "unknown": 506,
-  "gift": 40
+  "known": 78,
+  "unknown": 518,
+  "gift": 55
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 49
+   "members": 65
   },
   {
    "months": 1,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 525
+   "members": 538
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 5,
   "rejoins": 3,
-  "milestones": 21,
-  "gift_purchases": 4,
-  "gifted_total": 40,
-  "gift_redemptions": 40
+  "milestones": 23,
+  "gift_purchases": 6,
+  "gifted_total": 55,
+  "gift_redemptions": 55
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "ひなたぼっ子",
    "price": 290,
    "net_per_member": 184.5,
-   "confirmed_members": 76,
+   "confirmed_members": 78,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 506.0,
-   "estimated_members": 582.0,
-   "monthly_net_confirmed": 14025,
-   "monthly_net_estimated": 107405
+   "allocated_unknown": 518.0,
+   "estimated_members": 596.0,
+   "monthly_net_confirmed": 14395,
+   "monthly_net_estimated": 109989
   }
  ],
  "revenue": {
-  "monthly_low": 107405,
-  "monthly_est": 107405,
-  "gift_once": 7382,
-  "total_low": 114787,
-  "total_est": 114787,
-  "paying_members": 582,
+  "monthly_low": 109989,
+  "monthly_est": 109989,
+  "gift_once": 10150,
+  "total_low": 120139,
+  "total_est": 120139,
+  "paying_members": 596,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -162,22 +162,19 @@
    "member_chatters": 215,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "HRcEvwIdPNc",
-   "start": "2026-12-17 00:00",
+   "start": "2026-12-18 03:00",
    "title": "【Dice Hoarder】まったりお片付けしてみますか【 天晴ひなた / WeatherPlanet 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1141,
-   "view_count": 8105
+   "kind": "配信",
+   "chatters": 208,
+   "member_chatters": 137,
+   "new_members": 1,
+   "gifted_total": 15
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -361,20 +358,20 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 6,
-   "streams_missed": 1,
-   "unique_chatters": 998,
-   "members_confirmed": 539,
+   "streams_analyzed": 7,
+   "streams_missed": 0,
+   "unique_chatters": 1048,
+   "members_confirmed": 571,
    "member_classes": {
-    "unknown": 444,
-    "known": 65,
-    "gift": 30
+    "unknown": 459,
+    "known": 67,
+    "gift": 45
    },
-   "long_term_members": 464,
+   "long_term_members": 480,
    "badges": [
     {
      "months": 0,
-     "members": 38
+     "members": 54
     },
     {
      "months": 1,
@@ -390,29 +387,29 @@
     },
     {
      "months": 12,
-     "members": 464
+     "members": 480
     }
    ],
    "events": {
-    "new_members": 4,
+    "new_members": 5,
     "rejoins": 2,
-    "milestones": 13,
-    "gifted_total": 30
+    "milestones": 15,
+    "gifted_total": 45
    },
    "tiers": [
     {
      "tier": "ひなたぼっ子",
      "price": 290,
-     "confirmed_members": 65,
-     "estimated_members": 509.0
+     "confirmed_members": 67,
+     "estimated_members": 526.0
     }
    ],
    "revenue": {
-    "monthly_low": 93934,
-    "monthly_est": 93934,
-    "gift_once": 5536
+    "monthly_low": 97071,
+    "monthly_est": 97071,
+    "gift_once": 8305
    },
-   "avg_member_chatters": 212.3,
+   "avg_member_chatters": 201.6,
    "partial": true,
    "finalized": false
   }

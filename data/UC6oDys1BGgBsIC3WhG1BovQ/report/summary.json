@@ -3,27 +3,27 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-18 05:19",
- "generated_at": "2026-12-18 05:21",
+ "fetched_at": "2026-12-18 10:28",
+ "generated_at": "2026-12-18 10:28",
  "period": {
-  "from": "2026-11-18 05:19",
-  "to": "2026-12-18 05:19",
+  "from": "2026-11-18 10:28",
+  "to": "2026-12-18 10:28",
   "days": 30
  },
  "streams_analyzed": 32,
- "streams_missed": 8,
- "unique_chatters": 718,
- "members_confirmed": 224,
+ "streams_missed": 7,
+ "unique_chatters": 713,
+ "members_confirmed": 229,
  "member_classes": {
   "unknown": 175,
   "known": 35,
-  "gift": 14
+  "gift": 19
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 17
+   "members": 22
   },
   {
    "months": 1,
@@ -65,9 +65,9 @@
   "new_members": 2,
   "rejoins": 2,
   "milestones": 13,
-  "gift_purchases": 6,
-  "gifted_total": 14,
-  "gift_redemptions": 14
+  "gift_purchases": 7,
+  "gifted_total": 19,
+  "gift_redemptions": 19
  },
  "tiers_configured": true,
  "tiers": [
@@ -86,9 +86,9 @@
  "revenue": {
   "monthly_low": 65482,
   "monthly_est": 65482,
-  "gift_once": 4365,
-  "total_low": 69847,
-  "total_est": 69847,
+  "gift_once": 5925,
+  "total_low": 71406,
+  "total_est": 71406,
   "paying_members": 210,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2DYDdEXreMk",
-   "start": "2026-11-18 10:15",
-   "title": "超みじかめアプデスレスパ | Slay the Spire 2【静凛/にじさんじ】",
-   "kind": "配信",
-   "chatters": 85,
-   "member_chatters": 44,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "2ESG0c5o5pM",
    "start": "2026-11-19 11:29",
@@ -417,6 +407,16 @@
    "member_chatters": 61,
    "new_members": 1,
    "gifted_total": 1
+  },
+  {
+   "video_id": "S4pT9a95cyc",
+   "start": "2026-12-17 21:49",
+   "title": "POE2 07 | シャドウ | エンド到達致しました❗️| #pathofexile2【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 75,
+   "member_chatters": 58,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -503,18 +503,6 @@
    "members_level": "",
    "like_count": 60,
    "view_count": null
-  },
-  {
-   "video_id": "S4pT9a95cyc",
-   "start": "2026-12-17 00:00",
-   "title": "POE2 07 | シャドウ | エンド到達致しました❗️| #pathofexile2【静凛/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 406,
-   "view_count": 14972
   }
  ],
  "members_only_content": [
@@ -818,20 +806,20 @@
     "from": "2026-12-01",
     "to": "2026-12-18"
    },
-   "streams_analyzed": 14,
-   "streams_missed": 5,
-   "unique_chatters": 570,
-   "members_confirmed": 195,
+   "streams_analyzed": 15,
+   "streams_missed": 4,
+   "unique_chatters": 573,
+   "members_confirmed": 200,
    "member_classes": {
     "unknown": 157,
     "known": 34,
-    "gift": 4
+    "gift": 9
    },
    "long_term_members": 166,
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 12
     },
     {
      "months": 1,
@@ -866,7 +854,7 @@
     "new_members": 1,
     "rejoins": 2,
     "milestones": 10,
-    "gifted_total": 4
+    "gifted_total": 9
    },
    "tiers": [
     {
@@ -879,9 +867,9 @@
    "revenue": {
     "monthly_low": 59557,
     "monthly_est": 59557,
-    "gift_once": 1247
+    "gift_once": 2806
    },
-   "avg_member_chatters": 72.9,
+   "avg_member_chatters": 71.9,
    "partial": true,
    "finalized": false
   }
