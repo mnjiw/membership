@@ -3,15 +3,15 @@
  "channel_id": "UC47rNmkDcNgbOcM-2BwzJTQ",
  "handle": "@MillieParfait",
  "subscribers": 487000,
- "fetched_at": "2026-12-19 05:37",
- "generated_at": "2026-12-19 05:38",
+ "fetched_at": "2026-12-19 10:17",
+ "generated_at": "2026-12-19 10:18",
  "period": {
-  "from": "2026-11-19 05:37",
-  "to": "2026-12-19 05:37",
+  "from": "2026-11-19 10:17",
+  "to": "2026-12-19 10:17",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3847,
  "members_confirmed": 639,
  "member_classes": {
@@ -210,16 +210,6 @@
    "gifted_total": 17
   },
   {
-   "video_id": "XBMd7fVKI1Y",
-   "start": "2026-12-09 00:00",
-   "title": "【JUST TALKING/TAG】ANINO AFTER PARTY + BEHIND THE SCENES!",
-   "kind": "配信",
-   "chatters": 301,
-   "member_chatters": 90,
-   "new_members": 0,
-   "gifted_total": 4
-  },
-  {
    "video_id": "Fg8dWybuVtY",
    "start": "2026-12-09 00:00",
    "title": "Anino (shitpost) 🤨",
@@ -228,6 +218,16 @@
    "member_chatters": 58,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "XBMd7fVKI1Y",
+   "start": "2026-12-09 00:00",
+   "title": "【JUST TALKING/TAG】ANINO AFTER PARTY + BEHIND THE SCENES!",
+   "kind": "配信",
+   "chatters": 301,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 4
   },
   {
    "video_id": "8kuD_UZIfGY",
@@ -310,7 +310,20 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Ya0rqYQZD1c",
+   "start": "2026-12-18 00:00",
+   "title": "memebership work + yappatron 3000 before yap yap",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 50,
+   "view_count": null
+  }
+ ],
  "members_only_content": [
   {
    "video_id": "m5-ErEzlaiQ",
@@ -330,6 +343,16 @@
    "status": "members_only_video",
    "members_level": "",
    "like_count": 36,
+   "view_count": null
+  },
+  {
+   "video_id": "Ya0rqYQZD1c",
+   "start": "2026-12-18 00:00",
+   "title": "memebership work + yappatron 3000 before yap yap",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 50,
    "view_count": null
   }
  ],
@@ -581,7 +604,7 @@
     "to": "2026-12-19"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3847,
    "members_confirmed": 639,
    "member_classes": {

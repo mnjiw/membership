@@ -1884,17 +1884,19 @@
   "A2Ibg2vSF7E": {
    "id": "A2Ibg2vSF7E",
    "title": "【PUKEY GODDESS SHOT TRICK】今は呑みたい気分なの【にじさんじ/ベルモンド・バンデラス】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-19 05:22",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797642958.3927166
   }
  },
  "channel": "ベルモンド・バンデラス",
  "channel_id": "UCbc8fwhdUNlqi-J99ISYu4A",
  "handle": "@BelmondBanderas",
  "subscribers": 494000,
- "fetched_at": "2026-12-19 05:22",
- "fetched_at_ts": 1797625326.0471823,
- "checked_from": "2026-12-12 05:22",
+ "fetched_at": "2026-12-19 10:15",
+ "fetched_at_ts": 1797642958.3927166,
+ "checked_from": "2026-12-12 10:15",
  "initial_fetch_done": true
 }

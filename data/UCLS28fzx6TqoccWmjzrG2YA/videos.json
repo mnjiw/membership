@@ -1347,7 +1347,7 @@
    "status": "error",
    "seen_live_at": "2026-12-14 19:07",
    "was_public_when_live": false,
-   "error": "ERROR: [youtube] D2R-iEB6kys: One or more player clients are being asked to sign in; some (or all) formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to",
+   "error": "ERROR: [youtube] D2R-iEB6kys: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
    "failed_since_ts": 1797284171.5121114
   },
   "yDmapzBeMoQ": {
@@ -1389,8 +1389,8 @@
  "channel_id": "UCLS28fzx6TqoccWmjzrG2YA",
  "handle": "@amemochinina",
  "subscribers": 106000,
- "fetched_at": "2026-12-19 06:48",
- "fetched_at_ts": 1797630524.173447,
- "checked_from": "2026-12-12 06:48",
+ "fetched_at": "2026-12-19 10:21",
+ "fetched_at_ts": 1797643266.1141057,
+ "checked_from": "2026-12-12 10:21",
  "initial_fetch_done": true
 }

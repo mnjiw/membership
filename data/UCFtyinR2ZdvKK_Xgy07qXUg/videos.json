@@ -1682,9 +1682,11 @@
   "OteeS9Ulz1g": {
    "id": "OteeS9Ulz1g",
    "title": "【VCR STORY｜DAY6_】座学【 にじさんじ / ミラン・ケストレル】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-19 05:33",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797643040.0113218
   },
   "gvD_BL39Um8": {
    "id": "gvD_BL39Um8",
@@ -1708,8 +1710,8 @@
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 316000,
- "fetched_at": "2026-12-19 05:33",
- "fetched_at_ts": 1797625985.6255982,
- "checked_from": "2026-12-12 05:33",
+ "fetched_at": "2026-12-19 10:17",
+ "fetched_at_ts": 1797643040.0113218,
+ "checked_from": "2026-12-12 10:17",
  "initial_fetch_done": true
 }

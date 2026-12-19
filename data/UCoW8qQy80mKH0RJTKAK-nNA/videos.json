@@ -1874,17 +1874,19 @@
   "fzo2QTgWXnw": {
    "id": "fzo2QTgWXnw",
    "title": "◤  ELDEN RING DLC ◢　＃19 前回倒せなかったところから   ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-19 06:43",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797643194.9285815
   }
  },
  "channel": "龍巻ちせ / Tatsumaki Chise",
  "channel_id": "UCoW8qQy80mKH0RJTKAK-nNA",
  "handle": "@Chise_Tatsumaki",
  "subscribers": 178000,
- "fetched_at": "2026-12-19 06:43",
- "fetched_at_ts": 1797630188.4704278,
- "checked_from": "2026-12-12 06:43",
+ "fetched_at": "2026-12-19 10:19",
+ "fetched_at_ts": 1797643194.9285815,
+ "checked_from": "2026-12-12 10:19",
  "initial_fetch_done": true
 }

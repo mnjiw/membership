@@ -2423,9 +2423,11 @@
   "3UftK3ipcqw": {
    "id": "3UftK3ipcqw",
    "title": "【VCR STORY】放課後練習雪【小柳ロウ/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-19 05:31",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797643036.3238466
   },
   "Q_mshNazYUE": {
    "id": "Q_mshNazYUE",
@@ -2483,8 +2485,8 @@
  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
  "handle": "@KoyanagiRou",
  "subscribers": 511000,
- "fetched_at": "2026-12-19 05:31",
- "fetched_at_ts": 1797625906.8924773,
- "checked_from": "2026-12-12 05:31",
+ "fetched_at": "2026-12-19 10:17",
+ "fetched_at_ts": 1797643036.3238466,
+ "checked_from": "2026-12-12 10:17",
  "initial_fetch_done": true
 }

@@ -1440,17 +1440,19 @@
   "J6N3sDaKwDo": {
    "id": "J6N3sDaKwDo",
    "title": "【Roll for Order】整理整頓、今夜お片付けするのは…サイコロ！【戌亥とこ/にじさんじ】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-19 05:22",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
+   "failed_since_ts": 1797642966.5169616
   }
  },
  "channel": "戌亥とこ -Inui Toko-",
  "channel_id": "UCXRlIK3Cw_TJIQC5kSJJQMg",
  "handle": "@InuiToko",
  "subscribers": 1040000,
- "fetched_at": "2026-12-19 05:22",
- "fetched_at_ts": 1797625344.382287,
- "checked_from": "2026-12-12 05:22",
+ "fetched_at": "2026-12-19 10:16",
+ "fetched_at_ts": 1797642966.5169616,
+ "checked_from": "2026-12-12 10:16",
  "initial_fetch_done": true
 }
