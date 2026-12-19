@@ -3,16 +3,16 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20500,
- "fetched_at": "2026-12-19 06:44",
- "generated_at": "2026-12-19 06:45",
+ "fetched_at": "2026-12-20 06:42",
+ "generated_at": "2026-12-20 06:43",
  "period": {
-  "from": "2026-11-19 06:44",
-  "to": "2026-12-19 06:44",
+  "from": "2026-11-20 06:42",
+  "to": "2026-12-20 06:42",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 583,
+ "unique_chatters": 623,
  "members_confirmed": 168,
  "member_classes": {
   "unknown": 107,
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 12
+   "members": 14
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 20
+   "members": 19
   },
   {
    "months": 6,
@@ -43,13 +43,13 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 76
+   "members": 75
   }
  ],
  "events": {
   "new_members": 7,
-  "rejoins": 1,
-  "milestones": 10,
+  "rejoins": 2,
+  "milestones": 11,
   "gift_purchases": 3,
   "gifted_total": 15,
   "gift_redemptions": 14
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "V36ckjAL4GI",
-   "start": "2026-11-19 21:02",
-   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖初日！目指せラグナロクでBOSS討伐！！【 あいうらら / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 131,
-   "member_chatters": 77,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "bOUAe5W_CBw",
    "start": "2026-11-20 15:31",
@@ -312,6 +302,16 @@
    "member_chatters": 72,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "IHEGy-Yokik",
+   "start": "2026-12-19 15:04",
+   "title": "【 ポケモンチャンピオンズ 】レギュレーションM-D【 あいうらら / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 120,
+   "member_chatters": 46,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -336,7 +336,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 67,
+   "like_count": 68,
    "view_count": null
   }
  ],
@@ -348,7 +348,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 67,
+   "like_count": 68,
    "view_count": null
   }
  ],
@@ -532,26 +532,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 1,
-   "unique_chatters": 401,
-   "members_confirmed": 135,
+   "unique_chatters": 462,
+   "members_confirmed": 139,
    "member_classes": {
-    "unknown": 85,
-    "known": 41,
+    "unknown": 87,
+    "known": 43,
     "gift": 9
    },
-   "long_term_members": 71,
+   "long_term_members": 72,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 14
     },
     {
      "months": 1,
-     "members": 6
+     "members": 8
     },
     {
      "months": 2,
@@ -563,29 +563,29 @@
     },
     {
      "months": 12,
-     "members": 71
+     "members": 72
     }
    ],
    "events": {
     "new_members": 3,
-    "rejoins": 1,
-    "milestones": 5,
+    "rejoins": 2,
+    "milestones": 7,
     "gifted_total": 10
    },
    "tiers": [
     {
      "tier": "うららの天界",
      "price": 490,
-     "confirmed_members": 41,
-     "estimated_members": 126.0
+     "confirmed_members": 43,
+     "estimated_members": 130.0
     }
    ],
    "revenue": {
-    "monthly_low": 39289,
-    "monthly_est": 39289,
+    "monthly_low": 40536,
+    "monthly_est": 40536,
     "gift_once": 3118
    },
-   "avg_member_chatters": 67,
+   "avg_member_chatters": 65.1,
    "partial": true,
    "finalized": false
   }

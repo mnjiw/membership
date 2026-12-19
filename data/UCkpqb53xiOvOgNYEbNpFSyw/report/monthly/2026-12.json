@@ -2,18 +2,23 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-19"
+  "to": "2026-12-20"
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 9,
  "streams_missed": 0,
- "unique_chatters": 257,
- "members_confirmed": 101,
+ "unique_chatters": 268,
+ "members_confirmed": 109,
  "member_classes": {
-  "known": 27,
-  "unknown": 74
+  "known": 28,
+  "unknown": 76,
+  "gift": 5
  },
- "long_term_members": 90,
+ "long_term_members": 92,
  "badges": [
+  {
+   "months": 0,
+   "members": 6
+  },
   {
    "months": 1,
    "members": 3
@@ -36,33 +41,33 @@
   },
   {
    "months": 36,
-   "members": 26
+   "members": 27
   },
   {
    "months": 48,
-   "members": 46
+   "members": 47
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
-  "milestones": 10,
-  "gifted_total": 0
+  "milestones": 11,
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "茜音色の絆",
    "price": 490,
-   "confirmed_members": 27,
-   "estimated_members": 101.0
+   "confirmed_members": 28,
+   "estimated_members": 104.0
   }
  ],
  "revenue": {
-  "monthly_low": 31494,
-  "monthly_est": 31494,
-  "gift_once": 0
+  "monthly_low": 32429,
+  "monthly_est": 32429,
+  "gift_once": 1559
  },
- "avg_member_chatters": 47.2,
+ "avg_member_chatters": 48.2,
  "partial": true,
  "finalized": false
 }

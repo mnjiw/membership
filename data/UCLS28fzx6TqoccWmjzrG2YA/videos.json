@@ -1295,15 +1295,15 @@
    "start_jst": "2026-12-10 00:00",
    "duration_sec": 6270,
    "view_count": null,
-   "like_count": 219,
+   "like_count": 221,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-11 06:25",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797630524.173447,
-   "likes_checked_at": "2026-12-19 06:48"
+   "likes_checked_ts": 1797716760.9986436,
+   "likes_checked_at": "2026-12-20 06:46"
   },
   "RQO4catAJOw": {
    "id": "RQO4catAJOw",
@@ -1347,7 +1347,7 @@
    "status": "error",
    "seen_live_at": "2026-12-14 19:07",
    "was_public_when_live": false,
-   "error": "ERROR: [youtube] D2R-iEB6kys: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+   "error": "ERROR: [youtube] D2R-iEB6kys: One or more player clients are being asked to sign in; some (or all) formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to",
    "failed_since_ts": 1797284171.5121114
   },
   "yDmapzBeMoQ": {
@@ -1383,14 +1383,31 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "g7Q7SdUc3T4": {
+   "id": "g7Q7SdUc3T4",
+   "title": "#9￤トルネコの大冒険～ちょっとステキなリマスター～￤奇妙な箱を探しています。ネタバレあり【飴望にぃな/Varium】",
+   "kind": "live",
+   "start_ts": 1797649192.54611,
+   "start_jst": "2026-12-19 11:59",
+   "duration_sec": 30554,
+   "view_count": 24825,
+   "like_count": 895,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-20 06:46",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "Nina Ch. 飴望にぃな",
  "channel_id": "UCLS28fzx6TqoccWmjzrG2YA",
  "handle": "@amemochinina",
  "subscribers": 106000,
- "fetched_at": "2026-12-19 10:21",
- "fetched_at_ts": 1797643266.1141057,
- "checked_from": "2026-12-12 10:21",
+ "fetched_at": "2026-12-20 06:46",
+ "fetched_at_ts": 1797716760.9986436,
+ "checked_from": "2026-12-13 06:46",
  "initial_fetch_done": true
 }

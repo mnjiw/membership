@@ -3,27 +3,27 @@
  "channel_id": "UCPXWk2EYjlwaCj6p-XnLbUg",
  "handle": "@lolo_orifice",
  "subscribers": 18900,
- "fetched_at": "2026-12-19 06:45",
- "generated_at": "2026-12-19 06:45",
+ "fetched_at": "2026-12-20 06:43",
+ "generated_at": "2026-12-20 06:43",
  "period": {
-  "from": "2026-11-19 06:45",
-  "to": "2026-12-19 06:45",
+  "from": "2026-11-20 06:43",
+  "to": "2026-12-20 06:43",
   "days": 30
  },
- "streams_analyzed": 34,
- "streams_missed": 1,
- "unique_chatters": 1373,
- "members_confirmed": 274,
+ "streams_analyzed": 33,
+ "streams_missed": 2,
+ "unique_chatters": 1368,
+ "members_confirmed": 272,
  "member_classes": {
   "known": 76,
-  "unknown": 182,
+  "unknown": 180,
   "gift": 16
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 55
+   "members": 53
   },
   {
    "months": 1,
@@ -52,19 +52,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 76,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 182.0,
-   "estimated_members": 258.0,
+   "allocated_unknown": 180.0,
+   "estimated_members": 256.0,
    "monthly_net_confirmed": 23698,
-   "monthly_net_estimated": 80449
+   "monthly_net_estimated": 79825
   }
  ],
  "revenue": {
-  "monthly_low": 80449,
-  "monthly_est": 80449,
+  "monthly_low": 79825,
+  "monthly_est": 79825,
   "gift_once": 5301,
-  "total_low": 85750,
-  "total_est": 85750,
-  "paying_members": 258,
+  "total_low": 85126,
+  "total_est": 85126,
+  "paying_members": 256,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "pAHqHKQ-8eM",
-   "start": "2026-11-19 21:01",
-   "title": "【 ARK: Survival Ascended 】#ARKゆらら鯖 DAY1！お久しぶりARKみんなでボス討伐目指すぞおおおおおお！！！！ 【 ロロ・オリフィス / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 137,
-   "member_chatters": 89,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Yyn1gDRDKx0",
    "start": "2026-11-20 12:00",
@@ -424,8 +414,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 84,
+   "like_count": 85,
    "view_count": null
+  },
+  {
+   "video_id": "vpuv8WM5Pps",
+   "start": "2026-12-19 00:00",
+   "title": "【 トルネコの大冒険 】#ネルコロロ で99階並走チャレンジいくぞおおおおおおお🔥🔥【 ロロ・オリフィス / すぺしゃりて 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 451,
+   "view_count": 12486
   }
  ],
  "members_only_content": [
@@ -436,7 +438,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 84,
+   "like_count": 85,
    "view_count": null
   }
  ],
@@ -596,10 +598,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
    "streams_analyzed": 17,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 939,
    "members_confirmed": 202,
    "member_classes": {

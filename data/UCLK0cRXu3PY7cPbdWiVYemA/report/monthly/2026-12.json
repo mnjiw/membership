@@ -2,51 +2,56 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-19"
+  "to": "2026-12-20"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 147,
- "members_confirmed": 40,
+ "unique_chatters": 215,
+ "members_confirmed": 68,
  "member_classes": {
-  "unknown": 32,
-  "known": 8
+  "unknown": 51,
+  "known": 12,
+  "gift": 5
  },
- "long_term_members": 32,
+ "long_term_members": 50,
  "badges": [
+  {
+   "months": 0,
+   "members": 6
+  },
   {
    "months": 2,
    "members": 1
   },
   {
    "months": 6,
-   "members": 7
+   "members": 11
   },
   {
    "months": 12,
-   "members": 32
+   "members": 50
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
-  "milestones": 1,
-  "gifted_total": 0
+  "milestones": 5,
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "ワシラ最強ギャルズ",
    "price": 490,
-   "confirmed_members": 8,
-   "estimated_members": 40.0
+   "confirmed_members": 12,
+   "estimated_members": 63.0
   }
  ],
  "revenue": {
-  "monthly_low": 12473,
-  "monthly_est": 12473,
-  "gift_once": 0
+  "monthly_low": 19645,
+  "monthly_est": 19645,
+  "gift_once": 1559
  },
- "avg_member_chatters": 40,
+ "avg_member_chatters": 48,
  "partial": true,
  "finalized": false
 }

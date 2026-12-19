@@ -2,25 +2,29 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-19"
+  "to": "2026-12-20"
  },
- "streams_analyzed": 2,
- "streams_missed": 1,
- "unique_chatters": 179,
- "members_confirmed": 80,
+ "streams_analyzed": 3,
+ "streams_missed": 0,
+ "unique_chatters": 188,
+ "members_confirmed": 82,
  "member_classes": {
-  "unknown": 71,
-  "known": 9
+  "unknown": 72,
+  "known": 10
  },
- "long_term_members": 79,
+ "long_term_members": 80,
  "badges": [
+  {
+   "months": 0,
+   "members": 1
+  },
   {
    "months": 6,
    "members": 1
   },
   {
    "months": 12,
-   "members": 4
+   "members": 5
   },
   {
    "months": 24,
@@ -36,7 +40,7 @@
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 1,
   "milestones": 2,
   "gifted_total": 0
@@ -45,16 +49,16 @@
   {
    "tier": "♣️島村建設のひろば",
    "price": 490,
-   "confirmed_members": 9,
-   "estimated_members": 80.0
+   "confirmed_members": 10,
+   "estimated_members": 82.0
   }
  ],
  "revenue": {
-  "monthly_low": 24945,
-  "monthly_est": 24945,
+  "monthly_low": 25569,
+  "monthly_est": 25569,
   "gift_once": 0
  },
- "avg_member_chatters": 50.5,
+ "avg_member_chatters": 44.7,
  "partial": true,
  "finalized": false
 }

@@ -3,20 +3,20 @@
  "channel_id": "UC_hjHmi-ODGhHlSzD16p5Pw",
  "handle": "@Popo_Ieiri",
  "subscribers": 131000,
- "fetched_at": "2026-12-19 06:39",
- "generated_at": "2026-12-19 06:39",
+ "fetched_at": "2026-12-20 06:37",
+ "generated_at": "2026-12-20 06:37",
  "period": {
-  "from": "2026-11-19 06:39",
-  "to": "2026-12-19 06:39",
+  "from": "2026-11-20 06:37",
+  "to": "2026-12-20 06:37",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 683,
- "members_confirmed": 104,
+ "unique_chatters": 699,
+ "members_confirmed": 106,
  "member_classes": {
-  "known": 14,
-  "unknown": 90
+  "unknown": 91,
+  "known": 15
  },
  "badges": [
   {
@@ -32,12 +32,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 7
+   "members": 8
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 16
+   "members": 17
   },
   {
    "months": 12,
@@ -57,7 +57,7 @@
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 1,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -69,21 +69,21 @@
    "tier": "ポポパーク",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 14,
+   "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 90.0,
-   "estimated_members": 104.0,
-   "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 32429
+   "allocated_unknown": 91.0,
+   "estimated_members": 106.0,
+   "monthly_net_confirmed": 4677,
+   "monthly_net_estimated": 33053
   }
  ],
  "revenue": {
-  "monthly_low": 32429,
-  "monthly_est": 32429,
+  "monthly_low": 33053,
+  "monthly_est": 33053,
   "gift_once": 0,
-  "total_low": 32429,
-  "total_est": 32429,
-  "paying_members": 104,
+  "total_low": 33053,
+  "total_est": 33053,
+  "paying_members": 106,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -92,16 +92,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ahDDouu3QO4",
-   "start": "2026-11-19 21:04",
-   "title": "【BOMBANANA!】見ざポポ聞かざポポ言わざポポ w/歌衣イツミ・桜月花音【家入ポポ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 23,
-   "member_chatters": 17,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "zr5HKpzK4GE",
    "start": "2026-11-20 20:02",
@@ -279,6 +269,16 @@
    "kind": "配信",
    "chatters": 62,
    "member_chatters": 26,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "b0XfIHwEa-A",
+   "start": "2026-12-19 18:00",
+   "title": "【VCRSTORY / 7日目】ヘリゲットに向けて！【家入ポポ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 77,
+   "member_chatters": 29,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -512,15 +512,15 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 553,
-   "members_confirmed": 97,
+   "unique_chatters": 570,
+   "members_confirmed": 100,
    "member_classes": {
-    "unknown": 84,
-    "known": 13
+    "unknown": 86,
+    "known": 14
    },
    "long_term_members": 72,
    "badges": [
@@ -534,11 +534,11 @@
     },
     {
      "months": 2,
-     "members": 7
+     "members": 8
     },
     {
      "months": 6,
-     "members": 13
+     "members": 15
     },
     {
      "months": 12,
@@ -555,7 +555,7 @@
    ],
    "events": {
     "new_members": 2,
-    "rejoins": 1,
+    "rejoins": 2,
     "milestones": 1,
     "gifted_total": 0
    },
@@ -563,16 +563,16 @@
     {
      "tier": "ポポパーク",
      "price": 490,
-     "confirmed_members": 13,
-     "estimated_members": 97.0
+     "confirmed_members": 14,
+     "estimated_members": 100.0
     }
    ],
    "revenue": {
-    "monthly_low": 30246,
-    "monthly_est": 30246,
+    "monthly_low": 31182,
+    "monthly_est": 31182,
     "gift_once": 0
    },
-   "avg_member_chatters": 32.9,
+   "avg_member_chatters": 32.7,
    "partial": true,
    "finalized": false
   }

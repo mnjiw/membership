@@ -2677,15 +2677,15 @@
    "start_jst": "2026-12-10 00:00",
    "duration_sec": 17013,
    "view_count": null,
-   "like_count": 197,
+   "like_count": 198,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-11 06:24",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797630360.0864556,
-   "likes_checked_at": "2026-12-19 06:46"
+   "likes_checked_ts": 1797716636.186441,
+   "likes_checked_at": "2026-12-20 06:43"
   },
   "wTM246tpUcA": {
    "id": "wTM246tpUcA",
@@ -2796,11 +2796,21 @@
   "e9Bf2i1k7mI": {
    "id": "e9Bf2i1k7mI",
    "title": "【VALORANT】眠くないならヴァロだよな→くろむんきちゃ！【緋月ゆい/ネオポルテ】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797619509.088951,
+   "start_jst": "2026-12-19 03:45",
+   "duration_sec": 12686,
+   "view_count": 40587,
+   "like_count": 715,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-20 06:44",
+   "info_limited": true,
    "seen_live_at": "2026-12-19 06:46",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797643235.1863737
+   "start_from_chat": true,
+   "status": "ok"
   },
   "KJEYsvUIhHo": {
    "id": "KJEYsvUIhHo",
@@ -2818,14 +2828,31 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "R0EdTQI6eC4": {
+   "id": "R0EdTQI6eC4",
+   "title": "【VCR STORY】#4 | ちるちるメカニック🔧【緋月ゆい/ネオポルテ】",
+   "kind": "live",
+   "start_ts": 1797677166.031023,
+   "start_jst": "2026-12-19 19:46",
+   "duration_sec": 26245,
+   "view_count": 87910,
+   "like_count": 1324,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-20 06:44",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "緋月ゆい / Hizuki Yui",
  "channel_id": "UCuk7vapXKckSw6yCGGDspDg",
  "handle": "@Hizuki_Yui_",
  "subscribers": 413000,
- "fetched_at": "2026-12-19 10:20",
- "fetched_at_ts": 1797643235.1863737,
- "checked_from": "2026-12-12 10:20",
+ "fetched_at": "2026-12-20 06:43",
+ "fetched_at_ts": 1797716636.186441,
+ "checked_from": "2026-12-13 06:43",
  "initial_fetch_done": true
 }

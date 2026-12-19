@@ -3,19 +3,19 @@
  "channel_id": "UCUKD-uaobj9jiqB-VXt71mA",
  "handle": "@ShishiroBotan",
  "subscribers": 1600000,
- "fetched_at": "2026-12-19 06:26",
- "generated_at": "2026-12-19 06:26",
+ "fetched_at": "2026-12-20 06:27",
+ "generated_at": "2026-12-20 06:28",
  "period": {
-  "from": "2026-11-19 06:26",
-  "to": "2026-12-19 06:26",
+  "from": "2026-11-20 06:27",
+  "to": "2026-12-20 06:27",
   "days": 30
  },
  "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 6305,
- "members_confirmed": 1365,
+ "unique_chatters": 6353,
+ "members_confirmed": 1373,
  "member_classes": {
-  "unknown": 1273,
+  "unknown": 1281,
   "known": 53,
   "gift": 39
  },
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 81
+   "members": 84
   },
   {
    "months": 12,
@@ -48,22 +48,22 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 140
+   "members": 136
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 199
+   "members": 200
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 221
+   "members": 222
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 380
+   "members": 387
   }
  ],
  "events": {
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 53,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1273.0,
-   "estimated_members": 1326.0,
+   "allocated_unknown": 1281.0,
+   "estimated_members": 1334.0,
    "monthly_net_confirmed": 16526,
-   "monthly_net_estimated": 413471
+   "monthly_net_estimated": 415965
   }
  ],
  "revenue": {
-  "monthly_low": 413471,
-  "monthly_est": 413471,
+  "monthly_low": 415965,
+  "monthly_est": 415965,
   "gift_once": 13720,
-  "total_low": 427191,
-  "total_est": 427191,
-  "paying_members": 1326,
+  "total_low": 429685,
+  "total_est": 429685,
+  "paying_members": 1334,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "dNI9zh3zq_Q",
-   "start": "2026-11-19 18:02",
-   "title": "アンノウン・マザーグース / 獅白ぼたん(cover)",
-   "kind": "プレミア",
-   "chatters": 239,
-   "member_chatters": 132,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "wc5dfUY9VPs",
    "start": "2026-11-21 18:01",
@@ -222,6 +212,16 @@
    "member_chatters": 470,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "fzOmYrKDHJg",
+   "start": "2026-12-19 20:01",
+   "title": "【Minecraft/#ホロ幸運研究所】運に愛されし者【獅白ぼたん/ホロライブ】",
+   "kind": "配信",
+   "chatters": 677,
+   "member_chatters": 406,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -465,22 +465,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 3970,
-   "members_confirmed": 1097,
+   "unique_chatters": 4134,
+   "members_confirmed": 1143,
    "member_classes": {
-    "unknown": 1034,
-    "known": 42,
+    "unknown": 1078,
+    "known": 44,
     "gift": 21
    },
-   "long_term_members": 937,
+   "long_term_members": 976,
    "badges": [
     {
      "months": 0,
-     "members": 33
+     "members": 35
     },
     {
      "months": 1,
@@ -492,27 +492,27 @@
     },
     {
      "months": 6,
-     "members": 66
+     "members": 71
     },
     {
      "months": 12,
-     "members": 167
-    },
-    {
-     "months": 24,
-     "members": 116
-    },
-    {
-     "months": 36,
      "members": 171
     },
     {
+     "months": 24,
+     "members": 118
+    },
+    {
+     "months": 36,
+     "members": 178
+    },
+    {
      "months": 48,
-     "members": 176
+     "members": 185
     },
     {
      "months": 60,
-     "members": 307
+     "members": 324
     }
    ],
    "events": {
@@ -525,16 +525,16 @@
     {
      "tier": "ししろぼ団【SSRB】",
      "price": 490,
-     "confirmed_members": 42,
-     "estimated_members": 1076.0
+     "confirmed_members": 44,
+     "estimated_members": 1122.0
     }
    ],
    "revenue": {
-    "monthly_low": 335516,
-    "monthly_est": 335516,
+    "monthly_low": 349860,
+    "monthly_est": 349860,
     "gift_once": 8107
    },
-   "avg_member_chatters": 444.8,
+   "avg_member_chatters": 439.3,
    "partial": true,
    "finalized": false
   }
