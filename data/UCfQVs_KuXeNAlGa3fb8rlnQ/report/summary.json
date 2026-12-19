@@ -3,15 +3,15 @@
  "channel_id": "UCfQVs_KuXeNAlGa3fb8rlnQ",
  "handle": "@SakuraRitsuki",
  "subscribers": 281000,
- "fetched_at": "2026-12-19 10:15",
- "generated_at": "2026-12-19 10:16",
+ "fetched_at": "2026-12-20 05:21",
+ "generated_at": "2026-12-20 05:22",
  "period": {
-  "from": "2026-11-19 10:15",
-  "to": "2026-12-19 10:15",
+  "from": "2026-11-20 05:21",
+  "to": "2026-12-20 05:21",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 1,
+ "streams_analyzed": 27,
+ "streams_missed": 0,
  "unique_chatters": 1138,
  "members_confirmed": 101,
  "member_classes": {
@@ -64,7 +64,7 @@
  "events": {
   "new_members": 2,
   "rejoins": 1,
-  "milestones": 13,
+  "milestones": 15,
   "gift_purchases": 1,
   "gifted_total": 1,
   "gift_redemptions": 1
@@ -358,22 +358,29 @@
    "member_chatters": 39,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "CqMDCSFH5so",
-   "start": "2026-12-18 00:00",
+   "start": "2026-12-18 19:21",
    "title": "【#Peace祭】Peace祭のカスタムに参加します！/w ユン君 まさのりさん【にじさんじ/桜凛月】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 218,
-   "view_count": 8864
+   "kind": "配信",
+   "chatters": 43,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "wjwq_uoHCb0",
+   "start": "2026-12-19 17:02",
+   "title": "【#Peace祭】Peace祭本番！リング探査隊WIN /w ユン君まさのりさん【にじさんじ/桜凛月】",
+   "kind": "配信",
+   "chatters": 43,
+   "member_chatters": 27,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [
   {
    "video_id": "LlvzvlrCYhA",
@@ -630,17 +637,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 17,
-   "streams_missed": 1,
-   "unique_chatters": 733,
-   "members_confirmed": 85,
+   "streams_analyzed": 19,
+   "streams_missed": 0,
+   "unique_chatters": 735,
+   "members_confirmed": 86,
    "member_classes": {
     "unknown": 62,
-    "known": 23
+    "known": 24
    },
-   "long_term_members": 74,
+   "long_term_members": 75,
    "badges": [
     {
      "months": 0,
@@ -672,35 +679,35 @@
     },
     {
      "months": 48,
-     "members": 53
+     "members": 54
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 0,
-    "milestones": 7,
+    "milestones": 9,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "桜ンボの箱舟",
      "price": 490,
-     "confirmed_members": 10,
-     "estimated_members": 37.0
+     "confirmed_members": 11,
+     "estimated_members": 39.4
     },
     {
      "tier": "桜SP",
      "price": 3490,
      "confirmed_members": 13,
-     "estimated_members": 48.0
+     "estimated_members": 46.6
     }
    ],
    "revenue": {
-    "monthly_low": 51323,
-    "monthly_est": 118224,
+    "monthly_low": 51635,
+    "monthly_est": 115748,
     "gift_once": 0
    },
-   "avg_member_chatters": 30.9,
+   "avg_member_chatters": 30.7,
    "partial": true,
    "finalized": false
   }

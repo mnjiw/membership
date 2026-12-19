@@ -3,27 +3,27 @@
  "channel_id": "UCxTIuegV_Vqx11ctdeezPRQ",
  "handle": "@KaminagaTaiga",
  "subscribers": 223000,
- "fetched_at": "2026-12-19 05:39",
- "generated_at": "2026-12-19 05:39",
+ "fetched_at": "2026-12-20 05:40",
+ "generated_at": "2026-12-20 05:41",
  "period": {
-  "from": "2026-11-19 05:39",
-  "to": "2026-12-19 05:39",
+  "from": "2026-11-20 05:40",
+  "to": "2026-12-20 05:40",
   "days": 30
  },
- "streams_analyzed": 42,
- "streams_missed": 1,
- "unique_chatters": 7876,
- "members_confirmed": 2430,
+ "streams_analyzed": 41,
+ "streams_missed": 2,
+ "unique_chatters": 7840,
+ "members_confirmed": 2426,
  "member_classes": {
-  "known": 1435,
-  "unknown": 970,
+  "known": 1434,
+  "unknown": 967,
   "gift": 25
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1030
+   "members": 1026
   },
   {
    "months": 1,
@@ -45,21 +45,21 @@
    "tier": "虎っ子部",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1435,
+   "confirmed_members": 1434,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 970.0,
-   "estimated_members": 2405.0,
-   "monthly_net_confirmed": 447459,
-   "monthly_net_estimated": 749923
+   "allocated_unknown": 967.0,
+   "estimated_members": 2401.0,
+   "monthly_net_confirmed": 447147,
+   "monthly_net_estimated": 748675
   }
  ],
  "revenue": {
-  "monthly_low": 749923,
-  "monthly_est": 749923,
+  "monthly_low": 748675,
+  "monthly_est": 748675,
   "gift_once": 7795,
-  "total_low": 757718,
-  "total_est": 757718,
-  "paying_members": 2405,
+  "total_low": 756471,
+  "total_est": 756471,
+  "paying_members": 2401,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "o3c8NbDVK7g",
-   "start": "2026-11-20 00:32",
-   "title": "【雀魂-じゃんたま-】チーム練習！～イエロートパーズ🎻～　【神永タイガ / にじさんじ】",
-   "kind": "配信",
-   "chatters": 333,
-   "member_chatters": 246,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "MhctmgStk2k",
    "start": "2026-11-20 22:02",
@@ -501,6 +491,18 @@
    "members_level": "",
    "like_count": 651,
    "view_count": null
+  },
+  {
+   "video_id": "3099C-BYOt0",
+   "start": "2026-12-19 13:30",
+   "title": "【メン限】作業するだけの配信　 【神永タイガ / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 581,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -512,6 +514,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 651,
+   "view_count": null
+  },
+  {
+   "video_id": "3099C-BYOt0",
+   "start": "2026-12-19 13:30",
+   "title": "【メン限】作業するだけの配信　 【神永タイガ / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 581,
    "view_count": null
   }
  ],
@@ -638,10 +650,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
    "streams_analyzed": 27,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5961,
    "members_confirmed": 1929,
    "member_classes": {

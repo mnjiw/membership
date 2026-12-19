@@ -1682,11 +1682,21 @@
   "OteeS9Ulz1g": {
    "id": "OteeS9Ulz1g",
    "title": "【VCR STORY｜DAY6_】座学【 にじさんじ / ミラン・ケストレル】",
-   "status": "error",
+   "kind": "live",
+   "start_ts": 1797618144.177307,
+   "start_jst": "2026-12-19 03:22",
+   "duration_sec": 9333,
+   "view_count": 25062,
+   "like_count": 487,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-20 05:34",
+   "info_limited": true,
    "seen_live_at": "2026-12-19 05:33",
    "was_public_when_live": true,
-   "error": "ERROR: Unable to download video subtitles for 'live_chat': HTTP Error 429: Too Many Requests",
-   "failed_since_ts": 1797643040.0113218
+   "start_from_chat": true,
+   "status": "ok"
   },
   "gvD_BL39Um8": {
    "id": "gvD_BL39Um8",
@@ -1704,14 +1714,21 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "9vEe-wIfr_U": {
+   "id": "9vEe-wIfr_U",
+   "title": "【VCR STORY｜DAY7】ゆけ！　私のスピード！！【 にじさんじ / ミラン・ケストレル】",
+   "status": "live_now",
+   "seen_live_at": "2026-12-20 05:34",
+   "was_public_when_live": true
   }
  },
  "channel": "ミラン・ケストレル / Milan Kestrel 【にじさんじ】",
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 316000,
- "fetched_at": "2026-12-19 10:17",
- "fetched_at_ts": 1797643040.0113218,
- "checked_from": "2026-12-12 10:17",
+ "fetched_at": "2026-12-20 05:34",
+ "fetched_at_ts": 1797712473.0117528,
+ "checked_from": "2026-12-13 05:34",
  "initial_fetch_done": true
 }

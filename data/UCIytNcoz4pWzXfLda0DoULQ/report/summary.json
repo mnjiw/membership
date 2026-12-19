@@ -3,61 +3,61 @@
  "channel_id": "UCIytNcoz4pWzXfLda0DoULQ",
  "handle": "@ExAlbio",
  "subscribers": 597000,
- "fetched_at": "2026-12-19 10:16",
- "generated_at": "2026-12-19 10:16",
+ "fetched_at": "2026-12-20 05:23",
+ "generated_at": "2026-12-20 05:30",
  "period": {
-  "from": "2026-11-19 10:16",
-  "to": "2026-12-19 10:16",
+  "from": "2026-11-20 05:23",
+  "to": "2026-12-20 05:23",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 2,
- "unique_chatters": 12142,
- "members_confirmed": 3030,
+ "streams_analyzed": 30,
+ "streams_missed": 1,
+ "unique_chatters": 12904,
+ "members_confirmed": 3117,
  "member_classes": {
-  "unknown": 2235,
-  "known": 260,
-  "gift": 535
+  "unknown": 2264,
+  "known": 283,
+  "gift": 570
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 640
+   "members": 685
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 91
+   "members": 92
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 312
+   "members": 322
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 564
+   "members": 570
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 729
+   "members": 741
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 694
+   "members": 707
   }
  ],
  "events": {
-  "new_members": 63,
-  "rejoins": 44,
-  "milestones": 66,
-  "gift_purchases": 39,
-  "gifted_total": 592,
-  "gift_redemptions": 535
+  "new_members": 73,
+  "rejoins": 54,
+  "milestones": 67,
+  "gift_purchases": 42,
+  "gifted_total": 627,
+  "gift_redemptions": 570
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "英友",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 260,
+   "confirmed_members": 283,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2235.0,
-   "estimated_members": 2495.0,
-   "monthly_net_confirmed": 81073,
-   "monthly_net_estimated": 777986
+   "allocated_unknown": 2264.0,
+   "estimated_members": 2547.0,
+   "monthly_net_confirmed": 88245,
+   "monthly_net_estimated": 794201
   }
  ],
  "revenue": {
-  "monthly_low": 777986,
-  "monthly_est": 777986,
-  "gift_once": 184596,
-  "total_low": 962583,
-  "total_est": 962583,
-  "paying_members": 2495,
+  "monthly_low": 794201,
+  "monthly_est": 794201,
+  "gift_once": 195510,
+  "total_low": 989711,
+  "total_est": 989711,
+  "paying_members": 2547,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "e6OQQgC8saU",
-   "start": "2026-11-19 21:40",
-   "title": "もし実際の東京でゾンビ感染が発生したらどうなってしまうのかを試すシミュレーションゲーム『 Zombies Aren't Real 』【 エビオ/にじさんじ 】",
-   "kind": "配信",
-   "chatters": 806,
-   "member_chatters": 437,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "YmMtkk5jLC8",
    "start": "2026-11-20 22:41",
@@ -377,6 +367,26 @@
    "member_chatters": 1307,
    "new_members": 11,
    "gifted_total": 105
+  },
+  {
+   "video_id": "vPgFmU9uIpU",
+   "start": "2026-12-18 18:06",
+   "title": "初飛行場とユニオンのリベンジいくぞ！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+   "kind": "配信",
+   "chatters": 3178,
+   "member_chatters": 1077,
+   "new_members": 5,
+   "gifted_total": 15
+  },
+  {
+   "video_id": "VjRfIMrElbE",
+   "start": "2026-12-19 18:09",
+   "title": "超久しぶりに新中型オイルリグが追加されたぞ！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+   "kind": "配信",
+   "chatters": 2493,
+   "member_chatters": 979,
+   "new_members": 5,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -391,18 +401,6 @@
    "members_level": "",
    "like_count": 493,
    "view_count": null
-  },
-  {
-   "video_id": "vPgFmU9uIpU",
-   "start": "2026-12-18 00:00",
-   "title": "初飛行場とユニオンのリベンジいくぞ！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 3989,
-   "view_count": 485233
   }
  ],
  "members_only_content": [
@@ -620,64 +618,64 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 18,
-   "streams_missed": 1,
-   "unique_chatters": 10252,
-   "members_confirmed": 2733,
+   "streams_analyzed": 20,
+   "streams_missed": 0,
+   "unique_chatters": 11183,
+   "members_confirmed": 2835,
    "member_classes": {
-    "unknown": 2069,
-    "known": 241,
-    "gift": 423
+    "unknown": 2111,
+    "known": 266,
+    "gift": 458
    },
-   "long_term_members": 1318,
+   "long_term_members": 1352,
    "badges": [
     {
      "months": 0,
-     "members": 523
+     "members": 569
     },
     {
      "months": 1,
-     "members": 73
+     "members": 75
     },
     {
      "months": 2,
-     "members": 291
+     "members": 303
     },
     {
      "months": 6,
-     "members": 528
+     "members": 536
     },
     {
      "months": 12,
-     "members": 659
+     "members": 675
     },
     {
      "months": 24,
-     "members": 659
+     "members": 677
     }
    ],
    "events": {
-    "new_members": 53,
-    "rejoins": 38,
-    "milestones": 56,
-    "gifted_total": 480
+    "new_members": 63,
+    "rejoins": 48,
+    "milestones": 60,
+    "gifted_total": 515
    },
    "tiers": [
     {
      "tier": "英友",
      "price": 490,
-     "confirmed_members": 241,
-     "estimated_members": 2310.0
+     "confirmed_members": 266,
+     "estimated_members": 2377.0
     }
    ],
    "revenue": {
-    "monthly_low": 720300,
-    "monthly_est": 720300,
-    "gift_once": 149673
+    "monthly_low": 741192,
+    "monthly_est": 741192,
+    "gift_once": 160586
    },
-   "avg_member_chatters": 753.5,
+   "avg_member_chatters": 781.0,
    "partial": true,
    "finalized": false
   }

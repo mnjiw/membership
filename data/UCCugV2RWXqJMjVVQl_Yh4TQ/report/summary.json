@@ -3,27 +3,27 @@
  "channel_id": "UCCugV2RWXqJMjVVQl_Yh4TQ",
  "handle": "@Seible_nijisanji",
  "subscribers": 181000,
- "fetched_at": "2026-12-19 05:39",
- "generated_at": "2026-12-19 05:40",
+ "fetched_at": "2026-12-20 05:40",
+ "generated_at": "2026-12-20 05:41",
  "period": {
-  "from": "2026-11-19 05:39",
-  "to": "2026-12-19 05:39",
+  "from": "2026-11-20 05:40",
+  "to": "2026-12-20 05:40",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 0,
- "unique_chatters": 2206,
- "members_confirmed": 625,
+ "unique_chatters": 2232,
+ "members_confirmed": 639,
  "member_classes": {
-  "known": 199,
-  "unknown": 187,
-  "gift": 239
+  "known": 200,
+  "unknown": 190,
+  "gift": 249
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 267
+   "members": 277
   },
   {
    "months": 1,
@@ -33,26 +33,26 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 57
+   "members": 59
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 57
+   "members": 56
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 230
+   "members": 233
   }
  ],
  "events": {
-  "new_members": 12,
-  "rejoins": 17,
-  "milestones": 131,
-  "gift_purchases": 68,
-  "gifted_total": 241,
-  "gift_redemptions": 240
+  "new_members": 11,
+  "rejoins": 15,
+  "milestones": 128,
+  "gift_purchases": 71,
+  "gifted_total": 252,
+  "gift_redemptions": 251
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,32 +60,32 @@
    "tier": "Seinyan （セイニャン）",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 79,
-   "share_of_confirmed_pct": 39.7,
-   "allocated_unknown": 74.2,
-   "estimated_members": 153.2,
-   "monthly_net_confirmed": 24634,
-   "monthly_net_estimated": 47782
+   "confirmed_members": 81,
+   "share_of_confirmed_pct": 40.5,
+   "allocated_unknown": 77.0,
+   "estimated_members": 157.9,
+   "monthly_net_confirmed": 25257,
+   "monthly_net_estimated": 49252
   },
   {
    "tier": "Big Seinyan (セイニャンましまし）",
    "price": 1190,
    "net_per_member": 757.3,
-   "confirmed_members": 120,
-   "share_of_confirmed_pct": 60.3,
-   "allocated_unknown": 112.8,
-   "estimated_members": 232.8,
-   "monthly_net_confirmed": 90873,
-   "monthly_net_estimated": 176266
+   "confirmed_members": 119,
+   "share_of_confirmed_pct": 59.5,
+   "allocated_unknown": 113.0,
+   "estimated_members": 232.1,
+   "monthly_net_confirmed": 90115,
+   "monthly_net_estimated": 175725
   }
  ],
  "revenue": {
-  "monthly_low": 173816,
-  "monthly_est": 224048,
-  "gift_once": 75148,
-  "total_low": 248965,
-  "total_est": 299196,
-  "paying_members": 386,
+  "monthly_low": 174618,
+  "monthly_est": 224977,
+  "gift_once": 78578,
+  "total_low": 253196,
+  "total_est": 303555,
+  "paying_members": 390,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "YxWwIccVnbU",
-   "start": "2026-11-19 20:19",
-   "title": "【Pokémon Pokopia】Let's check back in to our town!【NIJISANJI EN | Seible】",
-   "kind": "配信",
-   "chatters": 194,
-   "member_chatters": 119,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "P3QZsyFRHiA",
    "start": "2026-11-20 15:01",
@@ -273,6 +263,16 @@
    "member_chatters": 85,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "kbLqldGvYkw",
+   "start": "2026-12-19 12:00",
+   "title": "【Drunken Goddess Reflux】 I am Strong. Seible Strong.【NIJISANJI EN | Seible】",
+   "kind": "配信",
+   "chatters": 274,
+   "member_chatters": 153,
+   "new_members": 1,
+   "gifted_total": 11
   }
  ],
  "missed_streams": [],
@@ -284,7 +284,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "",
-   "like_count": 86,
+   "like_count": 87,
    "view_count": null
   },
   {
@@ -304,7 +304,7 @@
    "kind": "video",
    "status": "members_only_video",
    "members_level": "Big Seinyan (セイニャンましまし）",
-   "like_count": 88,
+   "like_count": 89,
    "view_count": null
   }
  ],
@@ -517,66 +517,66 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-19"
+    "to": "2026-12-20"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 0,
-   "unique_chatters": 855,
-   "members_confirmed": 396,
+   "unique_chatters": 942,
+   "members_confirmed": 421,
    "member_classes": {
-    "unknown": 126,
-    "known": 168,
-    "gift": 102
+    "unknown": 137,
+    "known": 172,
+    "gift": 112
    },
-   "long_term_members": 175,
+   "long_term_members": 180,
    "badges": [
     {
      "months": 0,
-     "members": 131
+     "members": 143
     },
     {
      "months": 1,
-     "members": 10
+     "members": 11
     },
     {
      "months": 2,
-     "members": 40
+     "members": 45
     },
     {
      "months": 6,
-     "members": 40
+     "members": 42
     },
     {
      "months": 12,
-     "members": 175
+     "members": 180
     }
    ],
    "events": {
-    "new_members": 5,
+    "new_members": 6,
     "rejoins": 5,
-    "milestones": 61,
-    "gifted_total": 102
+    "milestones": 70,
+    "gifted_total": 113
    },
    "tiers": [
     {
      "tier": "Seinyan （セイニャン）",
      "price": 490,
-     "confirmed_members": 62,
-     "estimated_members": 108.5
+     "confirmed_members": 65,
+     "estimated_members": 116.8
     },
     {
      "tier": "Big Seinyan (セイニャンましまし）",
      "price": 1190,
-     "confirmed_members": 106,
-     "estimated_members": 185.5
+     "confirmed_members": 107,
+     "estimated_members": 192.2
     }
    ],
    "revenue": {
-    "monthly_low": 138893,
-    "monthly_est": 174306,
-    "gift_once": 31805
+    "monthly_low": 144015,
+    "monthly_est": 181980,
+    "gift_once": 35235
    },
-   "avg_member_chatters": 109.2,
+   "avg_member_chatters": 112.5,
    "partial": true,
    "finalized": false
   }
