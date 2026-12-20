@@ -3,27 +3,27 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 482000,
- "fetched_at": "2026-12-20 05:39",
- "generated_at": "2026-12-20 05:39",
+ "fetched_at": "2026-12-20 09:58",
+ "generated_at": "2026-12-20 09:58",
  "period": {
-  "from": "2026-11-20 05:39",
-  "to": "2026-12-20 05:39",
+  "from": "2026-11-20 09:58",
+  "to": "2026-12-20 09:58",
   "days": 30
  },
- "streams_analyzed": 26,
- "streams_missed": 2,
- "unique_chatters": 3240,
- "members_confirmed": 513,
+ "streams_analyzed": 27,
+ "streams_missed": 1,
+ "unique_chatters": 3249,
+ "members_confirmed": 517,
  "member_classes": {
   "known": 88,
-  "unknown": 115,
-  "gift": 310
+  "unknown": 116,
+  "gift": 313
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 306
+   "members": 309
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 104
+   "members": 105
   }
  ],
  "events": {
   "new_members": 10,
   "rejoins": 6,
   "milestones": 67,
-  "gift_purchases": 40,
-  "gifted_total": 312,
-  "gift_redemptions": 312
+  "gift_purchases": 43,
+  "gifted_total": 324,
+  "gift_redemptions": 315
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 88,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 115.0,
-   "estimated_members": 203.0,
+   "allocated_unknown": 116.0,
+   "estimated_members": 204.0,
    "monthly_net_confirmed": 27440,
-   "monthly_net_estimated": 63299
+   "monthly_net_estimated": 63611
   }
  ],
  "revenue": {
-  "monthly_low": 63299,
-  "monthly_est": 63299,
-  "gift_once": 97287,
-  "total_low": 160586,
-  "total_est": 160586,
-  "paying_members": 203,
+  "monthly_low": 63611,
+  "monthly_est": 63611,
+  "gift_once": 101029,
+  "total_low": 164640,
+  "total_est": 164640,
+  "paying_members": 204,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -347,6 +347,16 @@
    "member_chatters": 28,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "dRmozN4bmNs",
+   "start": "2026-12-19 21:00",
+   "title": "Slaying with Millie Senpai! - Slay the Spire 2【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 58,
+   "member_chatters": 34,
+   "new_members": 0,
+   "gifted_total": 12
   }
  ],
  "missed_streams": [
@@ -361,18 +371,6 @@
    "members_level": "",
    "like_count": 33,
    "view_count": null
-  },
-  {
-   "video_id": "dRmozN4bmNs",
-   "start": "2026-12-19 00:00",
-   "title": "Slaying with Millie Senpai! - Slay the Spire 2【Maria Marionette | NIJISANJI EN】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 404,
-   "view_count": 6926
   }
  ],
  "members_only_content": [
@@ -592,20 +590,20 @@
     "from": "2026-12-01",
     "to": "2026-12-20"
    },
-   "streams_analyzed": 17,
-   "streams_missed": 1,
-   "unique_chatters": 2761,
-   "members_confirmed": 409,
+   "streams_analyzed": 18,
+   "streams_missed": 0,
+   "unique_chatters": 2772,
+   "members_confirmed": 414,
    "member_classes": {
-    "unknown": 105,
+    "unknown": 107,
     "known": 84,
-    "gift": 220
+    "gift": 223
    },
-   "long_term_members": 138,
+   "long_term_members": 140,
    "badges": [
     {
      "months": 0,
-     "members": 221
+     "members": 224
     },
     {
      "months": 1,
@@ -621,33 +619,33 @@
     },
     {
      "months": 12,
-     "members": 42
+     "members": 43
     },
     {
      "months": 24,
-     "members": 96
+     "members": 97
     }
    ],
    "events": {
     "new_members": 7,
     "rejoins": 3,
     "milestones": 49,
-    "gifted_total": 221
+    "gifted_total": 233
    },
    "tiers": [
     {
      "tier": "The Dollhouse",
      "price": 490,
      "confirmed_members": 84,
-     "estimated_members": 189.0
+     "estimated_members": 191.0
     }
    ],
    "revenue": {
-    "monthly_low": 58934,
-    "monthly_est": 58934,
-    "gift_once": 68912
+    "monthly_low": 59557,
+    "monthly_est": 59557,
+    "gift_once": 72654
    },
-   "avg_member_chatters": 55.3,
+   "avg_member_chatters": 54.1,
    "partial": true,
    "finalized": false
   }
