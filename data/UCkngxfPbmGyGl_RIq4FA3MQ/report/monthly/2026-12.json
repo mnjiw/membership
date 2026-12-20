@@ -2,25 +2,26 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-20"
+  "to": "2026-12-21"
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 2,
- "unique_chatters": 2626,
- "members_confirmed": 176,
+ "unique_chatters": 2822,
+ "members_confirmed": 180,
  "member_classes": {
-  "known": 34,
-  "unknown": 142
+  "known": 36,
+  "unknown": 143,
+  "gift": 1
  },
  "long_term_members": 126,
  "badges": [
   {
    "months": 0,
-   "members": 10
+   "members": 11
   },
   {
    "months": 1,
-   "members": 8
+   "members": 10
   },
   {
    "months": 2,
@@ -28,7 +29,7 @@
   },
   {
    "months": 6,
-   "members": 18
+   "members": 19
   },
   {
    "months": 12,
@@ -51,28 +52,28 @@
   "new_members": 2,
   "rejoins": 4,
   "milestones": 8,
-  "gifted_total": 0
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "ちぐにゃーの巣",
    "price": 490,
-   "confirmed_members": 26,
-   "estimated_members": 134.6
+   "confirmed_members": 27,
+   "estimated_members": 134.2
   },
   {
    "tier": "ちぐにゃーの裏庭",
    "price": 1190,
-   "confirmed_members": 8,
-   "estimated_members": 41.4
+   "confirmed_members": 9,
+   "estimated_members": 44.8
   }
  ],
  "revenue": {
-  "monthly_low": 58444,
-  "monthly_est": 73327,
-  "gift_once": 0
+  "monthly_low": 59825,
+  "monthly_est": 75750,
+  "gift_once": 312
  },
- "avg_member_chatters": 37.2,
+ "avg_member_chatters": 36.3,
  "partial": true,
  "finalized": false
 }

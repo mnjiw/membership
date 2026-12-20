@@ -3,15 +3,15 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-20 05:31",
- "generated_at": "2026-12-20 05:31",
+ "fetched_at": "2026-12-21 05:32",
+ "generated_at": "2026-12-21 05:32",
  "period": {
-  "from": "2026-11-20 05:31",
-  "to": "2026-12-20 05:31",
+  "from": "2026-11-21 05:32",
+  "to": "2026-12-21 05:32",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 241,
  "members_confirmed": 113,
  "member_classes": {
@@ -289,7 +289,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "jLR0SMX1PZ4",
+   "start": "2026-12-20 00:00",
+   "title": "【VCR STORY - Day6】 Foxytempest  ! 【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 217,
+   "view_count": 9757
+  },
+  {
+   "video_id": "z_aWYoEN7lc",
+   "start": "2026-12-20 00:00",
+   "title": "【APEX】Peace祭本番Round2 Let's go 【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 206,
+   "view_count": 10889
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -490,10 +515,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
    },
    "streams_analyzed": 18,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 233,
    "members_confirmed": 112,
    "member_classes": {

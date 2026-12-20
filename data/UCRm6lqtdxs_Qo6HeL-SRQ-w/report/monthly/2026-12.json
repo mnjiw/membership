@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-20"
+  "to": "2026-12-21"
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 16,
  "streams_missed": 0,
- "unique_chatters": 1386,
- "members_confirmed": 85,
+ "unique_chatters": 1577,
+ "members_confirmed": 96,
  "member_classes": {
-  "unknown": 71,
-  "known": 14
+  "unknown": 77,
+  "known": 14,
+  "gift": 5
  },
- "long_term_members": 78,
+ "long_term_members": 82,
  "badges": [
   {
    "months": 0,
-   "members": 2
+   "members": 8
   },
   {
    "months": 1,
@@ -24,11 +25,11 @@
   },
   {
    "months": 6,
-   "members": 3
+   "members": 4
   },
   {
    "months": 12,
-   "members": 11
+   "members": 12
   },
   {
    "months": 24,
@@ -40,7 +41,7 @@
   },
   {
    "months": 48,
-   "members": 14
+   "members": 17
   },
   {
    "months": 60,
@@ -51,32 +52,32 @@
   "new_members": 2,
   "rejoins": 0,
   "milestones": 2,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "level1",
    "price": 490,
    "confirmed_members": 8,
-   "estimated_members": 48.6
+   "estimated_members": 52.0
   },
   {
    "tier": "level2",
    "price": 1190,
    "confirmed_members": 1,
-   "estimated_members": 6.1
+   "estimated_members": 6.5
   },
   {
    "tier": "level4",
    "price": 6300,
    "confirmed_members": 5,
-   "estimated_members": 30.4
+   "estimated_members": 32.5
   }
  ],
  "revenue": {
-  "monthly_low": 45436,
-  "monthly_est": 141448,
-  "gift_once": 0
+  "monthly_low": 47307,
+  "monthly_est": 151432,
+  "gift_once": 1559
  },
  "avg_member_chatters": 20.9,
  "partial": true,

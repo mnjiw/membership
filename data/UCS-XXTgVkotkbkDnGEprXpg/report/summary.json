@@ -3,19 +3,19 @@
  "channel_id": "UCS-XXTgVkotkbkDnGEprXpg",
  "handle": "@MashiroMeme",
  "subscribers": 629000,
- "fetched_at": "2026-12-20 05:25",
- "generated_at": "2026-12-20 05:26",
+ "fetched_at": "2026-12-21 05:25",
+ "generated_at": "2026-12-21 05:26",
  "period": {
-  "from": "2026-11-20 05:25",
-  "to": "2026-12-20 05:25",
+  "from": "2026-11-21 05:25",
+  "to": "2026-12-21 05:25",
   "days": 30
  },
  "streams_analyzed": 14,
  "streams_missed": 2,
- "unique_chatters": 2417,
- "members_confirmed": 402,
+ "unique_chatters": 2370,
+ "members_confirmed": 385,
  "member_classes": {
-  "unknown": 384,
+  "unknown": 367,
   "known": 16,
   "gift": 2
  },
@@ -23,27 +23,27 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 19
+   "members": 17
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 21
+   "members": 20
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 45
+   "members": 44
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 62
+   "members": 59
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 255
+   "members": 245
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 384.0,
-   "estimated_members": 400.0,
+   "allocated_unknown": 367.0,
+   "estimated_members": 383.0,
    "monthly_net_confirmed": 4989,
-   "monthly_net_estimated": 124727
+   "monthly_net_estimated": 119426
   },
   {
    "tier": "××",
@@ -80,12 +80,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 124727,
-  "monthly_est": 124727,
+  "monthly_low": 119426,
+  "monthly_est": 119426,
   "gift_once": 624,
-  "total_low": 125351,
-  "total_est": 125351,
-  "paying_members": 400,
+  "total_low": 120050,
+  "total_est": 120050,
+  "paying_members": 383,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "vHTTQHt2nus",
-   "start": "2026-11-21 00:36",
-   "title": "カサネメ様",
-   "kind": "配信",
-   "chatters": 351,
-   "member_chatters": 152,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Nn-D_hWgNXU",
    "start": "2026-11-22 00:06",
@@ -231,6 +221,16 @@
    "kind": "配信",
    "chatters": 387,
    "member_chatters": 97,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "TNis3WHVN1s",
+   "start": "2026-12-21 00:34",
+   "title": "視聴者から寄せられた怖い話を読むだけの配信",
+   "kind": "配信",
+   "chatters": 292,
+   "member_chatters": 113,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -490,22 +490,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
    },
-   "streams_analyzed": 9,
+   "streams_analyzed": 10,
    "streams_missed": 2,
-   "unique_chatters": 1891,
-   "members_confirmed": 330,
+   "unique_chatters": 1967,
+   "members_confirmed": 339,
    "member_classes": {
-    "unknown": 315,
+    "unknown": 324,
     "known": 13,
     "gift": 2
    },
-   "long_term_members": 215,
+   "long_term_members": 220,
    "badges": [
     {
      "months": 0,
-     "members": 12
+     "members": 13
     },
     {
      "months": 1,
@@ -513,15 +513,15 @@
     },
     {
      "months": 2,
-     "members": 39
+     "members": 41
     },
     {
      "months": 6,
-     "members": 49
+     "members": 50
     },
     {
      "months": 12,
-     "members": 215
+     "members": 220
     }
    ],
    "events": {
@@ -535,7 +535,7 @@
      "tier": "×",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 328.0
+     "estimated_members": 337.0
     },
     {
      "tier": "××",
@@ -545,11 +545,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 102276,
-    "monthly_est": 102276,
+    "monthly_low": 105083,
+    "monthly_est": 105083,
     "gift_once": 624
    },
-   "avg_member_chatters": 116.8,
+   "avg_member_chatters": 116.4,
    "partial": true,
    "finalized": false
   }

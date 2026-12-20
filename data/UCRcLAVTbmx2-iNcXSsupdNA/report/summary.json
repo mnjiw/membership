@@ -3,27 +3,26 @@
  "channel_id": "UCRcLAVTbmx2-iNcXSsupdNA",
  "handle": "@KurusuNatsume",
  "subscribers": 269000,
- "fetched_at": "2026-12-20 05:26",
- "generated_at": "2026-12-20 05:27",
+ "fetched_at": "2026-12-21 05:25",
+ "generated_at": "2026-12-21 05:26",
  "period": {
-  "from": "2026-11-20 05:26",
-  "to": "2026-12-20 05:26",
+  "from": "2026-11-21 05:25",
+  "to": "2026-12-21 05:25",
   "days": 30
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 14,
  "streams_missed": 9,
- "unique_chatters": 1264,
- "members_confirmed": 514,
+ "unique_chatters": 1209,
+ "members_confirmed": 487,
  "member_classes": {
-  "unknown": 489,
-  "known": 20,
-  "gift": 5
+  "unknown": 467,
+  "known": 20
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 20
+   "members": 15
   },
   {
    "months": 1,
@@ -33,37 +32,37 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 15
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 28
+   "members": 26
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 71
+   "members": 69
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 61
+   "members": 56
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 74
+   "members": 70
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 97
+   "members": 94
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 101
+   "members": 98
   },
   {
    "months": 72,
@@ -73,11 +72,11 @@
  ],
  "events": {
   "new_members": 9,
-  "rejoins": 6,
+  "rejoins": 5,
   "milestones": 0,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -87,10 +86,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 17,
    "share_of_confirmed_pct": 85.0,
-   "allocated_unknown": 415.6,
-   "estimated_members": 432.6,
+   "allocated_unknown": 396.9,
+   "estimated_members": 413.9,
    "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 134908
+   "monthly_net_estimated": 129077
   },
   {
    "tier": "なつめいとクリエイティブ",
@@ -98,19 +97,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 15.0,
-   "allocated_unknown": 73.3,
-   "estimated_members": 76.3,
+   "allocated_unknown": 70.0,
+   "estimated_members": 73.0,
    "monthly_net_confirmed": 2272,
-   "monthly_net_estimated": 57818
+   "monthly_net_estimated": 55319
   }
  ],
  "revenue": {
-  "monthly_low": 160052,
-  "monthly_est": 192726,
-  "gift_once": 1559,
-  "total_low": 161611,
-  "total_est": 194285,
-  "paying_members": 509,
+  "monthly_low": 153192,
+  "monthly_est": 184396,
+  "gift_once": 0,
+  "total_low": 153192,
+  "total_est": 184396,
+  "paying_members": 487,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -119,26 +118,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QS1DxRlFpeM",
-   "start": "2026-11-20 19:02",
-   "title": "Heavenly Weakness -MikitoP Arrange- (cover) 【Natsume Kurusu/NIJISANJI】",
-   "kind": "プレミア",
-   "chatters": 108,
-   "member_chatters": 88,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "ERDxqzxB2Z0",
-   "start": "2026-11-20 22:02",
-   "title": "冬の健康祈願　そしてもこもこ【来栖夏芽/にじさんじ】",
-   "kind": "配信",
-   "chatters": 254,
-   "member_chatters": 176,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "n1DIcXtcg8w",
    "start": "2026-11-23 22:01",
@@ -338,7 +317,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 72,
+   "like_count": 74,
    "view_count": null
   },
   {
@@ -438,7 +417,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 72,
+   "like_count": 74,
    "view_count": null
   },
   {
@@ -741,7 +720,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
    },
    "streams_analyzed": 11,
    "streams_missed": 4,
