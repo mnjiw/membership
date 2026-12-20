@@ -783,7 +783,7 @@
    "start_jst": "2026-11-20 05:04",
    "duration_sec": 9721,
    "view_count": null,
-   "like_count": 550,
+   "like_count": 551,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
@@ -792,8 +792,8 @@
    "was_public_when_live": false,
    "members_level": "otomems",
    "status": "members_only",
-   "likes_checked_ts": 1797716168.4379013,
-   "likes_checked_at": "2026-12-20 06:36"
+   "likes_checked_ts": 1797802476.8927057,
+   "likes_checked_at": "2026-12-21 06:34"
   },
   "qLJUPGCUPO0": {
    "id": "qLJUPGCUPO0",
@@ -942,7 +942,7 @@
    "start_jst": "2026-12-16 00:00",
    "duration_sec": 7804,
    "view_count": null,
-   "like_count": 894,
+   "like_count": 898,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
@@ -951,8 +951,8 @@
    "was_public_when_live": false,
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1797716168.4379013,
-   "likes_checked_at": "2026-12-20 06:36"
+   "likes_checked_ts": 1797802476.8927057,
+   "likes_checked_at": "2026-12-21 06:34"
   },
   "QUzTUAHezsI": {
    "id": "QUzTUAHezsI",
@@ -993,8 +993,17 @@
   "C2Nz6zg1KlE": {
    "id": "C2Nz6zg1KlE",
    "title": "【UNARCHIVED KARAOKE】IM NOT DRUNK, YOU ARE",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-20 09:59",
+   "was_public_when_live": true,
+   "error": "ERROR: [youtube] C2Nz6zg1KlE: One or more player clients are being asked to sign in; some (or all) formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to",
+   "failed_since_ts": 1797802476.8927057
+  },
+  "OkpzQSG97k8": {
+   "id": "OkpzQSG97k8",
+   "title": "【OTOMO BOOK CLUB】Did you read the book otomos? [All Systems Red]",
+   "status": "live_now",
+   "seen_live_at": "2026-12-21 06:34",
    "was_public_when_live": true
   }
  },
@@ -1002,8 +1011,8 @@
  "channel_id": "UCvN5h1ShZtc7nly3pezRayg",
  "handle": "@holoen_ceciliaimmergreen",
  "subscribers": 557000,
- "fetched_at": "2026-12-20 09:59",
- "fetched_at_ts": 1797728379.4338524,
- "checked_from": "2026-12-13 09:59",
+ "fetched_at": "2026-12-21 06:34",
+ "fetched_at_ts": 1797802476.8927057,
+ "checked_from": "2026-12-14 06:34",
  "initial_fetch_done": true
 }

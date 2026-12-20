@@ -3,61 +3,61 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91200,
- "fetched_at": "2026-12-20 06:45",
- "generated_at": "2026-12-20 06:46",
+ "fetched_at": "2026-12-21 06:45",
+ "generated_at": "2026-12-21 06:46",
  "period": {
-  "from": "2026-11-20 06:45",
-  "to": "2026-12-20 06:45",
+  "from": "2026-11-21 06:45",
+  "to": "2026-12-21 06:45",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 1093,
- "members_confirmed": 362,
+ "unique_chatters": 1191,
+ "members_confirmed": 429,
  "member_classes": {
-  "unknown": 210,
-  "known": 17,
-  "gift": 135
+  "unknown": 212,
+  "known": 18,
+  "gift": 199
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 107
+   "members": 146
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 20
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 38
+   "members": 54
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 35
+   "members": 38
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 61
+   "members": 66
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 103
+   "members": 105
   }
  ],
  "events": {
-  "new_members": 4,
-  "rejoins": 3,
+  "new_members": 3,
+  "rejoins": 5,
   "milestones": 0,
-  "gift_purchases": 7,
-  "gifted_total": 136,
-  "gift_redemptions": 135
+  "gift_purchases": 16,
+  "gifted_total": 201,
+  "gift_redemptions": 200
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,12 +65,12 @@
    "tier": "狛犬監獄（仔うめ)",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 17,
+   "confirmed_members": 18,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 210.0,
-   "estimated_members": 227.0,
-   "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 70783
+   "allocated_unknown": 212.0,
+   "estimated_members": 230.0,
+   "monthly_net_confirmed": 5613,
+   "monthly_net_estimated": 71718
   },
   {
    "tier": "狛犬監獄（おりこう仔うめ)",
@@ -107,12 +107,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 70783,
-  "monthly_est": 70783,
-  "gift_once": 42407,
-  "total_low": 113190,
-  "total_est": 113190,
-  "paying_members": 227,
+  "monthly_low": 71718,
+  "monthly_est": 71718,
+  "gift_once": 62675,
+  "total_low": 134394,
+  "total_est": 134394,
+  "paying_members": 230,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -121,26 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "SYPSqcHQJMQ",
-   "start": "2026-11-20 19:00",
-   "title": "【Mario Tennis Fever】 Senpai vs. Kohai ✨ Long-awaited Mario Tennis showdown 🔥🔥 #UmeSelePotaShuri【K...",
-   "kind": "配信",
-   "chatters": 258,
-   "member_chatters": 83,
-   "new_members": 1,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "mKMo8kLZoVM",
-   "start": "2026-11-20 21:31",
-   "title": "[The Most \"Just Imagining It\" RPG] The latest release✨ What on earth is going to happen... [Komai...",
-   "kind": "配信",
-   "chatters": 123,
-   "member_chatters": 72,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "iIStIuAzOk0",
    "start": "2026-11-21 21:00",
@@ -310,6 +290,16 @@
    "member_chatters": 88,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "3q2X4zWECN0",
+   "start": "2026-12-20 17:58",
+   "title": "【#ありうむクリスマス歌枠リレー 】ﾄｯﾌﾟﾊﾞｯﾀｰᐣᐟありうむクリスマスのはじまりだ~っᐟ🎄【狛犬うめ/Varium】",
+   "kind": "配信",
+   "chatters": 557,
+   "member_chatters": 242,
+   "new_members": 0,
+   "gifted_total": 65
   }
  ],
  "missed_streams": [
@@ -334,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 149,
+   "like_count": 151,
    "view_count": null
   }
  ],
@@ -356,7 +346,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 149,
+   "like_count": 151,
    "view_count": null
   }
  ],
@@ -533,55 +523,56 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 1,
-   "unique_chatters": 558,
-   "members_confirmed": 209,
+   "unique_chatters": 853,
+   "members_confirmed": 304,
    "member_classes": {
-    "unknown": 197,
-    "known": 12
+    "unknown": 226,
+    "known": 14,
+    "gift": 64
    },
-   "long_term_members": 129,
+   "long_term_members": 148,
    "badges": [
     {
      "months": 0,
-     "members": 24
+     "members": 69
     },
     {
      "months": 1,
-     "members": 8
+     "members": 13
     },
     {
      "months": 2,
-     "members": 21
+     "members": 39
     },
     {
      "months": 6,
-     "members": 27
+     "members": 35
     },
     {
      "months": 12,
-     "members": 41
+     "members": 54
     },
     {
      "months": 24,
-     "members": 88
+     "members": 94
     }
    ],
    "events": {
     "new_members": 1,
-    "rejoins": 2,
+    "rejoins": 4,
     "milestones": 0,
-    "gifted_total": 0
+    "gifted_total": 65
    },
    "tiers": [
     {
      "tier": "狛犬監獄（仔うめ)",
      "price": 490,
-     "confirmed_members": 12,
-     "estimated_members": 209.0
+     "confirmed_members": 14,
+     "estimated_members": 240.0
     },
     {
      "tier": "狛犬監獄（おりこう仔うめ)",
@@ -603,11 +594,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 65170,
-    "monthly_est": 65170,
-    "gift_once": 0
+    "monthly_low": 74836,
+    "monthly_est": 74836,
+    "gift_once": 20268
    },
-   "avg_member_chatters": 84.9,
+   "avg_member_chatters": 99.2,
    "partial": true,
    "finalized": false
   }

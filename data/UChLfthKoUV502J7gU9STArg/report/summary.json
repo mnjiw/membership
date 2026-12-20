@@ -3,16 +3,16 @@
  "channel_id": "UChLfthKoUV502J7gU9STArg",
  "handle": "@ShibuyaHAL",
  "subscribers": 903000,
- "fetched_at": "2026-12-20 10:02",
- "generated_at": "2026-12-20 10:02",
+ "fetched_at": "2026-12-21 06:42",
+ "generated_at": "2026-12-21 06:43",
  "period": {
-  "from": "2026-11-20 10:02",
-  "to": "2026-12-20 10:02",
+  "from": "2026-11-21 06:42",
+  "to": "2026-12-21 06:42",
   "days": 30
  },
  "streams_analyzed": 39,
- "streams_missed": 3,
- "unique_chatters": 5257,
+ "streams_missed": 2,
+ "unique_chatters": 5395,
  "members_confirmed": 338,
  "member_classes": {
   "unknown": 301,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 34
+   "members": 35
   },
   {
    "months": 24,
@@ -53,7 +53,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 62
+   "members": 61
   },
   {
    "months": 48,
@@ -131,16 +131,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "aNvwcYg-8QI",
-   "start": "2026-11-20 20:40",
-   "title": "関チーム オーバーウォッチ練習 w/ 関優太 SUMOMO Zerost あっさりしょこ【配信者ハイパーゲーム大会 FINAL】",
-   "kind": "配信",
-   "chatters": 81,
-   "member_chatters": 54,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "eV1LnTIjEdw",
    "start": "2026-11-21 20:37",
@@ -520,21 +510,19 @@
    "member_chatters": 120,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "k70SUomVxJE",
+   "start": "2026-12-20 18:00",
+   "title": "【VCR STORY】失敗の次は成功を地で行く VCR STORY Day8【GTA Ⅴ】",
+   "kind": "配信",
+   "chatters": 531,
+   "member_chatters": 113,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "F_Cib6ft4pA",
-   "start": "2026-12-17 00:00",
-   "title": "【VCR STORY】パチスロの演出に大興奮するも1000ハマりからさらに沼る渋ハル【渋谷ハル/叢雲カゲツ/リモーネ先生/ネオポルテ/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 184,
-   "view_count": 15495
-  },
   {
    "video_id": "-EF9Bh50tx0",
    "start": "2026-12-18 00:00",
@@ -544,8 +532,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 344,
-   "view_count": 30022
+   "like_count": 357,
+   "view_count": 31879
   },
   {
    "video_id": "uIqAKP8uil8",
@@ -556,8 +544,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 398,
-   "view_count": 29252
+   "like_count": 497,
+   "view_count": 36646
   }
  ],
  "members_only_content": [],
@@ -809,18 +797,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-20"
+    "to": "2026-12-21"
    },
-   "streams_analyzed": 28,
-   "streams_missed": 3,
-   "unique_chatters": 4534,
-   "members_confirmed": 317,
+   "streams_analyzed": 29,
+   "streams_missed": 2,
+   "unique_chatters": 4686,
+   "members_confirmed": 320,
    "member_classes": {
-    "unknown": 290,
+    "unknown": 293,
     "known": 16,
     "gift": 11
    },
-   "long_term_members": 283,
+   "long_term_members": 286,
    "badges": [
     {
      "months": 0,
@@ -840,7 +828,7 @@
     },
     {
      "months": 12,
-     "members": 34
+     "members": 35
     },
     {
      "months": 24,
@@ -848,11 +836,11 @@
     },
     {
      "months": 36,
-     "members": 59
+     "members": 58
     },
     {
      "months": 48,
-     "members": 141
+     "members": 144
     }
    ],
    "events": {
@@ -866,13 +854,13 @@
      "tier": "バイト",
      "price": 490,
      "confirmed_members": 14,
-     "estimated_members": 267.8
+     "estimated_members": 270.4
     },
     {
      "tier": "バイトリーダー",
      "price": 1190,
      "confirmed_members": 1,
-     "estimated_members": 19.1
+     "estimated_members": 19.3
     },
     {
      "tier": "店長",
@@ -884,15 +872,15 @@
      "tier": "エリアマネージャー",
      "price": 6300,
      "confirmed_members": 1,
-     "estimated_members": 19.1
+     "estimated_members": 19.3
     }
    ],
    "revenue": {
-    "monthly_low": 99559,
-    "monthly_est": 174646,
+    "monthly_low": 100495,
+    "monthly_est": 176358,
     "gift_once": 3430
    },
-   "avg_member_chatters": 89.4,
+   "avg_member_chatters": 90.2,
    "partial": true,
    "finalized": false
   }
