@@ -3,16 +3,16 @@
  "channel_id": "UCdi5pj0MDQ-3LFNUFIFmD8w",
  "handle": "@urutoragaru0831",
  "subscribers": 102000,
- "fetched_at": "2026-12-21 06:40",
- "generated_at": "2026-12-21 06:40",
+ "fetched_at": "2026-12-22 06:29",
+ "generated_at": "2026-12-22 06:29",
  "period": {
-  "from": "2026-11-21 06:40",
-  "to": "2026-12-21 06:40",
+  "from": "2026-11-22 06:29",
+  "to": "2026-12-22 06:29",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 0,
- "unique_chatters": 670,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 618,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -28,26 +28,6 @@
  "tiers": [],
  "revenue": null,
  "streams": [
-  {
-   "video_id": "tXFEhGaJpi8",
-   "start": "2026-11-21 12:00",
-   "title": "[Torneko no Daibouken] Stream ends immediately if I die, Day 1!! I'm gonna keep challenging until...",
-   "kind": "配信",
-   "chatters": 70,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "dm2mzNzg7iA",
-   "start": "2026-11-21 13:00",
-   "title": "Incomplete Burnout [ Urutora Gaaru / Aogiri High School ]",
-   "kind": "配信",
-   "chatters": 119,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "AgkXvB3eAP4",
    "start": "2026-11-22 12:01",
@@ -199,7 +179,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "HB8_E4gMyXQ",
+   "start": "2026-12-21 00:00",
+   "title": "【 Among Us 3D 】さあ、肉を食う時間だトラ――。【 うる虎がーる/あおぎり高校】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 366,
+   "view_count": 8821
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -284,10 +277,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 407,
    "members_confirmed": 0,
    "member_classes": {},

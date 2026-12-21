@@ -3,37 +3,37 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42800,
- "fetched_at": "2026-12-21 06:46",
- "generated_at": "2026-12-21 06:47",
+ "fetched_at": "2026-12-22 06:33",
+ "generated_at": "2026-12-22 06:34",
  "period": {
-  "from": "2026-11-21 06:46",
-  "to": "2026-12-21 06:46",
+  "from": "2026-11-22 06:33",
+  "to": "2026-12-22 06:33",
   "days": 30
  },
  "streams_analyzed": 28,
- "streams_missed": 5,
- "unique_chatters": 2036,
- "members_confirmed": 695,
+ "streams_missed": 3,
+ "unique_chatters": 2067,
+ "members_confirmed": 887,
  "member_classes": {
-  "unknown": 319,
-  "known": 16,
-  "gift": 360
+  "unknown": 324,
+  "known": 19,
+  "gift": 544
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 374
+   "members": 550
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 43
+   "members": 44
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 75
+   "members": 85
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 145
+   "members": 150
   }
  ],
  "events": {
-  "new_members": 6,
+  "new_members": 8,
   "rejoins": 2,
   "milestones": 0,
-  "gift_purchases": 15,
-  "gifted_total": 422,
-  "gift_redemptions": 361
+  "gift_purchases": 21,
+  "gifted_total": 607,
+  "gift_redemptions": 546
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,12 +60,12 @@
    "tier": "花束ちゃん",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 16,
+   "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 319.0,
-   "estimated_members": 335.0,
-   "monthly_net_confirmed": 4989,
-   "monthly_net_estimated": 104459
+   "allocated_unknown": 324.0,
+   "estimated_members": 343.0,
+   "monthly_net_confirmed": 5925,
+   "monthly_net_estimated": 106954
   },
   {
    "tier": "花束ちゃま",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 104459,
-  "monthly_est": 104459,
-  "gift_once": 131587,
-  "total_low": 236046,
-  "total_est": 236046,
-  "paying_members": 335,
+  "monthly_low": 106954,
+  "monthly_est": 106954,
+  "gift_once": 189274,
+  "total_low": 296227,
+  "total_est": 296227,
+  "paying_members": 343,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "WqlLw067bz4",
-   "start": "2026-11-21 07:59",
-   "title": "#3【THE 鑑識官】はじめてのシンプルシリーズ！SIMPLE 2000シリーズ Vol.70 THE 鑑識官をプレイします【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 186,
-   "member_chatters": 81,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "_CQNFG9Rruo",
    "start": "2026-11-22 07:59",
@@ -395,33 +385,19 @@
    "member_chatters": 171,
    "new_members": 0,
    "gifted_total": 90
+  },
+  {
+   "video_id": "IggOLY59Cu0",
+   "start": "2026-12-21 19:00",
+   "title": "【お歌】メリークリスマス🎄ソングを歌います…！！【兎ノ花ののち/Varium】",
+   "kind": "配信",
+   "chatters": 327,
+   "member_chatters": 338,
+   "new_members": 2,
+   "gifted_total": 185
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "aEidSCuLz5o",
-   "start": "2026-11-21 20:59",
-   "title": "【メン限同時視聴】空の境界、一緒に見よ～！！！【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 54,
-   "view_count": null
-  },
-  {
-   "video_id": "r7E_ykyjFJM",
-   "start": "2026-11-21 21:07",
-   "title": "【メン限同時視聴】空の境界第１章～第３章【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 79,
-   "view_count": null
-  },
   {
    "video_id": "xzzMJxgrFdI",
    "start": "2026-11-22 20:59",
@@ -455,32 +431,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 157,
+   "like_count": 160,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "aEidSCuLz5o",
-   "start": "2026-11-21 20:59",
-   "title": "【メン限同時視聴】空の境界、一緒に見よ～！！！【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 54,
-   "view_count": null
-  },
-  {
-   "video_id": "r7E_ykyjFJM",
-   "start": "2026-11-21 21:07",
-   "title": "【メン限同時視聴】空の境界第１章～第３章【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 79,
-   "view_count": null
-  },
-  {
    "video_id": "xzzMJxgrFdI",
    "start": "2026-11-22 20:59",
    "title": "【メン限同時視聴】空の境界第４章～第６章【兎ノ花ののち/Varium】",
@@ -507,7 +463,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 157,
+   "like_count": 160,
    "view_count": null
   }
  ],
@@ -727,52 +683,52 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
-   "streams_analyzed": 19,
+   "streams_analyzed": 20,
    "streams_missed": 1,
-   "unique_chatters": 1603,
-   "members_confirmed": 624,
+   "unique_chatters": 1666,
+   "members_confirmed": 824,
    "member_classes": {
-    "unknown": 259,
-    "known": 11,
-    "gift": 354
+    "unknown": 271,
+    "known": 15,
+    "gift": 538
    },
-   "long_term_members": 138,
+   "long_term_members": 146,
    "badges": [
     {
      "months": 0,
-     "members": 357
+     "members": 534
     },
     {
      "months": 1,
-     "members": 27
+     "members": 29
     },
     {
      "months": 2,
-     "members": 53
+     "members": 64
     },
     {
      "months": 6,
-     "members": 49
+     "members": 51
     },
     {
      "months": 12,
-     "members": 138
+     "members": 146
     }
    ],
    "events": {
-    "new_members": 3,
+    "new_members": 5,
     "rejoins": 2,
     "milestones": 0,
-    "gifted_total": 416
+    "gifted_total": 601
    },
    "tiers": [
     {
      "tier": "花束ちゃん",
      "price": 490,
-     "confirmed_members": 11,
-     "estimated_members": 270.0
+     "confirmed_members": 15,
+     "estimated_members": 286.0
     },
     {
      "tier": "花束ちゃま",
@@ -794,11 +750,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 84191,
-    "monthly_est": 84191,
-    "gift_once": 129716
+    "monthly_low": 89180,
+    "monthly_est": 89180,
+    "gift_once": 187403
    },
-   "avg_member_chatters": 124.3,
+   "avg_member_chatters": 134.9,
    "partial": true,
    "finalized": false
   }

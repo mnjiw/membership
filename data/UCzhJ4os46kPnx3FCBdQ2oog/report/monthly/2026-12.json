@@ -2,29 +2,30 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-21"
+  "to": "2026-12-22"
  },
- "streams_analyzed": 16,
+ "streams_analyzed": 17,
  "streams_missed": 2,
- "unique_chatters": 764,
- "members_confirmed": 135,
+ "unique_chatters": 801,
+ "members_confirmed": 157,
  "member_classes": {
-  "unknown": 98,
-  "known": 37
+  "unknown": 103,
+  "known": 42,
+  "gift": 12
  },
- "long_term_members": 47,
+ "long_term_members": 52,
  "badges": [
   {
    "months": 0,
-   "members": 18
+   "members": 27
   },
   {
    "months": 1,
-   "members": 17
+   "members": 22
   },
   {
    "months": 2,
-   "members": 30
+   "members": 33
   },
   {
    "months": 6,
@@ -32,35 +33,35 @@
   },
   {
    "months": 12,
-   "members": 47
+   "members": 52
   }
  ],
  "events": {
-  "new_members": 2,
+  "new_members": 3,
   "rejoins": 1,
-  "milestones": 5,
-  "gifted_total": 0
+  "milestones": 7,
+  "gifted_total": 12
  },
  "tiers": [
   {
    "tier": "💜夢見むむルート💜",
    "price": 490,
-   "confirmed_members": 25,
-   "estimated_members": 91.2
+   "confirmed_members": 28,
+   "estimated_members": 96.7
   },
   {
    "tier": "👑夢見むむグランドルート👑",
    "price": 1990,
-   "confirmed_members": 12,
-   "estimated_members": 43.8
+   "confirmed_members": 14,
+   "estimated_members": 48.3
   }
  ],
  "revenue": {
-  "monthly_low": 53550,
-  "monthly_est": 83889,
-  "gift_once": 0
+  "monthly_low": 58577,
+  "monthly_est": 91350,
+  "gift_once": 3742
  },
- "avg_member_chatters": 49.1,
+ "avg_member_chatters": 51.7,
  "partial": true,
  "finalized": false
 }

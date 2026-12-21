@@ -3,46 +3,46 @@
  "channel_id": "UCrS80YZ_-a_BaH_d8XL-3og",
  "handle": "@HimamoriPota",
  "subscribers": 45800,
- "fetched_at": "2026-12-21 06:47",
- "generated_at": "2026-12-21 06:49",
+ "fetched_at": "2026-12-22 06:34",
+ "generated_at": "2026-12-22 06:34",
  "period": {
-  "from": "2026-11-21 06:47",
-  "to": "2026-12-21 06:47",
+  "from": "2026-11-22 06:34",
+  "to": "2026-12-22 06:34",
   "days": 30
  },
  "streams_analyzed": 31,
  "streams_missed": 3,
- "unique_chatters": 2096,
- "members_confirmed": 1272,
+ "unique_chatters": 2068,
+ "members_confirmed": 1184,
  "member_classes": {
-  "unknown": 461,
-  "gift": 754,
-  "known": 57
+  "unknown": 464,
+  "known": 57,
+  "gift": 663
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 750
+   "members": 672
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 120
+   "members": 113
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 402
+   "members": 399
   }
  ],
  "events": {
-  "new_members": 24,
+  "new_members": 20,
   "rejoins": 14,
   "milestones": 0,
-  "gift_purchases": 83,
-  "gifted_total": 758,
-  "gift_redemptions": 755
+  "gift_purchases": 77,
+  "gifted_total": 667,
+  "gift_redemptions": 664
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,10 +52,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 57,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 461.0,
-   "estimated_members": 518.0,
+   "allocated_unknown": 464.0,
+   "estimated_members": 521.0,
    "monthly_net_confirmed": 17774,
-   "monthly_net_estimated": 161522
+   "monthly_net_estimated": 162457
   },
   {
    "tier": "ゴールド",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 161522,
-  "monthly_est": 161522,
-  "gift_once": 236358,
-  "total_low": 397880,
-  "total_est": 397880,
-  "paying_members": 518,
+  "monthly_low": 162457,
+  "monthly_est": 162457,
+  "gift_once": 207983,
+  "total_low": 370440,
+  "total_est": 370440,
+  "paying_members": 521,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "YX8g2HcTygo",
-   "start": "2026-11-21 18:59",
-   "title": "【6ヶ月記念】半年記念に豪華な飲酒パーティ.ᐟ.ᐟ🎉【向日守ぽた / Varium】",
-   "kind": "配信",
-   "chatters": 487,
-   "member_chatters": 373,
-   "new_members": 4,
-   "gifted_total": 91
-  },
   {
    "video_id": "xcGioYynq28",
    "start": "2026-11-22 11:00",
@@ -415,6 +405,16 @@
    "member_chatters": 456,
    "new_members": 0,
    "gifted_total": 165
+  },
+  {
+   "video_id": "NaXvgKAsO54",
+   "start": "2026-12-21 19:00",
+   "title": "【飲酒】カニと私とあなた【向日守ぽた / Varium】",
+   "kind": "配信",
+   "chatters": 368,
+   "member_chatters": 217,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -427,7 +427,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 226,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -439,7 +439,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 201,
+   "like_count": 202,
    "view_count": null
   },
   {
@@ -463,7 +463,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 226,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -473,7 +473,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 201,
+   "like_count": 202,
    "view_count": null
   },
   {
@@ -679,11 +679,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 2,
-   "unique_chatters": 1856,
+   "unique_chatters": 1869,
    "members_confirmed": 1080,
    "member_classes": {
     "unknown": 400,
@@ -694,7 +694,7 @@
    "badges": [
     {
      "months": 0,
-     "members": 622
+     "members": 621
     },
     {
      "months": 1,
@@ -702,7 +702,7 @@
     },
     {
      "months": 2,
-     "members": 379
+     "members": 380
     }
    ],
    "events": {
@@ -742,7 +742,7 @@
     "monthly_est": 140942,
     "gift_once": 197069
    },
-   "avg_member_chatters": 214.3,
+   "avg_member_chatters": 214.4,
    "partial": true,
    "finalized": false
   }

@@ -3,15 +3,15 @@
  "channel_id": "UCMp55EbT_ZlqiMS3lCj01BQ",
  "handle": "@KaminariQpi",
  "subscribers": 496000,
- "fetched_at": "2026-12-21 06:37",
- "generated_at": "2026-12-21 06:38",
+ "fetched_at": "2026-12-22 06:27",
+ "generated_at": "2026-12-22 06:28",
  "period": {
-  "from": "2026-11-21 06:37",
-  "to": "2026-12-21 06:37",
+  "from": "2026-11-22 06:27",
+  "to": "2026-12-22 06:27",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3205,
  "members_confirmed": 308,
  "member_classes": {
@@ -278,7 +278,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "-J_kxsPzVQQ",
+   "start": "2026-12-21 00:00",
+   "title": "【DQM4】王様のギャグのせいでずっと日本が寒いよ※ネタバレ注意【ぶいすぽっ！/神成きゅぴ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": null,
+   "view_count": 110206
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -468,10 +481,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2879,
    "members_confirmed": 289,
    "member_classes": {

@@ -3,27 +3,27 @@
  "channel_id": "UChXm-xAYPfygrbyLo2yCASQ",
  "handle": "@Anko_Kisaki",
  "subscribers": 48000,
- "fetched_at": "2026-12-21 06:35",
- "generated_at": "2026-12-21 06:35",
+ "fetched_at": "2026-12-22 06:26",
+ "generated_at": "2026-12-22 06:26",
  "period": {
-  "from": "2026-11-21 06:35",
-  "to": "2026-12-21 06:35",
+  "from": "2026-11-22 06:26",
+  "to": "2026-12-22 06:26",
   "days": 30
  },
- "streams_analyzed": 21,
- "streams_missed": 0,
- "unique_chatters": 266,
- "members_confirmed": 117,
+ "streams_analyzed": 20,
+ "streams_missed": 1,
+ "unique_chatters": 265,
+ "members_confirmed": 116,
  "member_classes": {
   "known": 28,
   "unknown": 52,
-  "gift": 37
+  "gift": 36
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 35
+   "members": 34
   },
   {
    "months": 2,
@@ -49,10 +49,10 @@
  "events": {
   "new_members": 0,
   "rejoins": 1,
-  "milestones": 10,
-  "gift_purchases": 24,
-  "gifted_total": 37,
-  "gift_redemptions": 37
+  "milestones": 9,
+  "gift_purchases": 23,
+  "gifted_total": 36,
+  "gift_redemptions": 36
  },
  "tiers_configured": true,
  "tiers": [
@@ -71,9 +71,9 @@
  "revenue": {
   "monthly_low": 24945,
   "monthly_est": 24945,
-  "gift_once": 11537,
-  "total_low": 36483,
-  "total_est": 36483,
+  "gift_once": 11225,
+  "total_low": 36171,
+  "total_est": 36171,
   "paying_members": 80,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Gf5dN6emg1M",
-   "start": "2026-11-21 20:01",
-   "title": "【 ガチグラvol.2 】 #11 シャノワール店員季咲あんこでしたあ～☕🖤🐈【 季咲あんこ / ななしいんく 】",
-   "kind": "配信",
-   "chatters": 46,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "saRX7O1kipo",
    "start": "2026-11-24 19:00",
@@ -294,7 +284,20 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "4H6bpV0IJVI",
+   "start": "2026-12-21 00:00",
+   "title": "【 How to Fish 】普通の釣りではなさそうな............🎣【 季咲あんこ / ななしいんく 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 333,
+   "view_count": 3213
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -488,10 +491,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 224,
    "members_confirmed": 94,
    "member_classes": {

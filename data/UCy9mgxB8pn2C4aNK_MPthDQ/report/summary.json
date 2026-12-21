@@ -3,41 +3,41 @@
  "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
  "handle": "@SuzunaTsuzuri",
  "subscribers": 396000,
- "fetched_at": "2026-12-21 06:30",
- "generated_at": "2026-12-21 06:34",
+ "fetched_at": "2026-12-22 06:23",
+ "generated_at": "2026-12-22 06:23",
  "period": {
-  "from": "2026-11-21 06:30",
-  "to": "2026-12-21 06:30",
+  "from": "2026-11-22 06:23",
+  "to": "2026-12-22 06:23",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 3,
- "unique_chatters": 12942,
- "members_confirmed": 3791,
+ "streams_analyzed": 19,
+ "streams_missed": 2,
+ "unique_chatters": 12429,
+ "members_confirmed": 3660,
  "member_classes": {
-  "unknown": 2123,
-  "known": 1460,
-  "gift": 208
+  "unknown": 2041,
+  "known": 1412,
+  "gift": 207
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 857
+   "members": 792
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2934
+   "members": 2868
   }
  ],
  "events": {
-  "new_members": 174,
+  "new_members": 136,
   "rejoins": 0,
-  "milestones": 234,
-  "gift_purchases": 28,
-  "gifted_total": 239,
-  "gift_redemptions": 208
+  "milestones": 157,
+  "gift_purchases": 27,
+  "gifted_total": 238,
+  "gift_redemptions": 207
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,21 +45,21 @@
    "tier": "つづり郵便局",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1460,
+   "confirmed_members": 1412,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2123.0,
-   "estimated_members": 3583.0,
-   "monthly_net_confirmed": 455255,
-   "monthly_net_estimated": 1117245
+   "allocated_unknown": 2041.0,
+   "estimated_members": 3453.0,
+   "monthly_net_confirmed": 440287,
+   "monthly_net_estimated": 1076708
   }
  ],
  "revenue": {
-  "monthly_low": 1117245,
-  "monthly_est": 1117245,
-  "gift_once": 74525,
-  "total_low": 1191769,
-  "total_est": 1191769,
-  "paying_members": 3583,
+  "monthly_low": 1076708,
+  "monthly_est": 1076708,
+  "gift_once": 74213,
+  "total_low": 1150921,
+  "total_est": 1150921,
+  "paying_members": 3453,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "9HgDRTTPMTM",
-   "start": "2026-11-21 21:03",
-   "title": "【Trees Hate You】ついに来た...！！絶対に倒されない！！！　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-   "kind": "配信",
-   "chatters": 2399,
-   "member_chatters": 1266,
-   "new_members": 38,
-   "gifted_total": 1
-  },
   {
    "video_id": "t2ElXAeWdXw",
    "start": "2026-11-22 22:14",
@@ -271,18 +261,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Zsd5ak7ZzmY",
-   "start": "2026-11-21 12:59",
-   "title": "【Minecraft】アソビ★まわり隊！で建築と冒険！！【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-   "kind": "live",
-   "status": "no_chat",
-   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 8480,
-   "view_count": 241809
-  },
-  {
    "video_id": "ja6LGPm_mh0",
    "start": "2026-11-25 23:20",
    "title": "【メン限】デビューして２か月！！まったりと雑談　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
@@ -291,7 +269,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つづり郵便局",
-   "like_count": 1586,
+   "like_count": 1587,
    "view_count": null
   },
   {
@@ -303,7 +281,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つづり郵便局",
-   "like_count": 1666,
+   "like_count": 1670,
    "view_count": null
   }
  ],
@@ -315,7 +293,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つづり郵便局",
-   "like_count": 1586,
+   "like_count": 1587,
    "view_count": null
   },
   {
@@ -325,7 +303,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つづり郵便局",
-   "like_count": 1666,
+   "like_count": 1670,
    "view_count": null
   }
  ],
@@ -456,7 +434,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
    "streams_analyzed": 13,
    "streams_missed": 1,
