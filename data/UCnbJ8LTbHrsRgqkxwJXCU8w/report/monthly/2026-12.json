@@ -2,63 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-21"
+  "to": "2026-12-22"
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 1642,
- "members_confirmed": 258,
+ "unique_chatters": 1935,
+ "members_confirmed": 494,
  "member_classes": {
-  "unknown": 241,
-  "known": 17
+  "unknown": 311,
+  "known": 28,
+  "gift": 155
  },
- "long_term_members": 179,
+ "long_term_members": 220,
  "badges": [
   {
    "months": 0,
-   "members": 11
+   "members": 178
   },
   {
    "months": 1,
-   "members": 5
+   "members": 7
   },
   {
    "months": 2,
-   "members": 33
+   "members": 48
   },
   {
    "months": 6,
-   "members": 30
+   "members": 41
   },
   {
    "months": 12,
-   "members": 65
+   "members": 81
   },
   {
    "months": 24,
-   "members": 114
+   "members": 139
   }
  ],
  "events": {
-  "new_members": 2,
-  "rejoins": 2,
+  "new_members": 8,
+  "rejoins": 5,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 155
  },
  "tiers": [
   {
    "tier": "お助け部の倉庫",
    "price": 490,
-   "confirmed_members": 17,
-   "estimated_members": 258.0
+   "confirmed_members": 28,
+   "estimated_members": 339.0
   }
  ],
  "revenue": {
-  "monthly_low": 80449,
-  "monthly_est": 80449,
-  "gift_once": 0
+  "monthly_low": 105706,
+  "monthly_est": 105706,
+  "gift_once": 48332
  },
- "avg_member_chatters": 92.4,
+ "avg_member_chatters": 124,
  "partial": true,
  "finalized": false
 }

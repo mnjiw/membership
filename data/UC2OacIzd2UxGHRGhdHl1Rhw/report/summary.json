@@ -3,20 +3,20 @@
  "channel_id": "UC2OacIzd2UxGHRGhdHl1Rhw",
  "handle": "@HayaseSou",
  "subscribers": 303000,
- "fetched_at": "2026-12-21 10:15",
- "generated_at": "2026-12-21 10:15",
+ "fetched_at": "2026-12-22 05:22",
+ "generated_at": "2026-12-22 05:23",
  "period": {
-  "from": "2026-11-21 10:15",
-  "to": "2026-12-21 10:15",
+  "from": "2026-11-22 05:22",
+  "to": "2026-12-22 05:22",
   "days": 30
  },
  "streams_analyzed": 10,
  "streams_missed": 0,
- "unique_chatters": 8290,
+ "unique_chatters": 5801,
  "members_confirmed": 47,
  "member_classes": {
-  "known": 5,
   "unknown": 37,
+  "known": 5,
   "gift": 5
  },
  "badges": [
@@ -28,12 +28,17 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2
+   "members": 1
   },
   {
    "months": 2,
    "label": "2ヶ月",
    "members": 4
+  },
+  {
+   "months": 6,
+   "label": "6ヶ月",
+   "members": 1
   },
   {
    "months": 12,
@@ -105,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "3qJw_DzI7qo",
-   "start": "2026-11-21 22:00",
-   "title": "【#早瀬とサシ飲み再演】早瀬走×剣持刀也　part.21",
-   "kind": "配信",
-   "chatters": 3051,
-   "member_chatters": 12,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "c-W7HhTr5p0",
    "start": "2026-11-22 22:02",
@@ -202,6 +197,16 @@
    "kind": "配信",
    "chatters": 2440,
    "member_chatters": 19,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "04jcRkfmR0w",
+   "start": "2026-12-21 10:00",
+   "title": "【MOTHER3】#7  奇妙で、おもしろい。そして、せつない。",
+   "kind": "配信",
+   "chatters": 81,
+   "member_chatters": 9,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -437,6 +442,70 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-12-08 05:24"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-22"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 81,
+   "members_confirmed": 9,
+   "member_classes": {
+    "unknown": 8,
+    "known": 1
+   },
+   "long_term_members": 7,
+   "badges": [
+    {
+     "months": 2,
+     "members": 1
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 24,
+     "members": 7
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "早瀬荘",
+     "price": 490,
+     "confirmed_members": 1,
+     "estimated_members": 9.0
+    },
+    {
+     "tier": "早瀬ハイツ",
+     "price": 3490,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "早瀬ヒルズ",
+     "price": 6300,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 2806,
+    "monthly_est": 2806,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 9,
+   "partial": true,
+   "finalized": false
   }
  ],
  "no_streams": false,

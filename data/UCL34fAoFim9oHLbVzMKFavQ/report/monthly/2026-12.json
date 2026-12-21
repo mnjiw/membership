@@ -2,71 +2,75 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-21"
+  "to": "2026-12-22"
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 0,
- "unique_chatters": 2399,
- "members_confirmed": 261,
+ "unique_chatters": 2568,
+ "members_confirmed": 294,
  "member_classes": {
-  "known": 14,
-  "unknown": 247
+  "known": 18,
+  "unknown": 276
  },
- "long_term_members": 240,
+ "long_term_members": 269,
  "badges": [
   {
    "months": 0,
-   "members": 3
+   "members": 5
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
-   "members": 6
+   "members": 5
   },
   {
    "months": 6,
-   "members": 12
+   "members": 14
   },
   {
    "months": 12,
-   "members": 21
+   "members": 26
   },
   {
    "months": 24,
-   "members": 22
+   "members": 26
   },
   {
    "months": 36,
-   "members": 31
+   "members": 39
   },
   {
    "months": 48,
-   "members": 30
+   "members": 36
   },
   {
    "months": 60,
-   "members": 136
+   "members": 142
   }
  ],
  "events": {
-  "new_members": 2,
+  "new_members": 3,
   "rejoins": 0,
-  "milestones": 3,
+  "milestones": 6,
   "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "夜見のひよこプラン",
    "price": 490,
-   "confirmed_members": 14,
-   "estimated_members": 261.0
+   "confirmed_members": 18,
+   "estimated_members": 294.0
   }
  ],
  "revenue": {
-  "monthly_low": 81385,
-  "monthly_est": 81385,
+  "monthly_low": 91675,
+  "monthly_est": 91675,
   "gift_once": 1559
  },
- "avg_member_chatters": 99.4,
+ "avg_member_chatters": 106.1,
  "partial": true,
  "finalized": false
 }

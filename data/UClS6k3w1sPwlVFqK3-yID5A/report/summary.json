@@ -3,21 +3,21 @@
  "channel_id": "UClS6k3w1sPwlVFqK3-yID5A",
  "handle": "@RyuHari",
  "subscribers": 45200,
- "fetched_at": "2026-12-21 10:15",
- "generated_at": "2026-12-21 10:15",
+ "fetched_at": "2026-12-22 05:25",
+ "generated_at": "2026-12-22 05:25",
  "period": {
-  "from": "2026-11-21 10:15",
-  "to": "2026-12-21 10:15",
+  "from": "2026-11-22 05:25",
+  "to": "2026-12-22 05:25",
   "days": 30
  },
  "streams_analyzed": 12,
- "streams_missed": 2,
- "unique_chatters": 138,
+ "streams_missed": 1,
+ "unique_chatters": 131,
  "members_confirmed": 52,
  "member_classes": {
-  "unknown": 35,
-  "known": 15,
-  "gift": 2
+  "unknown": 33,
+  "known": 16,
+  "gift": 3
  },
  "badges": [
   {
@@ -30,9 +30,9 @@
   "new_members": 2,
   "rejoins": 0,
   "milestones": 3,
-  "gift_purchases": 2,
-  "gifted_total": 2,
-  "gift_redemptions": 2
+  "gift_purchases": 3,
+  "gifted_total": 3,
+  "gift_redemptions": 3
  },
  "tiers_configured": true,
  "tiers": [
@@ -40,32 +40,32 @@
    "tier": "리몽",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 10,
-   "share_of_confirmed_pct": 66.7,
-   "allocated_unknown": 23.3,
-   "estimated_members": 33.3,
-   "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 10394
+   "confirmed_members": 11,
+   "share_of_confirmed_pct": 68.8,
+   "allocated_unknown": 22.7,
+   "estimated_members": 33.7,
+   "monthly_net_confirmed": 3430,
+   "monthly_net_estimated": 10504
   },
   {
    "tier": "RIMONG",
    "price": 490,
    "net_per_member": 311.8,
    "confirmed_members": 5,
-   "share_of_confirmed_pct": 33.3,
-   "allocated_unknown": 11.7,
-   "estimated_members": 16.7,
+   "share_of_confirmed_pct": 31.2,
+   "allocated_unknown": 10.3,
+   "estimated_members": 15.3,
    "monthly_net_confirmed": 1559,
-   "monthly_net_estimated": 5197
+   "monthly_net_estimated": 4775
   }
  ],
  "revenue": {
-  "monthly_low": 15591,
-  "monthly_est": 15591,
-  "gift_once": 624,
+  "monthly_low": 15279,
+  "monthly_est": 15279,
+  "gift_once": 935,
   "total_low": 16215,
   "total_est": 16215,
-  "paying_members": 50,
+  "paying_members": 49,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -74,16 +74,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "-Q7cxeyu6BA",
-   "start": "2026-11-21 23:00",
-   "title": "My First Needle Felting Project",
-   "kind": "配信",
-   "chatters": 47,
-   "member_chatters": 28,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "OThlX1Lr9Rg",
    "start": "2026-11-23 22:32",
@@ -193,6 +183,16 @@
    "member_chatters": 15,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "eEQlGWGexZU",
+   "start": "2026-12-20 22:30",
+   "title": "[Matchstick IQ Quiz] Brain Training Time【NIJISANJI / Ryuhari】",
+   "kind": "配信",
+   "chatters": 32,
+   "member_chatters": 19,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -205,20 +205,8 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 20,
+   "like_count": 21,
    "view_count": null
-  },
-  {
-   "video_id": "eEQlGWGexZU",
-   "start": "2026-12-20 00:00",
-   "title": "[マッチ棒IQクイズ] 脳トレタイム【にじさんじ／リュハリ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 124,
-   "view_count": 1548
   }
  ],
  "members_only_content": [
@@ -229,7 +217,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 20,
+   "like_count": 21,
    "view_count": null
   }
  ],
@@ -382,50 +370,50 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
-   "streams_analyzed": 5,
-   "streams_missed": 2,
-   "unique_chatters": 65,
-   "members_confirmed": 28,
+   "streams_analyzed": 6,
+   "streams_missed": 1,
+   "unique_chatters": 73,
+   "members_confirmed": 32,
    "member_classes": {
-    "unknown": 19,
-    "known": 8,
-    "gift": 1
+    "unknown": 20,
+    "known": 10,
+    "gift": 2
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 28
+     "members": 32
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 1
+    "gifted_total": 2
    },
    "tiers": [
     {
      "tier": "리몽",
      "price": 490,
-     "confirmed_members": 5,
-     "estimated_members": 16.9
+     "confirmed_members": 7,
+     "estimated_members": 21.0
     },
     {
      "tier": "RIMONG",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 10.1
+     "estimated_members": 9.0
     }
    ],
    "revenue": {
-    "monthly_low": 8419,
-    "monthly_est": 8419,
-    "gift_once": 312
+    "monthly_low": 9355,
+    "monthly_est": 9355,
+    "gift_once": 624
    },
-   "avg_member_chatters": 17.8,
+   "avg_member_chatters": 18,
    "partial": true,
    "finalized": false
   }

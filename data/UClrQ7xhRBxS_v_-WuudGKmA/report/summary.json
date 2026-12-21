@@ -3,19 +3,19 @@
  "channel_id": "UClrQ7xhRBxS_v_-WuudGKmA",
  "handle": "@KaburakiRoco",
  "subscribers": 262000,
- "fetched_at": "2026-12-21 05:33",
- "generated_at": "2026-12-21 05:33",
+ "fetched_at": "2026-12-22 05:25",
+ "generated_at": "2026-12-22 05:26",
  "period": {
-  "from": "2026-11-21 05:33",
-  "to": "2026-12-21 05:33",
+  "from": "2026-11-22 05:25",
+  "to": "2026-12-22 05:25",
   "days": 30
  },
  "streams_analyzed": 14,
  "streams_missed": 6,
- "unique_chatters": 2728,
- "members_confirmed": 508,
+ "unique_chatters": 2754,
+ "members_confirmed": 512,
  "member_classes": {
-  "unknown": 471,
+  "unknown": 475,
   "known": 32,
   "gift": 5
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 27
+   "members": 26
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 50
+   "members": 51
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 123
+   "members": 124
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 95
+   "members": 98
   },
   {
    "months": 36,
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 32,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 471.0,
-   "estimated_members": 503.0,
+   "allocated_unknown": 475.0,
+   "estimated_members": 507.0,
    "monthly_net_confirmed": 9978,
-   "monthly_net_estimated": 156845
+   "monthly_net_estimated": 158092
   }
  ],
  "revenue": {
-  "monthly_low": 156845,
-  "monthly_est": 156845,
+  "monthly_low": 158092,
+  "monthly_est": 158092,
   "gift_once": 1559,
-  "total_low": 158404,
-  "total_est": 158404,
-  "paying_members": 503,
+  "total_low": 159651,
+  "total_est": 159651,
+  "paying_members": 507,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "CBHX0CyJdx8",
-   "start": "2026-11-21 22:08",
-   "title": "【 Bloodborne 】#14 初見へっぽこハンターが行く古都ヤーナム【 鏑木ろこ￤にじさんじ 】",
-   "kind": "配信",
-   "chatters": 174,
-   "member_chatters": 88,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "X78mMxFGAGI",
    "start": "2026-11-23 14:01",
@@ -232,6 +222,16 @@
    "member_chatters": 146,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Mc_9EYi9yXs",
+   "start": "2026-12-21 23:01",
+   "title": "【 Bloodborne 】#17 初見へっぽこハンターが行く古都ヤーナム【 鏑木ろこ￤にじさんじ 】",
+   "kind": "配信",
+   "chatters": 256,
+   "member_chatters": 106,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -304,7 +304,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 104,
+   "like_count": 106,
    "view_count": null
   }
  ],
@@ -366,7 +366,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 104,
+   "like_count": 106,
    "view_count": null
   }
  ],
@@ -585,17 +585,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 4,
-   "unique_chatters": 1851,
-   "members_confirmed": 422,
+   "unique_chatters": 1916,
+   "members_confirmed": 428,
    "member_classes": {
-    "unknown": 397,
+    "unknown": 403,
     "known": 25
    },
-   "long_term_members": 296,
+   "long_term_members": 300,
    "badges": [
     {
      "months": 0,
@@ -607,7 +607,7 @@
     },
     {
      "months": 2,
-     "members": 42
+     "members": 44
     },
     {
      "months": 6,
@@ -615,11 +615,11 @@
     },
     {
      "months": 12,
-     "members": 107
+     "members": 108
     },
     {
      "months": 24,
-     "members": 78
+     "members": 81
     },
     {
      "months": 36,
@@ -637,15 +637,15 @@
      "tier": "鏑木ろこのメンバーシップ",
      "price": 490,
      "confirmed_members": 25,
-     "estimated_members": 422.0
+     "estimated_members": 428.0
     }
    ],
    "revenue": {
-    "monthly_low": 131587,
-    "monthly_est": 131587,
+    "monthly_low": 133458,
+    "monthly_est": 133458,
     "gift_once": 0
    },
-   "avg_member_chatters": 157.6,
+   "avg_member_chatters": 151.9,
    "partial": true,
    "finalized": false
   }
