@@ -3,27 +3,27 @@
  "channel_id": "UCZjjxaAK8FIB50pjYQ1BwRg",
  "handle": "@KureaShuri",
  "subscribers": 36300,
- "fetched_at": "2026-12-22 12:25",
- "generated_at": "2026-12-22 12:25",
+ "fetched_at": "2026-12-23 06:37",
+ "generated_at": "2026-12-23 06:37",
  "period": {
-  "from": "2026-11-22 12:25",
-  "to": "2026-12-22 12:25",
+  "from": "2026-11-23 06:37",
+  "to": "2026-12-23 06:37",
   "days": 30
  },
  "streams_analyzed": 39,
- "streams_missed": 5,
- "unique_chatters": 1980,
- "members_confirmed": 1418,
+ "streams_missed": 4,
+ "unique_chatters": 1978,
+ "members_confirmed": 1415,
  "member_classes": {
-  "unknown": 434,
+  "unknown": 432,
   "known": 39,
-  "gift": 945
+  "gift": 944
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 912
+   "members": 910
   },
   {
    "months": 1,
@@ -33,16 +33,16 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 294
+   "members": 293
   }
  ],
  "events": {
   "new_members": 10,
   "rejoins": 9,
   "milestones": 0,
-  "gift_purchases": 52,
-  "gifted_total": 960,
-  "gift_redemptions": 947
+  "gift_purchases": 51,
+  "gifted_total": 959,
+  "gift_redemptions": 946
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,10 +52,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 38,
    "share_of_confirmed_pct": 97.4,
-   "allocated_unknown": 422.9,
-   "estimated_members": 460.9,
+   "allocated_unknown": 420.9,
+   "estimated_members": 458.9,
    "monthly_net_confirmed": 11849,
-   "monthly_net_estimated": 143708
+   "monthly_net_estimated": 143101
   },
   {
    "tier": "おにがしま -たけ-",
@@ -66,7 +66,7 @@
    "allocated_unknown": 11.1,
    "estimated_members": 12.1,
    "monthly_net_confirmed": 757,
-   "monthly_net_estimated": 9184
+   "monthly_net_estimated": 9146
   },
   {
    "tier": "おにがしま -まつ-",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 147935,
-  "monthly_est": 152893,
-  "gift_once": 299345,
-  "total_low": 447281,
-  "total_est": 452238,
-  "paying_members": 473,
+  "monthly_low": 147312,
+  "monthly_est": 152246,
+  "gift_once": 299034,
+  "total_low": 446345,
+  "total_est": 451280,
+  "paying_members": 471,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "FF6QTYz2HPo",
-   "start": "2026-11-22 18:59",
-   "title": "【 World of Warships 】Viewer Participation! Let's get hyped playing battleship battles together!🚢🌟...",
-   "kind": "配信",
-   "chatters": 128,
-   "member_chatters": 83,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "BoE5WEe7CMg",
    "start": "2026-11-23 11:30",
@@ -495,6 +485,16 @@
    "member_chatters": 85,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "skdCanSpItc",
+   "start": "2026-12-22 07:00",
+   "title": "【 朝活 】クリスマスっぽい童謡歌枠をお届けです♪🎄˚₊‧【紅愛しゅり/Varium】",
+   "kind": "配信",
+   "chatters": 163,
+   "member_chatters": 92,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -543,20 +543,8 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
-  },
-  {
-   "video_id": "skdCanSpItc",
-   "start": "2026-12-21 00:00",
-   "title": "【 朝活 】クリスマスっぽい童謡歌枠をお届けです♪🎄˚₊‧【紅愛しゅり/Varium】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 485,
-   "view_count": 4424
   }
  ],
  "members_only_content": [
@@ -597,7 +585,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
   }
  ],
@@ -793,11 +781,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 28,
-   "streams_missed": 3,
-   "unique_chatters": 1635,
+   "streams_analyzed": 29,
+   "streams_missed": 2,
+   "unique_chatters": 1644,
    "members_confirmed": 1103,
    "member_classes": {
     "unknown": 393,
@@ -808,11 +796,11 @@
    "badges": [
     {
      "months": 0,
-     "members": 672
+     "members": 671
     },
     {
      "months": 1,
-     "members": 154
+     "members": 155
     },
     {
      "months": 2,
@@ -856,7 +844,7 @@
     "monthly_est": 138905,
     "gift_once": 214843
    },
-   "avg_member_chatters": 134.7,
+   "avg_member_chatters": 133.2,
    "partial": true,
    "finalized": false
   }

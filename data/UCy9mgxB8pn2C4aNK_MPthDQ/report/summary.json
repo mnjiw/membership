@@ -3,41 +3,46 @@
  "channel_id": "UCy9mgxB8pn2C4aNK_MPthDQ",
  "handle": "@SuzunaTsuzuri",
  "subscribers": 396000,
- "fetched_at": "2026-12-22 06:23",
- "generated_at": "2026-12-22 06:23",
+ "fetched_at": "2026-12-23 06:24",
+ "generated_at": "2026-12-23 06:26",
  "period": {
-  "from": "2026-11-22 06:23",
-  "to": "2026-12-22 06:23",
+  "from": "2026-11-23 06:24",
+  "to": "2026-12-23 06:24",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 12429,
- "members_confirmed": 3660,
+ "unique_chatters": 12555,
+ "members_confirmed": 3709,
  "member_classes": {
-  "unknown": 2041,
-  "known": 1412,
-  "gift": 207
+  "known": 1460,
+  "unknown": 2022,
+  "gift": 227
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 792
+   "members": 786
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2868
+   "members": 2217
+  },
+  {
+   "months": 2,
+   "label": "2ヶ月",
+   "members": 706
   }
  ],
  "events": {
-  "new_members": 136,
-  "rejoins": 0,
-  "milestones": 157,
-  "gift_purchases": 27,
-  "gifted_total": 238,
-  "gift_redemptions": 207
+  "new_members": 129,
+  "rejoins": 5,
+  "milestones": 218,
+  "gift_purchases": 31,
+  "gifted_total": 258,
+  "gift_redemptions": 227
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,21 +50,21 @@
    "tier": "つづり郵便局",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1412,
+   "confirmed_members": 1460,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2041.0,
-   "estimated_members": 3453.0,
-   "monthly_net_confirmed": 440287,
-   "monthly_net_estimated": 1076708
+   "allocated_unknown": 2022.0,
+   "estimated_members": 3482.0,
+   "monthly_net_confirmed": 455255,
+   "monthly_net_estimated": 1085751
   }
  ],
  "revenue": {
-  "monthly_low": 1076708,
-  "monthly_est": 1076708,
-  "gift_once": 74213,
-  "total_low": 1150921,
-  "total_est": 1150921,
-  "paying_members": 3453,
+  "monthly_low": 1085751,
+  "monthly_est": 1085751,
+  "gift_once": 80449,
+  "total_low": 1166200,
+  "total_est": 1166200,
+  "paying_members": 3482,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "t2ElXAeWdXw",
-   "start": "2026-11-22 22:14",
-   "title": "【時のオカリナ  リメイク】#ゼルダの伝説#７ 時のオカリナって...森の神殿へ【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-   "kind": "配信",
-   "chatters": 1796,
-   "member_chatters": 952,
-   "new_members": 10,
-   "gifted_total": 0
-  },
   {
    "video_id": "UpKoiW0RNQQ",
    "start": "2026-11-23 19:01",
@@ -257,6 +252,16 @@
    "member_chatters": 1174,
    "new_members": 4,
    "gifted_total": 0
+  },
+  {
+   "video_id": "P7dL18RAMH4",
+   "start": "2026-12-22 22:00",
+   "title": "【#VALORANT年末くじ 】　今年最後の運試し！！　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊 #つづり配達中",
+   "kind": "配信",
+   "chatters": 1942,
+   "member_chatters": 1077,
+   "new_members": 3,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -269,7 +274,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つづり郵便局",
-   "like_count": 1587,
+   "like_count": 1588,
    "view_count": null
   },
   {
@@ -281,7 +286,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "つづり郵便局",
-   "like_count": 1670,
+   "like_count": 1677,
    "view_count": null
   }
  ],
@@ -293,7 +298,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つづり郵便局",
-   "like_count": 1587,
+   "like_count": 1588,
    "view_count": null
   },
   {
@@ -303,7 +308,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "つづり郵便局",
-   "like_count": 1670,
+   "like_count": 1677,
    "view_count": null
   }
  ],
@@ -434,48 +439,52 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 13,
+   "streams_analyzed": 14,
    "streams_missed": 1,
-   "unique_chatters": 10206,
-   "members_confirmed": 3143,
+   "unique_chatters": 10652,
+   "members_confirmed": 3264,
    "member_classes": {
-    "unknown": 1724,
-    "known": 1217,
-    "gift": 202
+    "unknown": 1750,
+    "known": 1292,
+    "gift": 222
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 590
+     "members": 609
     },
     {
      "months": 1,
-     "members": 2553
+     "members": 1949
+    },
+    {
+     "months": 2,
+     "members": 706
     }
    ],
    "events": {
-    "new_members": 70,
-    "rejoins": 0,
-    "milestones": 98,
-    "gifted_total": 232
+    "new_members": 73,
+    "rejoins": 5,
+    "milestones": 164,
+    "gifted_total": 252
    },
    "tiers": [
     {
      "tier": "つづり郵便局",
      "price": 490,
-     "confirmed_members": 1217,
-     "estimated_members": 2941.0
+     "confirmed_members": 1292,
+     "estimated_members": 3042.0
     }
    ],
    "revenue": {
-    "monthly_low": 917057,
-    "monthly_est": 917057,
-    "gift_once": 72342
+    "monthly_low": 948551,
+    "monthly_est": 948551,
+    "gift_once": 78578
    },
-   "avg_member_chatters": 962.2,
+   "avg_member_chatters": 970.4,
    "partial": true,
    "finalized": false
   }

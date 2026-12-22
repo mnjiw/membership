@@ -3,16 +3,16 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91200,
- "fetched_at": "2026-12-22 06:32",
- "generated_at": "2026-12-22 06:33",
+ "fetched_at": "2026-12-23 06:36",
+ "generated_at": "2026-12-23 06:36",
  "period": {
-  "from": "2026-11-22 06:32",
-  "to": "2026-12-22 06:32",
+  "from": "2026-11-23 06:36",
+  "to": "2026-12-23 06:36",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 1201,
+ "unique_chatters": 1203,
  "members_confirmed": 429,
  "member_classes": {
   "unknown": 211,
@@ -33,22 +33,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 55
+   "members": 54
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 39
+   "members": 40
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 65
+   "members": 64
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 105
+   "members": 106
   }
  ],
  "events": {
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "K1aA5ZpixPk",
-   "start": "2026-11-22 17:01",
-   "title": "【7 days to die】大型アプデ後初！✨ゾンビが蔓延る世界で７日間生き延びる【狛犬うめ/Varium】",
-   "kind": "配信",
-   "chatters": 187,
-   "member_chatters": 89,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "2rtIYGIT4wI",
    "start": "2026-11-23 22:01",
@@ -300,6 +290,16 @@
    "member_chatters": 118,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "MLTeIU3UFwY",
+   "start": "2026-12-22 21:02",
+   "title": "【浮気した夫に全部吐かせる】ねえ、なんで目そらすの？【狛犬うめ/Varium】",
+   "kind": "配信",
+   "chatters": 234,
+   "member_chatters": 124,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -312,7 +312,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 70,
+   "like_count": 71,
    "view_count": null
   },
   {
@@ -324,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 151,
+   "like_count": 153,
    "view_count": null
   }
  ],
@@ -336,7 +336,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 70,
+   "like_count": 71,
    "view_count": null
   },
   {
@@ -346,7 +346,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 151,
+   "like_count": 153,
    "view_count": null
   }
  ],
@@ -523,22 +523,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 1,
-   "unique_chatters": 871,
-   "members_confirmed": 307,
+   "unique_chatters": 913,
+   "members_confirmed": 313,
    "member_classes": {
-    "unknown": 228,
+    "unknown": 234,
     "known": 15,
     "gift": 64
    },
-   "long_term_members": 149,
+   "long_term_members": 153,
    "badges": [
     {
      "months": 0,
-     "members": 67
+     "members": 68
     },
     {
      "months": 1,
@@ -550,15 +550,15 @@
     },
     {
      "months": 6,
-     "members": 36
+     "members": 37
     },
     {
      "months": 12,
-     "members": 54
+     "members": 56
     },
     {
      "months": 24,
-     "members": 95
+     "members": 97
     }
    ],
    "events": {
@@ -572,7 +572,7 @@
      "tier": "狛犬監獄（仔うめ)",
      "price": 490,
      "confirmed_members": 15,
-     "estimated_members": 243.0
+     "estimated_members": 249.0
     },
     {
      "tier": "狛犬監獄（おりこう仔うめ)",
@@ -594,11 +594,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 75772,
-    "monthly_est": 75772,
+    "monthly_low": 77643,
+    "monthly_est": 77643,
     "gift_once": 20268
    },
-   "avg_member_chatters": 100.8,
+   "avg_member_chatters": 102.5,
    "partial": true,
    "finalized": false
   }

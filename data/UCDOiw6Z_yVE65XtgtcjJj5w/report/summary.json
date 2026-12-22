@@ -3,19 +3,19 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42800,
- "fetched_at": "2026-12-22 06:33",
- "generated_at": "2026-12-22 06:34",
+ "fetched_at": "2026-12-23 06:37",
+ "generated_at": "2026-12-23 06:37",
  "period": {
-  "from": "2026-11-22 06:33",
-  "to": "2026-12-22 06:33",
+  "from": "2026-11-23 06:37",
+  "to": "2026-12-23 06:37",
   "days": 30
  },
- "streams_analyzed": 28,
- "streams_missed": 3,
- "unique_chatters": 2067,
- "members_confirmed": 887,
+ "streams_analyzed": 27,
+ "streams_missed": 2,
+ "unique_chatters": 2048,
+ "members_confirmed": 885,
  "member_classes": {
-  "unknown": 324,
+  "unknown": 322,
   "known": 19,
   "gift": 544
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 550
+   "members": 549
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 150
+   "members": 149
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 324.0,
-   "estimated_members": 343.0,
+   "allocated_unknown": 322.0,
+   "estimated_members": 341.0,
    "monthly_net_confirmed": 5925,
-   "monthly_net_estimated": 106954
+   "monthly_net_estimated": 106330
   },
   {
    "tier": "花束ちゃま",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 106954,
-  "monthly_est": 106954,
+  "monthly_low": 106330,
+  "monthly_est": 106330,
   "gift_once": 189274,
-  "total_low": 296227,
-  "total_est": 296227,
-  "paying_members": 343,
+  "total_low": 295604,
+  "total_est": 295604,
+  "paying_members": 341,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "_CQNFG9Rruo",
-   "start": "2026-11-22 07:59",
-   "title": "【THE 鑑識官】はじめてのシンプルシリーズ！SIMPLE 2000シリーズ Vol.70 THE 鑑識官をプレイします【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 196,
-   "member_chatters": 88,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "vOv3ma6BJUw",
    "start": "2026-11-23 16:59",
@@ -399,18 +389,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "xzzMJxgrFdI",
-   "start": "2026-11-22 20:59",
-   "title": "【メン限同時視聴】空の境界第４章～第６章【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 82,
-   "view_count": null
-  },
-  {
    "video_id": "Vqn-NCpQdi0",
    "start": "2026-11-27 21:00",
    "title": "ちょぴっと雑談【兎ノ花ののち/Varium】",
@@ -436,16 +414,6 @@
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "xzzMJxgrFdI",
-   "start": "2026-11-22 20:59",
-   "title": "【メン限同時視聴】空の境界第４章～第６章【兎ノ花ののち/Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 82,
-   "view_count": null
-  },
   {
    "video_id": "Vqn-NCpQdi0",
    "start": "2026-11-27 21:00",
@@ -683,7 +651,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
    "streams_analyzed": 20,
    "streams_missed": 1,

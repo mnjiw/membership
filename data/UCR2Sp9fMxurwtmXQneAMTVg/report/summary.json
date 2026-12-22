@@ -3,27 +3,27 @@
  "channel_id": "UCR2Sp9fMxurwtmXQneAMTVg",
  "handle": "@magomo_magomori",
  "subscribers": 14200,
- "fetched_at": "2026-12-22 06:30",
- "generated_at": "2026-12-22 06:31",
+ "fetched_at": "2026-12-23 06:33",
+ "generated_at": "2026-12-23 06:34",
  "period": {
-  "from": "2026-11-22 06:30",
-  "to": "2026-12-22 06:30",
+  "from": "2026-11-23 06:33",
+  "to": "2026-12-23 06:33",
   "days": 30
  },
- "streams_analyzed": 40,
- "streams_missed": 5,
- "unique_chatters": 660,
- "members_confirmed": 116,
+ "streams_analyzed": 39,
+ "streams_missed": 6,
+ "unique_chatters": 589,
+ "members_confirmed": 106,
  "member_classes": {
-  "unknown": 72,
+  "unknown": 74,
   "known": 17,
-  "gift": 27
+  "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 34
+   "members": 25
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 29
+   "members": 28
   },
   {
    "months": 6,
@@ -50,9 +50,9 @@
   "new_members": 1,
   "rejoins": 2,
   "milestones": 1,
-  "gift_purchases": 6,
-  "gifted_total": 27,
-  "gift_redemptions": 27
+  "gift_purchases": 2,
+  "gifted_total": 15,
+  "gift_redemptions": 15
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 17,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 72.0,
-   "estimated_members": 89.0,
+   "allocated_unknown": 74.0,
+   "estimated_members": 91.0,
    "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 27752
+   "monthly_net_estimated": 28375
   }
  ],
  "revenue": {
-  "monthly_low": 27752,
-  "monthly_est": 27752,
-  "gift_once": 8419,
-  "total_low": 36171,
-  "total_est": 36171,
-  "paying_members": 89,
+  "monthly_low": 28375,
+  "monthly_est": 28375,
+  "gift_once": 4677,
+  "total_low": 33053,
+  "total_est": 33053,
+  "paying_members": 91,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "6AYstLcpEqc",
-   "start": "2026-11-22 18:58",
-   "title": "【 #MicoLiz歌枠リレー 】いろいろな歌を頑張って歌います！【 孫守まごも/すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 135,
-   "member_chatters": 49,
-   "new_members": 0,
-   "gifted_total": 12
-  },
   {
    "video_id": "Ru0IivxBAHI",
    "start": "2026-11-23 17:29",
@@ -530,7 +520,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 27,
+   "like_count": 28,
    "view_count": null
   },
   {
@@ -543,6 +533,18 @@
    "members_only": true,
    "members_level": "",
    "like_count": 37,
+   "view_count": null
+  },
+  {
+   "video_id": "MUdBjTAIwlA",
+   "start": "2026-12-22 19:36",
+   "title": "【メン限】配信ないと寂しいので10ぷんくらい",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 23,
    "view_count": null
   }
  ],
@@ -594,7 +596,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 27,
+   "like_count": 28,
    "view_count": null
   },
   {
@@ -605,6 +607,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 37,
+   "view_count": null
+  },
+  {
+   "video_id": "MUdBjTAIwlA",
+   "start": "2026-12-22 19:36",
+   "title": "【メン限】配信ないと寂しいので10ぷんくらい",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 23,
    "view_count": null
   }
  ],
@@ -784,10 +796,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
    "streams_analyzed": 25,
-   "streams_missed": 5,
+   "streams_missed": 6,
    "unique_chatters": 480,
    "members_confirmed": 86,
    "member_classes": {

@@ -3,27 +3,27 @@
  "channel_id": "UCPqswBEjZm3FdvOzPyDw9wg",
  "handle": "@AnonRemu",
  "subscribers": 49200,
- "fetched_at": "2026-12-22 06:33",
- "generated_at": "2026-12-22 06:34",
+ "fetched_at": "2026-12-23 06:37",
+ "generated_at": "2026-12-23 06:37",
  "period": {
-  "from": "2026-11-22 06:33",
-  "to": "2026-12-22 06:33",
+  "from": "2026-11-23 06:37",
+  "to": "2026-12-23 06:37",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 1010,
- "members_confirmed": 394,
+ "unique_chatters": 1024,
+ "members_confirmed": 388,
  "member_classes": {
-  "unknown": 206,
+  "unknown": 207,
   "known": 8,
-  "gift": 180
+  "gift": 173
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 120
+   "members": 117
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 104
+   "members": 102
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 29
+   "members": 28
   },
   {
    "months": 12,
@@ -50,9 +50,9 @@
   "new_members": 1,
   "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 30,
-  "gifted_total": 187,
-  "gift_redemptions": 182
+  "gift_purchases": 26,
+  "gifted_total": 179,
+  "gift_redemptions": 175
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 206.0,
-   "estimated_members": 214.0,
+   "allocated_unknown": 207.0,
+   "estimated_members": 215.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 66729
+   "monthly_net_estimated": 67041
   },
   {
    "tier": "ししゃく",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 66729,
-  "monthly_est": 66729,
-  "gift_once": 58310,
-  "total_low": 125039,
-  "total_est": 125039,
-  "paying_members": 214,
+  "monthly_low": 67041,
+  "monthly_est": 67041,
+  "gift_once": 55815,
+  "total_low": 122856,
+  "total_est": 122856,
+  "paying_members": 215,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "A-K6opzg1PU",
-   "start": "2026-11-22 18:01",
-   "title": "『Minecraft』ワンブロック エンドラ討伐 .ᐟ.ᐟ『綺音れむ / Varium』",
-   "kind": "配信",
-   "chatters": 117,
-   "member_chatters": 78,
-   "new_members": 0,
-   "gifted_total": 8
-  },
   {
    "video_id": "DnSKc8jSeIA",
    "start": "2026-11-23 14:35",
@@ -305,6 +295,16 @@
    "member_chatters": 121,
    "new_members": 0,
    "gifted_total": 7
+  },
+  {
+   "video_id": "Rg53NLAUUlw",
+   "start": "2026-12-22 19:30",
+   "title": "『鳴潮』  Ver.4.0  潮汐任務 第五章第一幕「朽骨のレクイエム」『綺音れむ / Varium』",
+   "kind": "配信",
+   "chatters": 77,
+   "member_chatters": 40,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -561,11 +561,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 1,
-   "unique_chatters": 960,
+   "unique_chatters": 977,
    "members_confirmed": 364,
    "member_classes": {
     "unknown": 184,
@@ -632,7 +632,7 @@
     "monthly_est": 59869,
     "gift_once": 55504
    },
-   "avg_member_chatters": 90.3,
+   "avg_member_chatters": 86.9,
    "partial": true,
    "finalized": false
   }
