@@ -2,22 +2,26 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-22"
+  "to": "2026-12-23"
  },
- "streams_analyzed": 9,
- "streams_missed": 1,
- "unique_chatters": 113,
- "members_confirmed": 145,
+ "streams_analyzed": 10,
+ "streams_missed": 2,
+ "unique_chatters": 123,
+ "members_confirmed": 197,
  "member_classes": {
-  "known": 3,
-  "unknown": 10,
-  "gift": 132
+  "known": 4,
+  "unknown": 11,
+  "gift": 182
  },
- "long_term_members": 11,
+ "long_term_members": 13,
  "badges": [
   {
    "months": 0,
-   "members": 132
+   "members": 180
+  },
+  {
+   "months": 1,
+   "members": 1
   },
   {
    "months": 2,
@@ -25,7 +29,7 @@
   },
   {
    "months": 6,
-   "members": 1
+   "members": 2
   },
   {
    "months": 12,
@@ -33,11 +37,11 @@
   },
   {
    "months": 24,
-   "members": 2
+   "members": 3
   },
   {
    "months": 36,
-   "members": 3
+   "members": 4
   },
   {
    "months": 48,
@@ -47,23 +51,23 @@
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 1,
-  "gifted_total": 138
+  "milestones": 2,
+  "gifted_total": 188
  },
  "tiers": [
   {
    "tier": "Magical Domikado",
    "price": 490,
-   "confirmed_members": 3,
-   "estimated_members": 13.0
+   "confirmed_members": 4,
+   "estimated_members": 15.0
   }
  ],
  "revenue": {
-  "monthly_low": 4054,
-  "monthly_est": 4054,
-  "gift_once": 43031
+  "monthly_low": 4677,
+  "monthly_est": 4677,
+  "gift_once": 58622
  },
- "avg_member_chatters": 20.6,
+ "avg_member_chatters": 24.2,
  "partial": true,
  "finalized": false
 }

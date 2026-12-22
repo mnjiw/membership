@@ -3,26 +3,26 @@
  "channel_id": "UCryOPk2GZ1meIDt53tL30Tw",
  "handle": "@SuzukiMasaru",
  "subscribers": 332000,
- "fetched_at": "2026-12-22 05:21",
- "generated_at": "2026-12-22 05:21",
+ "fetched_at": "2026-12-23 05:20",
+ "generated_at": "2026-12-23 05:20",
  "period": {
-  "from": "2026-11-22 05:21",
-  "to": "2026-12-22 05:21",
+  "from": "2026-11-23 05:20",
+  "to": "2026-12-23 05:20",
   "days": 30
  },
- "streams_analyzed": 5,
- "streams_missed": 6,
- "unique_chatters": 515,
- "members_confirmed": 191,
+ "streams_analyzed": 6,
+ "streams_missed": 7,
+ "unique_chatters": 541,
+ "members_confirmed": 200,
  "member_classes": {
-  "unknown": 185,
-  "known": 6
+  "unknown": 193,
+  "known": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 5
+   "members": 6
   },
   {
    "months": 1,
@@ -37,12 +37,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 180
+   "members": 188
   }
  ],
  "events": {
-  "new_members": 1,
-  "rejoins": 2,
+  "new_members": 2,
+  "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -54,21 +54,21 @@
    "tier": "特別観測者",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 6,
+   "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 185.0,
-   "estimated_members": 191.0,
-   "monthly_net_confirmed": 1871,
-   "monthly_net_estimated": 59557
+   "allocated_unknown": 193.0,
+   "estimated_members": 200.0,
+   "monthly_net_confirmed": 2183,
+   "monthly_net_estimated": 62364
   }
  ],
  "revenue": {
-  "monthly_low": 59557,
-  "monthly_est": 59557,
+  "monthly_low": 62364,
+  "monthly_est": 62364,
   "gift_once": 0,
-  "total_low": 59557,
-  "total_est": 59557,
-  "paying_members": 191,
+  "total_low": 62364,
+  "total_est": 62364,
+  "paying_members": 200,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -126,21 +126,19 @@
    "member_chatters": 76,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Ef-zA2XnLsk",
+   "start": "2026-12-23 00:02",
+   "title": "🛑【Binaural】ひそひそお喋り＆蒟蒻スポンジ 2026.12.23【にじさんじ/鈴木勝】",
+   "kind": "配信",
+   "chatters": 128,
+   "member_chatters": 78,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "-n90QZHPA2g",
-   "start": "2026-11-22 21:06",
-   "title": "【メン限】『A. I. (吹替版)』 同時視聴する 2026.11.22",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 39,
-   "view_count": null
-  },
   {
    "video_id": "2sVWqHMcQB8",
    "start": "2026-11-29 21:03",
@@ -200,19 +198,33 @@
    "members_level": "",
    "like_count": 29,
    "view_count": null
+  },
+  {
+   "video_id": "sM5eDrA1fco",
+   "start": "2026-12-22 00:00",
+   "title": "【ボイス試聴】にじさんじちょっかいボイス - 鈴木勝 - 【12/31まで】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 72,
+   "view_count": 1450
+  },
+  {
+   "video_id": "q-SVEd7EkAU",
+   "start": "2026-12-22 00:00",
+   "title": "【ボイス試聴】にじさんじウィンターデート2026ボイス - 鈴木勝 - 【12/31まで】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 59,
+   "view_count": 999
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "-n90QZHPA2g",
-   "start": "2026-11-22 21:06",
-   "title": "【メン限】『A. I. (吹替版)』 同時視聴する 2026.11.22",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 39,
-   "view_count": null
-  },
   {
    "video_id": "2sVWqHMcQB8",
    "start": "2026-11-29 21:03",
@@ -436,21 +448,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 3,
-   "streams_missed": 4,
-   "unique_chatters": 322,
-   "members_confirmed": 116,
+   "streams_analyzed": 4,
+   "streams_missed": 6,
+   "unique_chatters": 361,
+   "members_confirmed": 134,
    "member_classes": {
-    "unknown": 112,
-    "known": 4
+    "unknown": 129,
+    "known": 5
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 5
+     "members": 6
     },
     {
      "months": 1,
@@ -462,12 +474,12 @@
     },
     {
      "months": 6,
-     "members": 107
+     "members": 124
     }
    ],
    "events": {
-    "new_members": 1,
-    "rejoins": 1,
+    "new_members": 2,
+    "rejoins": 2,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -475,16 +487,16 @@
     {
      "tier": "特別観測者",
      "price": 490,
-     "confirmed_members": 4,
-     "estimated_members": 116.0
+     "confirmed_members": 5,
+     "estimated_members": 134.0
     }
    ],
    "revenue": {
-    "monthly_low": 36171,
-    "monthly_est": 36171,
+    "monthly_low": 41784,
+    "monthly_est": 41784,
     "gift_once": 0
    },
-   "avg_member_chatters": 72.3,
+   "avg_member_chatters": 73.8,
    "partial": true,
    "finalized": false
   }

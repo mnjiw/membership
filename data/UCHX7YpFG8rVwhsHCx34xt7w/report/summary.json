@@ -3,19 +3,19 @@
  "channel_id": "UCHX7YpFG8rVwhsHCx34xt7w",
  "handle": "@YukishiroMahiro",
  "subscribers": 213000,
- "fetched_at": "2026-12-22 05:22",
- "generated_at": "2026-12-22 05:22",
+ "fetched_at": "2026-12-23 05:21",
+ "generated_at": "2026-12-23 05:22",
  "period": {
-  "from": "2026-11-22 05:22",
-  "to": "2026-12-22 05:22",
+  "from": "2026-11-23 05:21",
+  "to": "2026-12-23 05:21",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 0,
- "unique_chatters": 972,
- "members_confirmed": 227,
+ "streams_analyzed": 12,
+ "streams_missed": 1,
+ "unique_chatters": 914,
+ "members_confirmed": 216,
  "member_classes": {
-  "unknown": 199,
+  "unknown": 188,
   "known": 10,
   "gift": 18
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 8
+   "members": 6
   },
   {
    "months": 6,
@@ -48,12 +48,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 171
+   "members": 162
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 6,
+  "rejoins": 5,
   "milestones": 0,
   "gift_purchases": 5,
   "gifted_total": 18,
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 4,
    "share_of_confirmed_pct": 40.0,
-   "allocated_unknown": 79.6,
-   "estimated_members": 83.6,
+   "allocated_unknown": 75.2,
+   "estimated_members": 79.2,
    "monthly_net_confirmed": 1247,
-   "monthly_net_estimated": 26068
+   "monthly_net_estimated": 24696
   },
   {
    "tier": "ぬまひとも",
@@ -78,10 +78,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 6,
    "share_of_confirmed_pct": 60.0,
-   "allocated_unknown": 119.4,
-   "estimated_members": 125.4,
+   "allocated_unknown": 112.8,
+   "estimated_members": 118.8,
    "monthly_net_confirmed": 4544,
-   "monthly_net_estimated": 94962
+   "monthly_net_estimated": 89964
   },
   {
    "tier": "まひろはうす",
@@ -96,12 +96,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 67843,
-  "monthly_est": 121030,
+  "monthly_low": 64413,
+  "monthly_est": 114660,
   "gift_once": 5613,
-  "total_low": 73455,
-  "total_est": 126643,
-  "paying_members": 209,
+  "total_low": 70025,
+  "total_est": 120273,
+  "paying_members": 198,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QUXw6Zn99MI",
-   "start": "2026-11-23 01:36",
-   "title": "【雑談】この時間にってなんか久しぶり？【雪城眞尋/にじさんじ】",
-   "kind": "配信",
-   "chatters": 174,
-   "member_chatters": 69,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "pF9rZPXjdrA",
    "start": "2026-11-23 18:03",
@@ -241,7 +231,20 @@
    "gifted_total": 11
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Qqc2sx2XXn0",
+   "start": "2026-12-22 00:00",
+   "title": "【雑談】60分⌛だけ開店【雪城眞尋/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": null,
+   "view_count": 5229
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -482,10 +485,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 826,
    "members_confirmed": 207,
    "member_classes": {

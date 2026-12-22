@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-12-22 12:21",
- "generated_at": "2026-12-22 12:21",
+ "fetched_at": "2026-12-23 05:30",
+ "generated_at": "2026-12-23 05:30",
  "period": {
-  "from": "2026-11-22 12:21",
-  "to": "2026-12-22 12:21",
+  "from": "2026-11-23 05:30",
+  "to": "2026-12-23 05:30",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 5,
- "unique_chatters": 522,
- "members_confirmed": 113,
+ "unique_chatters": 609,
+ "members_confirmed": 123,
  "member_classes": {
-  "known": 24,
-  "unknown": 57,
-  "gift": 32
+  "known": 25,
+  "unknown": 58,
+  "gift": 40
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 41
+   "members": 49
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 47
+   "members": 49
   }
  ],
  "events": {
   "new_members": 4,
   "rejoins": 0,
-  "milestones": 14,
-  "gift_purchases": 24,
-  "gifted_total": 32,
-  "gift_redemptions": 32
+  "milestones": 15,
+  "gift_purchases": 28,
+  "gifted_total": 40,
+  "gift_redemptions": 40
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "Ryuguard",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 24,
+   "confirmed_members": 25,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 57.0,
-   "estimated_members": 81.0,
-   "monthly_net_confirmed": 10538,
-   "monthly_net_estimated": 35566
+   "allocated_unknown": 58.0,
+   "estimated_members": 83.0,
+   "monthly_net_confirmed": 10977,
+   "monthly_net_estimated": 36445
   }
  ],
  "revenue": {
-  "monthly_low": 35566,
-  "monthly_est": 35566,
-  "gift_once": 14051,
-  "total_low": 49617,
-  "total_est": 49617,
-  "paying_members": 81,
+  "monthly_low": 36445,
+  "monthly_est": 36445,
+  "gift_once": 17564,
+  "total_low": 54008,
+  "total_est": 54008,
+  "paying_members": 83,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -267,6 +267,16 @@
    "member_chatters": 29,
    "new_members": 1,
    "gifted_total": 2
+  },
+  {
+   "video_id": "sn-p65U6qJw",
+   "start": "2026-12-22 08:01",
+   "title": "【Silver Palace】First time playthrough~!",
+   "kind": "配信",
+   "chatters": 154,
+   "member_chatters": 43,
+   "new_members": 0,
+   "gifted_total": 8
   }
  ],
  "missed_streams": [
@@ -327,7 +337,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 23,
+   "like_count": 24,
    "view_count": null
   }
  ],
@@ -369,7 +379,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 23,
+   "like_count": 24,
    "view_count": null
   }
  ],
@@ -576,22 +586,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 4,
-   "unique_chatters": 451,
-   "members_confirmed": 99,
+   "unique_chatters": 542,
+   "members_confirmed": 109,
    "member_classes": {
-    "unknown": 53,
-    "known": 22,
-    "gift": 24
+    "unknown": 54,
+    "known": 23,
+    "gift": 32
    },
-   "long_term_members": 54,
+   "long_term_members": 56,
    "badges": [
     {
      "months": 0,
-     "members": 33
+     "members": 41
     },
     {
      "months": 1,
@@ -611,29 +621,29 @@
     },
     {
      "months": 24,
-     "members": 41
+     "members": 43
     }
    ],
    "events": {
     "new_members": 4,
     "rejoins": 0,
-    "milestones": 9,
-    "gifted_total": 24
+    "milestones": 10,
+    "gifted_total": 32
    },
    "tiers": [
     {
      "tier": "Ryuguard",
      "price": 690,
-     "confirmed_members": 22,
-     "estimated_members": 75.0
+     "confirmed_members": 23,
+     "estimated_members": 77.0
     }
    ],
    "revenue": {
-    "monthly_low": 32932,
-    "monthly_est": 32932,
-    "gift_once": 10538
+    "monthly_low": 33810,
+    "monthly_est": 33810,
+    "gift_once": 14051
    },
-   "avg_member_chatters": 28.3,
+   "avg_member_chatters": 29.3,
    "partial": true,
    "finalized": false
   }

@@ -3,19 +3,19 @@
  "channel_id": "UCS-XXTgVkotkbkDnGEprXpg",
  "handle": "@MashiroMeme",
  "subscribers": 629000,
- "fetched_at": "2026-12-22 05:23",
- "generated_at": "2026-12-22 05:23",
+ "fetched_at": "2026-12-23 05:23",
+ "generated_at": "2026-12-23 05:23",
  "period": {
-  "from": "2026-11-22 05:23",
-  "to": "2026-12-22 05:23",
+  "from": "2026-11-23 05:23",
+  "to": "2026-12-23 05:23",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 2,
- "unique_chatters": 2283,
- "members_confirmed": 377,
+ "streams_analyzed": 12,
+ "streams_missed": 3,
+ "unique_chatters": 2152,
+ "members_confirmed": 363,
  "member_classes": {
-  "unknown": 360,
+  "unknown": 346,
   "known": 15,
   "gift": 2
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 14
+   "members": 13
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 44
+   "members": 43
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 58
+   "members": 55
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 242
+   "members": 233
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 360.0,
-   "estimated_members": 375.0,
+   "allocated_unknown": 346.0,
+   "estimated_members": 361.0,
    "monthly_net_confirmed": 4677,
-   "monthly_net_estimated": 116932
+   "monthly_net_estimated": 112566
   },
   {
    "tier": "××",
@@ -80,12 +80,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 116932,
-  "monthly_est": 116932,
+  "monthly_low": 112566,
+  "monthly_est": 112566,
   "gift_once": 624,
-  "total_low": 117555,
-  "total_est": 117555,
-  "paying_members": 375,
+  "total_low": 113190,
+  "total_est": 113190,
+  "paying_members": 361,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "miayWvf_R3Q",
-   "start": "2026-11-23 00:37",
-   "title": "視聴者から寄せられた怖い話を読むだけの配信",
-   "kind": "配信",
-   "chatters": 373,
-   "member_chatters": 122,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "foTpqBjg_y0",
    "start": "2026-11-29 00:37",
@@ -249,6 +239,18 @@
    "members_level": "",
    "like_count": null,
    "view_count": null
+  },
+  {
+   "video_id": "hmS1z0ETyUU",
+   "start": "2026-12-23 00:36",
+   "title": "め - AIすかいりむ",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -266,6 +268,16 @@
    "video_id": "e1SM4PUs1f0",
    "start": "2026-12-09 00:35",
    "title": "め - ざつだん",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "hmS1z0ETyUU",
+   "start": "2026-12-23 00:36",
+   "title": "め - AIすかいりむ",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
@@ -480,10 +492,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
    "streams_analyzed": 10,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 1967,
    "members_confirmed": 339,
    "member_classes": {

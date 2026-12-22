@@ -3,15 +3,15 @@
  "channel_id": "UCeK9HFcRZoTrvqcUCtccMoQ",
  "handle": "@ShibuyaHajime",
  "subscribers": 161000,
- "fetched_at": "2026-12-22 05:18",
- "generated_at": "2026-12-22 05:18",
+ "fetched_at": "2026-12-23 05:18",
+ "generated_at": "2026-12-23 05:18",
  "period": {
-  "from": "2026-11-22 05:18",
-  "to": "2026-12-22 05:18",
+  "from": "2026-11-23 05:18",
+  "to": "2026-12-23 05:18",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 303,
  "members_confirmed": 60,
  "member_classes": {
@@ -277,7 +277,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "NhATykmi5rc",
+   "start": "2026-12-22 00:00",
+   "title": "【#VSTCity】のんびり_(:3 」∠)_お医者さんします。　DAY３【にじさんじ/渋谷ハジメ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 184,
+   "view_count": 10737
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -476,10 +489,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
    },
    "streams_analyzed": 12,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 166,
    "members_confirmed": 50,
    "member_classes": {
