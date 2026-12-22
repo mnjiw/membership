@@ -3,26 +3,26 @@
  "channel_id": "UCMp55EbT_ZlqiMS3lCj01BQ",
  "handle": "@KaminariQpi",
  "subscribers": 496000,
- "fetched_at": "2026-12-22 06:27",
- "generated_at": "2026-12-22 06:28",
+ "fetched_at": "2026-12-22 12:24",
+ "generated_at": "2026-12-22 12:24",
  "period": {
-  "from": "2026-11-22 06:27",
-  "to": "2026-12-22 06:27",
+  "from": "2026-11-22 12:24",
+  "to": "2026-12-22 12:24",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 3205,
- "members_confirmed": 308,
+ "streams_analyzed": 20,
+ "streams_missed": 0,
+ "unique_chatters": 3273,
+ "members_confirmed": 312,
  "member_classes": {
-  "unknown": 286,
-  "known": 22
+  "unknown": 288,
+  "known": 24
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 8
+   "members": 10
   },
   {
    "months": 1,
@@ -47,11 +47,11 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 196
+   "members": 198
   }
  ],
  "events": {
-  "new_members": 6,
+  "new_members": 8,
   "rejoins": 11,
   "milestones": 0,
   "gift_purchases": 0,
@@ -64,21 +64,21 @@
    "tier": "かみなり組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 22,
+   "confirmed_members": 24,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 286.0,
-   "estimated_members": 308.0,
-   "monthly_net_confirmed": 6860,
-   "monthly_net_estimated": 96040
+   "allocated_unknown": 288.0,
+   "estimated_members": 312.0,
+   "monthly_net_confirmed": 7484,
+   "monthly_net_estimated": 97287
   }
  ],
  "revenue": {
-  "monthly_low": 96040,
-  "monthly_est": 96040,
+  "monthly_low": 97287,
+  "monthly_est": 97287,
   "gift_once": 0,
-  "total_low": 96040,
-  "total_est": 96040,
-  "paying_members": 308,
+  "total_low": 97287,
+  "total_est": 97287,
+  "paying_members": 312,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -276,22 +276,19 @@
    "member_chatters": 20,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "-J_kxsPzVQQ",
-   "start": "2026-12-21 00:00",
+   "start": "2026-12-21 23:29",
    "title": "【DQM4】王様のギャグのせいでずっと日本が寒いよ※ネタバレ注意【ぶいすぽっ！/神成きゅぴ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": null,
-   "view_count": 110206
+   "kind": "配信",
+   "chatters": 202,
+   "member_chatters": 61,
+   "new_members": 2,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -483,19 +480,19 @@
     "from": "2026-12-01",
     "to": "2026-12-22"
    },
-   "streams_analyzed": 15,
-   "streams_missed": 1,
-   "unique_chatters": 2879,
-   "members_confirmed": 289,
+   "streams_analyzed": 16,
+   "streams_missed": 0,
+   "unique_chatters": 2948,
+   "members_confirmed": 293,
    "member_classes": {
-    "unknown": 268,
-    "known": 21
+    "unknown": 270,
+    "known": 23
    },
-   "long_term_members": 244,
+   "long_term_members": 246,
    "badges": [
     {
      "months": 0,
-     "members": 8
+     "members": 10
     },
     {
      "months": 1,
@@ -515,11 +512,11 @@
     },
     {
      "months": 24,
-     "members": 182
+     "members": 184
     }
    ],
    "events": {
-    "new_members": 6,
+    "new_members": 8,
     "rejoins": 10,
     "milestones": 0,
     "gifted_total": 0
@@ -528,16 +525,16 @@
     {
      "tier": "かみなり組",
      "price": 490,
-     "confirmed_members": 21,
-     "estimated_members": 289.0
+     "confirmed_members": 23,
+     "estimated_members": 293.0
     }
    ],
    "revenue": {
-    "monthly_low": 90115,
-    "monthly_est": 90115,
+    "monthly_low": 91363,
+    "monthly_est": 91363,
     "gift_once": 0
    },
-   "avg_member_chatters": 78.5,
+   "avg_member_chatters": 77.4,
    "partial": true,
    "finalized": false
   }
