@@ -3,15 +3,15 @@
  "channel_id": "UCa1HO5wU6csVDePt9EPYqmA",
  "handle": "@PomeloPunch",
  "subscribers": 97000,
- "fetched_at": "2026-12-23 05:30",
- "generated_at": "2026-12-23 05:30",
+ "fetched_at": "2026-12-24 05:34",
+ "generated_at": "2026-12-24 05:34",
  "period": {
-  "from": "2026-11-23 05:30",
-  "to": "2026-12-23 05:30",
+  "from": "2026-11-24 05:34",
+  "to": "2026-12-24 05:34",
   "days": 30
  },
  "streams_analyzed": 25,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2050,
  "members_confirmed": 188,
  "member_classes": {
@@ -324,8 +324,32 @@
    "gifted_total": 1
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "Sispo7YtJh8",
+   "start": "2026-12-23 21:43",
+   "title": "【メン限】作業を執り行う【ぽめろ・ぱんち / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "元市民の集い",
+   "like_count": 80,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "Sispo7YtJh8",
+   "start": "2026-12-23 21:43",
+   "title": "【メン限】作業を執り行う【ぽめろ・ぱんち / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "元市民の集い",
+   "like_count": 80,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -489,10 +513,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1851,
    "members_confirmed": 176,
    "member_classes": {

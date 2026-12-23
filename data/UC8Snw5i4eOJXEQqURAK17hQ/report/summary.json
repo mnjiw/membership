@@ -3,27 +3,27 @@
  "channel_id": "UC8Snw5i4eOJXEQqURAK17hQ",
  "handle": "@RaiGalilei",
  "subscribers": 57900,
- "fetched_at": "2026-12-23 11:17",
- "generated_at": "2026-12-23 11:17",
+ "fetched_at": "2026-12-24 05:27",
+ "generated_at": "2026-12-24 05:27",
  "period": {
-  "from": "2026-11-23 11:17",
-  "to": "2026-12-23 11:17",
+  "from": "2026-11-24 05:27",
+  "to": "2026-12-24 05:27",
   "days": 30
  },
- "streams_analyzed": 6,
- "streams_missed": 1,
- "unique_chatters": 104,
- "members_confirmed": 91,
+ "streams_analyzed": 7,
+ "streams_missed": 0,
+ "unique_chatters": 113,
+ "members_confirmed": 92,
  "member_classes": {
   "unknown": 6,
   "known": 5,
-  "gift": 80
+  "gift": 81
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 79
+   "members": 80
   },
   {
    "months": 2,
@@ -50,9 +50,9 @@
   "new_members": 1,
   "rejoins": 2,
   "milestones": 0,
-  "gift_purchases": 14,
-  "gifted_total": 93,
-  "gift_redemptions": 80
+  "gift_purchases": 15,
+  "gifted_total": 94,
+  "gift_redemptions": 81
  },
  "tiers_configured": true,
  "tiers": [
@@ -71,9 +71,9 @@
  "revenue": {
   "monthly_low": 3430,
   "monthly_est": 3430,
-  "gift_once": 28999,
-  "total_low": 32429,
-  "total_est": 32429,
+  "gift_once": 29311,
+  "total_low": 32741,
+  "total_est": 32741,
   "paying_members": 11,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -142,22 +142,19 @@
    "member_chatters": 14,
    "new_members": 0,
    "gifted_total": 11
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "b4wv8EllUks",
-   "start": "2026-12-22 00:00",
+   "start": "2026-12-22 22:57",
    "title": "【Valheim】 Rai Galilei's: \"Because i can\"【NIJISANJI】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 103,
-   "view_count": 1172
+   "kind": "配信",
+   "chatters": 32,
+   "member_chatters": 6,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -358,22 +355,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 5,
-   "streams_missed": 1,
-   "unique_chatters": 94,
-   "members_confirmed": 89,
+   "streams_analyzed": 6,
+   "streams_missed": 0,
+   "unique_chatters": 104,
+   "members_confirmed": 90,
    "member_classes": {
     "known": 5,
     "unknown": 4,
-    "gift": 80
+    "gift": 81
    },
    "long_term_members": 7,
    "badges": [
     {
      "months": 0,
-     "members": 79
+     "members": 80
     },
     {
      "months": 2,
@@ -396,7 +393,7 @@
     "new_members": 1,
     "rejoins": 2,
     "milestones": 0,
-    "gifted_total": 93
+    "gifted_total": 94
    },
    "tiers": [
     {
@@ -409,9 +406,9 @@
    "revenue": {
     "monthly_low": 2806,
     "monthly_est": 2806,
-    "gift_once": 28999
+    "gift_once": 29311
    },
-   "avg_member_chatters": 19.6,
+   "avg_member_chatters": 17.3,
    "partial": true,
    "finalized": false
   }

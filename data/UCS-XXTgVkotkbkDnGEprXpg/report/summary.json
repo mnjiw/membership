@@ -3,19 +3,19 @@
  "channel_id": "UCS-XXTgVkotkbkDnGEprXpg",
  "handle": "@MashiroMeme",
  "subscribers": 629000,
- "fetched_at": "2026-12-23 05:23",
- "generated_at": "2026-12-23 05:23",
+ "fetched_at": "2026-12-24 05:23",
+ "generated_at": "2026-12-24 05:24",
  "period": {
-  "from": "2026-11-23 05:23",
-  "to": "2026-12-23 05:23",
+  "from": "2026-11-24 05:23",
+  "to": "2026-12-24 05:23",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 3,
- "unique_chatters": 2152,
- "members_confirmed": 363,
+ "unique_chatters": 2191,
+ "members_confirmed": 371,
  "member_classes": {
-  "unknown": 346,
+  "unknown": 354,
   "known": 15,
   "gift": 2
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 13
+   "members": 16
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 55
+   "members": 56
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 233
+   "members": 237
   }
  ],
  "events": {
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 346.0,
-   "estimated_members": 361.0,
+   "allocated_unknown": 354.0,
+   "estimated_members": 369.0,
    "monthly_net_confirmed": 4677,
-   "monthly_net_estimated": 112566
+   "monthly_net_estimated": 115061
   },
   {
    "tier": "××",
@@ -80,12 +80,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 112566,
-  "monthly_est": 112566,
+  "monthly_low": 115061,
+  "monthly_est": 115061,
   "gift_once": 624,
-  "total_low": 113190,
-  "total_est": 113190,
-  "paying_members": 361,
+  "total_low": 115685,
+  "total_est": 115685,
+  "paying_members": 369,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -211,6 +211,16 @@
    "kind": "配信",
    "chatters": 292,
    "member_chatters": 113,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "VCKE3Vk1CTY",
+   "start": "2026-12-24 00:36",
+   "title": "DBD - 僕は弱い",
+   "kind": "配信",
+   "chatters": 210,
+   "member_chatters": 95,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -492,22 +502,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 3,
-   "unique_chatters": 1967,
-   "members_confirmed": 339,
+   "unique_chatters": 2007,
+   "members_confirmed": 348,
    "member_classes": {
-    "unknown": 324,
+    "unknown": 333,
     "known": 13,
     "gift": 2
    },
-   "long_term_members": 220,
+   "long_term_members": 225,
    "badges": [
     {
      "months": 0,
-     "members": 13
+     "members": 16
     },
     {
      "months": 1,
@@ -519,11 +529,11 @@
     },
     {
      "months": 6,
-     "members": 50
+     "members": 51
     },
     {
      "months": 12,
-     "members": 220
+     "members": 225
     }
    ],
    "events": {
@@ -537,7 +547,7 @@
      "tier": "×",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 337.0
+     "estimated_members": 346.0
     },
     {
      "tier": "××",
@@ -547,11 +557,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 105083,
-    "monthly_est": 105083,
+    "monthly_low": 107889,
+    "monthly_est": 107889,
     "gift_once": 624
    },
-   "avg_member_chatters": 116.4,
+   "avg_member_chatters": 114.5,
    "partial": true,
    "finalized": false
   }

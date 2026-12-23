@@ -3,19 +3,19 @@
  "channel_id": "UCXRlIK3Cw_TJIQC5kSJJQMg",
  "handle": "@InuiToko",
  "subscribers": 1040000,
- "fetched_at": "2026-12-23 05:21",
- "generated_at": "2026-12-23 05:22",
+ "fetched_at": "2026-12-24 05:21",
+ "generated_at": "2026-12-24 05:21",
  "period": {
-  "from": "2026-11-23 05:21",
-  "to": "2026-12-23 05:21",
+  "from": "2026-11-24 05:21",
+  "to": "2026-12-24 05:21",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 4,
- "unique_chatters": 7950,
- "members_confirmed": 1920,
+ "streams_analyzed": 19,
+ "streams_missed": 5,
+ "unique_chatters": 7434,
+ "members_confirmed": 1893,
  "member_classes": {
-  "unknown": 1920
+  "unknown": 1893
  },
  "badges": [
   {
@@ -31,27 +31,27 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 155
+   "members": 153
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 192
+   "members": 190
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 295
+   "members": 292
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1151
+   "members": 1131
   }
  ],
  "events": {
   "new_members": 34,
-  "rejoins": 34,
+  "rejoins": 33,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -65,19 +65,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 0,
    "share_of_confirmed_pct": "",
-   "allocated_unknown": 1920.0,
-   "estimated_members": 1920.0,
+   "allocated_unknown": 1893.0,
+   "estimated_members": 1893.0,
    "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 598691
+   "monthly_net_estimated": 590272
   }
  ],
  "revenue": {
-  "monthly_low": 598691,
-  "monthly_est": 598691,
+  "monthly_low": 590272,
+  "monthly_est": 590272,
   "gift_once": 0,
-  "total_low": 598691,
-  "total_est": 598691,
-  "paying_members": 1920,
+  "total_low": 590272,
+  "total_est": 590272,
+  "paying_members": 1893,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -86,16 +86,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "VBPx13eYyhA",
-   "start": "2026-11-23 07:00",
-   "title": "【#とこすずモーニング】冷えるようになってきたね… 朝ごはん：チキンラーメン【戌亥とこ/七瀬すず菜/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1100,
-   "member_chatters": 310,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "RNDXncxNvtA",
    "start": "2026-11-24 20:59",
@@ -333,8 +323,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 464,
+   "like_count": 466,
    "view_count": null
+  },
+  {
+   "video_id": "V_OKJ7E9OAM",
+   "start": "2026-12-23 00:00",
+   "title": "【BALL PICKER】みんなとイブを迎えるとしたら、ゴルフ場で片付けがぴったりだと思う【戌亥とこ/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2105,
+   "view_count": 106776
   }
  ],
  "members_only_content": [
@@ -375,7 +377,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 464,
+   "like_count": 466,
    "view_count": null
   }
  ],
@@ -576,10 +578,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 15,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 6231,
    "members_confirmed": 1724,
    "member_classes": {

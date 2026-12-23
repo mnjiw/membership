@@ -3,58 +3,58 @@
  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
  "handle": "@KoyanagiRou",
  "subscribers": 511000,
- "fetched_at": "2026-12-23 05:27",
- "generated_at": "2026-12-23 05:27",
+ "fetched_at": "2026-12-24 05:30",
+ "generated_at": "2026-12-24 05:30",
  "period": {
-  "from": "2026-11-23 05:27",
-  "to": "2026-12-23 05:27",
+  "from": "2026-11-24 05:30",
+  "to": "2026-12-24 05:30",
   "days": 30
  },
- "streams_analyzed": 43,
- "streams_missed": 0,
- "unique_chatters": 8274,
- "members_confirmed": 2938,
+ "streams_analyzed": 41,
+ "streams_missed": 1,
+ "unique_chatters": 8120,
+ "members_confirmed": 2903,
  "member_classes": {
-  "known": 840,
-  "unknown": 2052,
+  "unknown": 2020,
+  "known": 837,
   "gift": 46
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 245
+   "members": 243
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 63
+   "members": 62
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 212
+   "members": 208
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 507
+   "members": 499
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 745
+   "members": 737
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1166
+   "members": 1154
   }
  ],
  "events": {
-  "new_members": 101,
-  "rejoins": 50,
-  "milestones": 459,
+  "new_members": 99,
+  "rejoins": 48,
+  "milestones": 445,
   "gift_purchases": 6,
   "gifted_total": 46,
   "gift_redemptions": 46
@@ -65,21 +65,21 @@
    "tier": "ロウルフ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 840,
+   "confirmed_members": 837,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2052.0,
-   "estimated_members": 2892.0,
-   "monthly_net_confirmed": 261927,
-   "monthly_net_estimated": 901778
+   "allocated_unknown": 2020.0,
+   "estimated_members": 2857.0,
+   "monthly_net_confirmed": 260992,
+   "monthly_net_estimated": 890865
   }
  ],
  "revenue": {
-  "monthly_low": 901778,
-  "monthly_est": 901778,
+  "monthly_low": 890865,
+  "monthly_est": 890865,
   "gift_once": 14344,
-  "total_low": 916122,
-  "total_est": 916122,
-  "paying_members": 2892,
+  "total_low": 905208,
+  "total_est": 905208,
+  "paying_members": 2857,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,26 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "7HemVc-Wles",
-   "start": "2026-11-23 07:37",
-   "title": "【APEX】9時~フルパ【小柳ロウ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 734,
-   "member_chatters": 518,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "l8RN1mui1io",
-   "start": "2026-11-23 18:58",
-   "title": "【APEX】ぶいすぽGG【小柳ロウ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1414,
-   "member_chatters": 945,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "2i7cBD58ODo",
    "start": "2026-11-24 21:53",
@@ -519,7 +499,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "n1_QY9QKzSk",
+   "start": "2026-12-23 00:00",
+   "title": "【VCR STORY】銀雪【小柳ロウ/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3059,
+   "view_count": 166571
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -724,10 +717,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 33,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 5482,
    "members_confirmed": 2167,
    "member_classes": {

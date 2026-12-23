@@ -3,16 +3,16 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 482000,
- "fetched_at": "2026-12-23 05:31",
- "generated_at": "2026-12-23 05:31",
+ "fetched_at": "2026-12-24 05:35",
+ "generated_at": "2026-12-24 05:35",
  "period": {
-  "from": "2026-11-23 05:31",
-  "to": "2026-12-23 05:31",
+  "from": "2026-11-24 05:35",
+  "to": "2026-12-24 05:35",
   "days": 30
  },
- "streams_analyzed": 26,
- "streams_missed": 1,
- "unique_chatters": 3216,
+ "streams_analyzed": 25,
+ "streams_missed": 2,
+ "unique_chatters": 3208,
  "members_confirmed": 516,
  "member_classes": {
   "known": 89,
@@ -54,7 +54,7 @@
  "events": {
   "new_members": 11,
   "rejoins": 7,
-  "milestones": 66,
+  "milestones": 65,
   "gift_purchases": 39,
   "gifted_total": 320,
   "gift_redemptions": 311
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "J8z5meHS-pc",
-   "start": "2026-11-23 16:01",
-   "title": "FINAL BOSS - Cult of the Lamb #5 First Playthrough【Maria Marionette | NIJISANJI EN】",
-   "kind": "配信",
-   "chatters": 63,
-   "member_chatters": 27,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "fiXFJThGPrY",
    "start": "2026-11-24 16:00",
@@ -361,6 +351,18 @@
    "members_level": "",
    "like_count": 33,
    "view_count": null
+  },
+  {
+   "video_id": "7Pl2bnE4TyE",
+   "start": "2026-12-23 00:00",
+   "title": "Christmas Karaoke Afterparty!!【Maria Marionette | NIJISANJI EN】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 362,
+   "view_count": 4730
   }
  ],
  "members_only_content": [
@@ -578,10 +580,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2818,
    "members_confirmed": 418,
    "member_classes": {
