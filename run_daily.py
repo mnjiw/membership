@@ -189,6 +189,20 @@ def recorded_ids(data_dir: Path) -> set:
     return ids
 
 
+def chat_is_empty(data_dir: Path, vid: str) -> bool:
+    """チャットの記録に発言が1つもないか (誰も発言できない設定の配信など。開始時刻をチャットから計算できない)"""
+    rec_dir = data_dir / "records"
+    p = rec_dir / f"{vid}.json"
+    if p.exists():
+        return json.loads(p.read_text(encoding="utf-8")).get("messages") == 0
+    for pp in rec_dir.glob("*.jsonl"):
+        with pp.open(encoding="utf-8") as f:
+            for line in f:
+                if vid in line and json.loads(line)["video_id"] == vid:
+                    return json.loads(line).get("messages") == 0
+    return False
+
+
 def parse_jst(s):
     try:
         return datetime.strptime(s, "%Y-%m-%d %H:%M").replace(tzinfo=JST).timestamp()
@@ -220,7 +234,8 @@ def check_channel(r: dict) -> list:
             out.append(f"{name}: チャットの記録があるのに「{st}」になっている枠 {url}{vid}")
         if st in ("ok", "no_chat") and not v.get("start_ts"):
             out.append(f"{name}: 開始時刻がない枠 ({st}) {url}{vid}")
-        if st == "ok" and v.get("info_limited") and not v.get("start_from_chat"):
+        if (st == "ok" and v.get("info_limited") and not v.get("start_from_chat")
+                and not chat_is_empty(data_dir, vid)):   # 発言が0件なら時刻は求めようがなく、集計にも影響しない
             out.append(f"{name}: 開始時刻が日付だけの枠 {url}{vid}")
         if st in RETRY_STATUSES | {"processing", "live_now"}:
             since = v.get("failed_since_ts") or parse_jst(v.get("seen_live_at")) or v.get("start_ts")

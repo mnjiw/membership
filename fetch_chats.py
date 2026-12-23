@@ -288,7 +288,11 @@ def fetch_one(args, video_id: str, chats_dir: Path, cutoff_ts: float, prev: dict
             # 非公開・削除などで見られない枠は、ignore_no_formats_error のせいでエラーにならず、理由 (例: Private video) は
             # 警告に出るだけで、中身が空の情報 (タイトルが「youtube video #ID」) が返ってくる。
             # そのままだと「情報が欠けた枠」と区別できないので、理由つきのエラーにして main() の判定に回す
-            reason = next((w for w in YTLOG.recent if w.startswith("[youtube]")), None)
+            # yt-dlp 2026.12 から、本当の理由より先に「サインインを求められている」という一般的な警告が出るので、
+            # 非公開・削除・メンバー限定と分かる警告を優先し、なければ最初の警告を使う
+            warns = [w for w in YTLOG.recent if w.startswith("[youtube]")]
+            reason = next((w for w in warns if any(h in w for h in UNAVAILABLE_HINTS) or "members" in w.lower()),
+                          warns[0] if warns else None)
             raise yt_dlp.utils.DownloadError(f"ERROR: {reason or 'Video unavailable (中身が空の情報が返ってきた)'}")
         start_ts = info.get("release_timestamp") or info.get("timestamp")
         if not start_ts and info.get("upload_date"):
