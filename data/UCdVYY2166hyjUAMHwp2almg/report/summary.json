@@ -3,27 +3,27 @@
  "channel_id": "UCdVYY2166hyjUAMHwp2almg",
  "handle": "@Mitsuba_Eni",
  "subscribers": 102000,
- "fetched_at": "2026-12-23 06:35",
- "generated_at": "2026-12-23 06:35",
+ "fetched_at": "2026-12-24 06:36",
+ "generated_at": "2026-12-24 06:37",
  "period": {
-  "from": "2026-11-23 06:35",
-  "to": "2026-12-23 06:35",
+  "from": "2026-11-24 06:36",
+  "to": "2026-12-24 06:36",
   "days": 30
  },
- "streams_analyzed": 36,
+ "streams_analyzed": 35,
  "streams_missed": 0,
- "unique_chatters": 1348,
- "members_confirmed": 112,
+ "unique_chatters": 1226,
+ "members_confirmed": 104,
  "member_classes": {
+  "unknown": 66,
   "known": 37,
-  "unknown": 69,
-  "gift": 6
+  "gift": 1
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 16
+   "members": 10
   },
   {
    "months": 1,
@@ -38,21 +38,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 28
+   "members": 29
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 46
+   "members": 43
   }
  ],
  "events": {
   "new_members": 7,
   "rejoins": 1,
   "milestones": 14,
-  "gift_purchases": 2,
-  "gifted_total": 6,
-  "gift_redemptions": 6
+  "gift_purchases": 1,
+  "gifted_total": 1,
+  "gift_redemptions": 1
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 37,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 69.0,
-   "estimated_members": 106.0,
+   "allocated_unknown": 66.0,
+   "estimated_members": 103.0,
    "monthly_net_confirmed": 11537,
-   "monthly_net_estimated": 33053
+   "monthly_net_estimated": 32117
   }
  ],
  "revenue": {
-  "monthly_low": 33053,
-  "monthly_est": 33053,
-  "gift_once": 1871,
-  "total_low": 34924,
-  "total_est": 34924,
-  "paying_members": 106,
+  "monthly_low": 32117,
+  "monthly_est": 32117,
+  "gift_once": 312,
+  "total_low": 32429,
+  "total_est": 32429,
+  "paying_members": 103,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,26 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "h0E486HekOM",
-   "start": "2026-11-23 12:12",
-   "title": "【 APEX 】ランク上げます！！！！【ネオポルテ / 光葉エニ】",
-   "kind": "配信",
-   "chatters": 94,
-   "member_chatters": 18,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "Lub7AbR-Ly8",
-   "start": "2026-11-23 19:01",
-   "title": "【 APEX 】ぶいすぽGG本番！伝説を残す─── w/シヴァさん、ぷるるさん【ネオポルテ / 光葉エニ】",
-   "kind": "配信",
-   "chatters": 203,
-   "member_chatters": 43,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "3AdNdIP3WLA",
    "start": "2026-11-24 12:27",
@@ -442,6 +422,16 @@
    "member_chatters": 7,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "GCcX0YrHGTU",
+   "start": "2026-12-23 18:02",
+   "title": "【 #VCRSTORY 】ギャングエニの7日目。9日目【ネオポルテ / 光葉エニ】",
+   "kind": "配信",
+   "chatters": 84,
+   "member_chatters": 27,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -626,15 +616,15 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 28,
+   "streams_analyzed": 29,
    "streams_missed": 0,
-   "unique_chatters": 969,
-   "members_confirmed": 93,
+   "unique_chatters": 990,
+   "members_confirmed": 94,
    "member_classes": {
     "known": 33,
-    "unknown": 59,
+    "unknown": 60,
     "gift": 1
    },
    "long_term_members": 42,
@@ -653,7 +643,7 @@
     },
     {
      "months": 6,
-     "members": 26
+     "members": 27
     },
     {
      "months": 12,
@@ -671,15 +661,15 @@
      "tier": "エニマニア",
      "price": 490,
      "confirmed_members": 33,
-     "estimated_members": 92.0
+     "estimated_members": 93.0
     }
    ],
    "revenue": {
-    "monthly_low": 28687,
-    "monthly_est": 28687,
+    "monthly_low": 28999,
+    "monthly_est": 28999,
     "gift_once": 312
    },
-   "avg_member_chatters": 20.1,
+   "avg_member_chatters": 20.4,
    "partial": true,
    "finalized": false
   }

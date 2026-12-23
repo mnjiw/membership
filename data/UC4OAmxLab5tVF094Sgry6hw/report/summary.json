@@ -3,56 +3,56 @@
  "channel_id": "UC4OAmxLab5tVF094Sgry6hw",
  "handle": "@AnshininMisa",
  "subscribers": 89200,
- "fetched_at": "2026-12-23 06:34",
- "generated_at": "2026-12-23 06:34",
+ "fetched_at": "2026-12-24 06:34",
+ "generated_at": "2026-12-24 06:35",
  "period": {
-  "from": "2026-11-23 06:34",
-  "to": "2026-12-23 06:34",
+  "from": "2026-11-24 06:34",
+  "to": "2026-12-24 06:34",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 2,
- "unique_chatters": 1029,
- "members_confirmed": 271,
+ "unique_chatters": 1048,
+ "members_confirmed": 272,
  "member_classes": {
-  "unknown": 232,
-  "known": 35,
-  "gift": 4
+  "unknown": 225,
+  "known": 34,
+  "gift": 13
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 10
+   "members": 19
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 11
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 56
+   "members": 53
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 37
+   "members": 33
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 158
+   "members": 156
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 2,
-  "milestones": 6,
+  "milestones": 3,
   "gift_purchases": 4,
-  "gifted_total": 4,
-  "gift_redemptions": 4
+  "gifted_total": 13,
+  "gift_redemptions": 13
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "安心教",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 35,
+   "confirmed_members": 34,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 232.0,
-   "estimated_members": 267.0,
-   "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 83255
+   "allocated_unknown": 225.0,
+   "estimated_members": 259.0,
+   "monthly_net_confirmed": 10602,
+   "monthly_net_estimated": 80761
   }
  ],
  "revenue": {
-  "monthly_low": 83255,
-  "monthly_est": 83255,
-  "gift_once": 1247,
-  "total_low": 84503,
-  "total_est": 84503,
-  "paying_members": 267,
+  "monthly_low": 80761,
+  "monthly_est": 80761,
+  "gift_once": 4054,
+  "total_low": 84815,
+  "total_est": 84815,
+  "paying_members": 259,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "NKHAbPYnOtg",
-   "start": "2026-11-23 21:01",
-   "title": "【ソロライブ本人実況】安心院みさソロライブアーカイブ同時視聴！【#超安心教集会】",
-   "kind": "配信",
-   "chatters": 169,
-   "member_chatters": 125,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "DMRnjLlE6Do",
    "start": "2026-11-24 18:03",
@@ -232,6 +222,16 @@
    "member_chatters": 122,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "L_g1dU14pn4",
+   "start": "2026-12-23 20:02",
+   "title": "友人がギャルゲ作ったのでやる【拾ったネコが美少女つかにゃんになっていた件 作：領国つかさ 】",
+   "kind": "配信",
+   "chatters": 190,
+   "member_chatters": 97,
+   "new_members": 0,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -256,7 +256,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 199,
+   "like_count": 200,
    "view_count": null
   }
  ],
@@ -268,7 +268,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 199,
+   "like_count": 200,
    "view_count": null
   }
  ],
@@ -452,26 +452,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 1,
-   "unique_chatters": 927,
-   "members_confirmed": 247,
+   "unique_chatters": 972,
+   "members_confirmed": 262,
    "member_classes": {
-    "unknown": 213,
+    "unknown": 218,
     "known": 31,
-    "gift": 3
+    "gift": 13
    },
-   "long_term_members": 150,
+   "long_term_members": 154,
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 17
     },
     {
      "months": 1,
-     "members": 7
+     "members": 8
     },
     {
      "months": 2,
@@ -483,29 +483,29 @@
     },
     {
      "months": 12,
-     "members": 150
+     "members": 154
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 2,
     "milestones": 3,
-    "gifted_total": 3
+    "gifted_total": 13
    },
    "tiers": [
     {
      "tier": "安心教",
      "price": 490,
      "confirmed_members": 31,
-     "estimated_members": 244.0
+     "estimated_members": 249.0
     }
    ],
    "revenue": {
-    "monthly_low": 76084,
-    "monthly_est": 76084,
-    "gift_once": 935
+    "monthly_low": 77643,
+    "monthly_est": 77643,
+    "gift_once": 4054
    },
-   "avg_member_chatters": 87.6,
+   "avg_member_chatters": 88.3,
    "partial": true,
    "finalized": false
   }

@@ -3,19 +3,19 @@
  "channel_id": "UC2xXx1m1jeL0W84_0jTg-Yw",
  "handle": "@Saine_Ginjo",
  "subscribers": 230000,
- "fetched_at": "2026-12-23 06:31",
- "generated_at": "2026-12-23 06:32",
+ "fetched_at": "2026-12-24 06:32",
+ "generated_at": "2026-12-24 06:32",
  "period": {
-  "from": "2026-11-23 06:31",
-  "to": "2026-12-23 06:31",
+  "from": "2026-11-24 06:32",
+  "to": "2026-12-24 06:32",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 24,
  "streams_missed": 4,
- "unique_chatters": 5712,
- "members_confirmed": 660,
+ "unique_chatters": 5690,
+ "members_confirmed": 655,
  "member_classes": {
-  "unknown": 520,
+  "unknown": 515,
   "known": 86,
   "gift": 54
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 117
+   "members": 116
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 132
+   "members": 131
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 386
+   "members": 383
   }
  ],
  "events": {
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 86,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 520.0,
-   "estimated_members": 606.0,
+   "allocated_unknown": 515.0,
+   "estimated_members": 601.0,
    "monthly_net_confirmed": 26816,
-   "monthly_net_estimated": 188962
+   "monthly_net_estimated": 187403
   }
  ],
  "revenue": {
-  "monthly_low": 188962,
-  "monthly_est": 188962,
+  "monthly_low": 187403,
+  "monthly_est": 187403,
   "gift_once": 16838,
-  "total_low": 205800,
-  "total_est": 205800,
-  "paying_members": 606,
+  "total_low": 204241,
+  "total_est": 204241,
+  "paying_members": 601,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zakLkobPkwA",
-   "start": "2026-11-23 18:48",
-   "title": "【APEX LEGENDS】ぶいすぽGG本番です！ ／ なずな先輩、シノさん【ぶいすぽっ！ #銀城サイネ 】",
-   "kind": "配信",
-   "chatters": 149,
-   "member_chatters": 92,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "j1qrJUV1Rnk",
    "start": "2026-11-25 06:31",
@@ -331,18 +321,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Un8XPNp3Z7k",
-   "start": "2026-11-23 23:31",
-   "title": "【メン限】マスターにいくための起き攻め研究会【ぶいすぽっ！ #銀城サイネ 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 154,
-   "view_count": null
-  },
-  {
    "video_id": "4xVNxaxRboU",
    "start": "2026-12-05 01:42",
    "title": "【メン限】こんな時間に起きたらさ～～【ぶいすぽっ！ #銀城サイネ 】",
@@ -367,6 +345,18 @@
    "view_count": null
   },
   {
+   "video_id": "J4kygGfWkJc",
+   "start": "2026-12-23 00:00",
+   "title": "【VCR STORY】開けろ!!!!!!!!!!!（クソデカボイス）#9【ぶいすぽっ！ #銀城サイネ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2032,
+   "view_count": 134301
+  },
+  {
    "video_id": "zP7Pe5SGnS0",
    "start": "2026-12-23 00:31",
    "title": "【メン限】ごめんね今起きた【ぶいすぽっ！ #銀城サイネ 】",
@@ -375,22 +365,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 213,
+   "like_count": 227,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Un8XPNp3Z7k",
-   "start": "2026-11-23 23:31",
-   "title": "【メン限】マスターにいくための起き攻め研究会【ぶいすぽっ！ #銀城サイネ 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 154,
-   "view_count": null
-  },
-  {
    "video_id": "4xVNxaxRboU",
    "start": "2026-12-05 01:42",
    "title": "【メン限】こんな時間に起きたらさ～～【ぶいすぽっ！ #銀城サイネ 】",
@@ -417,7 +397,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 213,
+   "like_count": 227,
    "view_count": null
   }
  ],
@@ -589,10 +569,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 20,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 5005,
    "members_confirmed": 604,
    "member_classes": {

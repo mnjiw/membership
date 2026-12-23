@@ -3,19 +3,19 @@
  "channel_id": "UChLfthKoUV502J7gU9STArg",
  "handle": "@ShibuyaHAL",
  "subscribers": 903000,
- "fetched_at": "2026-12-23 11:23",
- "generated_at": "2026-12-23 11:23",
+ "fetched_at": "2026-12-24 06:35",
+ "generated_at": "2026-12-24 06:35",
  "period": {
-  "from": "2026-11-23 11:23",
-  "to": "2026-12-23 11:23",
+  "from": "2026-11-24 06:35",
+  "to": "2026-12-24 06:35",
   "days": 30
  },
  "streams_analyzed": 35,
- "streams_missed": 1,
- "unique_chatters": 5195,
- "members_confirmed": 331,
+ "streams_missed": 2,
+ "unique_chatters": 5222,
+ "members_confirmed": 334,
  "member_classes": {
-  "unknown": 294,
+  "unknown": 297,
   "known": 16,
   "gift": 21
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 5
+   "members": 4
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 5
+   "members": 6
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 35
+   "members": 37
   },
   {
    "months": 24,
@@ -58,7 +58,7 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 144
+   "members": 145
   }
  ],
  "events": {
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 14,
    "share_of_confirmed_pct": 87.5,
-   "allocated_unknown": 257.2,
-   "estimated_members": 271.2,
+   "allocated_unknown": 259.9,
+   "estimated_members": 273.9,
    "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 84581
+   "monthly_net_estimated": 85399
   },
   {
    "tier": "バイトリーダー",
@@ -88,10 +88,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 6.2,
-   "allocated_unknown": 18.4,
-   "estimated_members": 19.4,
+   "allocated_unknown": 18.6,
+   "estimated_members": 19.6,
    "monthly_net_confirmed": 757,
-   "monthly_net_estimated": 14672
+   "monthly_net_estimated": 14814
   },
   {
    "tier": "店長",
@@ -110,19 +110,19 @@
    "net_per_member": 4009.1,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 6.2,
-   "allocated_unknown": 18.4,
-   "estimated_members": 19.4,
+   "allocated_unknown": 18.6,
+   "estimated_members": 19.6,
    "monthly_net_confirmed": 4009,
-   "monthly_net_estimated": 77676
+   "monthly_net_estimated": 78428
   }
  ],
  "revenue": {
-  "monthly_low": 100806,
-  "monthly_est": 176929,
+  "monthly_low": 101742,
+  "monthly_est": 178641,
   "gift_once": 6548,
-  "total_low": 107355,
-  "total_est": 183477,
-  "paying_members": 310,
+  "total_low": 108290,
+  "total_est": 185189,
+  "paying_members": 313,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -131,16 +131,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "qf7Yw-r5Rq0",
-   "start": "2026-11-23 16:02",
-   "title": "初見スプラ2日目→ハイゲチーム競技決め+カメレオンとかPUBG【息抜き】",
-   "kind": "配信",
-   "chatters": 389,
-   "member_chatters": 83,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "7zgAEoVgA5U",
    "start": "2026-11-24 18:33",
@@ -480,6 +470,16 @@
    "member_chatters": 113,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "bIfUxM-wuXQ",
+   "start": "2026-12-23 18:01",
+   "title": "【VCR STORY】街の！！！休みが！！！明けたぞ！！！ VCR STORY Day9【GTA Ⅴ】",
+   "kind": "配信",
+   "chatters": 561,
+   "member_chatters": 115,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -492,8 +492,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 695,
-   "view_count": 78910
+   "like_count": 740,
+   "view_count": 83090
+  },
+  {
+   "video_id": "qmXZcZxbLAo",
+   "start": "2026-12-23 00:00",
+   "title": "【VCR STORY】かまちょなギャングにだる絡みされたり利確するも蜂の巣エンドになる渋ハル【渋谷ハル/ネオポルテ/GTAV/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 253,
+   "view_count": 17370
   }
  ],
  "members_only_content": [],
@@ -745,18 +757,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 29,
-   "streams_missed": 1,
-   "unique_chatters": 4686,
-   "members_confirmed": 320,
+   "streams_analyzed": 30,
+   "streams_missed": 2,
+   "unique_chatters": 4828,
+   "members_confirmed": 323,
    "member_classes": {
-    "unknown": 293,
+    "unknown": 296,
     "known": 16,
     "gift": 11
    },
-   "long_term_members": 286,
+   "long_term_members": 289,
    "badges": [
     {
      "months": 0,
@@ -764,11 +776,11 @@
     },
     {
      "months": 1,
-     "members": 5
+     "members": 4
     },
     {
      "months": 2,
-     "members": 5
+     "members": 6
     },
     {
      "months": 6,
@@ -776,7 +788,7 @@
     },
     {
      "months": 12,
-     "members": 35
+     "members": 37
     },
     {
      "months": 24,
@@ -788,7 +800,7 @@
     },
     {
      "months": 48,
-     "members": 144
+     "members": 145
     }
    ],
    "events": {
@@ -802,13 +814,13 @@
      "tier": "バイト",
      "price": 490,
      "confirmed_members": 14,
-     "estimated_members": 270.4
+     "estimated_members": 273.0
     },
     {
      "tier": "バイトリーダー",
      "price": 1190,
      "confirmed_members": 1,
-     "estimated_members": 19.3
+     "estimated_members": 19.5
     },
     {
      "tier": "店長",
@@ -820,15 +832,15 @@
      "tier": "エリアマネージャー",
      "price": 6300,
      "confirmed_members": 1,
-     "estimated_members": 19.3
+     "estimated_members": 19.5
     }
    ],
    "revenue": {
-    "monthly_low": 100495,
-    "monthly_est": 176358,
+    "monthly_low": 101430,
+    "monthly_est": 178070,
     "gift_once": 3430
    },
-   "avg_member_chatters": 90.2,
+   "avg_member_chatters": 91.0,
    "partial": true,
    "finalized": false
   }

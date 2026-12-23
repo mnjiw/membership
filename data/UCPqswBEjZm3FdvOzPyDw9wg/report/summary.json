@@ -3,37 +3,37 @@
  "channel_id": "UCPqswBEjZm3FdvOzPyDw9wg",
  "handle": "@AnonRemu",
  "subscribers": 49200,
- "fetched_at": "2026-12-23 06:37",
- "generated_at": "2026-12-23 06:37",
+ "fetched_at": "2026-12-24 06:38",
+ "generated_at": "2026-12-24 06:38",
  "period": {
-  "from": "2026-11-23 06:37",
-  "to": "2026-12-23 06:37",
+  "from": "2026-11-24 06:38",
+  "to": "2026-12-24 06:38",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 2,
- "unique_chatters": 1024,
- "members_confirmed": 388,
+ "unique_chatters": 1016,
+ "members_confirmed": 387,
  "member_classes": {
-  "unknown": 207,
+  "unknown": 201,
   "known": 8,
-  "gift": 173
+  "gift": 178
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 117
+   "members": 122
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 28
+   "members": 26
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 102
+   "members": 100
   },
   {
    "months": 6,
@@ -43,16 +43,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 113
+   "members": 111
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 26,
-  "gifted_total": 179,
-  "gift_redemptions": 175
+  "gift_purchases": 27,
+  "gifted_total": 184,
+  "gift_redemptions": 180
  },
  "tiers_configured": true,
  "tiers": [
@@ -62,10 +62,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 207.0,
-   "estimated_members": 215.0,
+   "allocated_unknown": 201.0,
+   "estimated_members": 209.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 67041
+   "monthly_net_estimated": 65170
   },
   {
    "tier": "ししゃく",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 67041,
-  "monthly_est": 67041,
-  "gift_once": 55815,
-  "total_low": 122856,
-  "total_est": 122856,
-  "paying_members": 215,
+  "monthly_low": 65170,
+  "monthly_est": 65170,
+  "gift_once": 57375,
+  "total_low": 122545,
+  "total_est": 122545,
+  "paying_members": 209,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "DnSKc8jSeIA",
-   "start": "2026-11-23 14:35",
-   "title": "\"Chatting\" Why though... [Remu Akine / Varium]",
-   "kind": "配信",
-   "chatters": 164,
-   "member_chatters": 84,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "12ecXqv1l7s",
    "start": "2026-11-24 20:30",
@@ -305,6 +295,16 @@
    "member_chatters": 40,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-O5ah4SpIdM",
+   "start": "2026-12-23 20:01",
+   "title": "『Minecraft』#ありうむクリスマスマーケット .ᐟ.ᐟ『綺音れむ / Varium』",
+   "kind": "配信",
+   "chatters": 112,
+   "member_chatters": 70,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -561,22 +561,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 1,
-   "unique_chatters": 977,
-   "members_confirmed": 364,
+   "unique_chatters": 983,
+   "members_confirmed": 369,
    "member_classes": {
     "unknown": 184,
     "known": 8,
-    "gift": 172
+    "gift": 177
    },
    "long_term_members": 111,
    "badges": [
     {
      "months": 0,
-     "members": 111
+     "members": 116
     },
     {
      "months": 1,
@@ -599,7 +599,7 @@
     "new_members": 1,
     "rejoins": 1,
     "milestones": 0,
-    "gifted_total": 178
+    "gifted_total": 183
    },
    "tiers": [
     {
@@ -630,9 +630,9 @@
    "revenue": {
     "monthly_low": 59869,
     "monthly_est": 59869,
-    "gift_once": 55504
+    "gift_once": 57063
    },
-   "avg_member_chatters": 86.9,
+   "avg_member_chatters": 85.9,
    "partial": true,
    "finalized": false
   }

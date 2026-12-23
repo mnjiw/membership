@@ -3,52 +3,52 @@
  "channel_id": "UCX4WL24YEOUYd7qDsFSLDOw",
  "handle": "@YanoKuromu",
  "subscribers": 638000,
- "fetched_at": "2026-12-23 06:31",
- "generated_at": "2026-12-23 06:31",
+ "fetched_at": "2026-12-24 06:31",
+ "generated_at": "2026-12-24 06:32",
  "period": {
-  "from": "2026-11-23 06:31",
-  "to": "2026-12-23 06:31",
+  "from": "2026-11-24 06:31",
+  "to": "2026-12-24 06:31",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 4,
- "unique_chatters": 5185,
- "members_confirmed": 1872,
+ "streams_analyzed": 18,
+ "streams_missed": 5,
+ "unique_chatters": 5057,
+ "members_confirmed": 1768,
  "member_classes": {
-  "unknown": 972,
-  "known": 884,
+  "known": 798,
+  "unknown": 954,
   "gift": 16
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 258
+   "members": 222
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 117
+   "members": 98
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 384
+   "members": 348
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 401
+   "members": 394
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 403
+   "members": 402
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 253
+   "members": 248
   },
   {
    "months": 36,
@@ -57,9 +57,9 @@
   }
  ],
  "events": {
-  "new_members": 183,
-  "rejoins": 103,
-  "milestones": 479,
+  "new_members": 129,
+  "rejoins": 67,
+  "milestones": 468,
   "gift_purchases": 8,
   "gifted_total": 16,
   "gift_redemptions": 16
@@ -70,21 +70,21 @@
    "tier": "ほね組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 884,
+   "confirmed_members": 798,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 972.0,
-   "estimated_members": 1856.0,
-   "monthly_net_confirmed": 275647,
-   "monthly_net_estimated": 578735
+   "allocated_unknown": 954.0,
+   "estimated_members": 1752.0,
+   "monthly_net_confirmed": 248831,
+   "monthly_net_estimated": 546305
   }
  ],
  "revenue": {
-  "monthly_low": 578735,
-  "monthly_est": 578735,
+  "monthly_low": 546305,
+  "monthly_est": 546305,
   "gift_once": 4989,
-  "total_low": 583724,
-  "total_est": 583724,
-  "paying_members": 1856,
+  "total_low": 551295,
+  "total_est": 551295,
+  "paying_members": 1752,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "bHmii0vyhEo",
-   "start": "2026-11-23 18:54",
-   "title": "〖 APEX 〗ぶいすぽGG出るよ❣️w/ ととみっくす、うつろチャン。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
-   "kind": "配信",
-   "chatters": 450,
-   "member_chatters": 366,
-   "new_members": 54,
-   "gifted_total": 0
-  },
   {
    "video_id": "rABZaVS2fOI",
    "start": "2026-11-24 19:57",
@@ -306,7 +296,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ほね組",
-   "like_count": 258,
+   "like_count": 259,
    "view_count": null
   },
   {
@@ -330,8 +320,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ほね組",
-   "like_count": 192,
+   "like_count": 193,
    "view_count": null
+  },
+  {
+   "video_id": "Jq9InjInsjQ",
+   "start": "2026-12-23 00:00",
+   "title": "〖 VCR STORY 〗 #7🎄うみんぐタクシー出勤ちゅう。の巻〖 ぶいすぽっ！ / 夜乃くろむ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3388,
+   "view_count": 290336
   }
  ],
  "members_only_content": [
@@ -352,7 +354,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ほね組",
-   "like_count": 258,
+   "like_count": 259,
    "view_count": null
   },
   {
@@ -372,7 +374,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ほね組",
-   "like_count": 192,
+   "like_count": 193,
    "view_count": null
   }
  ],
@@ -568,10 +570,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 16,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 4005,
    "members_confirmed": 1264,
    "member_classes": {

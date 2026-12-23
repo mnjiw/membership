@@ -3,72 +3,72 @@
  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
  "handle": "@ShirakamiFubuki",
  "subscribers": 2690000,
- "fetched_at": "2026-12-23 06:18",
- "generated_at": "2026-12-23 06:18",
+ "fetched_at": "2026-12-24 06:18",
+ "generated_at": "2026-12-24 06:21",
  "period": {
-  "from": "2026-11-23 06:18",
-  "to": "2026-12-23 06:18",
+  "from": "2026-11-24 06:18",
+  "to": "2026-12-24 06:18",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 16220,
- "members_confirmed": 4562,
+ "unique_chatters": 16628,
+ "members_confirmed": 4563,
  "member_classes": {
-  "known": 1877,
-  "unknown": 2577,
-  "gift": 108
+  "known": 1860,
+  "unknown": 2546,
+  "gift": 157
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 262
+   "members": 315
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 106
+   "members": 100
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 385
+   "members": 374
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 437
+   "members": 440
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 806
+   "members": 793
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 812
+   "members": 798
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 559
+   "members": 557
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 498
+   "members": 486
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 358
+   "members": 359
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 228
+   "members": 230
   },
   {
    "months": 84,
@@ -78,11 +78,11 @@
  ],
  "events": {
   "new_members": 57,
-  "rejoins": 57,
-  "milestones": 213,
+  "rejoins": 55,
+  "milestones": 192,
   "gift_purchases": 27,
-  "gifted_total": 169,
-  "gift_redemptions": 108
+  "gifted_total": 218,
+  "gift_redemptions": 157
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "フブキングダム総会への参加を確認致しました👑",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1877,
+   "confirmed_members": 1860,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2577.0,
-   "estimated_members": 4454.0,
-   "monthly_net_confirmed": 585283,
-   "monthly_net_estimated": 1388838
+   "allocated_unknown": 2546.0,
+   "estimated_members": 4406.0,
+   "monthly_net_confirmed": 579982,
+   "monthly_net_estimated": 1373871
   }
  ],
  "revenue": {
-  "monthly_low": 1388838,
-  "monthly_est": 1388838,
-  "gift_once": 52697,
-  "total_low": 1441535,
-  "total_est": 1441535,
-  "paying_members": 4454,
+  "monthly_low": 1373871,
+  "monthly_est": 1373871,
+  "gift_once": 67976,
+  "total_low": 1441847,
+  "total_est": 1441847,
+  "paying_members": 4406,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "9f3XGt5I1tU",
-   "start": "2026-11-23 18:57",
-   "title": "【#ホロドリトライアスロン】優勝なら俺の隣でヒップホップしてるよ【白上フブキ/ホロライブ】",
-   "kind": "配信",
-   "chatters": 2467,
-   "member_chatters": 1549,
-   "new_members": 3,
-   "gifted_total": 6
-  },
   {
    "video_id": "P6omIqSmBdU",
    "start": "2026-11-24 22:01",
@@ -342,6 +332,16 @@
    "member_chatters": 708,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-M_HBF2okRU",
+   "start": "2026-12-23 21:00",
+   "title": "【Become Blackhole】そぴあ、見てるか？フブキ先輩はブラックホールになるよ【ホロライブ/白上フブキ】",
+   "kind": "配信",
+   "chatters": 2972,
+   "member_chatters": 1447,
+   "new_members": 3,
+   "gifted_total": 55
   }
  ],
  "missed_streams": [
@@ -354,7 +354,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2316,
+   "like_count": 2317,
    "view_count": null
   },
   {
@@ -378,7 +378,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2316,
+   "like_count": 2317,
    "view_count": null
   }
  ],
@@ -645,22 +645,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 18,
+   "streams_analyzed": 19,
    "streams_missed": 1,
-   "unique_chatters": 12307,
-   "members_confirmed": 3729,
+   "unique_chatters": 13342,
+   "members_confirmed": 3944,
    "member_classes": {
-    "unknown": 2041,
-    "known": 1617,
-    "gift": 71
+    "unknown": 2138,
+    "known": 1680,
+    "gift": 126
    },
-   "long_term_members": 2805,
+   "long_term_members": 2910,
    "badges": [
     {
      "months": 0,
-     "members": 196
+     "members": 264
     },
     {
      "months": 1,
@@ -668,61 +668,61 @@
     },
     {
      "months": 2,
-     "members": 302
+     "members": 319
     },
     {
      "months": 6,
-     "members": 355
+     "members": 380
     },
     {
      "months": 12,
-     "members": 659
+     "members": 686
     },
     {
      "months": 24,
-     "members": 678
+     "members": 701
     },
     {
      "months": 36,
-     "members": 476
+     "members": 495
     },
     {
      "months": 48,
-     "members": 410
+     "members": 419
     },
     {
      "months": 60,
-     "members": 299
+     "members": 313
     },
     {
      "months": 72,
-     "members": 190
+     "members": 199
     },
     {
      "months": 84,
-     "members": 93
+     "members": 97
     }
    ],
    "events": {
-    "new_members": 38,
+    "new_members": 41,
     "rejoins": 43,
-    "milestones": 112,
-    "gifted_total": 77
+    "milestones": 129,
+    "gifted_total": 132
    },
    "tiers": [
     {
      "tier": "フブキングダム総会への参加を確認致しました👑",
      "price": 490,
-     "confirmed_members": 1617,
-     "estimated_members": 3658.0
+     "confirmed_members": 1680,
+     "estimated_members": 3818.0
     }
    ],
    "revenue": {
-    "monthly_low": 1140631,
-    "monthly_est": 1140631,
-    "gift_once": 24010
+    "monthly_low": 1190522,
+    "monthly_est": 1190522,
+    "gift_once": 41160
    },
-   "avg_member_chatters": 920.6,
+   "avg_member_chatters": 948.3,
    "partial": true,
    "finalized": false
   }

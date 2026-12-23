@@ -3,41 +3,41 @@
  "channel_id": "UCrS80YZ_-a_BaH_d8XL-3og",
  "handle": "@HimamoriPota",
  "subscribers": 45800,
- "fetched_at": "2026-12-23 06:37",
- "generated_at": "2026-12-23 06:37",
+ "fetched_at": "2026-12-24 06:39",
+ "generated_at": "2026-12-24 06:39",
  "period": {
-  "from": "2026-11-23 06:37",
-  "to": "2026-12-23 06:37",
+  "from": "2026-11-24 06:39",
+  "to": "2026-12-24 06:39",
   "days": 30
  },
  "streams_analyzed": 30,
  "streams_missed": 3,
- "unique_chatters": 2026,
- "members_confirmed": 1169,
+ "unique_chatters": 2015,
+ "members_confirmed": 1161,
  "member_classes": {
-  "unknown": 450,
-  "known": 56,
+  "unknown": 443,
+  "known": 55,
   "gift": 663
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 666
+   "members": 662
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 106
+   "members": 103
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 397
+   "members": 396
   }
  ],
  "events": {
-  "new_members": 20,
+  "new_members": 19,
   "rejoins": 14,
   "milestones": 0,
   "gift_purchases": 77,
@@ -50,12 +50,12 @@
    "tier": "シルバー",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 56,
+   "confirmed_members": 55,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 450.0,
-   "estimated_members": 506.0,
-   "monthly_net_confirmed": 17462,
-   "monthly_net_estimated": 157780
+   "allocated_unknown": 443.0,
+   "estimated_members": 498.0,
+   "monthly_net_confirmed": 17150,
+   "monthly_net_estimated": 155285
   },
   {
    "tier": "ゴールド",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 157780,
-  "monthly_est": 157780,
+  "monthly_low": 155285,
+  "monthly_est": 155285,
   "gift_once": 207983,
-  "total_low": 365763,
-  "total_est": 365763,
-  "paying_members": 506,
+  "total_low": 363268,
+  "total_est": 363268,
+  "paying_members": 498,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "0yB5GuW_IOg",
-   "start": "2026-11-23 18:59",
-   "title": "#01【 幻想水滸伝 I 】完全初見！名作RPG、HDリマスター版をプレイする.ᐟ【向日守ぽた/ Varium】",
-   "kind": "配信",
-   "chatters": 281,
-   "member_chatters": 162,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "4ku1ppXAhXs",
    "start": "2026-11-24 19:00",
@@ -405,6 +395,16 @@
    "member_chatters": 217,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "pw8FSp_XCoA",
+   "start": "2026-12-23 20:01",
+   "title": "【Minecraft】#ありうむクリスマスマーケット 一緒に見て回ろっ.ᐟ【向日守ぽた / Varium】",
+   "kind": "配信",
+   "chatters": 177,
+   "member_chatters": 133,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -429,7 +429,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 202,
+   "like_count": 203,
    "view_count": null
   },
   {
@@ -441,7 +441,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 226,
+   "like_count": 227,
    "view_count": null
   }
  ],
@@ -463,7 +463,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 202,
+   "like_count": 203,
    "view_count": null
   },
   {
@@ -473,7 +473,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 226,
+   "like_count": 227,
    "view_count": null
   }
  ],
@@ -669,11 +669,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 23,
+   "streams_analyzed": 24,
    "streams_missed": 2,
-   "unique_chatters": 1869,
+   "unique_chatters": 1872,
    "members_confirmed": 1080,
    "member_classes": {
     "unknown": 400,
@@ -688,11 +688,11 @@
     },
     {
      "months": 1,
-     "members": 79
+     "members": 78
     },
     {
      "months": 2,
-     "members": 380
+     "members": 381
     }
    ],
    "events": {
@@ -732,7 +732,7 @@
     "monthly_est": 140942,
     "gift_once": 197069
    },
-   "avg_member_chatters": 214.4,
+   "avg_member_chatters": 211.0,
    "partial": true,
    "finalized": false
   }

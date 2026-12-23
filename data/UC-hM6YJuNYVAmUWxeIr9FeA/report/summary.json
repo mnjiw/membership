@@ -3,86 +3,86 @@
  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
  "handle": "@SakuraMiko",
  "subscribers": 2470000,
- "fetched_at": "2026-12-23 06:18",
- "generated_at": "2026-12-23 06:19",
+ "fetched_at": "2026-12-24 06:19",
+ "generated_at": "2026-12-24 06:19",
  "period": {
-  "from": "2026-11-23 06:18",
-  "to": "2026-12-23 06:18",
+  "from": "2026-11-24 06:19",
+  "to": "2026-12-24 06:19",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 0,
- "unique_chatters": 32556,
- "members_confirmed": 9930,
+ "streams_analyzed": 27,
+ "streams_missed": 1,
+ "unique_chatters": 31819,
+ "members_confirmed": 9808,
  "member_classes": {
-  "unknown": 8783,
-  "known": 341,
-  "gift": 806
+  "unknown": 8670,
+  "known": 334,
+  "gift": 804
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1016
+   "members": 1004
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 216
+   "members": 213
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 414
+   "members": 408
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 734
+   "members": 723
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1906
+   "members": 1887
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 2100
+   "members": 2081
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1271
+   "members": 1259
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1034
+   "members": 1018
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 830
+   "members": 812
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 352
+   "members": 347
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 57
+   "members": 56
   }
  ],
  "events": {
-  "new_members": 72,
-  "rejoins": 87,
+  "new_members": 66,
+  "rejoins": 85,
   "milestones": 0,
-  "gift_purchases": 123,
-  "gifted_total": 860,
-  "gift_redemptions": 806
+  "gift_purchases": 121,
+  "gifted_total": 858,
+  "gift_redemptions": 804
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "さくら組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 341,
+   "confirmed_members": 334,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 8783.0,
-   "estimated_members": 9124.0,
-   "monthly_net_confirmed": 106330,
-   "monthly_net_estimated": 2845029
+   "allocated_unknown": 8670.0,
+   "estimated_members": 9004.0,
+   "monthly_net_confirmed": 104147,
+   "monthly_net_estimated": 2807611
   }
  ],
  "revenue": {
-  "monthly_low": 2845029,
-  "monthly_est": 2845029,
-  "gift_once": 268164,
-  "total_low": 3113193,
-  "total_est": 3113193,
-  "paying_members": 9124,
+  "monthly_low": 2807611,
+  "monthly_est": 2807611,
+  "gift_once": 267540,
+  "total_low": 3075151,
+  "total_est": 3075151,
+  "paying_members": 9004,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,26 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "_GG79pnBfqo",
-   "start": "2026-11-23 20:02",
-   "title": "【GTAⅥ】待望のついに始まるみこのバイスシティ生活DAY6！！！！！【ホロライブ/さくらみこ】",
-   "kind": "配信",
-   "chatters": 4691,
-   "member_chatters": 2402,
-   "new_members": 4,
-   "gifted_total": 2
-  },
-  {
-   "video_id": "8gpkxHdhFhc",
-   "start": "2026-11-23 22:42",
-   "title": "[GTA VI] Miko's long-awaited life in Vice City finally begins! DAY 6!!! [Hololive/Sakura Miko]",
-   "kind": "配信",
-   "chatters": 2886,
-   "member_chatters": 1616,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "RXKRmlYSXxs",
    "start": "2026-11-25 22:11",
@@ -404,8 +384,32 @@
    "gifted_total": 5
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "Tmm3FsIC_QE",
+   "start": "2026-12-23 21:37",
+   "title": "【メンバー限定】みこぴーとみこちゃんで過ごすにぇ～～い【ホロライブ/さくらみこ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 4994,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "Tmm3FsIC_QE",
+   "start": "2026-12-23 21:37",
+   "title": "【メンバー限定】みこぴーとみこちゃんで過ごすにぇ～～い【ホロライブ/さくらみこ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 4994,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -669,10 +673,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 25433,
    "members_confirmed": 8170,
    "member_classes": {

@@ -3,47 +3,47 @@
  "channel_id": "UCo6mwsozDGMW0UNGowBJGhg",
  "handle": "@KonkonAria",
  "subscribers": 163000,
- "fetched_at": "2026-12-23 06:35",
- "generated_at": "2026-12-23 06:35",
+ "fetched_at": "2026-12-24 06:36",
+ "generated_at": "2026-12-24 06:36",
  "period": {
-  "from": "2026-11-23 06:35",
-  "to": "2026-12-23 06:35",
+  "from": "2026-11-24 06:36",
+  "to": "2026-12-24 06:36",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 1,
- "unique_chatters": 4563,
- "members_confirmed": 1163,
+ "streams_analyzed": 26,
+ "streams_missed": 2,
+ "unique_chatters": 4476,
+ "members_confirmed": 1151,
  "member_classes": {
-  "unknown": 416,
-  "known": 216,
-  "gift": 531
+  "unknown": 407,
+  "known": 215,
+  "gift": 529
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 618
+   "members": 611
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 56
+   "members": 51
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 84
+   "members": 82
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 97
+   "members": 98
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 160
+   "members": 161
   },
   {
    "months": 24,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 48,
-  "rejoins": 13,
-  "milestones": 71,
+  "new_members": 46,
+  "rejoins": 12,
+  "milestones": 70,
   "gift_purchases": 101,
-  "gifted_total": 549,
-  "gift_redemptions": 531
+  "gifted_total": 545,
+  "gift_redemptions": 529
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 216,
+   "confirmed_members": 215,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 416.0,
-   "estimated_members": 632.0,
-   "monthly_net_confirmed": 67353,
-   "monthly_net_estimated": 197069
+   "allocated_unknown": 407.0,
+   "estimated_members": 622.0,
+   "monthly_net_confirmed": 67041,
+   "monthly_net_estimated": 193951
   }
  ],
  "revenue": {
-  "monthly_low": 197069,
-  "monthly_est": 197069,
-  "gift_once": 171188,
-  "total_low": 368257,
-  "total_est": 368257,
-  "paying_members": 632,
+  "monthly_low": 193951,
+  "monthly_est": 193951,
+  "gift_once": 169941,
+  "total_low": 363892,
+  "total_est": 363892,
+  "paying_members": 622,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "FPjnmwfwMiE",
-   "start": "2026-11-23 15:06",
-   "title": "【 #ぶいすぽGG 】ぶっつけ本番だけど楽しんでくぞーー！【昏昏アリア/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 781,
-   "member_chatters": 242,
-   "new_members": 2,
-   "gifted_total": 5
-  },
   {
    "video_id": "CBKmacGiVRw",
    "start": "2026-11-25 19:01",
@@ -337,6 +327,26 @@
    "member_chatters": 99,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "_9RjhrURP24",
+   "start": "2026-12-23 17:01",
+   "title": "【 TFT 】初心者なので学ばせていただき　TFT ダブルアップ コミュニティパーティ #PR【昏昏アリア/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 163,
+   "member_chatters": 86,
+   "new_members": 0,
+   "gifted_total": 1
+  },
+  {
+   "video_id": "AmT5qvwvQw4",
+   "start": "2026-12-23 20:35",
+   "title": "【 VCR STORY 】Day2 です　#2【昏昏アリア/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 285,
+   "member_chatters": 124,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -351,6 +361,18 @@
    "members_level": "メンバーシップ",
    "like_count": 1024,
    "view_count": null
+  },
+  {
+   "video_id": "z2DO3FEUY-w",
+   "start": "2026-12-22 21:06",
+   "title": "【 APEX 】Twitch配信アーカイブ【昏昏アリア/ネオポルテ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "メンバーシップ",
+   "like_count": 21,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -362,6 +384,16 @@
    "status": "became_members_only",
    "members_level": "メンバーシップ",
    "like_count": 1024,
+   "view_count": null
+  },
+  {
+   "video_id": "z2DO3FEUY-w",
+   "start": "2026-12-22 21:06",
+   "title": "【 APEX 】Twitch配信アーカイブ【昏昏アリア/ネオポルテ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "メンバーシップ",
+   "like_count": 21,
    "view_count": null
   }
  ],
@@ -557,38 +589,38 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-23"
+    "to": "2026-12-24"
    },
-   "streams_analyzed": 19,
-   "streams_missed": 1,
-   "unique_chatters": 2561,
-   "members_confirmed": 793,
+   "streams_analyzed": 21,
+   "streams_missed": 2,
+   "unique_chatters": 2636,
+   "members_confirmed": 798,
    "member_classes": {
-    "unknown": 342,
-    "known": 180,
-    "gift": 271
+    "unknown": 345,
+    "known": 181,
+    "gift": 272
    },
-   "long_term_members": 275,
+   "long_term_members": 278,
    "badges": [
     {
      "months": 0,
-     "members": 337
+     "members": 338
     },
     {
      "months": 1,
-     "members": 35
+     "members": 33
     },
     {
      "months": 2,
-     "members": 66
+     "members": 68
     },
     {
      "months": 6,
-     "members": 80
+     "members": 81
     },
     {
      "months": 12,
-     "members": 139
+     "members": 142
     },
     {
      "months": 24,
@@ -599,22 +631,22 @@
     "new_members": 21,
     "rejoins": 5,
     "milestones": 34,
-    "gifted_total": 272
+    "gifted_total": 273
    },
    "tiers": [
     {
      "tier": "メンバーシップ",
      "price": 490,
-     "confirmed_members": 180,
-     "estimated_members": 522.0
+     "confirmed_members": 181,
+     "estimated_members": 526.0
     }
    ],
    "revenue": {
-    "monthly_low": 162769,
-    "monthly_est": 162769,
-    "gift_once": 84815
+    "monthly_low": 164016,
+    "monthly_est": 164016,
+    "gift_once": 85126
    },
-   "avg_member_chatters": 170.5,
+   "avg_member_chatters": 164.3,
    "partial": true,
    "finalized": false
   }
