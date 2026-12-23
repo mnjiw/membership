@@ -3,38 +3,43 @@
  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
  "handle": "@AchichiMela",
  "subscribers": 438000,
- "fetched_at": "2026-12-23 06:24",
- "generated_at": "2026-12-23 06:24",
+ "fetched_at": "2026-12-23 11:19",
+ "generated_at": "2026-12-23 11:20",
  "period": {
-  "from": "2026-11-23 06:24",
-  "to": "2026-12-23 06:24",
+  "from": "2026-11-23 11:19",
+  "to": "2026-12-23 11:19",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 19135,
- "members_confirmed": 4562,
+ "unique_chatters": 19577,
+ "members_confirmed": 4595,
  "member_classes": {
-  "unknown": 2859,
-  "known": 1455,
+  "unknown": 2851,
+  "known": 1496,
   "gift": 248
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 746
+   "members": 741
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 3816
+   "members": 3416
+  },
+  {
+   "months": 2,
+   "label": "2ヶ月",
+   "members": 438
   }
  ],
  "events": {
-  "new_members": 137,
-  "rejoins": 0,
-  "milestones": 208,
+  "new_members": 140,
+  "rejoins": 2,
+  "milestones": 265,
   "gift_purchases": 47,
   "gifted_total": 269,
   "gift_redemptions": 249
@@ -45,21 +50,21 @@
    "tier": "安全地帯",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1455,
+   "confirmed_members": 1496,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2859.0,
-   "estimated_members": 4314.0,
-   "monthly_net_confirmed": 453695,
-   "monthly_net_estimated": 1345184
+   "allocated_unknown": 2851.0,
+   "estimated_members": 4347.0,
+   "monthly_net_confirmed": 466480,
+   "monthly_net_estimated": 1355474
   }
  ],
  "revenue": {
-  "monthly_low": 1345184,
-  "monthly_est": 1345184,
+  "monthly_low": 1355474,
+  "monthly_est": 1355474,
   "gift_once": 83879,
-  "total_low": 1429063,
-  "total_est": 1429063,
-  "paying_members": 4314,
+  "total_low": 1439353,
+  "total_est": 1439353,
+  "paying_members": 4347,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -287,6 +292,16 @@
    "member_chatters": 737,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "AgJEPWlaSA4",
+   "start": "2026-12-23 07:00",
+   "title": "【のじゃEnglish】通勤通学のお供に！English studyのじゃ！【ホロライブ/熱千めら】",
+   "kind": "配信",
+   "chatters": 1690,
+   "member_chatters": 661,
+   "new_members": 3,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -444,13 +459,13 @@
     "from": "2026-12-01",
     "to": "2026-12-23"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 13733,
-   "members_confirmed": 3677,
+   "unique_chatters": 14272,
+   "members_confirmed": 3733,
    "member_classes": {
-    "known": 1184,
-    "unknown": 2317,
+    "known": 1234,
+    "unknown": 2323,
     "gift": 176
    },
    "long_term_members": 0,
@@ -461,29 +476,33 @@
     },
     {
      "months": 1,
-     "members": 3196
+     "members": 2814
+    },
+    {
+     "months": 2,
+     "members": 438
     }
    ],
    "events": {
-    "new_members": 70,
-    "rejoins": 0,
-    "milestones": 85,
+    "new_members": 73,
+    "rejoins": 2,
+    "milestones": 142,
     "gifted_total": 196
    },
    "tiers": [
     {
      "tier": "安全地帯",
      "price": 490,
-     "confirmed_members": 1184,
-     "estimated_members": 3501.0
+     "confirmed_members": 1234,
+     "estimated_members": 3557.0
     }
    ],
    "revenue": {
-    "monthly_low": 1091675,
-    "monthly_est": 1091675,
+    "monthly_low": 1109137,
+    "monthly_est": 1109137,
     "gift_once": 61116
    },
-   "avg_member_chatters": 956.6,
+   "avg_member_chatters": 936.9,
    "partial": true,
    "finalized": false
   }

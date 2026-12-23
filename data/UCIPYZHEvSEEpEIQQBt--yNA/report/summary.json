@@ -3,19 +3,19 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20500,
- "fetched_at": "2026-12-23 06:33",
- "generated_at": "2026-12-23 06:33",
+ "fetched_at": "2026-12-23 11:22",
+ "generated_at": "2026-12-23 11:23",
  "period": {
-  "from": "2026-11-23 06:33",
-  "to": "2026-12-23 06:33",
+  "from": "2026-11-23 11:22",
+  "to": "2026-12-23 11:22",
   "days": 30
  },
- "streams_analyzed": 21,
- "streams_missed": 3,
- "unique_chatters": 609,
- "members_confirmed": 167,
+ "streams_analyzed": 22,
+ "streams_missed": 2,
+ "unique_chatters": 623,
+ "members_confirmed": 169,
  "member_classes": {
-  "unknown": 103,
+  "unknown": 105,
   "known": 50,
   "gift": 14
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 19
+   "members": 20
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 78
+   "members": 79
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 50,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 103.0,
-   "estimated_members": 153.0,
+   "allocated_unknown": 105.0,
+   "estimated_members": 155.0,
    "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 47708
+   "monthly_net_estimated": 48332
   }
  ],
  "revenue": {
-  "monthly_low": 47708,
-  "monthly_est": 47708,
+  "monthly_low": 48332,
+  "monthly_est": 48332,
   "gift_once": 4677,
-  "total_low": 52385,
-  "total_est": 52385,
-  "paying_members": 153,
+  "total_low": 53009,
+  "total_est": 53009,
+  "paying_members": 155,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -292,6 +292,16 @@
    "member_chatters": 59,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "l3ITl2voeN8",
+   "start": "2026-12-22 22:33",
+   "title": "【 Japanese Ramen Simulator 】うららぁ麵、開店！久しぶりの深夜アルバイト【 あいうらら / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 122,
+   "member_chatters": 67,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -318,18 +328,6 @@
    "members_level": "",
    "like_count": 68,
    "view_count": null
-  },
-  {
-   "video_id": "l3ITl2voeN8",
-   "start": "2026-12-22 00:00",
-   "title": "【 Japanese Ramen Simulator 】うららぁ麵、開店！久しぶりの深夜アルバイト【 あいうらら / すぺしゃりて 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 310,
-   "view_count": 7734
   }
  ],
  "members_only_content": [
@@ -526,16 +524,16 @@
     "from": "2026-12-01",
     "to": "2026-12-23"
    },
-   "streams_analyzed": 14,
-   "streams_missed": 2,
-   "unique_chatters": 518,
-   "members_confirmed": 146,
+   "streams_analyzed": 15,
+   "streams_missed": 1,
+   "unique_chatters": 534,
+   "members_confirmed": 148,
    "member_classes": {
     "known": 47,
-    "unknown": 90,
+    "unknown": 92,
     "gift": 9
    },
-   "long_term_members": 76,
+   "long_term_members": 77,
    "badges": [
     {
      "months": 0,
@@ -547,7 +545,7 @@
     },
     {
      "months": 2,
-     "members": 16
+     "members": 17
     },
     {
      "months": 6,
@@ -555,7 +553,7 @@
     },
     {
      "months": 12,
-     "members": 76
+     "members": 77
     }
    ],
    "events": {
@@ -569,15 +567,15 @@
      "tier": "うららの天界",
      "price": 490,
      "confirmed_members": 47,
-     "estimated_members": 137.0
+     "estimated_members": 139.0
     }
    ],
    "revenue": {
-    "monthly_low": 42719,
-    "monthly_est": 42719,
+    "monthly_low": 43343,
+    "monthly_est": 43343,
     "gift_once": 3118
    },
-   "avg_member_chatters": 63.5,
+   "avg_member_chatters": 63.7,
    "partial": true,
    "finalized": false
   }

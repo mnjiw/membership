@@ -3,15 +3,15 @@
  "channel_id": "UCkpqb53xiOvOgNYEbNpFSyw",
  "handle": "@Canna_Akane",
  "subscribers": 54500,
- "fetched_at": "2026-12-23 06:29",
- "generated_at": "2026-12-23 06:29",
+ "fetched_at": "2026-12-23 11:20",
+ "generated_at": "2026-12-23 11:21",
  "period": {
-  "from": "2026-11-23 06:29",
-  "to": "2026-12-23 06:29",
+  "from": "2026-11-23 11:20",
+  "to": "2026-12-23 11:20",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 318,
  "members_confirmed": 117,
  "member_classes": {
@@ -229,7 +229,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "OL9DOcds5Pg",
+   "start": "2026-12-22 00:00",
+   "title": "【 朝ラジ 】わんもに！～第166回～【茜音カンナ / ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 276,
+   "view_count": 1656
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -450,7 +463,7 @@
     "to": "2026-12-23"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 281,
    "members_confirmed": 110,
    "member_classes": {
