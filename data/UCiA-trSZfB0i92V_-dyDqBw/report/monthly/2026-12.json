@@ -2,67 +2,68 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 3427,
- "members_confirmed": 856,
+ "unique_chatters": 3650,
+ "members_confirmed": 918,
  "member_classes": {
-  "unknown": 819,
-  "known": 37
+  "unknown": 867,
+  "known": 46,
+  "gift": 5
  },
- "long_term_members": 613,
+ "long_term_members": 654,
  "badges": [
   {
    "months": 0,
-   "members": 29
+   "members": 38
   },
   {
    "months": 1,
-   "members": 10
+   "members": 13
   },
   {
    "months": 2,
-   "members": 86
+   "members": 90
   },
   {
    "months": 6,
-   "members": 118
+   "members": 123
   },
   {
    "months": 12,
-   "members": 211
+   "members": 233
   },
   {
    "months": 24,
-   "members": 210
+   "members": 219
   },
   {
    "months": 36,
-   "members": 192
+   "members": 202
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 5,
+  "new_members": 17,
+  "rejoins": 7,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "めるねいとの拳たち",
    "price": 490,
-   "confirmed_members": 37,
-   "estimated_members": 856.0
+   "confirmed_members": 46,
+   "estimated_members": 913.0
   }
  ],
  "revenue": {
-  "monthly_low": 266916,
-  "monthly_est": 266916,
-  "gift_once": 0
+  "monthly_low": 284690,
+  "monthly_est": 284690,
+  "gift_once": 1559
  },
- "avg_member_chatters": 309.3,
+ "avg_member_chatters": 322.2,
  "partial": true,
  "finalized": false
 }

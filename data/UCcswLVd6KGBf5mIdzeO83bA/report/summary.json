@@ -3,15 +3,15 @@
  "channel_id": "UCcswLVd6KGBf5mIdzeO83bA",
  "handle": "@HanakagoTsubasa",
  "subscribers": 137000,
- "fetched_at": "2026-12-24 05:33",
- "generated_at": "2026-12-24 05:33",
+ "fetched_at": "2026-12-25 05:44",
+ "generated_at": "2026-12-25 05:44",
  "period": {
-  "from": "2026-11-24 05:33",
-  "to": "2026-12-24 05:33",
+  "from": "2026-11-25 05:44",
+  "to": "2026-12-25 05:44",
   "days": 30
  },
  "streams_analyzed": 24,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2887,
  "members_confirmed": 349,
  "member_classes": {
@@ -324,8 +324,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "iwjtF5TzMik",
+   "start": "2026-12-24 23:32",
+   "title": "【メン限】事前年越し配信を執り行います。【花籠つばさ / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 76,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "iwjtF5TzMik",
+   "start": "2026-12-24 23:32",
+   "title": "【メン限】事前年越し配信を執り行います。【花籠つばさ / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 76,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -513,10 +537,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2716,
    "members_confirmed": 332,
    "member_classes": {

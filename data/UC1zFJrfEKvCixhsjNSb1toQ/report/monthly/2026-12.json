@@ -2,25 +2,26 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 4,
- "streams_missed": 0,
- "unique_chatters": 1206,
- "members_confirmed": 204,
+ "streams_analyzed": 5,
+ "streams_missed": 1,
+ "unique_chatters": 1365,
+ "members_confirmed": 261,
  "member_classes": {
-  "unknown": 121,
-  "known": 83
+  "unknown": 146,
+  "known": 110,
+  "gift": 5
  },
- "long_term_members": 176,
+ "long_term_members": 225,
  "badges": [
   {
    "months": 0,
-   "members": 6
+   "members": 12
   },
   {
    "months": 1,
-   "members": 12
+   "members": 14
   },
   {
    "months": 6,
@@ -28,41 +29,41 @@
   },
   {
    "months": 12,
-   "members": 176
+   "members": 225
   }
  ],
  "events": {
   "new_members": 3,
-  "rejoins": 2,
-  "milestones": 23,
-  "gifted_total": 0
+  "rejoins": 4,
+  "milestones": 41,
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "学生や頑張り中たぬさん応援プラン",
    "price": 290,
-   "confirmed_members": 12,
-   "estimated_members": 29.5
+   "confirmed_members": 14,
+   "estimated_members": 32.6
   },
   {
    "tier": "たぬさんプラン",
    "price": 490,
-   "confirmed_members": 50,
-   "estimated_members": 122.9
+   "confirmed_members": 67,
+   "estimated_members": 155.9
   },
   {
    "tier": "たぬさん放題プラン",
    "price": 3490,
-   "confirmed_members": 21,
-   "estimated_members": 51.6
+   "confirmed_members": 29,
+   "estimated_members": 67.5
   }
  ],
  "revenue": {
-  "monthly_low": 86775,
-  "monthly_est": 158394,
-  "gift_once": 0
+  "monthly_low": 114825,
+  "monthly_est": 204525,
+  "gift_once": 923
  },
- "avg_member_chatters": 113.2,
+ "avg_member_chatters": 120.2,
  "partial": true,
  "finalized": false
 }

@@ -2,24 +2,25 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 0,
- "unique_chatters": 333,
- "members_confirmed": 63,
+ "unique_chatters": 2026,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 63
+  "unknown": 84,
+  "known": 1
  },
- "long_term_members": 61,
+ "long_term_members": 84,
  "badges": [
   {
    "months": 6,
-   "members": 2
+   "members": 1
   },
   {
    "months": 12,
-   "members": 2
+   "members": 3
   },
   {
    "months": 24,
@@ -27,12 +28,12 @@
   },
   {
    "months": 36,
-   "members": 54
+   "members": 76
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 0,
   "gifted_total": 0
  },
@@ -40,8 +41,8 @@
   {
    "tier": "くまさんず会社",
    "price": 490,
-   "confirmed_members": 0,
-   "estimated_members": 63.0
+   "confirmed_members": 1,
+   "estimated_members": 85.0
   },
   {
    "tier": "お前の歌を愛してるぞプラン",
@@ -57,11 +58,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 19645,
-  "monthly_est": 19645,
+  "monthly_low": 26505,
+  "monthly_est": 26505,
   "gift_once": 0
  },
- "avg_member_chatters": 30.3,
+ "avg_member_chatters": 35.5,
  "partial": true,
  "finalized": false
 }

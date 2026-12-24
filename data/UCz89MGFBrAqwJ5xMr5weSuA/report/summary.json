@@ -3,63 +3,63 @@
  "channel_id": "UCz89MGFBrAqwJ5xMr5weSuA",
  "handle": "@InamiRai",
  "subscribers": 430000,
- "fetched_at": "2026-12-24 05:30",
- "generated_at": "2026-12-24 05:31",
+ "fetched_at": "2026-12-25 05:40",
+ "generated_at": "2026-12-25 05:40",
  "period": {
-  "from": "2026-11-24 05:30",
-  "to": "2026-12-24 05:30",
+  "from": "2026-11-25 05:40",
+  "to": "2026-12-25 05:40",
   "days": 30
  },
- "streams_analyzed": 26,
- "streams_missed": 0,
- "unique_chatters": 7423,
- "members_confirmed": 2913,
+ "streams_analyzed": 25,
+ "streams_missed": 1,
+ "unique_chatters": 7189,
+ "members_confirmed": 2834,
  "member_classes": {
-  "unknown": 1941,
-  "known": 846,
+  "known": 839,
+  "unknown": 1869,
   "gift": 126
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 248
+   "members": 232
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 245
+   "members": 239
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 313
+   "members": 299
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 514
+   "members": 503
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1003
+   "members": 980
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 353
+   "members": 349
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 237
+   "members": 232
   }
  ],
  "events": {
-  "new_members": 42,
-  "rejoins": 35,
-  "milestones": 498,
+  "new_members": 39,
+  "rejoins": 30,
+  "milestones": 495,
   "gift_purchases": 14,
   "gifted_total": 173,
   "gift_redemptions": 126
@@ -70,21 +70,21 @@
    "tier": "伊波すたじお",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 846,
+   "confirmed_members": 839,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1941.0,
-   "estimated_members": 2787.0,
-   "monthly_net_confirmed": 263798,
-   "monthly_net_estimated": 869037
+   "allocated_unknown": 1869.0,
+   "estimated_members": 2708.0,
+   "monthly_net_confirmed": 261615,
+   "monthly_net_estimated": 844404
   }
  ],
  "revenue": {
-  "monthly_low": 869037,
-  "monthly_est": 869037,
+  "monthly_low": 844404,
+  "monthly_est": 844404,
   "gift_once": 53945,
-  "total_low": 922982,
-  "total_est": 922982,
-  "paying_members": 2787,
+  "total_low": 898348,
+  "total_est": 898348,
+  "paying_members": 2708,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2A-67SInn3Y",
-   "start": "2026-11-24 22:01",
-   "title": "【 雑 】たまには話とかどう【 伊波ライ / にじさんじ 】",
-   "kind": "配信",
-   "chatters": 1491,
-   "member_chatters": 1051,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "hOfPzVb1xWo",
    "start": "2026-11-26 19:56",
@@ -354,7 +344,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "u3Y1_DVQC9M",
+   "start": "2026-12-24 00:00",
+   "title": "【 VCR STORY 】#9 大型行きて～な～～【 伊波ライ / にじさんじ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2207,
+   "view_count": 111806
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -565,10 +568,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 22,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 6995,
    "members_confirmed": 2776,
    "member_classes": {

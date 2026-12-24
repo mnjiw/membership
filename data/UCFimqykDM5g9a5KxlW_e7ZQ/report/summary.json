@@ -3,11 +3,11 @@
  "channel_id": "UCFimqykDM5g9a5KxlW_e7ZQ",
  "handle": "@Onotora_Y4T4",
  "subscribers": 133000,
- "fetched_at": "2026-12-24 05:34",
- "generated_at": "2026-12-24 05:34",
+ "fetched_at": "2026-12-25 05:44",
+ "generated_at": "2026-12-25 05:44",
  "period": {
-  "from": "2026-11-24 05:34",
-  "to": "2026-12-24 05:34",
+  "from": "2026-11-25 05:44",
+  "to": "2026-12-25 05:44",
   "days": 30
  },
  "streams_analyzed": 17,
@@ -250,18 +250,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Vc3Yqy6lFvw",
-   "start": "2026-11-25 00:10",
-   "title": "【メン限】ちゃんとした話【にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "オノヘッズ",
-   "like_count": 103,
-   "view_count": null
-  },
-  {
    "video_id": "jipHjpGXrlM",
    "start": "2026-11-30 00:00",
    "title": "【メン限】2026年11月を振り返る会【にじさんじ】",
@@ -283,21 +271,23 @@
    "members_only": true,
    "members_level": "オノヘッズ",
    "like_count": 120,
+   "view_count": null
+  },
+  {
+   "video_id": "dFrT7JCzJqQ",
+   "start": "2026-12-24 22:28",
+   "title": "【メン限】くりすますいぶ【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "オノヘッズ",
+   "like_count": 71,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Vc3Yqy6lFvw",
-   "start": "2026-11-25 00:10",
-   "title": "【メン限】ちゃんとした話【にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "オノヘッズ",
-   "like_count": 103,
-   "view_count": null
-  },
-  {
    "video_id": "jipHjpGXrlM",
    "start": "2026-11-30 00:00",
    "title": "【メン限】2026年11月を振り返る会【にじさんじ】",
@@ -315,6 +305,16 @@
    "status": "members_only",
    "members_level": "オノヘッズ",
    "like_count": 120,
+   "view_count": null
+  },
+  {
+   "video_id": "dFrT7JCzJqQ",
+   "start": "2026-12-24 22:28",
+   "title": "【メン限】くりすますいぶ【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "オノヘッズ",
+   "like_count": 71,
    "view_count": null
   }
  ],
@@ -485,10 +485,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 14,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1565,
    "members_confirmed": 269,
    "member_classes": {

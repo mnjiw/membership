@@ -3,11 +3,11 @@
  "channel_id": "UCkngxfPbmGyGl_RIq4FA3MQ",
  "handle": "@NishizonoChigusa",
  "subscribers": 713000,
- "fetched_at": "2026-12-24 05:25",
- "generated_at": "2026-12-24 05:26",
+ "fetched_at": "2026-12-25 05:33",
+ "generated_at": "2026-12-25 05:33",
  "period": {
-  "from": "2026-11-24 05:25",
-  "to": "2026-12-24 05:25",
+  "from": "2026-11-25 05:33",
+  "to": "2026-12-25 05:33",
   "days": 30
  },
  "streams_analyzed": 23,
@@ -342,18 +342,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "gRdot1c3nl0",
-   "start": "2026-11-25 00:00",
-   "title": "（メン限）ちょっと声出し",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": null,
-   "view_count": null
-  },
-  {
    "video_id": "23Jv3tbpQsk",
    "start": "2026-11-29 15:10",
    "title": "声出し！！ ※アーカイブメン限／禁止私自轉載、加工※",
@@ -393,6 +381,18 @@
    "video_id": "Y7AOGPUUzyY",
    "start": "2026-12-23 00:34",
    "title": "（メン限）ちょっとプチプラネット！",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "ちぐにゃーの巣",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "EfrIrrWApCA",
+   "start": "2026-12-24 20:05",
+   "title": "（メン限）メリクリですわね～！",
    "kind": "live",
    "status": "members_only",
    "reason": "メンバー限定配信",
@@ -404,16 +404,6 @@
  ],
  "members_only_content": [
   {
-   "video_id": "gRdot1c3nl0",
-   "start": "2026-11-25 00:00",
-   "title": "（メン限）ちょっと声出し",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": null,
-   "view_count": null
-  },
-  {
    "video_id": "23Jv3tbpQsk",
    "start": "2026-11-29 15:10",
    "title": "声出し！！ ※アーカイブメン限／禁止私自轉載、加工※",
@@ -447,6 +437,16 @@
    "video_id": "Y7AOGPUUzyY",
    "start": "2026-12-23 00:34",
    "title": "（メン限）ちょっとプチプラネット！",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "ちぐにゃーの巣",
+   "like_count": null,
+   "view_count": null
+  },
+  {
+   "video_id": "EfrIrrWApCA",
+   "start": "2026-12-24 20:05",
+   "title": "（メン限）メリクリですわね～！",
    "kind": "live",
    "status": "members_only",
    "members_level": "ちぐにゃーの巣",
@@ -699,10 +699,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 19,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 3106,
    "members_confirmed": 184,
    "member_classes": {

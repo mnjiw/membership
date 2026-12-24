@@ -2,17 +2,17 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 6,
  "streams_missed": 3,
- "unique_chatters": 661,
- "members_confirmed": 203,
+ "unique_chatters": 741,
+ "members_confirmed": 233,
  "member_classes": {
-  "unknown": 197,
-  "known": 6
+  "unknown": 225,
+  "known": 8
  },
- "long_term_members": 162,
+ "long_term_members": 187,
  "badges": [
   {
    "months": 0,
@@ -24,27 +24,27 @@
   },
   {
    "months": 2,
-   "members": 11
+   "members": 13
   },
   {
    "months": 6,
-   "members": 23
-  },
-  {
-   "months": 12,
    "members": 26
   },
   {
+   "months": 12,
+   "members": 33
+  },
+  {
    "months": 24,
-   "members": 31
+   "members": 35
   },
   {
    "months": 36,
-   "members": 28
+   "members": 33
   },
   {
    "months": 48,
-   "members": 77
+   "members": 86
   }
  ],
  "events": {
@@ -58,27 +58,27 @@
    "tier": "嶺上会報🐾",
    "price": 290,
    "confirmed_members": 2,
-   "estimated_members": 67.7
+   "estimated_members": 58.2
   },
   {
    "tier": "嶺上会報🐼💭",
    "price": 490,
-   "confirmed_members": 4,
-   "estimated_members": 135.3
+   "confirmed_members": 5,
+   "estimated_members": 145.6
   },
   {
    "tier": "緑一色🐼💭🀄",
    "price": 5600,
-   "confirmed_members": 0,
-   "estimated_members": 0.0
+   "confirmed_members": 1,
+   "estimated_members": 29.1
   }
  ],
  "revenue": {
-  "monthly_low": 37972,
-  "monthly_est": 54687,
+  "monthly_low": 47015,
+  "monthly_est": 159949,
   "gift_once": 0
  },
- "avg_member_chatters": 65.2,
+ "avg_member_chatters": 65.3,
  "partial": true,
  "finalized": false
 }

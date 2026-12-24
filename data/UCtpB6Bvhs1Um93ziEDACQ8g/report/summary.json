@@ -3,30 +3,31 @@
  "channel_id": "UCtpB6Bvhs1Um93ziEDACQ8g",
  "handle": "@MorinakaKazaki",
  "subscribers": 336000,
- "fetched_at": "2026-12-24 05:18",
- "generated_at": "2026-12-24 05:19",
+ "fetched_at": "2026-12-25 05:19",
+ "generated_at": "2026-12-25 05:21",
  "period": {
-  "from": "2026-11-24 05:18",
-  "to": "2026-12-24 05:18",
+  "from": "2026-11-25 05:19",
+  "to": "2026-12-25 05:19",
   "days": 30
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 1,
- "unique_chatters": 333,
- "members_confirmed": 63,
+ "unique_chatters": 2026,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 63
+  "unknown": 84,
+  "known": 1
  },
  "badges": [
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 2
+   "members": 1
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 2
+   "members": 3
   },
   {
    "months": 24,
@@ -36,12 +37,12 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 54
+   "members": 76
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -53,19 +54,19 @@
    "tier": "くまさんず会社",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 0,
-   "share_of_confirmed_pct": "",
-   "allocated_unknown": 63.0,
-   "estimated_members": 63.0,
-   "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 19645
+   "confirmed_members": 1,
+   "share_of_confirmed_pct": 100.0,
+   "allocated_unknown": 84.0,
+   "estimated_members": 85.0,
+   "monthly_net_confirmed": 312,
+   "monthly_net_estimated": 26505
   },
   {
    "tier": "お前の歌を愛してるぞプラン",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": "",
+   "share_of_confirmed_pct": 0.0,
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -76,7 +77,7 @@
    "price": 14000,
    "net_per_member": 8909.1,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": "",
+   "share_of_confirmed_pct": 0.0,
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -84,12 +85,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 19645,
-  "monthly_est": 19645,
+  "monthly_low": 26505,
+  "monthly_est": 26505,
   "gift_once": 0,
-  "total_low": 19645,
-  "total_est": 19645,
-  "paying_members": 63,
+  "total_low": 26505,
+  "total_est": 26505,
+  "paying_members": 85,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -125,6 +126,16 @@
    "kind": "配信",
    "chatters": 59,
    "member_chatters": 28,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "NXpDOoa3Gxk",
+   "start": "2026-12-24 20:59",
+   "title": "【3D】同期だらけのクリスマス会🎄🎅【#にきどうき】",
+   "kind": "配信",
+   "chatters": 1767,
+   "member_chatters": 51,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -392,24 +403,25 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 0,
-   "unique_chatters": 333,
-   "members_confirmed": 63,
+   "unique_chatters": 2026,
+   "members_confirmed": 85,
    "member_classes": {
-    "unknown": 63
+    "unknown": 84,
+    "known": 1
    },
-   "long_term_members": 61,
+   "long_term_members": 84,
    "badges": [
     {
      "months": 6,
-     "members": 2
+     "members": 1
     },
     {
      "months": 12,
-     "members": 2
+     "members": 3
     },
     {
      "months": 24,
@@ -417,12 +429,12 @@
     },
     {
      "months": 36,
-     "members": 54
+     "members": 76
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 0,
+    "rejoins": 1,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -430,8 +442,8 @@
     {
      "tier": "くまさんず会社",
      "price": 490,
-     "confirmed_members": 0,
-     "estimated_members": 63.0
+     "confirmed_members": 1,
+     "estimated_members": 85.0
     },
     {
      "tier": "お前の歌を愛してるぞプラン",
@@ -447,11 +459,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 19645,
-    "monthly_est": 19645,
+    "monthly_low": 26505,
+    "monthly_est": 26505,
     "gift_once": 0
    },
-   "avg_member_chatters": 30.3,
+   "avg_member_chatters": 35.5,
    "partial": true,
    "finalized": false
   }

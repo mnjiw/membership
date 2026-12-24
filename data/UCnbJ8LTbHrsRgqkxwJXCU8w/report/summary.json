@@ -3,27 +3,27 @@
  "channel_id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
  "handle": "@TachitsuteToto",
  "subscribers": 186000,
- "fetched_at": "2026-12-24 05:30",
- "generated_at": "2026-12-24 05:30",
+ "fetched_at": "2026-12-25 05:40",
+ "generated_at": "2026-12-25 05:40",
  "period": {
-  "from": "2026-11-24 05:30",
-  "to": "2026-12-24 05:30",
+  "from": "2026-11-25 05:40",
+  "to": "2026-12-25 05:40",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 2,
- "unique_chatters": 2215,
- "members_confirmed": 522,
+ "streams_analyzed": 12,
+ "streams_missed": 1,
+ "unique_chatters": 2034,
+ "members_confirmed": 495,
  "member_classes": {
-  "unknown": 331,
-  "known": 34,
-  "gift": 157
+  "unknown": 311,
+  "known": 29,
+  "gift": 155
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 185
+   "members": 179
   },
   {
    "months": 1,
@@ -33,31 +33,31 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 53
+   "members": 48
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 45
+   "members": 41
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 84
+   "members": 81
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 148
+   "members": 139
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 6,
+  "new_members": 10,
+  "rejoins": 5,
   "milestones": 0,
-  "gift_purchases": 6,
-  "gifted_total": 157,
-  "gift_redemptions": 157
+  "gift_purchases": 4,
+  "gifted_total": 155,
+  "gift_redemptions": 155
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "お助け部の倉庫",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 34,
+   "confirmed_members": 29,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 331.0,
-   "estimated_members": 365.0,
-   "monthly_net_confirmed": 10602,
-   "monthly_net_estimated": 113814
+   "allocated_unknown": 311.0,
+   "estimated_members": 340.0,
+   "monthly_net_confirmed": 9043,
+   "monthly_net_estimated": 106018
   }
  ],
  "revenue": {
-  "monthly_low": 113814,
-  "monthly_est": 113814,
-  "gift_once": 48955,
-  "total_low": 162769,
-  "total_est": 162769,
-  "paying_members": 365,
+  "monthly_low": 106018,
+  "monthly_est": 106018,
+  "gift_once": 48332,
+  "total_low": 154350,
+  "total_est": 154350,
+  "paying_members": 340,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QZuiHExune8",
-   "start": "2026-11-24 19:02",
-   "title": "【記念雑談】初配信から３年ですか…。あっという間ですわね…。【立伝都々/にじさんじ】",
-   "kind": "配信",
-   "chatters": 535,
-   "member_chatters": 211,
-   "new_members": 1,
-   "gifted_total": 2
-  },
   {
    "video_id": "KC6BXq96mHg",
    "start": "2026-11-29 19:04",
@@ -221,18 +211,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "IMRIHcn_EOM",
-   "start": "2026-11-25 00:00",
-   "title": "【メン限】麻雀が…したいんですッ！",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 133,
-   "view_count": null
-  },
-  {
    "video_id": "KKFvVK9jc2A",
    "start": "2026-12-15 21:03",
    "title": "【メン限】喉を最大限にいたわったチルいお話",
@@ -246,16 +224,6 @@
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "IMRIHcn_EOM",
-   "start": "2026-11-25 00:00",
-   "title": "【メン限】麻雀が…したいんですッ！",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 133,
-   "view_count": null
-  },
   {
    "video_id": "KKFvVK9jc2A",
    "start": "2026-12-15 21:03",
@@ -470,7 +438,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 10,
    "streams_missed": 1,

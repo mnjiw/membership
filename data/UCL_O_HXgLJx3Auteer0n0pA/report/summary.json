@@ -3,11 +3,11 @@
  "channel_id": "UCL_O_HXgLJx3Auteer0n0pA",
  "handle": "@SuoSango",
  "subscribers": 682000,
- "fetched_at": "2026-12-24 05:25",
- "generated_at": "2026-12-24 05:26",
+ "fetched_at": "2026-12-25 05:33",
+ "generated_at": "2026-12-25 05:33",
  "period": {
-  "from": "2026-11-24 05:25",
-  "to": "2026-12-24 05:25",
+  "from": "2026-11-25 05:33",
+  "to": "2026-12-25 05:33",
   "days": 30
  },
  "streams_analyzed": 12,
@@ -232,18 +232,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "NodS1b-8U8k",
-   "start": "2026-11-25 00:00",
-   "title": "こんな夜中だけどお夕飯",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 87,
-   "view_count": null
-  },
-  {
    "video_id": "Voh3OkE5UWc",
    "start": "2026-12-08 00:26",
    "title": "んごはげんきだよ！",
@@ -301,21 +289,23 @@
    "members_only": true,
    "members_level": "ファ～♪ンゴ",
    "like_count": 12,
+   "view_count": null
+  },
+  {
+   "video_id": "75oR2MHCsME",
+   "start": "2026-12-25 00:39",
+   "title": "アガキ",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "ファ～♪ンゴ",
+   "like_count": 9,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "NodS1b-8U8k",
-   "start": "2026-11-25 00:00",
-   "title": "こんな夜中だけどお夕飯",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 87,
-   "view_count": null
-  },
-  {
    "video_id": "Voh3OkE5UWc",
    "start": "2026-12-08 00:26",
    "title": "んごはげんきだよ！",
@@ -363,6 +353,16 @@
    "status": "members_only",
    "members_level": "ファ～♪ンゴ",
    "like_count": 12,
+   "view_count": null
+  },
+  {
+   "video_id": "75oR2MHCsME",
+   "start": "2026-12-25 00:39",
+   "title": "アガキ",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "ファ～♪ンゴ",
+   "like_count": 9,
    "view_count": null
   }
  ],
@@ -602,10 +602,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 9,
-   "streams_missed": 5,
+   "streams_missed": 6,
    "unique_chatters": 1943,
    "members_confirmed": 272,
    "member_classes": {

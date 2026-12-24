@@ -3,32 +3,32 @@
  "channel_id": "UCqXxS-9x9Ha_UiH6hG4kh5Q",
  "handle": "@HibachiMana",
  "subscribers": 435000,
- "fetched_at": "2026-12-24 05:29",
- "generated_at": "2026-12-24 05:30",
+ "fetched_at": "2026-12-25 05:38",
+ "generated_at": "2026-12-25 05:39",
  "period": {
-  "from": "2026-11-24 05:29",
-  "to": "2026-12-24 05:29",
+  "from": "2026-11-25 05:38",
+  "to": "2026-12-25 05:38",
   "days": 30
  },
- "streams_analyzed": 21,
+ "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 4242,
- "members_confirmed": 1432,
+ "unique_chatters": 4192,
+ "members_confirmed": 1420,
  "member_classes": {
+  "unknown": 1176,
   "known": 239,
-  "unknown": 1188,
   "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 84
+   "members": 82
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 125
+   "members": 124
   },
   {
    "months": 2,
@@ -38,17 +38,17 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 284
+   "members": 280
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 439
+   "members": 436
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 174
+   "members": 172
   },
   {
    "months": 36,
@@ -59,7 +59,7 @@
  "events": {
   "new_members": 26,
   "rejoins": 9,
-  "milestones": 43,
+  "milestones": 39,
   "gift_purchases": 1,
   "gifted_total": 5,
   "gift_redemptions": 5
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 239,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1188.0,
-   "estimated_members": 1427.0,
+   "allocated_unknown": 1176.0,
+   "estimated_members": 1415.0,
    "monthly_net_confirmed": 74525,
-   "monthly_net_estimated": 444965
+   "monthly_net_estimated": 441223
   }
  ],
  "revenue": {
-  "monthly_low": 444965,
-  "monthly_est": 444965,
+  "monthly_low": 441223,
+  "monthly_est": 441223,
   "gift_once": 1559,
-  "total_low": 446524,
-  "total_est": 446524,
-  "paying_members": 1427,
+  "total_low": 442782,
+  "total_est": 442782,
+  "paying_members": 1415,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "K4t9_1YZNGs",
-   "start": "2026-11-24 22:03",
-   "title": "【One Million Coins】100万コイン分の金庫を素手で空にするだけのゲーム【にじさんじ/緋八マナ】",
-   "kind": "配信",
-   "chatters": 532,
-   "member_chatters": 362,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "QqAvNFze-0E",
    "start": "2026-11-26 21:01",
@@ -314,7 +304,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 715,
+   "like_count": 717,
    "view_count": null
   }
  ],
@@ -326,7 +316,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 715,
+   "like_count": 717,
    "view_count": null
   }
  ],
@@ -545,7 +535,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 16,
    "streams_missed": 0,
