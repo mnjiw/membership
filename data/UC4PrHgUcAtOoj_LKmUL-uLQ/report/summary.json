@@ -3,15 +3,15 @@
  "channel_id": "UC4PrHgUcAtOoj_LKmUL-uLQ",
  "handle": "@Mia_Konan",
  "subscribers": 72500,
- "fetched_at": "2026-12-24 06:29",
- "generated_at": "2026-12-24 06:29",
+ "fetched_at": "2026-12-25 06:33",
+ "generated_at": "2026-12-25 06:33",
  "period": {
-  "from": "2026-11-24 06:29",
-  "to": "2026-12-24 06:29",
+  "from": "2026-11-25 06:33",
+  "to": "2026-12-25 06:33",
   "days": 30
  },
  "streams_analyzed": 8,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 613,
  "members_confirmed": 158,
  "member_classes": {
@@ -164,7 +164,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "aWzOn1FbEkc",
+   "start": "2026-12-24 00:00",
+   "title": "【#歌枠 】惚れてください #shorts",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 330,
+   "view_count": 4702
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -345,10 +358,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 6,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 514,
    "members_confirmed": 138,
    "member_classes": {

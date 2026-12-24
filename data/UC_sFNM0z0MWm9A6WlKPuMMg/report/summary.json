@@ -3,66 +3,66 @@
  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
  "handle": "@NerissaRavencroft",
  "subscribers": 1040000,
- "fetched_at": "2026-12-24 11:40",
- "generated_at": "2026-12-24 11:40",
+ "fetched_at": "2026-12-25 06:31",
+ "generated_at": "2026-12-25 06:32",
  "period": {
-  "from": "2026-11-24 11:40",
-  "to": "2026-12-24 11:40",
+  "from": "2026-11-25 06:31",
+  "to": "2026-12-25 06:31",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 2,
- "unique_chatters": 7535,
- "members_confirmed": 1562,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 8211,
+ "members_confirmed": 1742,
  "member_classes": {
-  "known": 605,
-  "unknown": 830,
-  "gift": 127
+  "known": 648,
+  "unknown": 893,
+  "gift": 201
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 211
+   "members": 286
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 54
+   "members": 61
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 118
+   "members": 125
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 142
+   "members": 154
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 279
+   "members": 303
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 259
+   "members": 277
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 499
+   "members": 536
   }
  ],
  "events": {
-  "new_members": 21,
-  "rejoins": 15,
-  "milestones": 257,
-  "gift_purchases": 29,
-  "gifted_total": 167,
-  "gift_redemptions": 127
+  "new_members": 23,
+  "rejoins": 17,
+  "milestones": 315,
+  "gift_purchases": 37,
+  "gifted_total": 242,
+  "gift_redemptions": 201
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,43 +70,43 @@
    "tier": "Jailbirds+",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 573,
-   "share_of_confirmed_pct": 94.7,
-   "allocated_unknown": 786.1,
-   "estimated_members": 1359.1,
-   "monthly_net_confirmed": 251599,
-   "monthly_net_estimated": 596768
+   "confirmed_members": 614,
+   "share_of_confirmed_pct": 94.8,
+   "allocated_unknown": 846.1,
+   "estimated_members": 1460.1,
+   "monthly_net_confirmed": 269602,
+   "monthly_net_estimated": 641136
   },
   {
    "tier": "Jailbirds Ultra",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 22,
-   "share_of_confirmed_pct": 3.6,
-   "allocated_unknown": 30.2,
-   "estimated_members": 52.2,
-   "monthly_net_confirmed": 18060,
-   "monthly_net_estimated": 42837
+   "confirmed_members": 24,
+   "share_of_confirmed_pct": 3.7,
+   "allocated_unknown": 33.1,
+   "estimated_members": 57.1,
+   "monthly_net_confirmed": 19702,
+   "monthly_net_estimated": 46853
   },
   {
    "tier": "Jailbirds Ultra+",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 10,
-   "share_of_confirmed_pct": 1.7,
-   "allocated_unknown": 13.7,
-   "estimated_members": 23.7,
+   "share_of_confirmed_pct": 1.5,
+   "allocated_unknown": 13.8,
+   "estimated_members": 23.8,
    "monthly_net_confirmed": 22209,
-   "monthly_net_estimated": 52678
+   "monthly_net_estimated": 52815
   }
  ],
  "revenue": {
-  "monthly_low": 656314,
-  "monthly_est": 692282,
-  "gift_once": 73328,
-  "total_low": 729642,
-  "total_est": 765611,
-  "paying_members": 1435,
+  "monthly_low": 703621,
+  "monthly_est": 740804,
+  "gift_once": 106260,
+  "total_low": 809881,
+  "total_est": 847064,
+  "paying_members": 1541,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -254,6 +254,16 @@
    "member_chatters": 732,
    "new_members": 2,
    "gifted_total": 76
+  },
+  {
+   "video_id": "a69cS4Y2I5Q",
+   "start": "2026-12-24 09:55",
+   "title": "PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE",
+   "kind": "配信",
+   "chatters": 1663,
+   "member_chatters": 642,
+   "new_members": 2,
+   "gifted_total": 75
   }
  ],
  "missed_streams": [
@@ -266,20 +276,8 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "Jailbirds+",
-   "like_count": 626,
+   "like_count": 629,
    "view_count": null
-  },
-  {
-   "video_id": "a69cS4Y2I5Q",
-   "start": "2026-12-24 00:00",
-   "title": "PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 5798,
-   "view_count": 10919
   }
  ],
  "members_only_content": [
@@ -290,7 +288,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "Jailbirds+",
-   "like_count": 626,
+   "like_count": 629,
    "view_count": null
   }
  ],
@@ -522,80 +520,80 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 2,
-   "unique_chatters": 6020,
-   "members_confirmed": 1318,
+   "streams_analyzed": 11,
+   "streams_missed": 1,
+   "unique_chatters": 6780,
+   "members_confirmed": 1525,
    "member_classes": {
-    "known": 533,
-    "unknown": 662,
-    "gift": 123
+    "known": 585,
+    "unknown": 743,
+    "gift": 197
    },
-   "long_term_members": 861,
+   "long_term_members": 963,
    "badges": [
     {
      "months": 0,
-     "members": 186
+     "members": 261
     },
     {
      "months": 1,
-     "members": 43
+     "members": 50
     },
     {
      "months": 2,
-     "members": 105
+     "members": 113
     },
     {
      "months": 6,
-     "members": 123
+     "members": 138
     },
     {
      "months": 12,
-     "members": 223
+     "members": 253
     },
     {
      "months": 24,
-     "members": 219
+     "members": 242
     },
     {
      "months": 36,
-     "members": 419
+     "members": 468
     }
    ],
    "events": {
-    "new_members": 19,
-    "rejoins": 11,
-    "milestones": 210,
-    "gifted_total": 158
+    "new_members": 21,
+    "rejoins": 13,
+    "milestones": 268,
+    "gifted_total": 233
    },
    "tiers": [
     {
      "tier": "Jailbirds+",
      "price": 690,
-     "confirmed_members": 503,
-     "estimated_members": 1127.7
+     "confirmed_members": 553,
+     "estimated_members": 1255.4
     },
     {
      "tier": "Jailbirds Ultra",
      "price": 1290,
-     "confirmed_members": 21,
-     "estimated_members": 47.1
+     "confirmed_members": 23,
+     "estimated_members": 52.2
     },
     {
      "tier": "Jailbirds Ultra+",
      "price": 3490,
      "confirmed_members": 9,
-     "estimated_members": 20.2
+     "estimated_members": 20.4
     }
    ],
    "revenue": {
-    "monthly_low": 548768,
-    "monthly_est": 578645,
-    "gift_once": 69376
+    "monthly_low": 607931,
+    "monthly_est": 639452,
+    "gift_once": 102308
    },
-   "avg_member_chatters": 368.9,
+   "avg_member_chatters": 393.7,
    "partial": true,
    "finalized": false
   }

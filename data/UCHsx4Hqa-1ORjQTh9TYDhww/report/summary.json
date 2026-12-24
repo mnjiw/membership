@@ -3,81 +3,81 @@
  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
  "handle": "@TakanashiKiara",
  "subscribers": 1660000,
- "fetched_at": "2026-12-24 06:27",
- "generated_at": "2026-12-24 06:28",
+ "fetched_at": "2026-12-25 06:30",
+ "generated_at": "2026-12-25 06:31",
  "period": {
-  "from": "2026-11-24 06:27",
-  "to": "2026-12-24 06:27",
+  "from": "2026-11-25 06:30",
+  "to": "2026-12-25 06:30",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 5,
- "unique_chatters": 9346,
- "members_confirmed": 1529,
+ "unique_chatters": 9828,
+ "members_confirmed": 1570,
  "member_classes": {
-  "known": 474,
-  "unknown": 945,
-  "gift": 110
+  "unknown": 956,
+  "known": 487,
+  "gift": 127
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 129
+   "members": 139
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 6
+   "members": 7
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 77
+   "members": 83
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 92
+   "members": 97
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 163
+   "members": 170
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 153
+   "members": 154
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 154
+   "members": 160
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 204
+   "members": 197
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 314
+   "members": 323
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 237
+   "members": 240
   }
  ],
  "events": {
-  "new_members": 10,
-  "rejoins": 17,
-  "milestones": 208,
-  "gift_purchases": 26,
-  "gifted_total": 110,
-  "gift_redemptions": 110
+  "new_members": 9,
+  "rejoins": 16,
+  "milestones": 221,
+  "gift_purchases": 24,
+  "gifted_total": 127,
+  "gift_redemptions": 127
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,21 +85,21 @@
    "tier": "KFP (Kiara Fried Phoenix)",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 474,
+   "confirmed_members": 487,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 945.0,
-   "estimated_members": 1419.0,
-   "monthly_net_confirmed": 208129,
-   "monthly_net_estimated": 623070
+   "allocated_unknown": 956.0,
+   "estimated_members": 1443.0,
+   "monthly_net_confirmed": 213837,
+   "monthly_net_estimated": 633608
   }
  ],
  "revenue": {
-  "monthly_low": 623070,
-  "monthly_est": 623070,
-  "gift_once": 48300,
-  "total_low": 671370,
-  "total_est": 671370,
-  "paying_members": 1419,
+  "monthly_low": 633608,
+  "monthly_est": 633608,
+  "gift_once": 55765,
+  "total_low": 689373,
+  "total_est": 689373,
+  "paying_members": 1443,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "VzWhkoutcko",
-   "start": "2026-11-25 02:00",
-   "title": "【GTA VI】cant believe we got gta 6 before we got gta 7 #kfp #キアライブ",
-   "kind": "配信",
-   "chatters": 2016,
-   "member_chatters": 549,
-   "new_members": 1,
-   "gifted_total": 3
-  },
   {
    "video_id": "7pIxZv_XOnM",
    "start": "2026-11-26 02:15",
@@ -267,6 +257,16 @@
    "member_chatters": 417,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "nifz9WhmamE",
+   "start": "2026-12-24 21:20",
+   "title": "【#ホロクリスマス歌枠リレー】karaoke wawa is real!! HO HO HO",
+   "kind": "配信",
+   "chatters": 1637,
+   "member_chatters": 318,
+   "new_members": 0,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -327,7 +327,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 457,
+   "like_count": 460,
    "view_count": null
   }
  ],
@@ -359,7 +359,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 457,
+   "like_count": 460,
    "view_count": null
   }
  ],
@@ -603,80 +603,80 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 13,
+   "streams_analyzed": 14,
    "streams_missed": 4,
-   "unique_chatters": 7738,
-   "members_confirmed": 1398,
+   "unique_chatters": 8865,
+   "members_confirmed": 1494,
    "member_classes": {
-    "unknown": 851,
-    "known": 447,
-    "gift": 100
+    "unknown": 906,
+    "known": 468,
+    "gift": 120
    },
-   "long_term_members": 1127,
+   "long_term_members": 1190,
    "badges": [
     {
      "months": 0,
-     "members": 117
+     "members": 131
     },
     {
      "months": 1,
-     "members": 6
+     "members": 7
     },
     {
      "months": 2,
-     "members": 70
+     "members": 77
     },
     {
      "months": 6,
-     "members": 78
+     "members": 89
     },
     {
      "months": 12,
-     "members": 145
+     "members": 161
     },
     {
      "months": 24,
-     "members": 142
+     "members": 145
     },
     {
      "months": 36,
-     "members": 143
+     "members": 154
     },
     {
      "months": 48,
-     "members": 179
+     "members": 184
     },
     {
      "months": 60,
-     "members": 294
+     "members": 313
     },
     {
      "months": 72,
-     "members": 224
+     "members": 233
     }
    ],
    "events": {
     "new_members": 8,
-    "rejoins": 11,
-    "milestones": 162,
-    "gifted_total": 100
+    "rejoins": 12,
+    "milestones": 190,
+    "gifted_total": 120
    },
    "tiers": [
     {
      "tier": "KFP (Kiara Fried Phoenix)",
      "price": 690,
-     "confirmed_members": 447,
-     "estimated_members": 1298.0
+     "confirmed_members": 468,
+     "estimated_members": 1374.0
     }
    ],
    "revenue": {
-    "monthly_low": 569940,
-    "monthly_est": 569940,
-    "gift_once": 43909
+    "monthly_low": 603311,
+    "monthly_est": 603311,
+    "gift_once": 52691
    },
-   "avg_member_chatters": 431.9,
+   "avg_member_chatters": 423.8,
    "partial": true,
    "finalized": false
   }

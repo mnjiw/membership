@@ -3,37 +3,37 @@
  "channel_id": "UCZLZ8Jjx_RN2CXloOmgTHVg",
  "handle": "@KaelaKovalskia",
  "subscribers": 930000,
- "fetched_at": "2026-12-24 06:26",
- "generated_at": "2026-12-24 06:27",
+ "fetched_at": "2026-12-25 06:30",
+ "generated_at": "2026-12-25 06:30",
  "period": {
-  "from": "2026-11-24 06:26",
-  "to": "2026-12-24 06:26",
+  "from": "2026-11-25 06:30",
+  "to": "2026-12-25 06:30",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 2,
- "unique_chatters": 9283,
- "members_confirmed": 1072,
+ "unique_chatters": 9135,
+ "members_confirmed": 1060,
  "member_classes": {
-  "known": 402,
-  "unknown": 585,
+  "unknown": 572,
+  "known": 403,
   "gift": 85
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 172
+   "members": 166
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 49
+   "members": 51
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 96
+   "members": 95
   },
   {
    "months": 6,
@@ -43,28 +43,28 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 182
+   "members": 178
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 165
+   "members": 164
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 174
+   "members": 175
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 161
+   "members": 158
   }
  ],
  "events": {
-  "new_members": 18,
-  "rejoins": 28,
-  "milestones": 198,
+  "new_members": 17,
+  "rejoins": 25,
+  "milestones": 193,
   "gift_purchases": 25,
   "gifted_total": 86,
   "gift_redemptions": 86
@@ -75,21 +75,21 @@
    "tier": "KAELUARGA",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 402,
+   "confirmed_members": 403,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 585.0,
-   "estimated_members": 987.0,
-   "monthly_net_confirmed": 176515,
-   "monthly_net_estimated": 433383
+   "allocated_unknown": 572.0,
+   "estimated_members": 975.0,
+   "monthly_net_confirmed": 176954,
+   "monthly_net_estimated": 428114
   }
  ],
  "revenue": {
-  "monthly_low": 433383,
-  "monthly_est": 433383,
+  "monthly_low": 428114,
+  "monthly_est": 428114,
   "gift_once": 37762,
-  "total_low": 471145,
-  "total_est": 471145,
-  "paying_members": 987,
+  "total_low": 465875,
+  "total_est": 465875,
+  "paying_members": 975,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ThCKxAiPG9k",
-   "start": "2026-11-24 22:01",
-   "title": "【PlateUp!】Pemaloe and Chattini, please save me from h e r",
-   "kind": "配信",
-   "chatters": 1325,
-   "member_chatters": 322,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "W9sQzf_gAB8",
    "start": "2026-11-26 11:58",
@@ -307,6 +297,16 @@
    "member_chatters": 224,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "BW0Nejl4P7E",
+   "start": "2026-12-24 11:59",
+   "title": "【Spelunky 2】all we want for Christmas is one ending......【Coppersmith】",
+   "kind": "配信",
+   "chatters": 739,
+   "member_chatters": 182,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -331,7 +331,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 374,
+   "like_count": 375,
    "view_count": null
   }
  ],
@@ -353,7 +353,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 374,
+   "like_count": 375,
    "view_count": null
   }
  ],
@@ -573,18 +573,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 2,
-   "unique_chatters": 7792,
-   "members_confirmed": 942,
+   "unique_chatters": 7922,
+   "members_confirmed": 950,
    "member_classes": {
-    "unknown": 493,
-    "known": 380,
+    "unknown": 499,
+    "known": 382,
     "gift": 69
    },
-   "long_term_members": 622,
+   "long_term_members": 628,
    "badges": [
     {
      "months": 0,
@@ -592,7 +592,7 @@
     },
     {
      "months": 1,
-     "members": 39
+     "members": 41
     },
     {
      "months": 2,
@@ -608,37 +608,37 @@
     },
     {
      "months": 24,
-     "members": 157
+     "members": 159
     },
     {
      "months": 36,
-     "members": 157
+     "members": 160
     },
     {
      "months": 48,
-     "members": 142
+     "members": 143
     }
    ],
    "events": {
     "new_members": 11,
     "rejoins": 20,
-    "milestones": 150,
+    "milestones": 151,
     "gifted_total": 70
    },
    "tiers": [
     {
      "tier": "KAELUARGA",
      "price": 690,
-     "confirmed_members": 380,
-     "estimated_members": 873.0
+     "confirmed_members": 382,
+     "estimated_members": 881.0
     }
    ],
    "revenue": {
-    "monthly_low": 383326,
-    "monthly_est": 383326,
+    "monthly_low": 386839,
+    "monthly_est": 386839,
     "gift_once": 30736
    },
-   "avg_member_chatters": 257.5,
+   "avg_member_chatters": 252.8,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UC4Xuz67FNRr69ILv2b7ZRBA",
  "handle": "@eito_aogiri8",
  "subscribers": 50400,
- "fetched_at": "2026-12-24 06:36",
- "generated_at": "2026-12-24 06:36",
+ "fetched_at": "2026-12-25 06:41",
+ "generated_at": "2026-12-25 06:41",
  "period": {
-  "from": "2026-11-24 06:36",
-  "to": "2026-12-24 06:36",
+  "from": "2026-11-25 06:41",
+  "to": "2026-12-25 06:41",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 0,
- "unique_chatters": 214,
+ "streams_analyzed": 19,
+ "streams_missed": 1,
+ "unique_chatters": 210,
  "members_confirmed": 63,
  "member_classes": {
   "unknown": 55,
@@ -82,16 +82,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MygV7zjTvok",
-   "start": "2026-11-24 23:33",
-   "title": "【VALORANT】感度下げたら本当にアツかった",
-   "kind": "配信",
-   "chatters": 35,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "2bdl54UjBTA",
    "start": "2026-11-26 23:34",
@@ -283,7 +273,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "bG95PzwL6NE",
+   "start": "2026-12-24 00:00",
+   "title": "【雑談】クリスマスイブに寝すぎた男の深夜雑談",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 75,
+   "view_count": 1411
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -466,10 +469,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 188,
    "members_confirmed": 57,
    "member_classes": {

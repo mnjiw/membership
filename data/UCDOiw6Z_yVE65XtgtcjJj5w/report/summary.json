@@ -3,56 +3,56 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42800,
- "fetched_at": "2026-12-24 06:38",
- "generated_at": "2026-12-24 06:39",
+ "fetched_at": "2026-12-25 06:43",
+ "generated_at": "2026-12-25 06:44",
  "period": {
-  "from": "2026-11-24 06:38",
-  "to": "2026-12-24 06:38",
+  "from": "2026-11-25 06:43",
+  "to": "2026-12-25 06:43",
   "days": 30
  },
  "streams_analyzed": 28,
- "streams_missed": 2,
- "unique_chatters": 2073,
- "members_confirmed": 903,
+ "streams_missed": 3,
+ "unique_chatters": 2042,
+ "members_confirmed": 956,
  "member_classes": {
-  "unknown": 319,
-  "known": 20,
-  "gift": 564
+  "unknown": 321,
+  "known": 21,
+  "gift": 614
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 565
+   "members": 614
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 43
+   "members": 45
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 89
+   "members": 91
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 57
+   "members": 56
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 149
+   "members": 150
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 9,
   "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 22,
-  "gifted_total": 627,
-  "gift_redemptions": 566
+  "gift_purchases": 23,
+  "gifted_total": 677,
+  "gift_redemptions": 616
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,12 +60,12 @@
    "tier": "花束ちゃん",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 20,
+   "confirmed_members": 21,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 319.0,
-   "estimated_members": 339.0,
-   "monthly_net_confirmed": 6236,
-   "monthly_net_estimated": 105706
+   "allocated_unknown": 321.0,
+   "estimated_members": 342.0,
+   "monthly_net_confirmed": 6548,
+   "monthly_net_estimated": 106642
   },
   {
    "tier": "花束ちゃま",
@@ -102,12 +102,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 105706,
-  "monthly_est": 105706,
-  "gift_once": 195510,
-  "total_low": 301216,
-  "total_est": 301216,
-  "paying_members": 339,
+  "monthly_low": 106642,
+  "monthly_est": 106642,
+  "gift_once": 211101,
+  "total_low": 317743,
+  "total_est": 317743,
+  "paying_members": 342,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "TbvOAl13Dx0",
-   "start": "2026-11-24 17:00",
-   "title": "【FF8】完全初見でファイナルファンタジー8の世界を冒険です…！【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 364,
-   "member_chatters": 98,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ME-Sk7uPeCw",
    "start": "2026-11-26 21:00",
@@ -395,6 +385,16 @@
    "member_chatters": 110,
    "new_members": 0,
    "gifted_total": 20
+  },
+  {
+   "video_id": "LV_NOZsSw7w",
+   "start": "2026-12-24 18:57",
+   "title": "【クリスマス】プレゼントはののちです💓おデートしましょっ【兎ノ花ののち/Varium】",
+   "kind": "配信",
+   "chatters": 255,
+   "member_chatters": 196,
+   "new_members": 1,
+   "gifted_total": 50
   }
  ],
  "missed_streams": [
@@ -407,7 +407,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
   },
   {
@@ -419,7 +419,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 160,
+   "like_count": 162,
+   "view_count": null
+  },
+  {
+   "video_id": "LcYcM2wDWn4",
+   "start": "2026-12-24 23:01",
+   "title": "【メン限】どきどきのASMR【兎ノ花ののち/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 192,
    "view_count": null
   }
  ],
@@ -431,7 +443,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
   },
   {
@@ -441,7 +453,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 160,
+   "like_count": 162,
+   "view_count": null
+  },
+  {
+   "video_id": "LcYcM2wDWn4",
+   "start": "2026-12-24 23:01",
+   "title": "【メン限】どきどきのASMR【兎ノ花ののち/Varium】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 192,
    "view_count": null
   }
  ],
@@ -661,30 +683,30 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 22,
-   "streams_missed": 1,
-   "unique_chatters": 1731,
-   "members_confirmed": 848,
+   "streams_analyzed": 23,
+   "streams_missed": 2,
+   "unique_chatters": 1752,
+   "members_confirmed": 904,
    "member_classes": {
-    "unknown": 273,
-    "known": 17,
-    "gift": 558
+    "unknown": 278,
+    "known": 18,
+    "gift": 608
    },
-   "long_term_members": 147,
+   "long_term_members": 149,
    "badges": [
     {
      "months": 0,
-     "members": 553
+     "members": 603
     },
     {
      "months": 1,
-     "members": 29
+     "members": 31
     },
     {
      "months": 2,
-     "members": 68
+     "members": 70
     },
     {
      "months": 6,
@@ -692,21 +714,21 @@
     },
     {
      "months": 12,
-     "members": 147
+     "members": 149
     }
    ],
    "events": {
-    "new_members": 6,
+    "new_members": 7,
     "rejoins": 3,
     "milestones": 0,
-    "gifted_total": 621
+    "gifted_total": 671
    },
    "tiers": [
     {
      "tier": "花束ちゃん",
      "price": 490,
-     "confirmed_members": 17,
-     "estimated_members": 290.0
+     "confirmed_members": 18,
+     "estimated_members": 296.0
     },
     {
      "tier": "花束ちゃま",
@@ -728,11 +750,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 90427,
-    "monthly_est": 90427,
-    "gift_once": 193639
+    "monthly_low": 92298,
+    "monthly_est": 92298,
+    "gift_once": 209230
    },
-   "avg_member_chatters": 133.7,
+   "avg_member_chatters": 136.4,
    "partial": true,
    "finalized": false
   }

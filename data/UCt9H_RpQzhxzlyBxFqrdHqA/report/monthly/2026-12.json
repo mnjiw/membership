@@ -2,75 +2,76 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 1500,
- "members_confirmed": 597,
+ "unique_chatters": 4027,
+ "members_confirmed": 1103,
  "member_classes": {
-  "known": 188,
-  "unknown": 409
+  "known": 370,
+  "unknown": 653,
+  "gift": 80
  },
- "long_term_members": 469,
+ "long_term_members": 833,
  "badges": [
   {
    "months": 0,
-   "members": 11
+   "members": 86
   },
   {
    "months": 1,
-   "members": 10
+   "members": 12
   },
   {
    "months": 2,
-   "members": 46
+   "members": 70
   },
   {
    "months": 6,
-   "members": 61
+   "members": 102
   },
   {
    "months": 12,
-   "members": 111
+   "members": 211
   },
   {
    "months": 24,
-   "members": 358
+   "members": 622
   }
  ],
  "events": {
-  "new_members": 3,
-  "rejoins": 4,
-  "milestones": 64,
-  "gifted_total": 0
+  "new_members": 4,
+  "rejoins": 8,
+  "milestones": 202,
+  "gifted_total": 81
  },
  "tiers": [
   {
    "tier": "Doggy",
    "price": 690,
-   "confirmed_members": 175,
-   "estimated_members": 555.7
+   "confirmed_members": 351,
+   "estimated_members": 970.5
   },
   {
    "tier": "Hot Dog",
    "price": 1990,
-   "confirmed_members": 5,
-   "estimated_members": 15.9
+   "confirmed_members": 7,
+   "estimated_members": 19.4
   },
   {
    "tier": "Mad Dog",
    "price": 3490,
-   "confirmed_members": 8,
-   "estimated_members": 25.4
+   "confirmed_members": 12,
+   "estimated_members": 33.2
   }
  ],
  "revenue": {
-  "monthly_low": 280528,
-  "monthly_est": 320538,
-  "gift_once": 0
+  "monthly_low": 476363,
+  "monthly_est": 524319,
+  "gift_once": 35566
  },
- "avg_member_chatters": 597,
+ "avg_member_chatters": 704,
  "partial": true,
  "finalized": false
 }

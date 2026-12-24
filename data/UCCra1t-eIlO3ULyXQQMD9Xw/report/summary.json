@@ -3,15 +3,15 @@
  "channel_id": "UCCra1t-eIlO3ULyXQQMD9Xw",
  "handle": "@RemiaAotsuki",
  "subscribers": 81800,
- "fetched_at": "2026-12-24 11:41",
- "generated_at": "2026-12-24 11:41",
+ "fetched_at": "2026-12-25 06:36",
+ "generated_at": "2026-12-25 06:36",
  "period": {
-  "from": "2026-11-24 11:41",
-  "to": "2026-12-24 11:41",
+  "from": "2026-11-25 06:36",
+  "to": "2026-12-25 06:36",
   "days": 30
  },
  "streams_analyzed": 14,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 451,
  "members_confirmed": 357,
  "member_classes": {
@@ -224,7 +224,32 @@
    "gifted_total": 224
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "nAOIROAa5o8",
+   "start": "2026-12-24 00:00",
+   "title": "【Counter-Strike 2 part 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 245,
+   "view_count": 5115
+  },
+  {
+   "video_id": "9HIRDS20vK8",
+   "start": "2026-12-24 00:00",
+   "title": "【Counter-Strike 2】  Ho ho ho! 🎅 It's Xmas Eve Premier Gaming!! 【#VSPOEN #RemiaAotsuki】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 141,
+   "view_count": 1782
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -418,10 +443,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 343,
    "members_confirmed": 319,
    "member_classes": {

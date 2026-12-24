@@ -3,60 +3,61 @@
  "channel_id": "UCDHABijvPBnJm7F-KlNME3w",
  "handle": "@holoen_gigimurin",
  "subscribers": 622000,
- "fetched_at": "2026-12-24 11:40",
- "generated_at": "2026-12-24 11:40",
+ "fetched_at": "2026-12-25 06:32",
+ "generated_at": "2026-12-25 06:34",
  "period": {
-  "from": "2026-11-24 11:40",
-  "to": "2026-12-24 11:40",
+  "from": "2026-11-25 06:32",
+  "to": "2026-12-25 06:32",
   "days": 30
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 1,
- "unique_chatters": 2885,
- "members_confirmed": 989,
+ "unique_chatters": 5748,
+ "members_confirmed": 1393,
  "member_classes": {
-  "known": 410,
-  "unknown": 579
+  "known": 514,
+  "unknown": 859,
+  "gift": 20
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 25
+   "members": 56
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 26
+   "members": 30
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 109
+   "members": 152
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 105
+   "members": 154
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 374
+   "members": 510
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 350
+   "members": 491
   }
  ],
  "events": {
-  "new_members": 9,
-  "rejoins": 4,
-  "milestones": 191,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "new_members": 16,
+  "rejoins": 7,
+  "milestones": 244,
+  "gift_purchases": 2,
+  "gifted_total": 20,
+  "gift_redemptions": 20
  },
  "tiers_configured": true,
  "tiers": [
@@ -64,43 +65,43 @@
    "tier": "gregg",
    "price": 390,
    "net_per_member": 248.2,
-   "confirmed_members": 33,
-   "share_of_confirmed_pct": 8.0,
-   "allocated_unknown": 46.6,
-   "estimated_members": 79.6,
-   "monthly_net_confirmed": 8190,
-   "monthly_net_estimated": 19756
+   "confirmed_members": 52,
+   "share_of_confirmed_pct": 10.1,
+   "allocated_unknown": 86.9,
+   "estimated_members": 138.9,
+   "monthly_net_confirmed": 12905,
+   "monthly_net_estimated": 34473
   },
   {
    "tier": "grem",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 362,
-   "share_of_confirmed_pct": 88.3,
-   "allocated_unknown": 511.2,
-   "estimated_members": 873.2,
-   "monthly_net_confirmed": 158951,
-   "monthly_net_estimated": 383421
+   "confirmed_members": 445,
+   "share_of_confirmed_pct": 86.6,
+   "allocated_unknown": 743.7,
+   "estimated_members": 1188.7,
+   "monthly_net_confirmed": 195395,
+   "monthly_net_estimated": 521942
   },
   {
    "tier": "gigremurins",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 15,
-   "share_of_confirmed_pct": 3.7,
-   "allocated_unknown": 21.2,
-   "estimated_members": 36.2,
-   "monthly_net_confirmed": 18995,
-   "monthly_net_estimated": 45821
+   "confirmed_members": 17,
+   "share_of_confirmed_pct": 3.3,
+   "allocated_unknown": 28.4,
+   "estimated_members": 45.4,
+   "monthly_net_confirmed": 21528,
+   "monthly_net_estimated": 57506
   }
  ],
  "revenue": {
-  "monthly_low": 329834,
-  "monthly_est": 448997,
-  "gift_once": 0,
-  "total_low": 329834,
-  "total_est": 448997,
-  "paying_members": 989,
+  "monthly_low": 443017,
+  "monthly_est": 613921,
+  "gift_once": 4964,
+  "total_low": 447981,
+  "total_est": 618885,
+  "paying_members": 1373,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -138,6 +139,16 @@
    "member_chatters": 568,
    "new_members": 4,
    "gifted_total": 0
+  },
+  {
+   "video_id": "hdm1Kc1kuWs",
+   "start": "2026-12-24 07:02",
+   "title": "【GRAND THEFT AUTO VI】my name is florida man wife guy",
+   "kind": "配信",
+   "chatters": 4012,
+   "member_chatters": 973,
+   "new_members": 7,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -150,7 +161,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 537,
+   "like_count": 543,
    "view_count": null
   }
  ],
@@ -162,7 +173,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 537,
+   "like_count": 543,
    "view_count": null
   }
  ],
@@ -382,75 +393,76 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 3,
+   "streams_analyzed": 4,
    "streams_missed": 1,
-   "unique_chatters": 2885,
-   "members_confirmed": 989,
+   "unique_chatters": 5748,
+   "members_confirmed": 1393,
    "member_classes": {
-    "known": 410,
-    "unknown": 579
+    "known": 514,
+    "unknown": 859,
+    "gift": 20
    },
-   "long_term_members": 724,
+   "long_term_members": 1001,
    "badges": [
     {
      "months": 0,
-     "members": 25
+     "members": 56
     },
     {
      "months": 1,
-     "members": 26
+     "members": 30
     },
     {
      "months": 2,
-     "members": 109
+     "members": 152
     },
     {
      "months": 6,
-     "members": 105
+     "members": 154
     },
     {
      "months": 12,
-     "members": 374
+     "members": 510
     },
     {
      "months": 24,
-     "members": 350
+     "members": 491
     }
    ],
    "events": {
-    "new_members": 9,
-    "rejoins": 4,
-    "milestones": 191,
-    "gifted_total": 0
+    "new_members": 16,
+    "rejoins": 7,
+    "milestones": 244,
+    "gifted_total": 20
    },
    "tiers": [
     {
      "tier": "gregg",
      "price": 390,
-     "confirmed_members": 33,
-     "estimated_members": 79.6
+     "confirmed_members": 52,
+     "estimated_members": 138.9
     },
     {
      "tier": "grem",
      "price": 690,
-     "confirmed_members": 362,
-     "estimated_members": 873.2
+     "confirmed_members": 445,
+     "estimated_members": 1188.7
     },
     {
      "tier": "gigremurins",
      "price": 1990,
-     "confirmed_members": 15,
-     "estimated_members": 36.2
+     "confirmed_members": 17,
+     "estimated_members": 45.4
     }
    ],
    "revenue": {
-    "monthly_low": 329834,
-    "monthly_est": 448997,
-    "gift_once": 0
+    "monthly_low": 443017,
+    "monthly_est": 613921,
+    "gift_once": 4964
    },
-   "avg_member_chatters": 522,
+   "avg_member_chatters": 634.8,
    "partial": true,
    "finalized": false
   }

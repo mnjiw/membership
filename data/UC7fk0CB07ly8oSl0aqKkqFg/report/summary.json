@@ -3,15 +3,15 @@
  "channel_id": "UC7fk0CB07ly8oSl0aqKkqFg",
  "handle": "@NakiriAyame",
  "subscribers": 1730000,
- "fetched_at": "2026-12-24 06:18",
- "generated_at": "2026-12-24 06:18",
+ "fetched_at": "2026-12-25 06:18",
+ "generated_at": "2026-12-25 06:18",
  "period": {
-  "from": "2026-11-24 06:18",
-  "to": "2026-12-24 06:18",
+  "from": "2026-11-25 06:18",
+  "to": "2026-12-25 06:18",
   "days": 30
  },
  "streams_analyzed": 10,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 15062,
  "members_confirmed": 2722,
  "member_classes": {
@@ -189,8 +189,54 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "fRexD24_MaQ",
+   "start": "2026-12-24 21:08",
+   "title": "【メン限ASMR】クリスマス一緒に過ごしてくれる・・？🎁【百鬼あやめ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1504,
+   "view_count": null
+  },
+  {
+   "video_id": "44nYCl_BEuE",
+   "start": "2026-12-24 21:17",
+   "title": "【メン限ASMR】クリスマス一緒に過ごしてくれる・・？🎁【百鬼あやめ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1919,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "fRexD24_MaQ",
+   "start": "2026-12-24 21:08",
+   "title": "【メン限ASMR】クリスマス一緒に過ごしてくれる・・？🎁【百鬼あやめ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1504,
+   "view_count": null
+  },
+  {
+   "video_id": "44nYCl_BEuE",
+   "start": "2026-12-24 21:17",
+   "title": "【メン限ASMR】クリスマス一緒に過ごしてくれる・・？🎁【百鬼あやめ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1919,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -393,10 +439,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 15062,
    "members_confirmed": 2722,
    "member_classes": {

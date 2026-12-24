@@ -3,46 +3,46 @@
  "channel_id": "UC_upTZ0otpptV5KARBsnIPg",
  "handle": "@komawarikoma",
  "subscribers": 453000,
- "fetched_at": "2026-12-24 06:37",
- "generated_at": "2026-12-24 06:37",
+ "fetched_at": "2026-12-25 06:42",
+ "generated_at": "2026-12-25 06:42",
  "period": {
-  "from": "2026-11-24 06:37",
-  "to": "2026-12-24 06:37",
+  "from": "2026-11-25 06:42",
+  "to": "2026-12-25 06:42",
   "days": 30
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 170,
- "members_confirmed": 60,
+ "unique_chatters": 315,
+ "members_confirmed": 91,
  "member_classes": {
-  "known": 29,
-  "unknown": 31
+  "known": 37,
+  "unknown": 54
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1
+   "members": 4
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 12
+   "members": 22
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 18
+   "members": 22
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 27
+   "members": 40
   }
  ],
  "events": {
@@ -59,21 +59,21 @@
    "tier": "小廻一座",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 29,
+   "confirmed_members": 37,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 31.0,
-   "estimated_members": 60.0,
-   "monthly_net_confirmed": 9043,
-   "monthly_net_estimated": 18709
+   "allocated_unknown": 54.0,
+   "estimated_members": 91.0,
+   "monthly_net_confirmed": 11537,
+   "monthly_net_estimated": 28375
   }
  ],
  "revenue": {
-  "monthly_low": 18709,
-  "monthly_est": 18709,
+  "monthly_low": 28375,
+  "monthly_est": 28375,
   "gift_once": 0,
-  "total_low": 18709,
-  "total_est": 18709,
-  "paying_members": 60,
+  "total_low": 28375,
+  "total_est": 28375,
+  "paying_members": 91,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -89,6 +89,16 @@
    "kind": "プレミア",
    "chatters": 170,
    "member_chatters": 60,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "nG6wfpRVPLg",
+   "start": "2026-12-24 21:02",
+   "title": "おこちゃま戦争／小廻こま × P丸様。（cover）",
+   "kind": "プレミア",
+   "chatters": 198,
+   "member_chatters": 59,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -274,37 +284,37 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 0,
-   "unique_chatters": 170,
-   "members_confirmed": 60,
+   "unique_chatters": 315,
+   "members_confirmed": 91,
    "member_classes": {
-    "known": 29,
-    "unknown": 31
+    "known": 37,
+    "unknown": 54
    },
-   "long_term_members": 27,
+   "long_term_members": 40,
    "badges": [
     {
      "months": 0,
-     "members": 1
+     "members": 4
     },
     {
      "months": 1,
-     "members": 2
+     "members": 3
     },
     {
      "months": 2,
-     "members": 12
+     "members": 22
     },
     {
      "months": 6,
-     "members": 18
+     "members": 22
     },
     {
      "months": 12,
-     "members": 27
+     "members": 40
     }
    ],
    "events": {
@@ -317,16 +327,16 @@
     {
      "tier": "小廻一座",
      "price": 490,
-     "confirmed_members": 29,
-     "estimated_members": 60.0
+     "confirmed_members": 37,
+     "estimated_members": 91.0
     }
    ],
    "revenue": {
-    "monthly_low": 18709,
-    "monthly_est": 18709,
+    "monthly_low": 28375,
+    "monthly_est": 28375,
     "gift_once": 0
    },
-   "avg_member_chatters": 60,
+   "avg_member_chatters": 59.5,
    "partial": true,
    "finalized": false
   }

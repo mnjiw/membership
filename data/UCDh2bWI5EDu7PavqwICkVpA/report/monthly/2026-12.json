@@ -2,17 +2,18 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 0,
- "unique_chatters": 481,
- "members_confirmed": 141,
+ "unique_chatters": 506,
+ "members_confirmed": 147,
  "member_classes": {
-  "unknown": 128,
-  "known": 13
+  "unknown": 132,
+  "known": 14,
+  "gift": 1
  },
- "long_term_members": 133,
+ "long_term_members": 138,
  "badges": [
   {
    "months": 1,
@@ -24,11 +25,11 @@
   },
   {
    "months": 6,
-   "members": 6
+   "members": 7
   },
   {
    "months": 12,
-   "members": 10
+   "members": 11
   },
   {
    "months": 24,
@@ -40,29 +41,29 @@
   },
   {
    "months": 48,
-   "members": 93
+   "members": 97
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 2,
-  "milestones": 3,
-  "gifted_total": 0
+  "milestones": 5,
+  "gifted_total": 1
  },
  "tiers": [
   {
    "tier": "༒ 惑わされし人間よ.....悪魔の宴 ༒",
    "price": 490,
-   "confirmed_members": 13,
-   "estimated_members": 141.0
+   "confirmed_members": 14,
+   "estimated_members": 146.0
   }
  ],
  "revenue": {
-  "monthly_low": 43966,
-  "monthly_est": 43966,
-  "gift_once": 0
+  "monthly_low": 45525,
+  "monthly_est": 45525,
+  "gift_once": 312
  },
- "avg_member_chatters": 70.8,
+ "avg_member_chatters": 73.1,
  "partial": true,
  "finalized": false
 }

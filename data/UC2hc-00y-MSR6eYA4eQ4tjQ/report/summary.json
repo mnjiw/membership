@@ -3,19 +3,19 @@
  "channel_id": "UC2hc-00y-MSR6eYA4eQ4tjQ",
  "handle": "@Rene_Ryugasaki",
  "subscribers": 250000,
- "fetched_at": "2026-12-24 06:29",
- "generated_at": "2026-12-24 06:29",
+ "fetched_at": "2026-12-25 06:33",
+ "generated_at": "2026-12-25 06:33",
  "period": {
-  "from": "2026-11-24 06:29",
-  "to": "2026-12-24 06:29",
+  "from": "2026-11-25 06:33",
+  "to": "2026-12-25 06:33",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 0,
- "unique_chatters": 1307,
- "members_confirmed": 141,
+ "streams_analyzed": 16,
+ "streams_missed": 1,
+ "unique_chatters": 1263,
+ "members_confirmed": 138,
  "member_classes": {
-  "unknown": 124,
+  "unknown": 121,
   "known": 16,
   "gift": 1
  },
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 27
+   "members": 26
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 30
+   "members": 28
   },
   {
    "months": 36,
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 16,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 124.0,
-   "estimated_members": 140.0,
+   "allocated_unknown": 121.0,
+   "estimated_members": 137.0,
    "monthly_net_confirmed": 4989,
-   "monthly_net_estimated": 43655
+   "monthly_net_estimated": 42719
   }
  ],
  "revenue": {
-  "monthly_low": 43655,
-  "monthly_est": 43655,
+  "monthly_low": 42719,
+  "monthly_est": 42719,
   "gift_once": 312,
-  "total_low": 43966,
-  "total_est": 43966,
-  "paying_members": 140,
+  "total_low": 43031,
+  "total_est": 43031,
+  "paying_members": 137,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "bddMbJQ13Ec",
-   "start": "2026-11-24 22:00",
-   "title": "Making my cheating husband confess everything [Ryugasaki Rin / Nanashiink]",
-   "kind": "配信",
-   "chatters": 166,
-   "member_chatters": 50,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "O1Cq7XWFvAU",
    "start": "2026-11-27 23:00",
@@ -264,8 +254,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "PAuBydS1uus",
+   "start": "2026-12-24 20:01",
+   "title": "🔑🍗🎄",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 251,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "PAuBydS1uus",
+   "start": "2026-12-24 20:01",
+   "title": "🔑🍗🎄",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 251,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -468,10 +482,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 13,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 1067,
    "members_confirmed": 123,
    "member_classes": {

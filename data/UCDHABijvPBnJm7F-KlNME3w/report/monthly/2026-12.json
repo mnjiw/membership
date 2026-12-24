@@ -2,75 +2,76 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 4,
  "streams_missed": 1,
- "unique_chatters": 2885,
- "members_confirmed": 989,
+ "unique_chatters": 5748,
+ "members_confirmed": 1393,
  "member_classes": {
-  "known": 410,
-  "unknown": 579
+  "known": 514,
+  "unknown": 859,
+  "gift": 20
  },
- "long_term_members": 724,
+ "long_term_members": 1001,
  "badges": [
   {
    "months": 0,
-   "members": 25
+   "members": 56
   },
   {
    "months": 1,
-   "members": 26
+   "members": 30
   },
   {
    "months": 2,
-   "members": 109
+   "members": 152
   },
   {
    "months": 6,
-   "members": 105
+   "members": 154
   },
   {
    "months": 12,
-   "members": 374
+   "members": 510
   },
   {
    "months": 24,
-   "members": 350
+   "members": 491
   }
  ],
  "events": {
-  "new_members": 9,
-  "rejoins": 4,
-  "milestones": 191,
-  "gifted_total": 0
+  "new_members": 16,
+  "rejoins": 7,
+  "milestones": 244,
+  "gifted_total": 20
  },
  "tiers": [
   {
    "tier": "gregg",
    "price": 390,
-   "confirmed_members": 33,
-   "estimated_members": 79.6
+   "confirmed_members": 52,
+   "estimated_members": 138.9
   },
   {
    "tier": "grem",
    "price": 690,
-   "confirmed_members": 362,
-   "estimated_members": 873.2
+   "confirmed_members": 445,
+   "estimated_members": 1188.7
   },
   {
    "tier": "gigremurins",
    "price": 1990,
-   "confirmed_members": 15,
-   "estimated_members": 36.2
+   "confirmed_members": 17,
+   "estimated_members": 45.4
   }
  ],
  "revenue": {
-  "monthly_low": 329834,
-  "monthly_est": 448997,
-  "gift_once": 0
+  "monthly_low": 443017,
+  "monthly_est": 613921,
+  "gift_once": 4964
  },
- "avg_member_chatters": 522,
+ "avg_member_chatters": 634.8,
  "partial": true,
  "finalized": false
 }

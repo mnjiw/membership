@@ -3,16 +3,16 @@
  "channel_id": "UCW8WKciBixmaqaGqrlTITRQ",
  "handle": "@Izumi_Yunohara",
  "subscribers": 132000,
- "fetched_at": "2026-12-24 06:28",
- "generated_at": "2026-12-24 06:29",
+ "fetched_at": "2026-12-25 06:33",
+ "generated_at": "2026-12-25 06:33",
  "period": {
-  "from": "2026-11-24 06:28",
-  "to": "2026-12-24 06:28",
+  "from": "2026-11-25 06:33",
+  "to": "2026-12-25 06:33",
   "days": 30
  },
- "streams_analyzed": 28,
- "streams_missed": 0,
- "unique_chatters": 369,
+ "streams_analyzed": 29,
+ "streams_missed": 1,
+ "unique_chatters": 374,
  "members_confirmed": 93,
  "member_classes": {
   "known": 3,
@@ -362,9 +362,32 @@
    "member_chatters": 20,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "BL-yr27Mq60",
+   "start": "2026-12-24 19:04",
+   "title": "【#ストグラ】#ストグラSeason2 柚乃いずみの日常～204日目～【柚原いづみ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 33,
+   "member_chatters": 16,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "B4hF0I7RgMU",
+   "start": "2026-12-24 00:00",
+   "title": "【GTA5】#VCRSTORY 6日目～ファーム大好きマン～【柚原いづみ / ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 258,
+   "view_count": 5354
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -545,11 +568,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
-   "streams_analyzed": 22,
-   "streams_missed": 0,
-   "unique_chatters": 342,
+   "streams_analyzed": 23,
+   "streams_missed": 1,
+   "unique_chatters": 347,
    "members_confirmed": 81,
    "member_classes": {
     "unknown": 68,
@@ -598,7 +621,7 @@
     "monthly_est": 22139,
     "gift_once": 3118
    },
-   "avg_member_chatters": 18.1,
+   "avg_member_chatters": 18.0,
    "partial": true,
    "finalized": false
   }

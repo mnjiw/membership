@@ -3,15 +3,15 @@
  "channel_id": "UCKuwxopq9c3cldzSOo4ceSA",
  "handle": "@tsukumo_yagami",
  "subscribers": 46500,
- "fetched_at": "2026-12-24 06:36",
- "generated_at": "2026-12-24 06:36",
+ "fetched_at": "2026-12-25 06:41",
+ "generated_at": "2026-12-25 06:41",
  "period": {
-  "from": "2026-11-24 06:36",
-  "to": "2026-12-24 06:36",
+  "from": "2026-11-25 06:41",
+  "to": "2026-12-25 06:41",
   "days": 30
  },
  "streams_analyzed": 16,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 241,
  "members_confirmed": 79,
  "member_classes": {
@@ -244,7 +244,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "KURNfsndaYs",
+   "start": "2026-12-24 00:00",
+   "title": "【雑談】　生存報告　メリクリ　休んでた間のこと　【八神ツクモ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 69,
+   "view_count": 1529
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -436,10 +449,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-24"
+    "to": "2026-12-25"
    },
    "streams_analyzed": 11,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 211,
    "members_confirmed": 72,
    "member_classes": {
