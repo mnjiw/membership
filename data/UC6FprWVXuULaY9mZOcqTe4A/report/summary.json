@@ -3,42 +3,42 @@
  "channel_id": "UC6FprWVXuULaY9mZOcqTe4A",
  "handle": "@Amu_amane",
  "subscribers": 83300,
- "fetched_at": "2026-12-24 06:36",
- "generated_at": "2026-12-24 06:36",
+ "fetched_at": "2026-12-24 11:42",
+ "generated_at": "2026-12-24 11:43",
  "period": {
-  "from": "2026-11-24 06:36",
-  "to": "2026-12-24 06:36",
+  "from": "2026-11-24 11:42",
+  "to": "2026-12-24 11:42",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 2,
- "unique_chatters": 919,
- "members_confirmed": 238,
+ "streams_analyzed": 26,
+ "streams_missed": 1,
+ "unique_chatters": 937,
+ "members_confirmed": 250,
  "member_classes": {
   "unknown": 90,
-  "known": 111,
-  "gift": 37
+  "known": 113,
+  "gift": 47
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 49
+   "members": 60
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 17
+   "members": 16
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 30
+   "members": 31
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 39
+   "members": 40
   },
   {
    "months": 12,
@@ -52,12 +52,12 @@
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 9,
   "rejoins": 6,
-  "milestones": 61,
-  "gift_purchases": 7,
-  "gifted_total": 37,
-  "gift_redemptions": 37
+  "milestones": 66,
+  "gift_purchases": 9,
+  "gifted_total": 47,
+  "gift_redemptions": 47
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "あむ党",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 111,
+   "confirmed_members": 113,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 90.0,
-   "estimated_members": 201.0,
-   "monthly_net_confirmed": 34612,
-   "monthly_net_estimated": 62675
+   "estimated_members": 203.0,
+   "monthly_net_confirmed": 35235,
+   "monthly_net_estimated": 63299
   }
  ],
  "revenue": {
-  "monthly_low": 62675,
-  "monthly_est": 62675,
-  "gift_once": 11537,
-  "total_low": 74213,
-  "total_est": 74213,
-  "paying_members": 201,
+  "monthly_low": 63299,
+  "monthly_est": 63299,
+  "gift_once": 14655,
+  "total_low": 77955,
+  "total_est": 77955,
+  "paying_members": 203,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -337,6 +337,16 @@
    "member_chatters": 59,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "MJAMkykP5dQ",
+   "start": "2026-12-23 23:47",
+   "title": "ゆっくりしていってね【甘音あむ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 109,
+   "member_chatters": 64,
+   "new_members": 1,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -351,18 +361,6 @@
    "members_level": "",
    "like_count": 46,
    "view_count": null
-  },
-  {
-   "video_id": "MJAMkykP5dQ",
-   "start": "2026-12-23 00:00",
-   "title": "ゆっくりしていってね【甘音あむ / ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 481,
-   "view_count": 12581
   }
  ],
  "members_only_content": [
@@ -570,32 +568,32 @@
     "from": "2026-12-01",
     "to": "2026-12-24"
    },
-   "streams_analyzed": 19,
-   "streams_missed": 2,
-   "unique_chatters": 810,
-   "members_confirmed": 226,
+   "streams_analyzed": 20,
+   "streams_missed": 1,
+   "unique_chatters": 830,
+   "members_confirmed": 238,
    "member_classes": {
-    "known": 105,
+    "known": 107,
     "unknown": 84,
-    "gift": 37
+    "gift": 47
    },
    "long_term_members": 100,
    "badges": [
     {
      "months": 0,
-     "members": 46
+     "members": 57
     },
     {
      "months": 1,
-     "members": 16
+     "members": 15
     },
     {
      "months": 2,
-     "members": 28
+     "members": 29
     },
     {
      "months": 6,
-     "members": 36
+     "members": 37
     },
     {
      "months": 12,
@@ -607,25 +605,25 @@
     }
    ],
    "events": {
-    "new_members": 3,
+    "new_members": 4,
     "rejoins": 5,
-    "milestones": 54,
-    "gifted_total": 37
+    "milestones": 59,
+    "gifted_total": 47
    },
    "tiers": [
     {
      "tier": "あむ党",
      "price": 490,
-     "confirmed_members": 105,
-     "estimated_members": 189.0
+     "confirmed_members": 107,
+     "estimated_members": 191.0
     }
    ],
    "revenue": {
-    "monthly_low": 58934,
-    "monthly_est": 58934,
-    "gift_once": 11537
+    "monthly_low": 59557,
+    "monthly_est": 59557,
+    "gift_once": 14655
    },
-   "avg_member_chatters": 46.4,
+   "avg_member_chatters": 47.2,
    "partial": true,
    "finalized": false
   }

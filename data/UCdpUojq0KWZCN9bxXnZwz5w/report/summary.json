@@ -3,19 +3,19 @@
  "channel_id": "UCdpUojq0KWZCN9bxXnZwz5w",
  "handle": "@ArsAlmal",
  "subscribers": 863000,
- "fetched_at": "2026-12-24 05:22",
- "generated_at": "2026-12-24 05:22",
+ "fetched_at": "2026-12-24 11:35",
+ "generated_at": "2026-12-24 11:35",
  "period": {
-  "from": "2026-11-24 05:22",
-  "to": "2026-12-24 05:22",
+  "from": "2026-11-24 11:35",
+  "to": "2026-12-24 11:35",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 1849,
- "members_confirmed": 325,
+ "streams_analyzed": 20,
+ "streams_missed": 0,
+ "unique_chatters": 1874,
+ "members_confirmed": 331,
  "member_classes": {
-  "unknown": 295,
+  "unknown": 301,
   "known": 30
  },
  "badges": [
@@ -42,12 +42,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 145
+   "members": 149
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 154
+   "members": 156
   }
  ],
  "events": {
@@ -66,10 +66,10 @@
    "net_per_member": 184.5,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 10.0,
-   "allocated_unknown": 29.5,
-   "estimated_members": 32.5,
+   "allocated_unknown": 30.1,
+   "estimated_members": 33.1,
    "monthly_net_confirmed": 554,
-   "monthly_net_estimated": 5998
+   "monthly_net_estimated": 6108
   },
   {
    "tier": "トゲ丸",
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 27,
    "share_of_confirmed_pct": 90.0,
-   "allocated_unknown": 265.5,
-   "estimated_members": 292.5,
+   "allocated_unknown": 270.9,
+   "estimated_members": 297.9,
    "monthly_net_confirmed": 8419,
-   "monthly_net_estimated": 91207
+   "monthly_net_estimated": 92891
   }
  ],
  "revenue": {
-  "monthly_low": 63414,
-  "monthly_est": 97205,
+  "monthly_low": 64521,
+  "monthly_est": 98999,
   "gift_once": 0,
-  "total_low": 63414,
-  "total_est": 97205,
-  "paying_members": 325,
+  "total_low": 64521,
+  "total_est": 98999,
+  "paying_members": 331,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -287,22 +287,19 @@
    "member_chatters": 50,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "ZwU4uZjdZsg",
-   "start": "2026-12-23 00:00",
+   "start": "2026-12-23 20:16",
    "title": "#06【VCR STORY】初心者警察🔰水難の相がでています。お祓いしなきゃ！！【アルス・アルマル/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1112,
-   "view_count": 66918
+   "kind": "配信",
+   "chatters": 222,
+   "member_chatters": 110,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -517,15 +514,15 @@
     "from": "2026-12-01",
     "to": "2026-12-24"
    },
-   "streams_analyzed": 16,
-   "streams_missed": 1,
-   "unique_chatters": 1676,
-   "members_confirmed": 311,
+   "streams_analyzed": 17,
+   "streams_missed": 0,
+   "unique_chatters": 1701,
+   "members_confirmed": 317,
    "member_classes": {
-    "unknown": 284,
+    "unknown": 290,
     "known": 27
    },
-   "long_term_members": 286,
+   "long_term_members": 292,
    "badges": [
     {
      "months": 0,
@@ -545,11 +542,11 @@
     },
     {
      "months": 12,
-     "members": 140
+     "members": 144
     },
     {
      "months": 48,
-     "members": 146
+     "members": 148
     }
    ],
    "events": {
@@ -563,21 +560,21 @@
      "tier": "だちょう",
      "price": 290,
      "confirmed_members": 3,
-     "estimated_members": 34.6
+     "estimated_members": 35.2
     },
     {
      "tier": "トゲ丸",
      "price": 490,
      "confirmed_members": 24,
-     "estimated_members": 276.4
+     "estimated_members": 281.8
     }
    ],
    "revenue": {
-    "monthly_low": 60448,
-    "monthly_est": 92577,
+    "monthly_low": 61555,
+    "monthly_est": 94364,
     "gift_once": 0
    },
-   "avg_member_chatters": 90.4,
+   "avg_member_chatters": 91.5,
    "partial": true,
    "finalized": false
   }
