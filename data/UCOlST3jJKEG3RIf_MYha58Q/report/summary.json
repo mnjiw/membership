@@ -4,7 +4,7 @@
  "handle": "@FAC2RS",
  "subscribers": 188000,
  "fetched_at": "2026-12-24 05:36",
- "generated_at": "2026-12-24 05:37",
+ "generated_at": "2026-12-24 21:28",
  "period": {
   "from": "2026-11-24 05:36",
   "to": "2026-12-24 05:36",
@@ -34,14 +34,34 @@
   "gifted_total": 46,
   "gift_redemptions": 46
  },
- "tiers_configured": false,
+ "tiers_configured": true,
  "tiers": [
   {
    "tier": "ファクファミ団欒",
-   "confirmed_members": 1820
+   "price": 490,
+   "net_per_member": 311.8,
+   "confirmed_members": 1820,
+   "share_of_confirmed_pct": 100.0,
+   "allocated_unknown": 212.0,
+   "estimated_members": 2032.0,
+   "monthly_net_confirmed": 567509,
+   "monthly_net_estimated": 633615
   }
  ],
- "revenue": null,
+ "revenue": {
+  "monthly_low": 633615,
+  "monthly_est": 633615,
+  "gift_once": 14344,
+  "total_low": 647958,
+  "total_est": 647958,
+  "paying_members": 2032,
+  "single_tier": true,
+  "tax_rate": 0.1,
+  "creator_share": 0.7,
+  "overseas": false,
+  "currency": "JPY",
+  "price_source": "メンバー登録画面で確認（2026-12-24）"
+ },
  "streams": [
   {
    "video_id": "ouiIAmLKftA",
@@ -437,15 +457,46 @@
     "milestones": 0,
     "gifted_total": 46
    },
-   "tiers": [],
-   "revenue": null,
+   "tiers": [
+    {
+     "tier": "ファクファミ団欒",
+     "price": 490,
+     "confirmed_members": 1820,
+     "estimated_members": 2032.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 633615,
+    "monthly_est": 633615,
+    "gift_once": 14344
+   },
    "avg_member_chatters": 249.4,
    "partial": true,
    "finalized": false
   }
  ],
  "no_streams": false,
- "membership": false,
- "price_history": [],
- "price_notes": []
+ "membership": true,
+ "price_history": [
+  {
+   "date": "2026-12-24",
+   "tier": "ファクファミ団欒",
+   "price": 490,
+   "before": null
+  }
+ ],
+ "price_notes": [
+  {
+   "date": "2026-11-29",
+   "note": "メンバーシップなし"
+  },
+  {
+   "date": "2026-12-24",
+   "note": "メンバーシップの提供が始まった"
+  },
+  {
+   "date": "2026-12-24",
+   "note": "ファクファミ団欒: （初回） → ¥490（メンバー登録画面で自動確認）"
+  }
+ ]
 }

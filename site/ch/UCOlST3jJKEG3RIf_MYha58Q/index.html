@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>リュールとロビュストのメンバーシップ人数・推定収益 | Vtuberメンバーシップランキング</title>
-<meta name="description" content="リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。">
+<meta name="description" content="リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上、推定収益は1ヶ月64.8万円。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。">
 <link rel="canonical" href="https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Vtuberメンバーシップランキング">
 <meta property="og:title" content="リュールとロビュストのメンバーシップ人数・推定収益 | Vtuberメンバーシップランキング">
-<meta property="og:description" content="リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。">
+<meta property="og:description" content="リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上、推定収益は1ヶ月64.8万円。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。">
 <meta property="og:url" content="https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://membership.nijisanji.workers.dev/#website", "name": "Vtuberメンバーシップランキング", "url": "https://membership.nijisanji.workers.dev/", "inLanguage": "ja"}, {"@type": "WebPage", "@id": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/", "url": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/", "name": "リュールとロビュストのメンバーシップ人数・推定収益 | Vtuberメンバーシップランキング", "description": "リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。", "isPartOf": {"@id": "https://membership.nijisanji.workers.dev/#website"}, "inLanguage": "ja", "dateModified": "2026-12-24"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ランキング", "item": "https://membership.nijisanji.workers.dev/"}, {"@type": "ListItem", "position": 2, "name": "リュールとロビュスト", "item": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://membership.nijisanji.workers.dev/#website", "name": "Vtuberメンバーシップランキング", "url": "https://membership.nijisanji.workers.dev/", "inLanguage": "ja"}, {"@type": "WebPage", "@id": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/", "url": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/", "name": "リュールとロビュストのメンバーシップ人数・推定収益 | Vtuberメンバーシップランキング", "description": "リュールとロビュスト（にじさんじJP）のYouTubeメンバーシップを公開チャットから推定。直近30日に確認できたメンバーは2,078人以上、推定収益は1ヶ月64.8万円。レベル別の人数、月ごとの推移、メンバー限定配信も掲載。", "isPartOf": {"@id": "https://membership.nijisanji.workers.dev/#website"}, "inLanguage": "ja", "dateModified": "2026-12-24"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ランキング", "item": "https://membership.nijisanji.workers.dev/"}, {"@type": "ListItem", "position": 2, "name": "リュールとロビュスト", "item": "https://membership.nijisanji.workers.dev/ch/UCOlST3jJKEG3RIf_MYha58Q/"}]}]}</script>
 <style>
 :root {
   color-scheme: light;
@@ -186,6 +186,33 @@ footer .links { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
   nav.main { margin-left: 0; width: 100%; order: 3; }
   h1 { font-size: 20px; }
   .hide-sm { display: none; }
+
+  /* ランキングの表: 列の幅を決めて、名前と推定収益は折り返す (横スクロールなしで収める) */
+  .rank-table { table-layout: fixed; }
+  .rank-table th, .rank-table td { padding: 9px 6px; white-space: normal; }
+  .rank-table th { word-break: keep-all; }
+  .rank-table th:nth-child(1) { width: 38px; }
+  .rank-table th:nth-child(3) { width: 88px; }
+  .rank-table th:nth-child(4) { width: 92px; }
+  .rank-table td:nth-child(4) { font-size: 13px; word-break: keep-all; }
+  .rank-table td:nth-child(4) .small { font-size: 11px; word-break: normal; }
+  .rank-table .ch-name { max-width: none; overflow-wrap: anywhere; }
+  .rank-table .chip { max-width: 100%; margin-right: 2px; overflow-wrap: anywhere; }
+  .rank-table .inbar { grid-template-columns: auto; gap: 3px; justify-items: end; }
+  .rank-table .inbar b { font-size: 14px; white-space: nowrap; }
+
+  /* そのほかの表: 1行を1つのまとまりにして、項目名と値を2列に並べる (項目名は render() で付ける) */
+  .stack-table, .stack-table tbody { display: block; }
+  .stack-table thead { display: none; }
+  .stack-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .stack-table tr:last-child { border-bottom: 0; }
+  .stack-table td, .stack-table td.num, .stack-table td.wrap-ok { display: block; padding: 0; border: 0; min-width: 0; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+  .stack-table td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 400; color: var(--text-muted); }
+  .stack-table td:first-child { grid-column: 1 / -1; font-weight: 600; }
+  .stack-table td:first-child:has(+ td[data-label="種類"]) { grid-column: auto; align-self: end; }
+  .stack-table td:first-child::before { display: none; }
+  .stack-table td[data-label="タイトル"], .stack-table td[data-label="最多のチャンネル"] { grid-column: 1 / -1; }
+  .stack-table td:empty { display: none; }
 }
 
 .skip { position: absolute; left: -999px; top: 0; }
@@ -211,8 +238,9 @@ main ul.plain { padding-left: 20px; }
 <nav class="crumbs" aria-label="パンくずリスト"><a href="../../">ランキング</a> / <a href="../../?group=にじさんじJP">にじさんじJP</a></nav>
 <h1>リュールとロビュスト のメンバーシップ</h1>
 <p class="lead small">YouTube: <a href="https://www.youtube.com/@FAC2RS" rel="noopener" target="_blank">リュールとロビュスト -Facteur Twins- 【にじさんじ】</a> ・ 直近30日 2026-11-24 〜 2026-12-24（配信・プレミア 29 本） ・ データ取得 2026-12-24 05:36</p>
-<p class="notice">リュールとロビュスト には、YouTube のメンバーシップがありません。</p>
-<p>リュールとロビュスト（にじさんじJP）の直近30日のライブ配信・プレミア公開 29 本のチャットから、少なくとも <strong>2,078 人</strong>のメンバーを確認しました。発言した 16,366 人のうちメンバーは 12.7%、1年以上継続しているメンバーは 0.0% です。</p>
+<p>リュールとロビュスト（にじさんじJP）の直近30日のライブ配信・プレミア公開 29 本のチャットから、少なくとも <strong>2,078 人</strong>のメンバーを確認しました。発言した 16,366 人のうちメンバーは 12.7%、1年以上継続しているメンバーは 0.0% です。チャンネル主の推定収益（YouTube の手数料と消費税を除いた取り分）は、1ヶ月で ¥647,958 と推定されます。</p>
+<h2>メンバーシップの種類と料金</h2>
+<div class="table-wrap"><table><thead><tr><th>レベル</th><th class="num">月額</th><th class="num">確認できた人数</th><th class="num">推定人数</th></tr></thead><tbody><tr><td>ファクファミ団欒</td><td class="num">¥490</td><td class="num">1,820 人</td><td class="num">2032.0 人</td></tr></tbody></table></div>
 <h2>月ごとの確認メンバー数</h2>
 <div class="table-wrap"><table><thead><tr><th>月</th><th>集計した日</th><th class="num">配信</th><th class="num">確認メンバー</th><th class="num">新規加入</th></tr></thead><tbody><tr><td><a href="../../ranking/2026-11/">2026年11月</a></td><td>11-28〜11-30</td><td class="num">6</td><td class="num">0 人</td><td class="num">0</td></tr><tr><td><a href="../../ranking/2026-12/">2026年12月</a></td><td>12-01〜12-24</td><td class="num">23</td><td class="num">2,078 人</td><td class="num">1,833</td></tr></tbody></table></div>
 <h2>メンバー限定コンテンツ</h2><ul class="plain">
@@ -228,7 +256,7 @@ main ul.plain { padding-left: 20px; }
     </div>
     当サイトは非公式のファンメイド集計です。YouTube・各チャンネル・各事務所とは関係ありません。
     数値はすべて公開されているライブチャットからの推定で、実際のメンバー数・収益とは異なります。
-    <span id="built">データ更新: 2026-12-24 11:44</span>
+    <span id="built">データ更新: 2026-12-24 21:28</span>
   </div>
 </footer>
 <div id="tip" role="tooltip"></div>
@@ -486,7 +514,7 @@ main ul.plain { padding-left: 20px; }
       });
       if (!rows.length) tbody.append(h("tr", null, h("td", { colspan: 9, class: "muted" }, "該当するチャンネルがありません")));
       box.replaceChildren(
-        h("div", { class: "table-wrap" }, h("table", null, h("thead", null, thead), tbody)),
+        h("div", { class: "table-wrap" }, h("table", { class: "rank-table" }, h("thead", null, thead), tbody)),
         h("div", { class: "pager" },
           h("button", { disabled: state.page === 0, onclick: () => { state.page--; drawTable(); } }, "← 前"),
           h("span", { class: "muted" }, `${list.length} 件中 ${list.length ? state.page * PAGE + 1 : 0}–${state.page * PAGE + rows.length} 件`),
@@ -768,6 +796,14 @@ main ul.plain { padding-left: 20px; }
   // ---------- 表示 ----------
   // ページの中身はサイト作成時に HTML として書き出してある (検索エンジン・JavaScript なしでも読める)。
   // JavaScript が動く場合は、並べ替え・グラフなどのある版に差し替える。
+  // スマホの幅では表の1行を縦に並べるので、各セルに列の見出しを付けておく (表示は CSS の .stack-table)
+  function labelTables(el) {
+    el.querySelectorAll(".table-wrap table:not(.rank-table)").forEach(t => {
+      const heads = [...t.querySelectorAll("thead th")].map(th => th.textContent);
+      t.classList.add("stack-table");
+      t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => { td.dataset.label = heads[i] || ""; }));
+    });
+  }
   async function render() {
     hideTip();
     let el = null;
@@ -775,7 +811,7 @@ main ul.plain { padding-left: 20px; }
     else if (PAGE_KIND === "detail") el = await renderDetail(PAGE_ARG);
     else if (PAGE_KIND === "groups") el = renderGroups();
     else if (PAGE_KIND === "compare") el = await renderCompare();
-    if (el) $("#app").replaceChildren(el);
+    if (el) { labelTables(el); $("#app").replaceChildren(el); }
   }
   render().catch(e => console.error(e));   // 失敗しても、書き出してある HTML がそのまま残る
 })();

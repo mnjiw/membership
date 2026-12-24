@@ -186,6 +186,33 @@ footer .links { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
   nav.main { margin-left: 0; width: 100%; order: 3; }
   h1 { font-size: 20px; }
   .hide-sm { display: none; }
+
+  /* ランキングの表: 列の幅を決めて、名前と推定収益は折り返す (横スクロールなしで収める) */
+  .rank-table { table-layout: fixed; }
+  .rank-table th, .rank-table td { padding: 9px 6px; white-space: normal; }
+  .rank-table th { word-break: keep-all; }
+  .rank-table th:nth-child(1) { width: 38px; }
+  .rank-table th:nth-child(3) { width: 88px; }
+  .rank-table th:nth-child(4) { width: 92px; }
+  .rank-table td:nth-child(4) { font-size: 13px; word-break: keep-all; }
+  .rank-table td:nth-child(4) .small { font-size: 11px; word-break: normal; }
+  .rank-table .ch-name { max-width: none; overflow-wrap: anywhere; }
+  .rank-table .chip { max-width: 100%; margin-right: 2px; overflow-wrap: anywhere; }
+  .rank-table .inbar { grid-template-columns: auto; gap: 3px; justify-items: end; }
+  .rank-table .inbar b { font-size: 14px; white-space: nowrap; }
+
+  /* そのほかの表: 1行を1つのまとまりにして、項目名と値を2列に並べる (項目名は render() で付ける) */
+  .stack-table, .stack-table tbody { display: block; }
+  .stack-table thead { display: none; }
+  .stack-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .stack-table tr:last-child { border-bottom: 0; }
+  .stack-table td, .stack-table td.num, .stack-table td.wrap-ok { display: block; padding: 0; border: 0; min-width: 0; text-align: left; white-space: normal; overflow-wrap: anywhere; }
+  .stack-table td::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 400; color: var(--text-muted); }
+  .stack-table td:first-child { grid-column: 1 / -1; font-weight: 600; }
+  .stack-table td:first-child:has(+ td[data-label="種類"]) { grid-column: auto; align-self: end; }
+  .stack-table td:first-child::before { display: none; }
+  .stack-table td[data-label="タイトル"], .stack-table td[data-label="最多のチャンネル"] { grid-column: 1 / -1; }
+  .stack-table td:empty { display: none; }
 }
 
 .skip { position: absolute; left: -999px; top: 0; }
@@ -230,7 +257,7 @@ main ul.plain { padding-left: 20px; }
     </div>
     当サイトは非公式のファンメイド集計です。YouTube・各チャンネル・各事務所とは関係ありません。
     数値はすべて公開されているライブチャットからの推定で、実際のメンバー数・収益とは異なります。
-    <span id="built">データ更新: 2026-12-24 11:44</span>
+    <span id="built">データ更新: 2026-12-24 21:28</span>
   </div>
 </footer>
 <div id="tip" role="tooltip"></div>
@@ -488,7 +515,7 @@ main ul.plain { padding-left: 20px; }
       });
       if (!rows.length) tbody.append(h("tr", null, h("td", { colspan: 9, class: "muted" }, "該当するチャンネルがありません")));
       box.replaceChildren(
-        h("div", { class: "table-wrap" }, h("table", null, h("thead", null, thead), tbody)),
+        h("div", { class: "table-wrap" }, h("table", { class: "rank-table" }, h("thead", null, thead), tbody)),
         h("div", { class: "pager" },
           h("button", { disabled: state.page === 0, onclick: () => { state.page--; drawTable(); } }, "← 前"),
           h("span", { class: "muted" }, `${list.length} 件中 ${list.length ? state.page * PAGE + 1 : 0}–${state.page * PAGE + rows.length} 件`),
@@ -770,6 +797,14 @@ main ul.plain { padding-left: 20px; }
   // ---------- 表示 ----------
   // ページの中身はサイト作成時に HTML として書き出してある (検索エンジン・JavaScript なしでも読める)。
   // JavaScript が動く場合は、並べ替え・グラフなどのある版に差し替える。
+  // スマホの幅では表の1行を縦に並べるので、各セルに列の見出しを付けておく (表示は CSS の .stack-table)
+  function labelTables(el) {
+    el.querySelectorAll(".table-wrap table:not(.rank-table)").forEach(t => {
+      const heads = [...t.querySelectorAll("thead th")].map(th => th.textContent);
+      t.classList.add("stack-table");
+      t.querySelectorAll("tbody tr").forEach(tr => [...tr.children].forEach((td, i) => { td.dataset.label = heads[i] || ""; }));
+    });
+  }
   async function render() {
     hideTip();
     let el = null;
@@ -777,7 +812,7 @@ main ul.plain { padding-left: 20px; }
     else if (PAGE_KIND === "detail") el = await renderDetail(PAGE_ARG);
     else if (PAGE_KIND === "groups") el = renderGroups();
     else if (PAGE_KIND === "compare") el = await renderCompare();
-    if (el) $("#app").replaceChildren(el);
+    if (el) { labelTables(el); $("#app").replaceChildren(el); }
   }
   render().catch(e => console.error(e));   // 失敗しても、書き出してある HTML がそのまま残る
 })();
