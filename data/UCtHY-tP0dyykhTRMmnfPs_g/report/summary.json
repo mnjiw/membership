@@ -3,27 +3,27 @@
  "channel_id": "UCtHY-tP0dyykhTRMmnfPs_g",
  "handle": "@UmiseYotsuha",
  "subscribers": 273000,
- "fetched_at": "2026-12-25 05:34",
- "generated_at": "2026-12-25 05:35",
+ "fetched_at": "2026-12-26 05:30",
+ "generated_at": "2026-12-26 05:30",
  "period": {
-  "from": "2026-11-25 05:34",
-  "to": "2026-12-25 05:34",
+  "from": "2026-11-26 05:30",
+  "to": "2026-12-26 05:30",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 1643,
- "members_confirmed": 199,
+ "streams_analyzed": 14,
+ "streams_missed": 2,
+ "unique_chatters": 1594,
+ "members_confirmed": 198,
  "member_classes": {
   "unknown": 165,
-  "known": 24,
+  "known": 23,
   "gift": 10
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 19
+   "members": 18
   },
   {
    "months": 1,
@@ -57,7 +57,7 @@
   }
  ],
  "events": {
-  "new_members": 3,
+  "new_members": 2,
   "rejoins": 0,
   "milestones": 4,
   "gift_purchases": 1,
@@ -70,32 +70,32 @@
    "tier": "コアツメイト",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 19,
-   "share_of_confirmed_pct": 79.2,
-   "allocated_unknown": 130.6,
-   "estimated_members": 149.6,
-   "monthly_net_confirmed": 5925,
-   "monthly_net_estimated": 46656
+   "confirmed_members": 18,
+   "share_of_confirmed_pct": 78.3,
+   "allocated_unknown": 129.1,
+   "estimated_members": 147.1,
+   "monthly_net_confirmed": 5613,
+   "monthly_net_estimated": 45878
   },
   {
    "tier": "ほごしゃ会",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 5,
-   "share_of_confirmed_pct": 20.8,
-   "allocated_unknown": 34.4,
-   "estimated_members": 39.4,
+   "share_of_confirmed_pct": 21.7,
+   "allocated_unknown": 35.9,
+   "estimated_members": 40.9,
    "monthly_net_confirmed": 3786,
-   "monthly_net_estimated": 29818
+   "monthly_net_estimated": 30949
   }
  ],
  "revenue": {
-  "monthly_low": 61161,
-  "monthly_est": 76473,
+  "monthly_low": 60849,
+  "monthly_est": 76827,
   "gift_once": 3118,
-  "total_low": 64279,
-  "total_est": 79592,
-  "paying_members": 189,
+  "total_low": 63967,
+  "total_est": 79946,
+  "paying_members": 188,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -104,16 +104,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "r_R5ufV8T_c",
-   "start": "2026-11-25 15:02",
-   "title": "【昼雑談】ミスドアローラディグダの真実に迫る【海妹四葉/にじさんじ】",
-   "kind": "配信",
-   "chatters": 144,
-   "member_chatters": 34,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "2sWQpTSJbtY",
    "start": "2026-11-26 20:01",
@@ -267,6 +257,18 @@
    "members_level": "コアツメイト",
    "like_count": 70,
    "view_count": null
+  },
+  {
+   "video_id": "K-J7Z0fn0JM",
+   "start": "2026-12-25 21:01",
+   "title": "【メン限】シュトーレンﾁﾋﾞﾁﾋﾞちゃんねる【海妹四葉/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "コアツメイト",
+   "like_count": 60,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -278,6 +280,16 @@
    "status": "members_only",
    "members_level": "コアツメイト",
    "like_count": 70,
+   "view_count": null
+  },
+  {
+   "video_id": "K-J7Z0fn0JM",
+   "start": "2026-12-25 21:01",
+   "title": "【メン限】シュトーレンﾁﾋﾞﾁﾋﾞちゃんねる【海妹四葉/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "コアツメイト",
+   "like_count": 60,
    "view_count": null
   }
  ],
@@ -438,10 +450,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 11,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1494,
    "members_confirmed": 183,
    "member_classes": {

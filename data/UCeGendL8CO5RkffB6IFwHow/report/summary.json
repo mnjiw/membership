@@ -3,20 +3,20 @@
  "channel_id": "UCeGendL8CO5RkffB6IFwHow",
  "handle": "@Seffyna",
  "subscribers": 239000,
- "fetched_at": "2026-12-25 11:33",
- "generated_at": "2026-12-25 11:33",
+ "fetched_at": "2026-12-26 05:31",
+ "generated_at": "2026-12-26 05:32",
  "period": {
-  "from": "2026-11-25 11:33",
-  "to": "2026-12-25 11:33",
+  "from": "2026-11-26 05:31",
+  "to": "2026-12-26 05:31",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 3,
- "unique_chatters": 492,
- "members_confirmed": 83,
+ "unique_chatters": 482,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 63,
-  "known": 14,
+  "known": 15,
+  "unknown": 64,
   "gift": 6
  },
  "badges": [
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 10
+   "members": 11
   },
   {
    "months": 24,
@@ -53,12 +53,12 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 16
+   "members": 15
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 22
+   "members": 24
   }
  ],
  "events": {
@@ -75,21 +75,21 @@
    "tier": "セフィナイトの温室",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 14,
+   "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 63.0,
-   "estimated_members": 77.0,
-   "monthly_net_confirmed": 4365,
-   "monthly_net_estimated": 24010
+   "allocated_unknown": 64.0,
+   "estimated_members": 79.0,
+   "monthly_net_confirmed": 4677,
+   "monthly_net_estimated": 24634
   }
  ],
  "revenue": {
-  "monthly_low": 24010,
-  "monthly_est": 24010,
+  "monthly_low": 24634,
+  "monthly_est": 24634,
   "gift_once": 1871,
-  "total_low": 25881,
-  "total_est": 25881,
-  "paying_members": 77,
+  "total_low": 26505,
+  "total_est": 26505,
+  "paying_members": 79,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "WwjrJ_TUzP4",
-   "start": "2026-11-25 14:02",
-   "title": "【雑談】日本行ってきました！ただいま！【にじさんじ | セフィナ】",
-   "kind": "配信",
-   "chatters": 78,
-   "member_chatters": 19,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "ClfzmOWFu9c",
    "start": "2026-11-27 19:01",
@@ -257,6 +247,16 @@
    "member_chatters": 13,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "BTTxCs9JekA",
+   "start": "2026-12-25 13:58",
+   "title": "【お絵描き】メリクリのお絵描き配信🎄✨【にじさんじ | セフィナ】",
+   "kind": "配信",
+   "chatters": 55,
+   "member_chatters": 19,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -281,8 +281,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 1020,
-   "view_count": 10188
+   "like_count": 1253,
+   "view_count": 14082
   },
   {
    "video_id": "WgqnIV9trfc",
@@ -536,18 +536,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 2,
-   "unique_chatters": 410,
-   "members_confirmed": 80,
+   "unique_chatters": 429,
+   "members_confirmed": 83,
    "member_classes": {
-    "unknown": 61,
-    "known": 13,
+    "unknown": 63,
+    "known": 14,
     "gift": 6
    },
-   "long_term_members": 60,
+   "long_term_members": 63,
    "badges": [
     {
      "months": 0,
@@ -567,7 +567,7 @@
     },
     {
      "months": 12,
-     "members": 10
+     "members": 11
     },
     {
      "months": 24,
@@ -579,29 +579,29 @@
     },
     {
      "months": 48,
-     "members": 22
+     "members": 24
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 1,
-    "milestones": 5,
+    "milestones": 6,
     "gifted_total": 6
    },
    "tiers": [
     {
      "tier": "セフィナイトの温室",
      "price": 490,
-     "confirmed_members": 13,
-     "estimated_members": 74.0
+     "confirmed_members": 14,
+     "estimated_members": 77.0
     }
    ],
    "revenue": {
-    "monthly_low": 23075,
-    "monthly_est": 23075,
+    "monthly_low": 24010,
+    "monthly_est": 24010,
     "gift_once": 1871
    },
-   "avg_member_chatters": 21.6,
+   "avg_member_chatters": 21.5,
    "partial": true,
    "finalized": false
   }

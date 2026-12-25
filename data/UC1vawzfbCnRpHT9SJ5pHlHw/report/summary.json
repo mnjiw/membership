@@ -3,66 +3,66 @@
  "channel_id": "UC1vawzfbCnRpHT9SJ5pHlHw",
  "handle": "@AkagiWen",
  "subscribers": 368000,
- "fetched_at": "2026-12-25 11:33",
- "generated_at": "2026-12-25 11:33",
+ "fetched_at": "2026-12-26 05:32",
+ "generated_at": "2026-12-26 05:34",
  "period": {
-  "from": "2026-11-25 11:33",
-  "to": "2026-12-25 11:33",
+  "from": "2026-11-26 05:32",
+  "to": "2026-12-26 05:32",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 26,
  "streams_missed": 2,
- "unique_chatters": 5629,
- "members_confirmed": 2969,
+ "unique_chatters": 7077,
+ "members_confirmed": 3065,
  "member_classes": {
-  "unknown": 1948,
-  "known": 764,
-  "gift": 257
+  "unknown": 2004,
+  "known": 774,
+  "gift": 287
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 394
+   "members": 437
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 84
+   "members": 87
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 253
+   "members": 262
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 416
+   "members": 422
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1068
+   "members": 1083
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 596
+   "members": 612
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 158
+   "members": 162
   }
  ],
  "events": {
-  "new_members": 77,
-  "rejoins": 26,
-  "milestones": 476,
-  "gift_purchases": 30,
-  "gifted_total": 257,
-  "gift_redemptions": 257
+  "new_members": 82,
+  "rejoins": 27,
+  "milestones": 483,
+  "gift_purchases": 37,
+  "gifted_total": 302,
+  "gift_redemptions": 287
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "うちら永遠のダイエッター",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 764,
+   "confirmed_members": 774,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1948.0,
-   "estimated_members": 2712.0,
-   "monthly_net_confirmed": 238229,
-   "monthly_net_estimated": 845651
+   "allocated_unknown": 2004.0,
+   "estimated_members": 2778.0,
+   "monthly_net_confirmed": 241347,
+   "monthly_net_estimated": 866231
   }
  ],
  "revenue": {
-  "monthly_low": 845651,
-  "monthly_est": 845651,
-  "gift_once": 80137,
-  "total_low": 925788,
-  "total_est": 925788,
-  "paying_members": 2712,
+  "monthly_low": 866231,
+  "monthly_est": 866231,
+  "gift_once": 94169,
+  "total_low": 960400,
+  "total_est": 960400,
+  "paying_members": 2778,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -332,6 +332,26 @@
    "member_chatters": 380,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "wsb4Ryc7Xn8",
+   "start": "2026-12-25 19:32",
+   "title": "【歌ってみた】好きすぎて滅！ / 赤城ウェン、宇佐美リト、星導ショウ、叢雲カゲツ【バイト組 / にじさんじ】",
+   "kind": "プレミア",
+   "chatters": 999,
+   "member_chatters": 259,
+   "new_members": 0,
+   "gifted_total": 5
+  },
+  {
+   "video_id": "OjyFdRlNU60",
+   "start": "2026-12-25 20:08",
+   "title": "【オフコラボ】プレゼント交換！クリスマスパーティー！with 宇佐美リト、星導ショウ、叢雲カゲツ、赤城ウェン【バイト組/にじさんじ】",
+   "kind": "配信",
+   "chatters": 2029,
+   "member_chatters": 651,
+   "new_members": 5,
+   "gifted_total": 40
   }
  ],
  "missed_streams": [
@@ -344,20 +364,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "うちら永遠のダイエッター",
-   "like_count": 872,
+   "like_count": 873,
    "view_count": null
   },
   {
    "video_id": "6Xq7L-t-18M",
    "start": "2026-12-21 00:00",
    "title": "【R.E.P.O.】レベル６ or ７から！ここからムズいぞ！with 北見遊征【赤城ウェン/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
+   "kind": "live",
+   "status": "no_chat",
+   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
    "members_only": false,
    "members_level": "",
-   "like_count": 1805,
-   "view_count": 58934
+   "like_count": 1827,
+   "view_count": 59950
   }
  ],
  "members_only_content": [
@@ -368,7 +388,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "うちら永遠のダイエッター",
-   "like_count": 872,
+   "like_count": 873,
    "view_count": null
   }
  ],
@@ -587,68 +607,68 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 21,
+   "streams_analyzed": 23,
    "streams_missed": 1,
-   "unique_chatters": 5401,
-   "members_confirmed": 2910,
+   "unique_chatters": 6862,
+   "members_confirmed": 3010,
    "member_classes": {
-    "known": 751,
-    "unknown": 1917,
-    "gift": 242
+    "known": 763,
+    "unknown": 1975,
+    "gift": 272
    },
-   "long_term_members": 1796,
+   "long_term_members": 1833,
    "badges": [
     {
      "months": 0,
-     "members": 377
+     "members": 421
     },
     {
      "months": 1,
-     "members": 81
+     "members": 85
     },
     {
      "months": 2,
-     "members": 248
+     "members": 257
     },
     {
      "months": 6,
-     "members": 408
+     "members": 414
     },
     {
      "months": 12,
-     "members": 1057
+     "members": 1074
     },
     {
      "months": 24,
-     "members": 583
+     "members": 599
     },
     {
      "months": 36,
-     "members": 156
+     "members": 160
     }
    ],
    "events": {
-    "new_members": 70,
-    "rejoins": 25,
-    "milestones": 432,
-    "gifted_total": 242
+    "new_members": 75,
+    "rejoins": 26,
+    "milestones": 439,
+    "gifted_total": 287
    },
    "tiers": [
     {
      "tier": "うちら永遠のダイエッター",
      "price": 490,
-     "confirmed_members": 751,
-     "estimated_members": 2668.0
+     "confirmed_members": 763,
+     "estimated_members": 2738.0
     }
    ],
    "revenue": {
-    "monthly_low": 831931,
-    "monthly_est": 831931,
-    "gift_once": 75460
+    "monthly_low": 853758,
+    "monthly_est": 853758,
+    "gift_once": 89492
    },
-   "avg_member_chatters": 674.5,
+   "avg_member_chatters": 655.4,
    "partial": true,
    "finalized": false
   }

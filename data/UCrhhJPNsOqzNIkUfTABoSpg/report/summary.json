@@ -3,15 +3,15 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-25 11:33",
- "generated_at": "2026-12-25 11:33",
+ "fetched_at": "2026-12-26 05:31",
+ "generated_at": "2026-12-26 05:32",
  "period": {
-  "from": "2026-11-25 11:33",
-  "to": "2026-12-25 11:33",
+  "from": "2026-11-26 05:31",
+  "to": "2026-12-26 05:31",
   "days": 30
  },
  "streams_analyzed": 24,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 262,
  "members_confirmed": 123,
  "member_classes": {
@@ -329,7 +329,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "6j_hOXxlVrA",
+   "start": "2026-12-25 00:00",
+   "title": "【VCR STORY - Day9】クリスマス  【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 240,
+   "view_count": 12729
+  },
+  {
+   "video_id": "wgE3CtwSXTE",
+   "start": "2026-12-25 00:00",
+   "title": "ハユンが寝ている間にこっそり食べるチキンパーティー 【はゆがみん/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 173,
+   "view_count": 3861
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -530,10 +555,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 22,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 254,
    "members_confirmed": 122,
    "member_classes": {

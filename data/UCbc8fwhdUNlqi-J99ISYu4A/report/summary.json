@@ -3,20 +3,20 @@
  "channel_id": "UCbc8fwhdUNlqi-J99ISYu4A",
  "handle": "@BelmondBanderas",
  "subscribers": 494000,
- "fetched_at": "2026-12-25 05:25",
- "generated_at": "2026-12-25 05:25",
+ "fetched_at": "2026-12-26 05:23",
+ "generated_at": "2026-12-26 05:23",
  "period": {
-  "from": "2026-11-25 05:25",
-  "to": "2026-12-25 05:25",
+  "from": "2026-11-26 05:23",
+  "to": "2026-12-26 05:23",
   "days": 30
  },
- "streams_analyzed": 30,
+ "streams_analyzed": 31,
  "streams_missed": 3,
- "unique_chatters": 2154,
- "members_confirmed": 230,
+ "unique_chatters": 2169,
+ "members_confirmed": 235,
  "member_classes": {
-  "known": 52,
-  "unknown": 178
+  "known": 54,
+  "unknown": 181
  },
  "badges": [
   {
@@ -27,32 +27,32 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 9
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 15
+   "members": 16
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 25
+   "members": 26
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 39
+   "members": 40
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 134
+   "members": 137
   }
  ],
  "events": {
   "new_members": 4,
-  "rejoins": 2,
+  "rejoins": 3,
   "milestones": 9,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -65,33 +65,33 @@
    "price": 140,
    "net_per_member": 89.1,
    "confirmed_members": 9,
-   "share_of_confirmed_pct": 17.3,
-   "allocated_unknown": 30.8,
-   "estimated_members": 39.8,
+   "share_of_confirmed_pct": 16.7,
+   "allocated_unknown": 30.2,
+   "estimated_members": 39.2,
    "monthly_net_confirmed": 802,
-   "monthly_net_estimated": 3547
+   "monthly_net_estimated": 3489
   },
   {
    "tier": "常連さんプラン",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 22,
-   "share_of_confirmed_pct": 42.3,
-   "allocated_unknown": 75.3,
-   "estimated_members": 97.3,
-   "monthly_net_confirmed": 6860,
-   "monthly_net_estimated": 30342
+   "confirmed_members": 24,
+   "share_of_confirmed_pct": 44.4,
+   "allocated_unknown": 80.4,
+   "estimated_members": 104.4,
+   "monthly_net_confirmed": 7484,
+   "monthly_net_estimated": 32568
   },
   {
    "tier": "お得意さんプラン",
    "price": 990,
    "net_per_member": 630.0,
    "confirmed_members": 20,
-   "share_of_confirmed_pct": 38.5,
-   "allocated_unknown": 68.5,
-   "estimated_members": 88.5,
+   "share_of_confirmed_pct": 37.0,
+   "allocated_unknown": 67.0,
+   "estimated_members": 87.0,
    "monthly_net_confirmed": 12600,
-   "monthly_net_estimated": 55731
+   "monthly_net_estimated": 54833
   },
   {
    "tier": "VIPプラン",
@@ -102,16 +102,16 @@
    "allocated_unknown": 3.4,
    "estimated_members": 4.4,
    "monthly_net_confirmed": 2221,
-   "monthly_net_estimated": 9823
+   "monthly_net_estimated": 9665
   }
  ],
  "revenue": {
-  "monthly_low": 38341,
-  "monthly_est": 99443,
+  "monthly_low": 39232,
+  "monthly_est": 100555,
   "gift_once": 0,
-  "total_low": 38341,
-  "total_est": 99443,
-  "paying_members": 230,
+  "total_low": 39232,
+  "total_est": 100555,
+  "paying_members": 235,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -419,21 +419,19 @@
    "member_chatters": 47,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "eTUsRZai7y8",
+   "start": "2026-12-26 00:00",
+   "title": "【宇宙恐竜-ゼットン-に恋して Winter Episode】ゼットンくん・・・！今日はトキメキいっぱいの夜にしてね♡【にじさんじ/ベルモンド・バンデラス】",
+   "kind": "配信",
+   "chatters": 103,
+   "member_chatters": 62,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "wjI6wFrpooI",
-   "start": "2026-11-25 22:00",
-   "title": "【お得意さんプラン向けメン限同時視聴】「近畿地方のある場所について」をみんなで観よう【にじさんじ/ベルモンド・バンデラス】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "お得意さんプラン",
-   "like_count": 28,
-   "view_count": null
-  },
   {
    "video_id": "k0iILvO5npY",
    "start": "2026-12-01 00:04",
@@ -455,22 +453,24 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "常連さんプラン",
-   "like_count": 70,
+   "like_count": 71,
+   "view_count": null
+  },
+  {
+   "video_id": "d-Lvt41x3Ts",
+   "start": "2026-12-25 19:02",
+   "title": "【お得意さんプラン向けメン限同時視聴】「ジングル・オール・ザ・ウェイ」をみんなで観よう【にじさんじ/ベルモンド・バンデラス】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "お得意さんプラン",
+   "like_count": 30,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "wjI6wFrpooI",
-   "start": "2026-11-25 22:00",
-   "title": "【お得意さんプラン向けメン限同時視聴】「近畿地方のある場所について」をみんなで観よう【にじさんじ/ベルモンド・バンデラス】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "お得意さんプラン",
-   "like_count": 28,
-   "view_count": null
-  },
-  {
    "video_id": "k0iILvO5npY",
    "start": "2026-12-01 00:04",
    "title": "【メン限PowerWash Simulator 2】#4 11月末のお掃除【にじさんじ/ベルモンド・バンデラス】",
@@ -487,7 +487,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "常連さんプラン",
-   "like_count": 70,
+   "like_count": 71,
+   "view_count": null
+  },
+  {
+   "video_id": "d-Lvt41x3Ts",
+   "start": "2026-12-25 19:02",
+   "title": "【お得意さんプラン向けメン限同時視聴】「ジングル・オール・ザ・ウェイ」をみんなで観よう【にじさんじ/ベルモンド・バンデラス】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "お得意さんプラン",
+   "like_count": 30,
    "view_count": null
   }
  ],
@@ -748,17 +758,17 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 26,
-   "streams_missed": 2,
-   "unique_chatters": 1797,
-   "members_confirmed": 203,
+   "streams_analyzed": 27,
+   "streams_missed": 3,
+   "unique_chatters": 1813,
+   "members_confirmed": 208,
    "member_classes": {
-    "unknown": 155,
-    "known": 48
+    "unknown": 158,
+    "known": 50
    },
-   "long_term_members": 154,
+   "long_term_members": 158,
    "badges": [
     {
      "months": 0,
@@ -766,28 +776,28 @@
     },
     {
      "months": 1,
-     "members": 10
+     "members": 9
     },
     {
      "months": 2,
-     "members": 15
+     "members": 16
     },
     {
      "months": 6,
-     "members": 20
+     "members": 21
     },
     {
      "months": 12,
-     "members": 35
+     "members": 36
     },
     {
      "months": 24,
-     "members": 119
+     "members": 122
     }
    ],
    "events": {
     "new_members": 3,
-    "rejoins": 2,
+    "rejoins": 3,
     "milestones": 8,
     "gifted_total": 0
    },
@@ -796,19 +806,19 @@
      "tier": "ノンアルプラン",
      "price": 140,
      "confirmed_members": 8,
-     "estimated_members": 33.8
+     "estimated_members": 33.3
     },
     {
      "tier": "常連さんプラン",
      "price": 490,
-     "confirmed_members": 19,
-     "estimated_members": 80.4
+     "confirmed_members": 21,
+     "estimated_members": 87.4
     },
     {
      "tier": "お得意さんプラン",
      "price": 990,
      "confirmed_members": 20,
-     "estimated_members": 84.6
+     "estimated_members": 83.2
     },
     {
      "tier": "VIPプラン",
@@ -818,8 +828,8 @@
     }
    ],
    "revenue": {
-    "monthly_low": 35267,
-    "monthly_est": 90750,
+    "monthly_low": 36158,
+    "monthly_est": 91860,
     "gift_once": 0
    },
    "avg_member_chatters": 63.9,

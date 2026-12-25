@@ -3,52 +3,52 @@
  "channel_id": "UCTIE7LM5X15NVugV7Krp9Hw",
  "handle": "@YumeoiKakeru",
  "subscribers": 390000,
- "fetched_at": "2026-12-25 05:25",
- "generated_at": "2026-12-25 05:25",
+ "fetched_at": "2026-12-26 05:23",
+ "generated_at": "2026-12-26 05:24",
  "period": {
-  "from": "2026-11-25 05:25",
-  "to": "2026-12-25 05:25",
+  "from": "2026-11-26 05:23",
+  "to": "2026-12-26 05:23",
   "days": 30
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 0,
- "unique_chatters": 163,
- "members_confirmed": 83,
+ "unique_chatters": 599,
+ "members_confirmed": 270,
  "member_classes": {
-  "unknown": 62,
-  "known": 21
+  "unknown": 225,
+  "known": 45
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2
+   "members": 3
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1
+   "members": 3
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 6
+   "members": 17
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 11
+   "members": 29
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 63
+   "members": 218
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 0,
+  "milestones": 1,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -59,21 +59,21 @@
    "tier": "追っ翔メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 21,
+   "confirmed_members": 45,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 62.0,
-   "estimated_members": 83.0,
-   "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 25881
+   "allocated_unknown": 225.0,
+   "estimated_members": 270.0,
+   "monthly_net_confirmed": 14032,
+   "monthly_net_estimated": 84191
   }
  ],
  "revenue": {
-  "monthly_low": 25881,
-  "monthly_est": 25881,
+  "monthly_low": 84191,
+  "monthly_est": 84191,
   "gift_once": 0,
-  "total_low": 25881,
-  "total_est": 25881,
-  "paying_members": 83,
+  "total_low": 84191,
+  "total_est": 84191,
+  "paying_members": 270,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -89,6 +89,16 @@
    "kind": "配信",
    "chatters": 163,
    "member_chatters": 83,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "yR09V23y9o8",
+   "start": "2026-12-25 20:01",
+   "title": "聖夜に女と飲むなら命くらい懸けろ | PUKEY GODDESS SHOT TRICK【にじさんじ/夢追翔】",
+   "kind": "配信",
+   "chatters": 526,
+   "member_chatters": 257,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -279,6 +289,66 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-12-08 05:22"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-26"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 526,
+   "members_confirmed": 257,
+   "member_classes": {
+    "unknown": 214,
+    "known": 43
+   },
+   "long_term_members": 210,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 14
+    },
+    {
+     "months": 6,
+     "members": 28
+    },
+    {
+     "months": 12,
+     "members": 210
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "追っ翔メンバーシップ",
+     "price": 490,
+     "confirmed_members": 43,
+     "estimated_members": 257.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 80137,
+    "monthly_est": 80137,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 257,
+   "partial": true,
+   "finalized": false
   }
  ],
  "no_streams": false,

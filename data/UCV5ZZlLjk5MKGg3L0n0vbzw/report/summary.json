@@ -3,15 +3,15 @@
  "channel_id": "UCV5ZZlLjk5MKGg3L0n0vbzw",
  "handle": "@TakamiyaRion",
  "subscribers": 562000,
- "fetched_at": "2026-12-25 05:24",
- "generated_at": "2026-12-25 05:24",
+ "fetched_at": "2026-12-26 05:22",
+ "generated_at": "2026-12-26 05:22",
  "period": {
-  "from": "2026-11-25 05:24",
-  "to": "2026-12-25 05:24",
+  "from": "2026-11-26 05:22",
+  "to": "2026-12-26 05:22",
   "days": 30
  },
  "streams_analyzed": 25,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 4146,
  "members_confirmed": 349,
  "member_classes": {
@@ -381,8 +381,32 @@
    "gifted_total": 30
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "VUwSGQrOaeo",
+   "start": "2026-12-25 21:09",
+   "title": "【ASMR/黒3Dio 】💓あまあまASMR 💓※終了後メン限　睡眠導入┊吐息┊イチャイチャ 【にじさんじ/鷹宮リオン】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "帝華学生",
+   "like_count": 2836,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "VUwSGQrOaeo",
+   "start": "2026-12-25 21:09",
+   "title": "【ASMR/黒3Dio 】💓あまあまASMR 💓※終了後メン限　睡眠導入┊吐息┊イチャイチャ 【にじさんじ/鷹宮リオン】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "帝華学生",
+   "like_count": 2836,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -670,10 +694,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 20,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2974,
    "members_confirmed": 286,
    "member_classes": {
