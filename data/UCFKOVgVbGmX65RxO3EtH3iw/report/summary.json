@@ -3,76 +3,76 @@
  "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
  "handle": "@YukihanaLamy",
  "subscribers": 1380000,
- "fetched_at": "2026-12-25 06:23",
- "generated_at": "2026-12-25 06:23",
+ "fetched_at": "2026-12-26 06:21",
+ "generated_at": "2026-12-26 06:25",
  "period": {
-  "from": "2026-11-25 06:23",
-  "to": "2026-12-25 06:23",
+  "from": "2026-11-26 06:21",
+  "to": "2026-12-26 06:21",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 2,
- "unique_chatters": 13762,
- "members_confirmed": 4131,
+ "unique_chatters": 14399,
+ "members_confirmed": 4300,
  "member_classes": {
-  "known": 2032,
-  "unknown": 2004,
-  "gift": 95
+  "unknown": 2102,
+  "known": 2091,
+  "gift": 107
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 330
+   "members": 342
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 168
+   "members": 192
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 337
+   "members": 343
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 399
+   "members": 404
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 738
+   "members": 756
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 465
+   "members": 491
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 390
+   "members": 401
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 491
+   "members": 519
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 813
+   "members": 852
   }
  ],
  "events": {
-  "new_members": 33,
-  "rejoins": 26,
-  "milestones": 550,
-  "gift_purchases": 14,
-  "gifted_total": 100,
-  "gift_redemptions": 95
+  "new_members": 37,
+  "rejoins": 31,
+  "milestones": 582,
+  "gift_purchases": 17,
+  "gifted_total": 112,
+  "gift_redemptions": 107
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "もちもちだいふく",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 2032,
+   "confirmed_members": 2091,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2004.0,
-   "estimated_members": 4036.0,
-   "monthly_net_confirmed": 633615,
-   "monthly_net_estimated": 1258498
+   "allocated_unknown": 2102.0,
+   "estimated_members": 4193.0,
+   "monthly_net_confirmed": 652012,
+   "monthly_net_estimated": 1307454
   }
  ],
  "revenue": {
-  "monthly_low": 1258498,
-  "monthly_est": 1258498,
-  "gift_once": 31182,
-  "total_low": 1289680,
-  "total_est": 1289680,
-  "paying_members": 4036,
+  "monthly_low": 1307454,
+  "monthly_est": 1307454,
+  "gift_once": 34924,
+  "total_low": 1342377,
+  "total_est": 1342377,
+  "paying_members": 4193,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "QnzErTpvWuM",
-   "start": "2026-11-25 22:00",
-   "title": "【同時視聴】『テリファー 終わらない惨劇』見る！！！【​雪花ラミィ /ホロライブ】",
-   "kind": "配信",
-   "chatters": 867,
-   "member_chatters": 645,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "WFJ0CrD6B7I",
    "start": "2026-11-26 18:00",
@@ -262,6 +252,16 @@
    "member_chatters": 802,
    "new_members": 2,
    "gifted_total": 1
+  },
+  {
+   "video_id": "XD8VETbFn6g",
+   "start": "2026-12-25 19:00",
+   "title": "【晩酌】クリスマス晩酌❤ラミィと一緒に過ごそう！【​雪花ラミィ /ホロライブ】",
+   "kind": "配信",
+   "chatters": 2994,
+   "member_chatters": 1737,
+   "new_members": 4,
+   "gifted_total": 12
   }
  ],
  "missed_streams": [
@@ -286,7 +286,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2052,
+   "like_count": 2119,
    "view_count": null
   }
  ],
@@ -308,7 +308,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2052,
+   "like_count": 2119,
    "view_count": null
   }
  ],
@@ -551,76 +551,76 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 2,
-   "unique_chatters": 8789,
-   "members_confirmed": 2888,
+   "unique_chatters": 9813,
+   "members_confirmed": 3218,
    "member_classes": {
-    "known": 1583,
-    "unknown": 1272,
-    "gift": 33
+    "known": 1707,
+    "unknown": 1466,
+    "gift": 45
    },
-   "long_term_members": 2094,
+   "long_term_members": 2321,
    "badges": [
     {
      "months": 0,
-     "members": 136
+     "members": 159
     },
     {
      "months": 1,
-     "members": 137
+     "members": 164
     },
     {
      "months": 2,
-     "members": 229
+     "members": 254
     },
     {
      "months": 6,
-     "members": 292
+     "members": 320
     },
     {
      "months": 12,
-     "members": 520
+     "members": 570
     },
     {
      "months": 24,
-     "members": 345
+     "members": 384
     },
     {
      "months": 36,
-     "members": 276
+     "members": 300
     },
     {
      "months": 48,
-     "members": 354
+     "members": 404
     },
     {
      "months": 60,
-     "members": 599
+     "members": 663
     }
    ],
    "events": {
-    "new_members": 17,
-    "rejoins": 12,
-    "milestones": 73,
-    "gifted_total": 33
+    "new_members": 21,
+    "rejoins": 17,
+    "milestones": 105,
+    "gifted_total": 45
    },
    "tiers": [
     {
      "tier": "もちもちだいふく",
      "price": 490,
-     "confirmed_members": 1583,
-     "estimated_members": 2855.0
+     "confirmed_members": 1707,
+     "estimated_members": 3173.0
     }
    ],
    "revenue": {
-    "monthly_low": 890241,
-    "monthly_est": 890241,
-    "gift_once": 10290
+    "monthly_low": 989399,
+    "monthly_est": 989399,
+    "gift_once": 14032
    },
-   "avg_member_chatters": 919.6,
+   "avg_member_chatters": 987.8,
    "partial": true,
    "finalized": false
   }

@@ -2,18 +2,23 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-25"
+  "to": "2026-12-26"
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 7,
  "streams_missed": 0,
- "unique_chatters": 146,
- "members_confirmed": 77,
+ "unique_chatters": 153,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 68,
-  "known": 9
+  "unknown": 71,
+  "known": 9,
+  "gift": 5
  },
- "long_term_members": 73,
+ "long_term_members": 76,
  "badges": [
+  {
+   "months": 0,
+   "members": 5
+  },
   {
    "months": 1,
    "members": 1
@@ -24,7 +29,7 @@
   },
   {
    "months": 12,
-   "members": 5
+   "members": 7
   },
   {
    "months": 24,
@@ -40,33 +45,33 @@
   },
   {
    "months": 60,
-   "members": 17
+   "members": 16
   },
   {
    "months": 72,
-   "members": 22
+   "members": 24
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 1,
   "milestones": 1,
-  "gifted_total": 0
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "🐔KFC🍗",
    "price": 490,
    "confirmed_members": 9,
-   "estimated_members": 77.0
+   "estimated_members": 80.0
   }
  ],
  "revenue": {
-  "monthly_low": 24010,
-  "monthly_est": 24010,
-  "gift_once": 0
+  "monthly_low": 24945,
+  "monthly_est": 24945,
+  "gift_once": 1559
  },
- "avg_member_chatters": 27.8,
+ "avg_member_chatters": 29.7,
  "partial": true,
  "finalized": false
 }

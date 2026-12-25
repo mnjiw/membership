@@ -3,27 +3,27 @@
  "channel_id": "UCmiYJycZXBGc4s_zjIRUHhQ",
  "handle": "@urame0711",
  "subscribers": 290000,
- "fetched_at": "2026-12-25 06:37",
- "generated_at": "2026-12-25 06:37",
+ "fetched_at": "2026-12-26 06:35",
+ "generated_at": "2026-12-26 06:36",
  "period": {
-  "from": "2026-11-25 06:37",
-  "to": "2026-12-25 06:37",
+  "from": "2026-11-26 06:35",
+  "to": "2026-12-26 06:35",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 2,
- "unique_chatters": 1955,
- "members_confirmed": 664,
+ "unique_chatters": 1945,
+ "members_confirmed": 660,
  "member_classes": {
-  "unknown": 376,
-  "known": 114,
+  "known": 113,
+  "unknown": 373,
   "gift": 174
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 194
+   "members": 193
   },
   {
    "months": 1,
@@ -48,11 +48,11 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 241
+   "members": 238
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 9,
   "rejoins": 9,
   "milestones": 36,
   "gift_purchases": 37,
@@ -65,21 +65,21 @@
    "tier": "うらめのつまみ会",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 114,
+   "confirmed_members": 113,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 376.0,
-   "estimated_members": 490.0,
-   "monthly_net_confirmed": 35547,
-   "monthly_net_estimated": 152791
+   "allocated_unknown": 373.0,
+   "estimated_members": 486.0,
+   "monthly_net_confirmed": 35235,
+   "monthly_net_estimated": 151544
   }
  ],
  "revenue": {
-  "monthly_low": 152791,
-  "monthly_est": 152791,
+  "monthly_low": 151544,
+  "monthly_est": 151544,
   "gift_once": 54256,
-  "total_low": 207047,
-  "total_est": 207047,
-  "paying_members": 490,
+  "total_low": 205800,
+  "total_est": 205800,
+  "paying_members": 486,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "57perPq5Ze8",
-   "start": "2026-11-25 21:03",
-   "title": "[#DrinkingChat] Lots of things have happened since the live show, but for now I'm just hungover [...",
-   "kind": "配信",
-   "chatters": 229,
-   "member_chatters": 179,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "n1PrQW39zOE",
    "start": "2026-11-26 20:00",
@@ -347,6 +337,16 @@
    "member_chatters": 101,
    "new_members": 0,
    "gifted_total": 10
+  },
+  {
+   "video_id": "vSKbXH4-LVc",
+   "start": "2026-12-25 20:24",
+   "title": "【 #VCRSTORY 】１１日目🚓✨練り練り覚えられていい感じ【#春雨麗女  #あおぎり高校】",
+   "kind": "配信",
+   "chatters": 134,
+   "member_chatters": 96,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -589,18 +589,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 20,
+   "streams_analyzed": 21,
    "streams_missed": 1,
-   "unique_chatters": 1683,
-   "members_confirmed": 559,
+   "unique_chatters": 1688,
+   "members_confirmed": 561,
    "member_classes": {
-    "unknown": 349,
+    "unknown": 351,
     "known": 109,
     "gift": 101
    },
-   "long_term_members": 333,
+   "long_term_members": 335,
    "badges": [
     {
      "months": 0,
@@ -620,7 +620,7 @@
     },
     {
      "months": 12,
-     "members": 110
+     "members": 112
     },
     {
      "months": 24,
@@ -638,15 +638,15 @@
      "tier": "うらめのつまみ会",
      "price": 490,
      "confirmed_members": 109,
-     "estimated_members": 458.0
+     "estimated_members": 460.0
     }
    ],
    "revenue": {
-    "monthly_low": 142813,
-    "monthly_est": 142813,
+    "monthly_low": 143436,
+    "monthly_est": 143436,
     "gift_once": 31494
    },
-   "avg_member_chatters": 149.8,
+   "avg_member_chatters": 147.3,
    "partial": true,
    "finalized": false
   }

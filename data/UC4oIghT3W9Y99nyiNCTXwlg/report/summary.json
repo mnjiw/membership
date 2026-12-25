@@ -3,51 +3,51 @@
  "channel_id": "UC4oIghT3W9Y99nyiNCTXwlg",
  "handle": "@Azri_0822",
  "subscribers": 14900,
- "fetched_at": "2026-12-25 06:34",
- "generated_at": "2026-12-25 06:34",
+ "fetched_at": "2026-12-26 06:31",
+ "generated_at": "2026-12-26 06:32",
  "period": {
-  "from": "2026-11-25 06:34",
-  "to": "2026-12-25 06:34",
+  "from": "2026-11-26 06:31",
+  "to": "2026-12-26 06:31",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 479,
- "members_confirmed": 175,
+ "unique_chatters": 477,
+ "members_confirmed": 207,
  "member_classes": {
   "unknown": 153,
   "known": 13,
-  "gift": 9
+  "gift": 41
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 14
+   "members": 45
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 17
+   "members": 16
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 120
+   "members": 84
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 24
+   "members": 62
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 0,
-  "milestones": 3,
-  "gift_purchases": 6,
-  "gifted_total": 10,
-  "gift_redemptions": 9
+  "milestones": 4,
+  "gift_purchases": 12,
+  "gifted_total": 42,
+  "gift_redemptions": 41
  },
  "tiers_configured": true,
  "tiers": [
@@ -66,9 +66,9 @@
  "revenue": {
   "monthly_low": 51762,
   "monthly_est": 51762,
-  "gift_once": 3118,
-  "total_low": 54880,
-  "total_est": 54880,
+  "gift_once": 13096,
+  "total_low": 64858,
+  "total_est": 64858,
   "paying_members": 166,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "av2xvDnKpz8",
-   "start": "2026-11-25 19:58",
-   "title": "#5 #eldenring DLC 影の木燃やしたところからやる!!!!【ななしいんく/アズリ】",
-   "kind": "配信",
-   "chatters": 103,
-   "member_chatters": 58,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "C8fPqJLWGVs",
    "start": "2026-11-26 21:58",
@@ -267,6 +257,16 @@
    "member_chatters": 31,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "ZzM_XqcpCy0",
+   "start": "2026-12-25 21:58",
+   "title": "🎄聖なる夜の天使ざつだん👼【ななしいんく/アズリ】",
+   "kind": "配信",
+   "chatters": 101,
+   "member_chatters": 107,
+   "new_members": 0,
+   "gifted_total": 32
   }
  ],
  "missed_streams": [
@@ -451,22 +451,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 0,
-   "unique_chatters": 433,
-   "members_confirmed": 163,
+   "unique_chatters": 442,
+   "members_confirmed": 197,
    "member_classes": {
-    "unknown": 141,
+    "unknown": 143,
     "known": 13,
-    "gift": 9
+    "gift": 41
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 12
+     "members": 43
     },
     {
      "months": 1,
@@ -474,33 +474,33 @@
     },
     {
      "months": 2,
-     "members": 114
+     "members": 79
     },
     {
      "months": 6,
-     "members": 24
+     "members": 62
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
-    "milestones": 3,
-    "gifted_total": 10
+    "milestones": 4,
+    "gifted_total": 42
    },
    "tiers": [
     {
      "tier": "あずりのえでん",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 154.0
+     "estimated_members": 156.0
     }
    ],
    "revenue": {
-    "monthly_low": 48020,
-    "monthly_est": 48020,
-    "gift_once": 3118
+    "monthly_low": 48644,
+    "monthly_est": 48644,
+    "gift_once": 13096
    },
-   "avg_member_chatters": 56.5,
+   "avg_member_chatters": 59.7,
    "partial": true,
    "finalized": false
   }

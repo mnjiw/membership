@@ -3,22 +3,27 @@
  "channel_id": "UC4Xuz67FNRr69ILv2b7ZRBA",
  "handle": "@eito_aogiri8",
  "subscribers": 50400,
- "fetched_at": "2026-12-25 11:39",
- "generated_at": "2026-12-25 11:39",
+ "fetched_at": "2026-12-26 06:39",
+ "generated_at": "2026-12-26 06:39",
  "period": {
-  "from": "2026-11-25 11:39",
-  "to": "2026-12-25 11:39",
+  "from": "2026-11-26 06:39",
+  "to": "2026-12-26 06:39",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 210,
- "members_confirmed": 63,
+ "streams_analyzed": 21,
+ "streams_missed": 0,
+ "unique_chatters": 234,
+ "members_confirmed": 72,
  "member_classes": {
-  "unknown": 55,
-  "known": 8
+  "unknown": 59,
+  "known": 13
  },
  "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 1
+  },
   {
    "months": 1,
    "label": "1ヶ月",
@@ -27,12 +32,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 1
+   "members": 3
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 8
+   "members": 9
   },
   {
    "months": 12,
@@ -42,13 +47,13 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 32
+   "members": 37
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 2,
-  "milestones": 3,
+  "milestones": 5,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -59,21 +64,21 @@
    "tier": "8ジェント",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 8,
+   "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 55.0,
-   "estimated_members": 63.0,
-   "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 19645
+   "allocated_unknown": 59.0,
+   "estimated_members": 72.0,
+   "monthly_net_confirmed": 4054,
+   "monthly_net_estimated": 22451
   }
  ],
  "revenue": {
-  "monthly_low": 19645,
-  "monthly_est": 19645,
+  "monthly_low": 22451,
+  "monthly_est": 22451,
   "gift_once": 0,
-  "total_low": 19645,
-  "total_est": 19645,
-  "paying_members": 63,
+  "total_low": 22451,
+  "total_est": 22451,
+  "paying_members": 72,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -271,22 +276,29 @@
    "member_chatters": 24,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "bG95PzwL6NE",
-   "start": "2026-12-24 00:00",
-   "title": "【雑談】クリスマスイブに寝すぎた男の深夜雑談",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 80,
-   "view_count": 1510
+   "start": "2026-12-25 01:36",
+   "title": "[Chat] Late-night chat with a guy who slept through Christmas Eve",
+   "kind": "配信",
+   "chatters": 39,
+   "member_chatters": 29,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "KMYBg2O7YeA",
+   "start": "2026-12-25 23:03",
+   "title": "【PUKEY GODDESS SHOT TRICK】メリーノミマクリマス",
+   "kind": "配信",
+   "chatters": 44,
+   "member_chatters": 26,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -469,29 +481,33 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 15,
-   "streams_missed": 1,
-   "unique_chatters": 188,
-   "members_confirmed": 57,
+   "streams_analyzed": 17,
+   "streams_missed": 0,
+   "unique_chatters": 215,
+   "members_confirmed": 68,
    "member_classes": {
-    "unknown": 50,
-    "known": 7
+    "unknown": 56,
+    "known": 12
    },
-   "long_term_members": 48,
+   "long_term_members": 55,
    "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
     {
      "months": 1,
      "members": 1
     },
     {
      "months": 2,
-     "members": 1
+     "members": 3
     },
     {
      "months": 6,
-     "members": 7
+     "members": 8
     },
     {
      "months": 12,
@@ -499,29 +515,29 @@
     },
     {
      "months": 24,
-     "members": 27
+     "members": 34
     }
    ],
    "events": {
-    "new_members": 0,
+    "new_members": 1,
     "rejoins": 2,
-    "milestones": 3,
+    "milestones": 5,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "8ジェント",
      "price": 490,
-     "confirmed_members": 7,
-     "estimated_members": 57.0
+     "confirmed_members": 12,
+     "estimated_members": 68.0
     }
    ],
    "revenue": {
-    "monthly_low": 17774,
-    "monthly_est": 17774,
+    "monthly_low": 21204,
+    "monthly_est": 21204,
     "gift_once": 0
    },
-   "avg_member_chatters": 16.5,
+   "avg_member_chatters": 17.8,
    "partial": true,
    "finalized": false
   }

@@ -3,15 +3,15 @@
  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
  "handle": "@OmaruPolka",
  "subscribers": 1380000,
- "fetched_at": "2026-12-25 06:24",
- "generated_at": "2026-12-25 06:27",
+ "fetched_at": "2026-12-26 06:21",
+ "generated_at": "2026-12-26 06:21",
  "period": {
-  "from": "2026-11-25 06:24",
-  "to": "2026-12-25 06:24",
+  "from": "2026-11-26 06:21",
+  "to": "2026-12-26 06:21",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 7800,
  "members_confirmed": 1947,
  "member_classes": {
@@ -299,8 +299,32 @@
    "gifted_total": 35
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "MqNBpyWU06A",
+   "start": "2026-12-25 22:02",
+   "title": "【MemberOnly】KU100使用✨️今月もお疲れ様🛌💤ASMRでここだけの話【尾丸ポルカ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1143,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "MqNBpyWU06A",
+   "start": "2026-12-25 22:02",
+   "title": "【MemberOnly】KU100使用✨️今月もお疲れ様🛌💤ASMRでここだけの話【尾丸ポルカ/ホロライブ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1143,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -552,10 +576,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 17,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 7328,
    "members_confirmed": 1768,
    "member_classes": {

@@ -3,27 +3,27 @@
  "channel_id": "UCW8WKciBixmaqaGqrlTITRQ",
  "handle": "@Izumi_Yunohara",
  "subscribers": 132000,
- "fetched_at": "2026-12-25 11:37",
- "generated_at": "2026-12-25 11:37",
+ "fetched_at": "2026-12-26 06:31",
+ "generated_at": "2026-12-26 06:31",
  "period": {
-  "from": "2026-11-25 11:37",
-  "to": "2026-12-25 11:37",
+  "from": "2026-11-26 06:31",
+  "to": "2026-12-26 06:31",
   "days": 30
  },
- "streams_analyzed": 31,
- "streams_missed": 0,
- "unique_chatters": 400,
- "members_confirmed": 96,
+ "streams_analyzed": 30,
+ "streams_missed": 1,
+ "unique_chatters": 395,
+ "members_confirmed": 86,
  "member_classes": {
-  "known": 3,
   "unknown": 73,
-  "gift": 20
+  "known": 3,
+  "gift": 10
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 20
+   "members": 10
   },
   {
    "months": 2,
@@ -50,9 +50,9 @@
   "new_members": 0,
   "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 2,
-  "gifted_total": 20,
-  "gift_redemptions": 20
+  "gift_purchases": 1,
+  "gifted_total": 10,
+  "gift_redemptions": 10
  },
  "tiers_configured": true,
  "tiers": [
@@ -71,9 +71,9 @@
  "revenue": {
   "monthly_low": 23698,
   "monthly_est": 23698,
-  "gift_once": 6236,
-  "total_low": 29935,
-  "total_est": 29935,
+  "gift_once": 3118,
+  "total_low": 26816,
+  "total_est": 26816,
   "paying_members": 76,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "vkzDOWjmRjQ",
-   "start": "2026-11-25 19:01",
-   "title": "【#ストグラ】#ストグラSeason2 柚乃いずみの日常～193日目～【柚原いづみ / ななしいんく】",
-   "kind": "配信",
-   "chatters": 53,
-   "member_chatters": 30,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "dOu2slcJP3M",
    "start": "2026-11-26 17:06",
@@ -394,7 +384,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "376IA3uFKkI",
+   "start": "2026-12-25 00:00",
+   "title": "【GTA5】#VCRSTORY 7日目～メリクリおもてなし～【柚原いづみ / ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 336,
+   "view_count": 10372
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -575,10 +578,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 25,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 375,
    "members_confirmed": 85,
    "member_classes": {

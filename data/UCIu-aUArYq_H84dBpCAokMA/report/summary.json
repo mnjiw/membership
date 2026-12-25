@@ -3,19 +3,19 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 426000,
- "fetched_at": "2026-12-25 11:39",
- "generated_at": "2026-12-25 11:39",
+ "fetched_at": "2026-12-26 06:38",
+ "generated_at": "2026-12-26 06:39",
  "period": {
-  "from": "2026-11-25 11:39",
-  "to": "2026-12-25 11:39",
+  "from": "2026-11-26 06:38",
+  "to": "2026-12-26 06:38",
   "days": 30
  },
- "streams_analyzed": 31,
+ "streams_analyzed": 30,
  "streams_missed": 3,
- "unique_chatters": 3698,
- "members_confirmed": 404,
+ "unique_chatters": 3641,
+ "members_confirmed": 399,
  "member_classes": {
-  "unknown": 381,
+  "unknown": 376,
   "known": 8,
   "gift": 15
  },
@@ -48,12 +48,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 54
+   "members": 52
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 258
+   "members": 255
   }
  ],
  "events": {
@@ -72,19 +72,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 381.0,
-   "estimated_members": 389.0,
+   "allocated_unknown": 376.0,
+   "estimated_members": 384.0,
    "monthly_net_confirmed": 2495,
-   "monthly_net_estimated": 121297
+   "monthly_net_estimated": 119738
   }
  ],
  "revenue": {
-  "monthly_low": 121297,
-  "monthly_est": 121297,
+  "monthly_low": 119738,
+  "monthly_est": 119738,
   "gift_once": 4677,
-  "total_low": 125975,
-  "total_est": 125975,
-  "paying_members": 389,
+  "total_low": 124415,
+  "total_est": 124415,
+  "paying_members": 384,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,26 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "SlPVFimrbVU",
-   "start": "2026-11-25 16:04",
-   "title": "【#雀魂】プロ級雀士、優勝します。 #下剋上リーグ極 #ミラクル大金星【白雪レイド まざー 蛇足 土屋李央様 試合中のみ５分遅延】",
-   "kind": "配信",
-   "chatters": 324,
-   "member_chatters": 76,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "pGgFOk95Abc",
-   "start": "2026-11-25 22:00",
-   "title": "【#雀魂】で、新たな麻雀が始まるってわけ。 ー２連逆連対強制終了ー【王座の間 ５分遅延】",
-   "kind": "配信",
-   "chatters": 176,
-   "member_chatters": 49,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "AGFFoFQMrNw",
    "start": "2026-11-26 17:09",
@@ -402,6 +382,16 @@
    "member_chatters": 77,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "dIvyuJalcew",
+   "start": "2026-12-25 14:05",
+   "title": "【#雀魂】魂天ランクマッチ実装 今日くらいは【天上の戦 ５分遅延】",
+   "kind": "配信",
+   "chatters": 210,
+   "member_chatters": 39,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -418,18 +408,6 @@
    "view_count": null
   },
   {
-   "video_id": "qSPuM-MX2JQ",
-   "start": "2026-12-22 00:00",
-   "title": "【APEX】夜絆ニウ考案の当て字により冷奴にされてしまう冷ー奴【白雪レイド/ハセシン/夜絆ニウ/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 586,
-   "view_count": 70821
-  },
-  {
    "video_id": "vuYwCmmzv00",
    "start": "2026-12-24 22:36",
    "title": "めんげん：聖なるメン",
@@ -438,8 +416,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 76,
+   "like_count": 85,
    "view_count": null
+  },
+  {
+   "video_id": "Ee9UJgJWW64",
+   "start": "2026-12-25 00:00",
+   "title": "【雀魂】魂天のみの新レート戦、天上の戦に挑むレイード【白雪レイド/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 284,
+   "view_count": 41749
   }
  ],
  "members_only_content": [
@@ -460,7 +450,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 76,
+   "like_count": 85,
    "view_count": null
   }
  ],
@@ -666,11 +656,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 24,
+   "streams_analyzed": 25,
    "streams_missed": 3,
-   "unique_chatters": 2444,
+   "unique_chatters": 2499,
    "members_confirmed": 366,
    "member_classes": {
     "unknown": 343,
@@ -727,7 +717,7 @@
     "monthly_est": 109448,
     "gift_once": 4677
    },
-   "avg_member_chatters": 68.0,
+   "avg_member_chatters": 66.9,
    "partial": true,
    "finalized": false
   }

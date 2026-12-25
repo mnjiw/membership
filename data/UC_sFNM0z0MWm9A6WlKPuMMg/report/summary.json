@@ -3,66 +3,66 @@
  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
  "handle": "@NerissaRavencroft",
  "subscribers": 1040000,
- "fetched_at": "2026-12-25 11:36",
- "generated_at": "2026-12-25 11:36",
+ "fetched_at": "2026-12-26 06:30",
+ "generated_at": "2026-12-26 06:31",
  "period": {
-  "from": "2026-11-25 11:36",
-  "to": "2026-12-25 11:36",
+  "from": "2026-11-26 06:30",
+  "to": "2026-12-26 06:30",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 2,
- "unique_chatters": 7731,
- "members_confirmed": 1688,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 9092,
+ "members_confirmed": 2028,
  "member_classes": {
-  "unknown": 857,
-  "known": 633,
-  "gift": 198
+  "unknown": 884,
+  "known": 827,
+  "gift": 317
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 274
+   "members": 396
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 59
+   "members": 67
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 123
+   "members": 147
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 149
+   "members": 166
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 293
+   "members": 344
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 270
+   "members": 305
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 520
+   "members": 603
   }
  ],
  "events": {
-  "new_members": 22,
-  "rejoins": 15,
-  "milestones": 300,
-  "gift_purchases": 34,
-  "gifted_total": 239,
-  "gift_redemptions": 198
+  "new_members": 27,
+  "rejoins": 23,
+  "milestones": 566,
+  "gift_purchases": 46,
+  "gifted_total": 368,
+  "gift_redemptions": 317
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,43 +70,43 @@
    "tier": "Jailbirds+",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 599,
-   "share_of_confirmed_pct": 94.6,
-   "allocated_unknown": 811.0,
-   "estimated_members": 1410.0,
-   "monthly_net_confirmed": 263015,
-   "monthly_net_estimated": 619104
+   "confirmed_members": 786,
+   "share_of_confirmed_pct": 95.0,
+   "allocated_unknown": 840.2,
+   "estimated_members": 1626.2,
+   "monthly_net_confirmed": 345125,
+   "monthly_net_estimated": 714038
   },
   {
    "tier": "Jailbirds Ultra",
    "price": 1290,
    "net_per_member": 820.9,
-   "confirmed_members": 24,
-   "share_of_confirmed_pct": 3.8,
-   "allocated_unknown": 32.5,
-   "estimated_members": 56.5,
-   "monthly_net_confirmed": 19702,
-   "monthly_net_estimated": 46376
+   "confirmed_members": 30,
+   "share_of_confirmed_pct": 3.6,
+   "allocated_unknown": 32.1,
+   "estimated_members": 62.1,
+   "monthly_net_confirmed": 24627,
+   "monthly_net_estimated": 50952
   },
   {
    "tier": "Jailbirds Ultra+",
    "price": 3490,
    "net_per_member": 2220.9,
-   "confirmed_members": 10,
-   "share_of_confirmed_pct": 1.6,
-   "allocated_unknown": 13.5,
-   "estimated_members": 23.5,
-   "monthly_net_confirmed": 22209,
-   "monthly_net_estimated": 52277
+   "confirmed_members": 11,
+   "share_of_confirmed_pct": 1.3,
+   "allocated_unknown": 11.8,
+   "estimated_members": 22.8,
+   "monthly_net_confirmed": 24430,
+   "monthly_net_estimated": 50544
   }
  ],
  "revenue": {
-  "monthly_low": 681227,
-  "monthly_est": 717757,
-  "gift_once": 104943,
-  "total_low": 786170,
-  "total_est": 822700,
-  "paying_members": 1490,
+  "monthly_low": 782339,
+  "monthly_est": 815534,
+  "gift_once": 161585,
+  "total_low": 943925,
+  "total_est": 977119,
+  "paying_members": 1711,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -254,6 +254,16 @@
    "member_chatters": 642,
    "new_members": 2,
    "gifted_total": 75
+  },
+  {
+   "video_id": "ZpuLvqePwng",
+   "start": "2026-12-25 09:55",
+   "title": "SantaRissa making a list of 1.05 million Jailbirds, were you naughty or nice this year?*",
+   "kind": "配信",
+   "chatters": 2635,
+   "member_chatters": 904,
+   "new_members": 5,
+   "gifted_total": 129
   }
  ],
  "missed_streams": [
@@ -266,20 +276,8 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "Jailbirds+",
-   "like_count": 629,
+   "like_count": 632,
    "view_count": null
-  },
-  {
-   "video_id": "ZpuLvqePwng",
-   "start": "2026-12-25 00:00",
-   "title": "SantaRissa making a list of 1.05 million Jailbirds, were you naughty or nice this year?*",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 6885,
-   "view_count": 17490
   }
  ],
  "members_only_content": [
@@ -290,7 +288,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "Jailbirds+",
-   "like_count": 629,
+   "like_count": 632,
    "view_count": null
   }
  ],
@@ -522,80 +520,80 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 11,
-   "streams_missed": 2,
-   "unique_chatters": 6780,
-   "members_confirmed": 1525,
+   "streams_analyzed": 12,
+   "streams_missed": 1,
+   "unique_chatters": 8233,
+   "members_confirmed": 1893,
    "member_classes": {
-    "known": 585,
-    "unknown": 743,
-    "gift": 197
+    "known": 792,
+    "unknown": 785,
+    "gift": 316
    },
-   "long_term_members": 963,
+   "long_term_members": 1156,
    "badges": [
     {
      "months": 0,
-     "members": 261
+     "members": 384
     },
     {
      "months": 1,
-     "members": 50
+     "members": 59
     },
     {
      "months": 2,
-     "members": 113
+     "members": 137
     },
     {
      "months": 6,
-     "members": 138
+     "members": 157
     },
     {
      "months": 12,
-     "members": 253
+     "members": 310
     },
     {
      "months": 24,
-     "members": 242
+     "members": 278
     },
     {
      "months": 36,
-     "members": 468
+     "members": 568
     }
    ],
    "events": {
-    "new_members": 21,
-    "rejoins": 13,
-    "milestones": 268,
-    "gifted_total": 233
+    "new_members": 26,
+    "rejoins": 21,
+    "milestones": 534,
+    "gifted_total": 362
    },
    "tiers": [
     {
      "tier": "Jailbirds+",
      "price": 690,
-     "confirmed_members": 553,
-     "estimated_members": 1255.4
+     "confirmed_members": 752,
+     "estimated_members": 1497.4
     },
     {
      "tier": "Jailbirds Ultra",
      "price": 1290,
-     "confirmed_members": 23,
-     "estimated_members": 52.2
+     "confirmed_members": 30,
+     "estimated_members": 59.7
     },
     {
      "tier": "Jailbirds Ultra+",
      "price": 3490,
-     "confirmed_members": 9,
-     "estimated_members": 20.4
+     "confirmed_members": 10,
+     "estimated_members": 19.9
     }
    ],
    "revenue": {
-    "monthly_low": 607931,
-    "monthly_est": 639452,
-    "gift_once": 102308
+    "monthly_low": 721719,
+    "monthly_est": 750733,
+    "gift_once": 158951
    },
-   "avg_member_chatters": 393.7,
+   "avg_member_chatters": 436.2,
    "partial": true,
    "finalized": false
   }

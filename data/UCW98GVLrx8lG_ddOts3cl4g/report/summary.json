@@ -3,27 +3,27 @@
  "channel_id": "UCW98GVLrx8lG_ddOts3cl4g",
  "handle": "@Amaui",
  "subscribers": 56300,
- "fetched_at": "2026-12-25 06:33",
- "generated_at": "2026-12-25 06:34",
+ "fetched_at": "2026-12-26 06:31",
+ "generated_at": "2026-12-26 06:32",
  "period": {
-  "from": "2026-11-25 06:33",
-  "to": "2026-12-25 06:33",
+  "from": "2026-11-26 06:31",
+  "to": "2026-12-26 06:31",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 1005,
- "members_confirmed": 148,
+ "unique_chatters": 1026,
+ "members_confirmed": 198,
  "member_classes": {
   "unknown": 127,
   "known": 7,
-  "gift": 14
+  "gift": 64
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 12
+   "members": 62
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 25
+   "members": 24
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 25
+   "members": 26
   },
   {
    "months": 24,
@@ -60,9 +60,9 @@
   "new_members": 3,
   "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 6,
-  "gifted_total": 14,
-  "gift_redemptions": 14
+  "gift_purchases": 7,
+  "gifted_total": 64,
+  "gift_redemptions": 64
  },
  "tiers_configured": true,
  "tiers": [
@@ -81,9 +81,9 @@
  "revenue": {
   "monthly_low": 41784,
   "monthly_est": 41784,
-  "gift_once": 4365,
-  "total_low": 46149,
-  "total_est": 46149,
+  "gift_once": 19956,
+  "total_low": 61740,
+  "total_est": 61740,
   "paying_members": 134,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MD9cq2bPK5Y",
-   "start": "2026-11-25 19:02",
-   "title": "☾ ໋ [Clip] The mischievous boy Amanoha plans a major heist but loses everything and goes insane #...",
-   "kind": "プレミア",
-   "chatters": 23,
-   "member_chatters": 17,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "869gpgPqfXs",
    "start": "2026-11-30 00:00",
@@ -322,6 +312,16 @@
    "member_chatters": 35,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "cCe6cQNel4o",
+   "start": "2026-12-25 18:01",
+   "title": "☾ ໋〖 無慈悲 〗クリスマスなので気に入らないやつは殺します .ᐟ.ᐟ🎄#UntilDawn 惨劇の山荘〖 天羽衣┊ななしいんく 〗",
+   "kind": "配信",
+   "chatters": 152,
+   "member_chatters": 103,
+   "new_members": 0,
+   "gifted_total": 50
   }
  ],
  "missed_streams": [
@@ -554,22 +554,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 20,
+   "streams_analyzed": 21,
    "streams_missed": 1,
-   "unique_chatters": 931,
-   "members_confirmed": 138,
+   "unique_chatters": 956,
+   "members_confirmed": 190,
    "member_classes": {
-    "unknown": 117,
+    "unknown": 119,
     "known": 7,
-    "gift": 14
+    "gift": 64
    },
-   "long_term_members": 91,
+   "long_term_members": 94,
    "badges": [
     {
      "months": 0,
-     "members": 12
+     "members": 62
     },
     {
      "months": 1,
@@ -581,11 +581,11 @@
     },
     {
      "months": 6,
-     "members": 23
+     "members": 22
     },
     {
      "months": 12,
-     "members": 25
+     "members": 26
     },
     {
      "months": 24,
@@ -593,29 +593,29 @@
     },
     {
      "months": 36,
-     "members": 51
+     "members": 53
     }
    ],
    "events": {
     "new_members": 3,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 14
+    "gifted_total": 64
    },
    "tiers": [
     {
      "tier": "あまういぷらいむ",
      "price": 490,
      "confirmed_members": 7,
-     "estimated_members": 124.0
+     "estimated_members": 126.0
     }
    ],
    "revenue": {
-    "monthly_low": 38665,
-    "monthly_est": 38665,
-    "gift_once": 4365
+    "monthly_low": 39289,
+    "monthly_est": 39289,
+    "gift_once": 19956
    },
-   "avg_member_chatters": 42.5,
+   "avg_member_chatters": 45.4,
    "partial": true,
    "finalized": false
   }

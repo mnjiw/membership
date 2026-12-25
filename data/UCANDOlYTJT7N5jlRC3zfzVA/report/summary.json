@@ -3,16 +3,16 @@
  "channel_id": "UCANDOlYTJT7N5jlRC3zfzVA",
  "handle": "@YukokuRoberu",
  "subscribers": 389000,
- "fetched_at": "2026-12-25 06:46",
- "generated_at": "2026-12-25 06:47",
+ "fetched_at": "2026-12-26 06:45",
+ "generated_at": "2026-12-26 06:46",
  "period": {
-  "from": "2026-11-25 06:46",
-  "to": "2026-12-25 06:46",
+  "from": "2026-11-26 06:45",
+  "to": "2026-12-26 06:45",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 0,
- "unique_chatters": 6158,
+ "unique_chatters": 6147,
  "members_confirmed": 615,
  "member_classes": {
   "unknown": 448,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 157
+   "members": 156
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 85
+   "members": 86
   },
   {
    "months": 24,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Mp6UdVShwNE",
-   "start": "2026-11-25 13:00",
-   "title": "[The RPG That’s Way Too Imaginary] If It’s All in My Head, It Can’t Be Helped [Yukoku Roberu / HO...",
-   "kind": "配信",
-   "chatters": 283,
-   "member_chatters": 76,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "xGan3ScYjYA",
    "start": "2026-11-27 13:00",
@@ -369,6 +359,16 @@
    "member_chatters": 137,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "qlco1swemvM",
+   "start": "2026-12-25 22:00",
+   "title": "【VCR STORY】めかにっくりすます　9日目【夕刻ロベル/ホロスターズ】",
+   "kind": "配信",
+   "chatters": 844,
+   "member_chatters": 163,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -588,26 +588,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 0,
-   "unique_chatters": 5768,
-   "members_confirmed": 601,
+   "unique_chatters": 5828,
+   "members_confirmed": 604,
    "member_classes": {
-    "unknown": 434,
+    "unknown": 437,
     "known": 20,
     "gift": 147
    },
-   "long_term_members": 351,
+   "long_term_members": 354,
    "badges": [
     {
      "months": 0,
-     "members": 156
+     "members": 155
     },
     {
      "months": 1,
-     "members": 6
+     "members": 7
     },
     {
      "months": 2,
@@ -619,11 +619,11 @@
     },
     {
      "months": 12,
-     "members": 83
+     "members": 84
     },
     {
      "months": 24,
-     "members": 268
+     "members": 270
     }
    ],
    "events": {
@@ -637,27 +637,27 @@
      "tier": "シングル",
      "price": 490,
      "confirmed_members": 17,
-     "estimated_members": 385.9
+     "estimated_members": 388.4
     },
     {
      "tier": "ダブル",
      "price": 990,
      "confirmed_members": 2,
-     "estimated_members": 45.4
+     "estimated_members": 45.7
     },
     {
      "tier": "ボトルキープ",
      "price": 3490,
      "confirmed_members": 1,
-     "estimated_members": 22.7
+     "estimated_members": 22.9
     }
    ],
    "revenue": {
-    "monthly_low": 144111,
-    "monthly_est": 199347,
+    "monthly_low": 145046,
+    "monthly_est": 200665,
     "gift_once": 64546
    },
-   "avg_member_chatters": 122.1,
+   "avg_member_chatters": 123.9,
    "partial": true,
    "finalized": false
   }

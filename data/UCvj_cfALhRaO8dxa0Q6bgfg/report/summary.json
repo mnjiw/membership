@@ -3,37 +3,37 @@
  "channel_id": "UCvj_cfALhRaO8dxa0Q6bgfg",
  "handle": "@ArcanaGrimmybear",
  "subscribers": 32100,
- "fetched_at": "2026-12-25 06:43",
- "generated_at": "2026-12-25 06:44",
+ "fetched_at": "2026-12-26 06:42",
+ "generated_at": "2026-12-26 06:43",
  "period": {
-  "from": "2026-11-25 06:43",
-  "to": "2026-12-25 06:43",
+  "from": "2026-11-26 06:42",
+  "to": "2026-12-26 06:42",
   "days": 30
  },
  "streams_analyzed": 27,
  "streams_missed": 5,
- "unique_chatters": 1439,
- "members_confirmed": 744,
+ "unique_chatters": 1461,
+ "members_confirmed": 741,
  "member_classes": {
-  "unknown": 305,
+  "unknown": 307,
   "known": 22,
-  "gift": 417
+  "gift": 412
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 395
+   "members": 388
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 104
+   "members": 105
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 245
+   "members": 248
   }
  ],
  "events": {
@@ -41,8 +41,8 @@
   "rejoins": 4,
   "milestones": 0,
   "gift_purchases": 35,
-  "gifted_total": 423,
-  "gift_redemptions": 419
+  "gifted_total": 418,
+  "gift_redemptions": 414
  },
  "tiers_configured": true,
  "tiers": [
@@ -52,10 +52,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 22,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 305.0,
-   "estimated_members": 327.0,
+   "allocated_unknown": 307.0,
+   "estimated_members": 329.0,
    "monthly_net_confirmed": 6860,
-   "monthly_net_estimated": 101965
+   "monthly_net_estimated": 102588
   },
   {
    "tier": "📖 正式調査員 ✧",
@@ -92,12 +92,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 101965,
-  "monthly_est": 101965,
-  "gift_once": 131899,
-  "total_low": 233864,
-  "total_est": 233864,
-  "paying_members": 327,
+  "monthly_low": 102588,
+  "monthly_est": 102588,
+  "gift_once": 130340,
+  "total_low": 232928,
+  "total_est": 232928,
+  "paying_members": 329,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -106,16 +106,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "iLi96JVpAL0",
-   "start": "2026-11-25 22:00",
-   "title": "【 ドラクエ5 】ラインハット行くぞ.ᐟ.ᐟ PS2実機プレイ『ドラゴンクエストⅤ 天空の花嫁』大好きな冒険が、今ふたたび始まる✨※ネタバレ注意【アルカナ・グリミィベア/Varium】",
-   "kind": "配信",
-   "chatters": 293,
-   "member_chatters": 135,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "cWUxOrMB2WM",
    "start": "2026-11-26 22:03",
@@ -375,6 +365,16 @@
    "member_chatters": 122,
    "new_members": 1,
    "gifted_total": 5
+  },
+  {
+   "video_id": "7R_cHYMzk_k",
+   "start": "2026-12-25 22:01",
+   "title": "【 #5期生クリスマス 】ぽかぽかみんなで.ᐟ わちゃわちゃクリスマスパーティー🎁✧【 アルカナ・グリミィベア/紅愛しゅり/モニカ・メロディア/向日守ぽた 】",
+   "kind": "配信",
+   "chatters": 360,
+   "member_chatters": 163,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -411,7 +411,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 116,
+   "like_count": 119,
    "view_count": null
   },
   {
@@ -423,7 +423,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 66,
+   "like_count": 71,
    "view_count": null
   },
   {
@@ -435,7 +435,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 112,
+   "like_count": 115,
    "view_count": null
   }
  ],
@@ -467,7 +467,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 116,
+   "like_count": 119,
    "view_count": null
   },
   {
@@ -477,7 +477,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 66,
+   "like_count": 71,
    "view_count": null
   },
   {
@@ -487,7 +487,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 112,
+   "like_count": 115,
    "view_count": null
   }
  ],
@@ -683,44 +683,44 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 5,
-   "unique_chatters": 1333,
-   "members_confirmed": 701,
+   "unique_chatters": 1396,
+   "members_confirmed": 710,
    "member_classes": {
-    "unknown": 317,
+    "unknown": 321,
     "known": 21,
-    "gift": 363
+    "gift": 368
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 364
+     "members": 366
     },
     {
      "months": 1,
-     "members": 100
+     "members": 101
     },
     {
      "months": 2,
-     "members": 237
+     "members": 243
     }
    ],
    "events": {
     "new_members": 6,
     "rejoins": 3,
     "milestones": 0,
-    "gifted_total": 368
+    "gifted_total": 373
    },
    "tiers": [
     {
      "tier": "🐾 見習い調査員 ✧",
      "price": 490,
      "confirmed_members": 21,
-     "estimated_members": 338.0
+     "estimated_members": 342.0
     },
     {
      "tier": "📖 正式調査員 ✧",
@@ -742,11 +742,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 105395,
-    "monthly_est": 105395,
-    "gift_once": 114749
+    "monthly_low": 106642,
+    "monthly_est": 106642,
+    "gift_once": 116308
    },
-   "avg_member_chatters": 133.7,
+   "avg_member_chatters": 135.0,
    "partial": true,
    "finalized": false
   }

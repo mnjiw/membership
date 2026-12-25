@@ -3,22 +3,28 @@
  "channel_id": "UCXp7sNC0F_qkjickvlYkg-Q",
  "handle": "@Kuku_Kazami",
  "subscribers": 130000,
- "fetched_at": "2026-12-25 06:33",
- "generated_at": "2026-12-25 06:33",
+ "fetched_at": "2026-12-26 06:30",
+ "generated_at": "2026-12-26 06:31",
  "period": {
-  "from": "2026-11-25 06:33",
-  "to": "2026-12-25 06:33",
+  "from": "2026-11-26 06:30",
+  "to": "2026-12-26 06:30",
   "days": 30
  },
- "streams_analyzed": 6,
+ "streams_analyzed": 7,
  "streams_missed": 1,
- "unique_chatters": 146,
- "members_confirmed": 77,
+ "unique_chatters": 153,
+ "members_confirmed": 85,
  "member_classes": {
-  "unknown": 68,
-  "known": 9
+  "unknown": 71,
+  "known": 9,
+  "gift": 5
  },
  "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 5
+  },
   {
    "months": 1,
    "label": "1ヶ月",
@@ -32,7 +38,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 5
+   "members": 7
   },
   {
    "months": 24,
@@ -52,21 +58,21 @@
   {
    "months": 60,
    "label": "5年",
-   "members": 17
+   "members": 16
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 22
+   "members": 24
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 1,
   "milestones": 1,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "gift_purchases": 1,
+  "gifted_total": 5,
+  "gift_redemptions": 5
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 68.0,
-   "estimated_members": 77.0,
+   "allocated_unknown": 71.0,
+   "estimated_members": 80.0,
    "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 24010
+   "monthly_net_estimated": 24945
   }
  ],
  "revenue": {
-  "monthly_low": 24010,
-  "monthly_est": 24010,
-  "gift_once": 0,
-  "total_low": 24010,
-  "total_est": 24010,
-  "paying_members": 77,
+  "monthly_low": 24945,
+  "monthly_est": 24945,
+  "gift_once": 1559,
+  "total_low": 26505,
+  "total_est": 26505,
+  "paying_members": 80,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -156,6 +162,16 @@
    "member_chatters": 12,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "hxsAYYgHECg",
+   "start": "2026-12-25 20:05",
+   "title": "クリスマスプレゼント、ふぁーまーとRazerさんからたくさんいただきまして。【風見くく / ななしいんく】",
+   "kind": "配信",
+   "chatters": 45,
+   "member_chatters": 41,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -403,18 +419,23 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 6,
+   "streams_analyzed": 7,
    "streams_missed": 0,
-   "unique_chatters": 146,
-   "members_confirmed": 77,
+   "unique_chatters": 153,
+   "members_confirmed": 85,
    "member_classes": {
-    "unknown": 68,
-    "known": 9
+    "unknown": 71,
+    "known": 9,
+    "gift": 5
    },
-   "long_term_members": 73,
+   "long_term_members": 76,
    "badges": [
+    {
+     "months": 0,
+     "members": 5
+    },
     {
      "months": 1,
      "members": 1
@@ -425,7 +446,7 @@
     },
     {
      "months": 12,
-     "members": 5
+     "members": 7
     },
     {
      "months": 24,
@@ -441,33 +462,33 @@
     },
     {
      "months": 60,
-     "members": 17
+     "members": 16
     },
     {
      "months": 72,
-     "members": 22
+     "members": 24
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 1,
     "milestones": 1,
-    "gifted_total": 0
+    "gifted_total": 5
    },
    "tiers": [
     {
      "tier": "🐔KFC🍗",
      "price": 490,
      "confirmed_members": 9,
-     "estimated_members": 77.0
+     "estimated_members": 80.0
     }
    ],
    "revenue": {
-    "monthly_low": 24010,
-    "monthly_est": 24010,
-    "gift_once": 0
+    "monthly_low": 24945,
+    "monthly_est": 24945,
+    "gift_once": 1559
    },
-   "avg_member_chatters": 27.8,
+   "avg_member_chatters": 29.7,
    "partial": true,
    "finalized": false
   }

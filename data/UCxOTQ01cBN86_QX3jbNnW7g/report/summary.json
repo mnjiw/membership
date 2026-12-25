@@ -3,61 +3,61 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91200,
- "fetched_at": "2026-12-25 06:42",
- "generated_at": "2026-12-25 06:43",
+ "fetched_at": "2026-12-26 06:40",
+ "generated_at": "2026-12-26 06:41",
  "period": {
-  "from": "2026-11-25 06:42",
-  "to": "2026-12-25 06:42",
+  "from": "2026-11-26 06:40",
+  "to": "2026-12-26 06:40",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 3,
- "unique_chatters": 1203,
- "members_confirmed": 429,
+ "streams_analyzed": 18,
+ "streams_missed": 4,
+ "unique_chatters": 1047,
+ "members_confirmed": 344,
  "member_classes": {
-  "unknown": 210,
-  "known": 20,
-  "gift": 199
+  "unknown": 256,
+  "known": 19,
+  "gift": 69
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 143
+   "members": 73
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 19
+   "members": 15
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 55
+   "members": 50
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 42
+   "members": 40
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 64
+   "members": 63
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 106
+   "members": 103
   }
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 8,
+  "rejoins": 7,
   "milestones": 0,
-  "gift_purchases": 16,
-  "gifted_total": 201,
-  "gift_redemptions": 200
+  "gift_purchases": 10,
+  "gifted_total": 70,
+  "gift_redemptions": 70
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,12 +65,12 @@
    "tier": "狛犬監獄（仔うめ)",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 20,
+   "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 210.0,
-   "estimated_members": 230.0,
-   "monthly_net_confirmed": 6236,
-   "monthly_net_estimated": 71718
+   "allocated_unknown": 256.0,
+   "estimated_members": 275.0,
+   "monthly_net_confirmed": 5925,
+   "monthly_net_estimated": 85750
   },
   {
    "tier": "狛犬監獄（おりこう仔うめ)",
@@ -107,12 +107,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 71718,
-  "monthly_est": 71718,
-  "gift_once": 62675,
-  "total_low": 134394,
-  "total_est": 134394,
-  "paying_members": 230,
+  "monthly_low": 85750,
+  "monthly_est": 85750,
+  "gift_once": 21827,
+  "total_low": 107577,
+  "total_est": 107577,
+  "paying_members": 275,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "578O02ttVSM",
-   "start": "2026-11-25 19:57",
-   "title": "【#KomainuUme4thAnniversaryLive】Beyond Thank You.ᐟ.ᐟFirst 3D LIVE held🎉【KomainuUme/Varium】",
-   "kind": "配信",
-   "chatters": 647,
-   "member_chatters": 309,
-   "new_members": 0,
-   "gifted_total": 131
-  },
   {
    "video_id": "d0Xq0D8L7Zk",
    "start": "2026-11-27 21:00",
@@ -334,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 153,
+   "like_count": 154,
    "view_count": null
   },
   {
@@ -346,8 +336,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 131,
+   "like_count": 148,
    "view_count": null
+  },
+  {
+   "video_id": "hiL-VgpK1ok",
+   "start": "2026-12-25 00:00",
+   "title": "【クリスマス晩酌】今日の予定は君とチキンを食べること💗【狛犬うめ/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1124,
+   "view_count": 21741
   }
  ],
  "members_only_content": [
@@ -368,7 +370,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 153,
+   "like_count": 154,
    "view_count": null
   },
   {
@@ -378,7 +380,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 131,
+   "like_count": 148,
    "view_count": null
   }
  ],
@@ -555,10 +557,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 16,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 934,
    "members_confirmed": 319,
    "member_classes": {

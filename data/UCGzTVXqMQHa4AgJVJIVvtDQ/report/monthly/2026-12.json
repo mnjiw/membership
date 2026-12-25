@@ -2,60 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-25"
+  "to": "2026-12-26"
  },
- "streams_analyzed": 24,
- "streams_missed": 4,
- "unique_chatters": 14903,
- "members_confirmed": 3055,
+ "streams_analyzed": 26,
+ "streams_missed": 5,
+ "unique_chatters": 17883,
+ "members_confirmed": 3289,
  "member_classes": {
-  "known": 555,
-  "unknown": 1808,
-  "gift": 692
+  "known": 585,
+  "unknown": 1980,
+  "gift": 724
  },
- "long_term_members": 1254,
+ "long_term_members": 1391,
  "badges": [
   {
    "months": 0,
-   "members": 803
+   "members": 847
   },
   {
    "months": 1,
-   "members": 80
+   "members": 83
   },
   {
    "months": 2,
-   "members": 372
+   "members": 404
   },
   {
    "months": 6,
-   "members": 546
+   "members": 564
   },
   {
    "months": 12,
-   "members": 1254
+   "members": 1255
+  },
+  {
+   "months": 24,
+   "members": 136
   }
  ],
  "events": {
-  "new_members": 56,
-  "rejoins": 25,
-  "milestones": 169,
-  "gifted_total": 697
+  "new_members": 64,
+  "rejoins": 28,
+  "milestones": 192,
+  "gifted_total": 729
  },
  "tiers": [
   {
    "tier": "ヴィヴィ喜劇",
    "price": 490,
-   "confirmed_members": 555,
-   "estimated_members": 2363.0
+   "confirmed_members": 585,
+   "estimated_members": 2565.0
   }
  ],
  "revenue": {
-  "monthly_low": 736826,
-  "monthly_est": 736826,
-  "gift_once": 217337
+  "monthly_low": 799814,
+  "monthly_est": 799814,
+  "gift_once": 227315
  },
- "avg_member_chatters": 605.8,
+ "avg_member_chatters": 622.0,
  "partial": true,
  "finalized": false
 }

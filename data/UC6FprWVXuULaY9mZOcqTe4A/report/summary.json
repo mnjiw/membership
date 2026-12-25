@@ -3,32 +3,32 @@
  "channel_id": "UC6FprWVXuULaY9mZOcqTe4A",
  "handle": "@Amu_amane",
  "subscribers": 83300,
- "fetched_at": "2026-12-25 11:39",
- "generated_at": "2026-12-25 11:39",
+ "fetched_at": "2026-12-26 06:39",
+ "generated_at": "2026-12-26 06:40",
  "period": {
-  "from": "2026-11-25 11:39",
-  "to": "2026-12-25 11:39",
+  "from": "2026-11-26 06:39",
+  "to": "2026-12-26 06:39",
   "days": 30
  },
  "streams_analyzed": 26,
- "streams_missed": 1,
- "unique_chatters": 925,
- "members_confirmed": 252,
+ "streams_missed": 3,
+ "unique_chatters": 912,
+ "members_confirmed": 250,
  "member_classes": {
   "known": 114,
-  "unknown": 91,
+  "unknown": 89,
   "gift": 47
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 61
+   "members": 62
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 16
+   "members": 15
   },
   {
    "months": 2,
@@ -48,13 +48,13 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 49
+   "members": 47
   }
  ],
  "events": {
   "new_members": 9,
   "rejoins": 6,
-  "milestones": 64,
+  "milestones": 60,
   "gift_purchases": 9,
   "gifted_total": 47,
   "gift_redemptions": 47
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 114,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 91.0,
-   "estimated_members": 205.0,
+   "allocated_unknown": 89.0,
+   "estimated_members": 203.0,
    "monthly_net_confirmed": 35547,
-   "monthly_net_estimated": 63923
+   "monthly_net_estimated": 63299
   }
  ],
  "revenue": {
-  "monthly_low": 63923,
-  "monthly_est": 63923,
+  "monthly_low": 63299,
+  "monthly_est": 63299,
   "gift_once": 14655,
-  "total_low": 78578,
-  "total_est": 78578,
-  "paying_members": 205,
+  "total_low": 77955,
+  "total_est": 77955,
+  "paying_members": 203,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "bVc8pwjcm3w",
-   "start": "2026-11-25 23:35",
-   "title": "なんかやる枠【甘音あむ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 107,
-   "member_chatters": 50,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "8_AK_6IRuYI",
    "start": "2026-11-26 21:16",
@@ -347,6 +337,16 @@
    "member_chatters": 33,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "y6o8zsSi-yo",
+   "start": "2026-12-25 23:44",
+   "title": "【 GTA5 #VCRSTORY 】# ⑦ ご依頼のイラスト！描きます！あむ参上！【甘音あむ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 32,
+   "member_chatters": 18,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -361,6 +361,30 @@
    "members_level": "",
    "like_count": 47,
    "view_count": null
+  },
+  {
+   "video_id": "dun7vGSxyyA",
+   "start": "2026-12-25 00:00",
+   "title": "🎄クリスマス記念にあむが作ったご飯＆ケーキ食べる！※酒は無い…【甘音あむ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 230,
+   "view_count": 4123
+  },
+  {
+   "video_id": "JSkd3cLs3M0",
+   "start": "2026-12-25 00:00",
+   "title": "スマホです！アーカイブ未定！後の配信で食べるご飯を作るだけ",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 172,
+   "view_count": 2751
   }
  ],
  "members_only_content": [
@@ -566,14 +590,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 21,
-   "streams_missed": 1,
-   "unique_chatters": 837,
-   "members_confirmed": 241,
+   "streams_analyzed": 22,
+   "streams_missed": 3,
+   "unique_chatters": 841,
+   "members_confirmed": 242,
    "member_classes": {
-    "known": 109,
+    "known": 110,
     "unknown": 85,
     "gift": 47
    },
@@ -581,7 +605,7 @@
    "badges": [
     {
      "months": 0,
-     "members": 58
+     "members": 59
     },
     {
      "months": 1,
@@ -605,7 +629,7 @@
     }
    ],
    "events": {
-    "new_members": 5,
+    "new_members": 6,
     "rejoins": 6,
     "milestones": 59,
     "gifted_total": 47
@@ -614,16 +638,16 @@
     {
      "tier": "あむ党",
      "price": 490,
-     "confirmed_members": 109,
-     "estimated_members": 194.0
+     "confirmed_members": 110,
+     "estimated_members": 195.0
     }
    ],
    "revenue": {
-    "monthly_low": 60493,
-    "monthly_est": 60493,
+    "monthly_low": 60805,
+    "monthly_est": 60805,
     "gift_once": 14655
    },
-   "avg_member_chatters": 46.6,
+   "avg_member_chatters": 45.3,
    "partial": true,
    "finalized": false
   }

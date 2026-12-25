@@ -2,21 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-25"
+  "to": "2026-12-26"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 0,
- "unique_chatters": 503,
- "members_confirmed": 201,
+ "unique_chatters": 680,
+ "members_confirmed": 265,
  "member_classes": {
-  "unknown": 157,
-  "gift": 44
+  "unknown": 189,
+  "gift": 75,
+  "known": 1
  },
- "long_term_members": 131,
+ "long_term_members": 165,
  "badges": [
   {
    "months": 0,
-   "members": 43
+   "members": 71
   },
   {
    "months": 1,
@@ -28,41 +29,41 @@
   },
   {
    "months": 6,
-   "members": 19
+   "members": 21
   },
   {
    "months": 12,
-   "members": 29
+   "members": 39
   },
   {
    "months": 24,
-   "members": 20
+   "members": 26
   },
   {
    "months": 36,
-   "members": 15
-  },
-  {
-   "months": 48,
    "members": 19
   },
   {
+   "months": 48,
+   "members": 21
+  },
+  {
    "months": 60,
-   "members": 48
+   "members": 60
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
   "milestones": 0,
-  "gifted_total": 51
+  "gifted_total": 82
  },
  "tiers": [
   {
    "tier": "❤️‍🔥はあとん🐷HAATONS",
    "price": 490,
-   "confirmed_members": 0,
-   "estimated_members": 157.0
+   "confirmed_members": 1,
+   "estimated_members": 190.0
   },
   {
    "tier": "🐖はあちゃま病💓",
@@ -78,11 +79,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 48955,
-  "monthly_est": 48955,
-  "gift_once": 15903
+  "monthly_low": 59245,
+  "monthly_est": 59245,
+  "gift_once": 25569
  },
- "avg_member_chatters": 88.5,
+ "avg_member_chatters": 95.2,
  "partial": true,
  "finalized": false
 }

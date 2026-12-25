@@ -3,32 +3,32 @@
  "channel_id": "UCtyWhCj3AqKh2dXctLkDtng",
  "handle": "@IchijouRirika",
  "subscribers": 761000,
- "fetched_at": "2026-12-25 06:27",
- "generated_at": "2026-12-25 06:28",
+ "fetched_at": "2026-12-26 06:25",
+ "generated_at": "2026-12-26 06:26",
  "period": {
-  "from": "2026-11-25 06:27",
-  "to": "2026-12-25 06:27",
+  "from": "2026-11-26 06:25",
+  "to": "2026-12-26 06:25",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 0,
- "unique_chatters": 14498,
- "members_confirmed": 3168,
+ "streams_missed": 1,
+ "unique_chatters": 15073,
+ "members_confirmed": 3218,
  "member_classes": {
-  "known": 352,
-  "unknown": 1189,
-  "gift": 1627
+  "known": 353,
+  "unknown": 1213,
+  "gift": 1652
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1654
+   "members": 1678
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 62
+   "members": 66
   },
   {
    "months": 2,
@@ -38,31 +38,31 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 140
+   "members": 141
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 324
+   "members": 334
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 371
+   "members": 375
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 469
+   "members": 476
   }
  ],
  "events": {
   "new_members": 20,
-  "rejoins": 13,
-  "milestones": 122,
-  "gift_purchases": 422,
-  "gifted_total": 1944,
-  "gift_redemptions": 1629
+  "rejoins": 12,
+  "milestones": 124,
+  "gift_purchases": 427,
+  "gifted_total": 2014,
+  "gift_redemptions": 1654
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "一条Corp.",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 352,
+   "confirmed_members": 353,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1189.0,
-   "estimated_members": 1541.0,
-   "monthly_net_confirmed": 109760,
-   "monthly_net_estimated": 480512
+   "allocated_unknown": 1213.0,
+   "estimated_members": 1566.0,
+   "monthly_net_confirmed": 110072,
+   "monthly_net_estimated": 488307
   }
  ],
  "revenue": {
-  "monthly_low": 480512,
-  "monthly_est": 480512,
-  "gift_once": 606175,
-  "total_low": 1086686,
-  "total_est": 1086686,
-  "paying_members": 1541,
+  "monthly_low": 488307,
+  "monthly_est": 488307,
+  "gift_once": 628002,
+  "total_low": 1116309,
+  "total_est": 1116309,
+  "paying_members": 1566,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "He0-Ti4xBn0",
-   "start": "2026-11-25 19:00",
-   "title": "【初心者大歓迎✨】対局証明書欲しい人～～集まれ～～！！参加型 #ホロじゃん【一条莉々華/hololive ReGLOSS】",
-   "kind": "配信",
-   "chatters": 730,
-   "member_chatters": 361,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "veXBBjjQ_jk",
    "start": "2026-11-26 20:01",
@@ -322,10 +312,44 @@
    "member_chatters": 962,
    "new_members": 1,
    "gifted_total": 449
+  },
+  {
+   "video_id": "YDzxxwDF55k",
+   "start": "2026-12-25 19:00",
+   "title": "[3D Off-Collab] Let’s have a Christmas party with ReGLOSS～～～～!!!🎄[With Camera]",
+   "kind": "配信",
+   "chatters": 1781,
+   "member_chatters": 474,
+   "new_members": 0,
+   "gifted_total": 80
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "_9Ijv4OrFg8",
+   "start": "2026-12-25 23:02",
+   "title": "【メンバー限定】メリークリスマス🎄一緒にすごそ～～～！",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 687,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "_9Ijv4OrFg8",
+   "start": "2026-12-25 23:02",
+   "title": "【メンバー限定】メリークリスマス🎄一緒にすごそ～～～！",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 687,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -537,68 +561,68 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 20,
-   "streams_missed": 0,
-   "unique_chatters": 14080,
-   "members_confirmed": 2815,
+   "streams_analyzed": 21,
+   "streams_missed": 1,
+   "unique_chatters": 14800,
+   "members_confirmed": 2895,
    "member_classes": {
-    "known": 341,
-    "unknown": 1155,
-    "gift": 1319
+    "known": 346,
+    "unknown": 1196,
+    "gift": 1353
    },
-   "long_term_members": 1128,
+   "long_term_members": 1161,
    "badges": [
     {
      "months": 0,
-     "members": 1352
+     "members": 1388
     },
     {
      "months": 1,
-     "members": 58
+     "members": 63
     },
     {
      "months": 2,
-     "members": 146
+     "members": 147
     },
     {
      "months": 6,
-     "members": 131
+     "members": 136
     },
     {
      "months": 12,
-     "members": 314
+     "members": 326
     },
     {
      "months": 24,
-     "members": 356
+     "members": 366
     },
     {
      "months": 36,
-     "members": 458
+     "members": 469
     }
    ],
    "events": {
     "new_members": 17,
     "rejoins": 10,
-    "milestones": 74,
-    "gifted_total": 1580
+    "milestones": 79,
+    "gifted_total": 1660
    },
    "tiers": [
     {
      "tier": "一条Corp.",
      "price": 490,
-     "confirmed_members": 341,
-     "estimated_members": 1496.0
+     "confirmed_members": 346,
+     "estimated_members": 1542.0
     }
    ],
    "revenue": {
-    "monthly_low": 466480,
-    "monthly_est": 466480,
-    "gift_once": 492673
+    "monthly_low": 480824,
+    "monthly_est": 480824,
+    "gift_once": 517618
    },
-   "avg_member_chatters": 463.1,
+   "avg_member_chatters": 463.6,
    "partial": true,
    "finalized": false
   }

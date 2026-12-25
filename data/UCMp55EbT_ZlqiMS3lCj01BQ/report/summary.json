@@ -3,15 +3,15 @@
  "channel_id": "UCMp55EbT_ZlqiMS3lCj01BQ",
  "handle": "@KaminariQpi",
  "subscribers": 496000,
- "fetched_at": "2026-12-25 06:34",
- "generated_at": "2026-12-25 06:35",
+ "fetched_at": "2026-12-26 06:33",
+ "generated_at": "2026-12-26 06:33",
  "period": {
-  "from": "2026-11-25 06:34",
-  "to": "2026-12-25 06:34",
+  "from": "2026-11-26 06:33",
+  "to": "2026-12-26 06:33",
   "days": 30
  },
  "streams_analyzed": 21,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3485,
  "members_confirmed": 317,
  "member_classes": {
@@ -298,7 +298,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "wN1-QZfLKMI",
+   "start": "2026-12-25 00:00",
+   "title": "【VCR STORY】メリークリスマス🎄【ぶいすぽっ！/神成きゅぴ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": null,
+   "view_count": 133287
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -488,10 +501,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
    "streams_analyzed": 19,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3247,
    "members_confirmed": 307,
    "member_classes": {

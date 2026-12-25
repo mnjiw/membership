@@ -3,26 +3,27 @@
  "channel_id": "UC0Owc36U9lOyi9Gx9Ic-4qg",
  "handle": "@Inaba_Haneru",
  "subscribers": 377000,
- "fetched_at": "2026-12-25 06:32",
- "generated_at": "2026-12-25 06:33",
+ "fetched_at": "2026-12-26 06:30",
+ "generated_at": "2026-12-26 06:30",
  "period": {
-  "from": "2026-11-25 06:32",
-  "to": "2026-12-25 06:32",
+  "from": "2026-11-26 06:30",
+  "to": "2026-12-26 06:30",
   "days": 30
  },
  "streams_analyzed": 17,
  "streams_missed": 2,
- "unique_chatters": 626,
- "members_confirmed": 216,
+ "unique_chatters": 625,
+ "members_confirmed": 219,
  "member_classes": {
-  "unknown": 180,
-  "known": 36
+  "known": 36,
+  "unknown": 178,
+  "gift": 5
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1
+   "members": 6
   },
   {
    "months": 1,
@@ -37,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 4
+   "members": 3
   },
   {
    "months": 12,
@@ -47,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 201
+   "members": 200
   }
  ],
  "events": {
   "new_members": 0,
   "rejoins": 1,
   "milestones": 33,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "gift_purchases": 1,
+  "gifted_total": 5,
+  "gift_redemptions": 5
  },
  "tiers_configured": true,
  "tiers": [
@@ -66,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 36,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 180.0,
-   "estimated_members": 216.0,
+   "allocated_unknown": 178.0,
+   "estimated_members": 214.0,
    "monthly_net_confirmed": 11225,
-   "monthly_net_estimated": 67353
+   "monthly_net_estimated": 66729
   }
  ],
  "revenue": {
-  "monthly_low": 67353,
-  "monthly_est": 67353,
-  "gift_once": 0,
-  "total_low": 67353,
-  "total_est": 67353,
-  "paying_members": 216,
+  "monthly_low": 66729,
+  "monthly_est": 66729,
+  "gift_once": 1559,
+  "total_low": 68288,
+  "total_est": 68288,
+  "paying_members": 214,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -87,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "vQ1Jgc4TBN0",
-   "start": "2026-11-25 23:01",
-   "title": "[Travel] I went on a trip [Inaba Haneru / Nanashi Inku]",
-   "kind": "配信",
-   "chatters": 129,
-   "member_chatters": 95,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "3fAwGLpW7uE",
    "start": "2026-11-30 18:00",
@@ -256,6 +247,16 @@
    "member_chatters": 141,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "jv3rP375SAw",
+   "start": "2026-12-25 23:01",
+   "title": "Gyoza 2026 (Homemade) [Haneru Inaba / Nanashi Inc.]",
+   "kind": "配信",
+   "chatters": 138,
+   "member_chatters": 104,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -488,21 +489,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 2,
-   "unique_chatters": 573,
-   "members_confirmed": 210,
+   "unique_chatters": 584,
+   "members_confirmed": 217,
    "member_classes": {
     "known": 36,
-    "unknown": 174
+    "unknown": 176,
+    "gift": 5
    },
-   "long_term_members": 201,
+   "long_term_members": 203,
    "badges": [
     {
      "months": 0,
-     "members": 1
+     "members": 6
     },
     {
      "months": 1,
@@ -522,29 +524,29 @@
     },
     {
      "months": 24,
-     "members": 196
+     "members": 198
     }
    ],
    "events": {
     "new_members": 0,
     "rejoins": 1,
     "milestones": 33,
-    "gifted_total": 0
+    "gifted_total": 5
    },
    "tiers": [
     {
      "tier": "因幡組",
      "price": 490,
      "confirmed_members": 36,
-     "estimated_members": 210.0
+     "estimated_members": 212.0
     }
    ],
    "revenue": {
-    "monthly_low": 65482,
-    "monthly_est": 65482,
-    "gift_once": 0
+    "monthly_low": 66105,
+    "monthly_est": 66105,
+    "gift_once": 1559
    },
-   "avg_member_chatters": 86.9,
+   "avg_member_chatters": 87.9,
    "partial": true,
    "finalized": false
   }
