@@ -3,16 +3,16 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-25 05:37",
- "generated_at": "2026-12-25 05:37",
+ "fetched_at": "2026-12-25 11:33",
+ "generated_at": "2026-12-25 11:33",
  "period": {
-  "from": "2026-11-25 05:37",
-  "to": "2026-12-25 05:37",
+  "from": "2026-11-25 11:33",
+  "to": "2026-12-25 11:33",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 1,
- "unique_chatters": 258,
+ "streams_analyzed": 24,
+ "streams_missed": 0,
+ "unique_chatters": 262,
  "members_confirmed": 123,
  "member_classes": {
   "known": 28,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 9
+   "members": 8
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 9
+   "members": 10
   },
   {
    "months": 12,
@@ -317,22 +317,19 @@
    "member_chatters": 22,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "03qI6z_bMXI",
    "start": "2026-12-24 18:42",
    "title": "【VCR STORY - Day8】クリスマス ~! 【ハユン/にじさんじ】",
-   "kind": "live",
-   "status": "processing",
-   "reason": "アーカイブ処理中（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 233,
-   "view_count": 8708
+   "kind": "配信",
+   "chatters": 39,
+   "member_chatters": 23,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -535,9 +532,9 @@
     "from": "2026-12-01",
     "to": "2026-12-25"
    },
-   "streams_analyzed": 21,
-   "streams_missed": 1,
-   "unique_chatters": 250,
+   "streams_analyzed": 22,
+   "streams_missed": 0,
+   "unique_chatters": 254,
    "members_confirmed": 122,
    "member_classes": {
     "known": 28,
@@ -556,11 +553,11 @@
     },
     {
      "months": 2,
-     "members": 9
+     "members": 8
     },
     {
      "months": 6,
-     "members": 8
+     "members": 9
     },
     {
      "months": 12,
@@ -590,7 +587,7 @@
     "monthly_est": 25569,
     "gift_once": 12473
    },
-   "avg_member_chatters": 28.0,
+   "avg_member_chatters": 27.8,
    "partial": true,
    "finalized": false
   }

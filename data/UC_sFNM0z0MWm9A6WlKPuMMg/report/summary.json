@@ -3,66 +3,66 @@
  "channel_id": "UC_sFNM0z0MWm9A6WlKPuMMg",
  "handle": "@NerissaRavencroft",
  "subscribers": 1040000,
- "fetched_at": "2026-12-25 06:31",
- "generated_at": "2026-12-25 06:32",
+ "fetched_at": "2026-12-25 11:36",
+ "generated_at": "2026-12-25 11:36",
  "period": {
-  "from": "2026-11-25 06:31",
-  "to": "2026-12-25 06:31",
+  "from": "2026-11-25 11:36",
+  "to": "2026-12-25 11:36",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 8211,
- "members_confirmed": 1742,
+ "streams_analyzed": 14,
+ "streams_missed": 2,
+ "unique_chatters": 7731,
+ "members_confirmed": 1688,
  "member_classes": {
-  "known": 648,
-  "unknown": 893,
-  "gift": 201
+  "unknown": 857,
+  "known": 633,
+  "gift": 198
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 286
+   "members": 274
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 61
+   "members": 59
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 125
+   "members": 123
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 154
+   "members": 149
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 303
+   "members": 293
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 277
+   "members": 270
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 536
+   "members": 520
   }
  ],
  "events": {
-  "new_members": 23,
-  "rejoins": 17,
-  "milestones": 315,
-  "gift_purchases": 37,
-  "gifted_total": 242,
-  "gift_redemptions": 201
+  "new_members": 22,
+  "rejoins": 15,
+  "milestones": 300,
+  "gift_purchases": 34,
+  "gifted_total": 239,
+  "gift_redemptions": 198
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,43 +70,43 @@
    "tier": "Jailbirds+",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 614,
-   "share_of_confirmed_pct": 94.8,
-   "allocated_unknown": 846.1,
-   "estimated_members": 1460.1,
-   "monthly_net_confirmed": 269602,
-   "monthly_net_estimated": 641136
+   "confirmed_members": 599,
+   "share_of_confirmed_pct": 94.6,
+   "allocated_unknown": 811.0,
+   "estimated_members": 1410.0,
+   "monthly_net_confirmed": 263015,
+   "monthly_net_estimated": 619104
   },
   {
    "tier": "Jailbirds Ultra",
    "price": 1290,
    "net_per_member": 820.9,
    "confirmed_members": 24,
-   "share_of_confirmed_pct": 3.7,
-   "allocated_unknown": 33.1,
-   "estimated_members": 57.1,
+   "share_of_confirmed_pct": 3.8,
+   "allocated_unknown": 32.5,
+   "estimated_members": 56.5,
    "monthly_net_confirmed": 19702,
-   "monthly_net_estimated": 46853
+   "monthly_net_estimated": 46376
   },
   {
    "tier": "Jailbirds Ultra+",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 10,
-   "share_of_confirmed_pct": 1.5,
-   "allocated_unknown": 13.8,
-   "estimated_members": 23.8,
+   "share_of_confirmed_pct": 1.6,
+   "allocated_unknown": 13.5,
+   "estimated_members": 23.5,
    "monthly_net_confirmed": 22209,
-   "monthly_net_estimated": 52815
+   "monthly_net_estimated": 52277
   }
  ],
  "revenue": {
-  "monthly_low": 703621,
-  "monthly_est": 740804,
-  "gift_once": 106260,
-  "total_low": 809881,
-  "total_est": 847064,
-  "paying_members": 1541,
+  "monthly_low": 681227,
+  "monthly_est": 717757,
+  "gift_once": 104943,
+  "total_low": 786170,
+  "total_est": 822700,
+  "paying_members": 1490,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -115,16 +115,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "oOo2s0GHMMU",
-   "start": "2026-11-25 10:01",
-   "title": "A New Classic | The Legend of Zelda™: Ocarina of Time(Remake)",
-   "kind": "配信",
-   "chatters": 1602,
-   "member_chatters": 497,
-   "new_members": 1,
-   "gifted_total": 3
-  },
   {
    "video_id": "WyckK0PxSsg",
    "start": "2026-11-27 09:55",
@@ -278,6 +268,18 @@
    "members_level": "Jailbirds+",
    "like_count": 629,
    "view_count": null
+  },
+  {
+   "video_id": "ZpuLvqePwng",
+   "start": "2026-12-25 00:00",
+   "title": "SantaRissa making a list of 1.05 million Jailbirds, were you naughty or nice this year?*",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 6885,
+   "view_count": 17490
   }
  ],
  "members_only_content": [
@@ -523,7 +525,7 @@
     "to": "2026-12-25"
    },
    "streams_analyzed": 11,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 6780,
    "members_confirmed": 1525,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UCtC3B1n4XMiJmrDtu1Ni5qw",
  "handle": "@NanaseSuzuna",
  "subscribers": 326000,
- "fetched_at": "2026-12-25 05:42",
- "generated_at": "2026-12-25 05:42",
+ "fetched_at": "2026-12-25 11:33",
+ "generated_at": "2026-12-25 11:34",
  "period": {
-  "from": "2026-11-25 05:42",
-  "to": "2026-12-25 05:42",
+  "from": "2026-11-25 11:33",
+  "to": "2026-12-25 11:33",
   "days": 30
  },
  "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 7231,
- "members_confirmed": 1214,
+ "unique_chatters": 7081,
+ "members_confirmed": 1201,
  "member_classes": {
-  "unknown": 1033,
+  "unknown": 1020,
   "known": 161,
   "gift": 20
  },
@@ -23,12 +23,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 114
+   "members": 113
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 256
+   "members": 254
   },
   {
    "months": 6,
@@ -38,12 +38,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 381
+   "members": 373
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 296
+   "members": 294
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 161,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1033.0,
-   "estimated_members": 1194.0,
+   "allocated_unknown": 1020.0,
+   "estimated_members": 1181.0,
    "monthly_net_confirmed": 50203,
-   "monthly_net_estimated": 372311
+   "monthly_net_estimated": 368257
   }
  ],
  "revenue": {
-  "monthly_low": 372311,
-  "monthly_est": 372311,
+  "monthly_low": 368257,
+  "monthly_est": 368257,
   "gift_once": 10914,
-  "total_low": 383225,
-  "total_est": 383225,
-  "paying_members": 1194,
+  "total_low": 379171,
+  "total_est": 379171,
+  "paying_members": 1181,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "VsqwfBuZX7w",
-   "start": "2026-11-25 07:00",
-   "title": "【朝活】おはすず11月25日（水）＃619【七瀬すず菜/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1225,
-   "member_chatters": 390,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "HXpxHaG5jn8",
    "start": "2026-11-27 07:00",
@@ -292,6 +282,16 @@
    "member_chatters": 590,
    "new_members": 13,
    "gifted_total": 30
+  },
+  {
+   "video_id": "hVx_IGWkzok",
+   "start": "2026-12-25 07:01",
+   "title": "【#にじさんじハレ女部 】天気予報の代わりに、天気魔法のゲームしよ！『雨のちハレ女』【七瀬すず菜 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 575,
+   "member_chatters": 287,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -513,24 +513,24 @@
     "from": "2026-12-01",
     "to": "2026-12-25"
    },
-   "streams_analyzed": 17,
+   "streams_analyzed": 18,
    "streams_missed": 1,
-   "unique_chatters": 6369,
-   "members_confirmed": 1146,
+   "unique_chatters": 6451,
+   "members_confirmed": 1151,
    "member_classes": {
-    "unknown": 972,
-    "known": 154,
+    "unknown": 975,
+    "known": 156,
     "gift": 20
    },
-   "long_term_members": 647,
+   "long_term_members": 648,
    "badges": [
     {
      "months": 0,
-     "members": 104
+     "members": 106
     },
     {
      "months": 2,
-     "members": 236
+     "members": 238
     },
     {
      "months": 6,
@@ -538,15 +538,15 @@
     },
     {
      "months": 12,
-     "members": 364
+     "members": 362
     },
     {
      "months": 24,
-     "members": 283
+     "members": 286
     }
    ],
    "events": {
-    "new_members": 21,
+    "new_members": 22,
     "rejoins": 3,
     "milestones": 51,
     "gifted_total": 35
@@ -555,16 +555,16 @@
     {
      "tier": "すずふぁーむ",
      "price": 490,
-     "confirmed_members": 154,
-     "estimated_members": 1126.0
+     "confirmed_members": 156,
+     "estimated_members": 1131.0
     }
    ],
    "revenue": {
-    "monthly_low": 351107,
-    "monthly_est": 351107,
+    "monthly_low": 352666,
+    "monthly_est": 352666,
     "gift_once": 10914
    },
-   "avg_member_chatters": 358,
+   "avg_member_chatters": 354.1,
    "partial": true,
    "finalized": false
   }

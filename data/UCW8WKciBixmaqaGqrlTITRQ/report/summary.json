@@ -3,20 +3,20 @@
  "channel_id": "UCW8WKciBixmaqaGqrlTITRQ",
  "handle": "@Izumi_Yunohara",
  "subscribers": 132000,
- "fetched_at": "2026-12-25 06:33",
- "generated_at": "2026-12-25 06:33",
+ "fetched_at": "2026-12-25 11:37",
+ "generated_at": "2026-12-25 11:37",
  "period": {
-  "from": "2026-11-25 06:33",
-  "to": "2026-12-25 06:33",
+  "from": "2026-11-25 11:37",
+  "to": "2026-12-25 11:37",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 1,
- "unique_chatters": 374,
- "members_confirmed": 93,
+ "streams_analyzed": 31,
+ "streams_missed": 0,
+ "unique_chatters": 400,
+ "members_confirmed": 96,
  "member_classes": {
   "known": 3,
-  "unknown": 70,
+  "unknown": 73,
   "gift": 20
  },
  "badges": [
@@ -43,7 +43,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 58
+   "members": 61
   }
  ],
  "events": {
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 70.0,
-   "estimated_members": 73.0,
+   "allocated_unknown": 73.0,
+   "estimated_members": 76.0,
    "monthly_net_confirmed": 935,
-   "monthly_net_estimated": 22763
+   "monthly_net_estimated": 23698
   }
  ],
  "revenue": {
-  "monthly_low": 22763,
-  "monthly_est": 22763,
+  "monthly_low": 23698,
+  "monthly_est": 23698,
   "gift_once": 6236,
-  "total_low": 28999,
-  "total_est": 28999,
-  "paying_members": 73,
+  "total_low": 29935,
+  "total_est": 29935,
+  "paying_members": 76,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -372,22 +372,29 @@
    "member_chatters": 16,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "B4hF0I7RgMU",
-   "start": "2026-12-24 00:00",
+   "start": "2026-12-24 22:33",
    "title": "【GTA5】#VCRSTORY 6日目～ファーム大好きマン～【柚原いづみ / ななしいんく】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 258,
-   "view_count": 5354
+   "kind": "配信",
+   "chatters": 30,
+   "member_chatters": 18,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "g2v5g4W_dTQ",
+   "start": "2026-12-25 06:00",
+   "title": "【恋愛問診票】メリクリ朝活🎄恋愛問診票のお届けです🎁【柚原いづみ / ななしいんく】",
+   "kind": "配信",
+   "chatters": 57,
+   "member_chatters": 21,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -570,16 +577,16 @@
     "from": "2026-12-01",
     "to": "2026-12-25"
    },
-   "streams_analyzed": 23,
-   "streams_missed": 1,
-   "unique_chatters": 347,
-   "members_confirmed": 81,
+   "streams_analyzed": 25,
+   "streams_missed": 0,
+   "unique_chatters": 375,
+   "members_confirmed": 85,
    "member_classes": {
-    "unknown": 68,
+    "unknown": 72,
     "known": 3,
     "gift": 10
    },
-   "long_term_members": 62,
+   "long_term_members": 65,
    "badges": [
     {
      "months": 0,
@@ -591,7 +598,7 @@
     },
     {
      "months": 6,
-     "members": 6
+     "members": 7
     },
     {
      "months": 12,
@@ -599,7 +606,7 @@
     },
     {
      "months": 24,
-     "members": 57
+     "members": 60
     }
    ],
    "events": {
@@ -613,15 +620,15 @@
      "tier": "柚原温泉街♨🐾",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 71.0
+     "estimated_members": 75.0
     }
    ],
    "revenue": {
-    "monthly_low": 22139,
-    "monthly_est": 22139,
+    "monthly_low": 23386,
+    "monthly_est": 23386,
     "gift_once": 3118
    },
-   "avg_member_chatters": 18.0,
+   "avg_member_chatters": 18.2,
    "partial": true,
    "finalized": false
   }
