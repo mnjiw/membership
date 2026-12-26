@@ -2,18 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-26"
+  "to": "2026-12-27"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 0,
- "unique_chatters": 128,
- "members_confirmed": 15,
+ "unique_chatters": 198,
+ "members_confirmed": 21,
  "member_classes": {
-  "unknown": 14,
-  "known": 1
+  "unknown": 19,
+  "known": 2
  },
- "long_term_members": 12,
+ "long_term_members": 17,
  "badges": [
+  {
+   "months": 0,
+   "members": 1
+  },
   {
    "months": 2,
    "members": 2
@@ -24,15 +28,15 @@
   },
   {
    "months": 12,
-   "members": 1
+   "members": 2
   },
   {
    "months": 24,
-   "members": 11
+   "members": 15
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 1,
   "rejoins": 0,
   "milestones": 0,
   "gifted_total": 0
@@ -41,8 +45,8 @@
   {
    "tier": "早瀬荘",
    "price": 490,
-   "confirmed_members": 1,
-   "estimated_members": 15.0
+   "confirmed_members": 2,
+   "estimated_members": 21.0
   },
   {
    "tier": "早瀬ハイツ",
@@ -58,11 +62,11 @@
   }
  ],
  "revenue": {
-  "monthly_low": 4677,
-  "monthly_est": 4677,
+  "monthly_low": 6548,
+  "monthly_est": 6548,
   "gift_once": 0
  },
- "avg_member_chatters": 10,
+ "avg_member_chatters": 12,
  "partial": true,
  "finalized": false
 }

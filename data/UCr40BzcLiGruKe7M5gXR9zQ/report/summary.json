@@ -3,16 +3,16 @@
  "channel_id": "UCr40BzcLiGruKe7M5gXR9zQ",
  "handle": "@Freodore_nijisanji",
  "subscribers": 207000,
- "fetched_at": "2026-12-26 05:38",
- "generated_at": "2026-12-26 05:38",
+ "fetched_at": "2026-12-27 05:36",
+ "generated_at": "2026-12-27 05:36",
  "period": {
-  "from": "2026-11-26 05:38",
-  "to": "2026-12-26 05:38",
+  "from": "2026-11-27 05:36",
+  "to": "2026-12-27 05:36",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 1805,
+ "unique_chatters": 1818,
  "members_confirmed": 512,
  "member_classes": {
   "unknown": 414,
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 20
+   "members": 19
   },
   {
    "months": 2,
@@ -43,11 +43,11 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 278
+   "members": 279
   }
  ],
  "events": {
-  "new_members": 15,
+  "new_members": 14,
   "rejoins": 8,
   "milestones": 0,
   "gift_purchases": 8,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "FkNBgXR2CKA",
-   "start": "2026-11-26 12:00",
-   "title": "【Dédale - A Cave Diving Experience】Cave Diving Horror【NIJISANJI EN | Freodore】",
-   "kind": "配信",
-   "chatters": 196,
-   "member_chatters": 139,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "71RdqCzWZPk",
    "start": "2026-11-28 12:00",
@@ -312,6 +302,16 @@
    "member_chatters": 154,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "rtDqJgTZH58",
+   "start": "2026-12-26 20:59",
+   "title": "【DEAD LETTER DEPT.】Data Entry Horror【NIJISANJI EN | Freodore】",
+   "kind": "配信",
+   "chatters": 231,
+   "member_chatters": 151,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -324,7 +324,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 104,
+   "like_count": 105,
    "view_count": null
   }
  ],
@@ -336,7 +336,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 104,
+   "like_count": 105,
    "view_count": null
   }
  ],
@@ -469,18 +469,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 20,
+   "streams_analyzed": 21,
    "streams_missed": 1,
-   "unique_chatters": 1675,
-   "members_confirmed": 487,
+   "unique_chatters": 1704,
+   "members_confirmed": 492,
    "member_classes": {
-    "unknown": 393,
+    "unknown": 398,
     "known": 53,
     "gift": 41
    },
-   "long_term_members": 266,
+   "long_term_members": 270,
    "badges": [
     {
      "months": 0,
@@ -496,11 +496,11 @@
     },
     {
      "months": 6,
-     "members": 73
+     "members": 74
     },
     {
      "months": 12,
-     "members": 266
+     "members": 270
     }
    ],
    "events": {
@@ -514,15 +514,15 @@
      "tier": "Doremin Café",
      "price": 490,
      "confirmed_members": 53,
-     "estimated_members": 446.0
+     "estimated_members": 451.0
     }
    ],
    "revenue": {
-    "monthly_low": 139071,
-    "monthly_est": 139071,
+    "monthly_low": 140630,
+    "monthly_est": 140630,
     "gift_once": 12785
    },
-   "avg_member_chatters": 135.1,
+   "avg_member_chatters": 135.9,
    "partial": true,
    "finalized": false
   }

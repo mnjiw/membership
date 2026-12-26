@@ -682,8 +682,8 @@
    "checked_at": "2026-12-07 05:36",
    "members_level": "",
    "status": "members_only_video",
-   "likes_checked_ts": 1798231061.3143153,
-   "likes_checked_at": "2026-12-26 05:37"
+   "likes_checked_ts": 1798317294.7377174,
+   "likes_checked_at": "2026-12-27 05:34"
   },
   "WoGGaEjZylQ": {
    "id": "WoGGaEjZylQ",
@@ -893,15 +893,15 @@
    "start_jst": "2026-12-12 21:50",
    "duration_sec": 240,
    "view_count": null,
-   "like_count": 39,
+   "like_count": 40,
    "live_status": "not_live",
    "members_only": true,
    "has_chat": false,
    "checked_at": "2026-12-13 05:38",
    "members_level": "",
    "status": "members_only_video",
-   "likes_checked_ts": 1798231061.3143153,
-   "likes_checked_at": "2026-12-26 05:37"
+   "likes_checked_ts": 1798317294.7377174,
+   "likes_checked_at": "2026-12-27 05:34"
   },
   "0O-UdOqKApk": {
    "id": "0O-UdOqKApk",
@@ -969,8 +969,8 @@
    "checked_at": "2026-12-19 10:17",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1798231061.3143153,
-   "likes_checked_at": "2026-12-26 05:37"
+   "likes_checked_ts": 1798317294.7377174,
+   "likes_checked_at": "2026-12-27 05:34"
   },
   "VEt5MGUK32g": {
    "id": "VEt5MGUK32g",
@@ -1021,8 +1021,8 @@
    "checked_at": "2026-12-21 05:39",
    "members_level": "Meowmeowship",
    "status": "members_only",
-   "likes_checked_ts": 1798231061.3143153,
-   "likes_checked_at": "2026-12-26 05:37"
+   "likes_checked_ts": 1798317294.7377174,
+   "likes_checked_at": "2026-12-27 05:34"
   },
   "0Ta9yKWcjAc": {
    "id": "0Ta9yKWcjAc",
@@ -1032,7 +1032,7 @@
    "start_jst": "2026-12-24 11:01",
    "duration_sec": 13096,
    "view_count": null,
-   "like_count": 65,
+   "like_count": 66,
    "live_status": "was_live",
    "members_only": true,
    "has_chat": false,
@@ -1041,8 +1041,8 @@
    "was_public_when_live": false,
    "members_level": "Meowmeowship",
    "status": "members_only",
-   "likes_checked_ts": 1798231061.3143153,
-   "likes_checked_at": "2026-12-26 05:37"
+   "likes_checked_ts": 1798317294.7377174,
+   "likes_checked_at": "2026-12-27 05:34"
   },
   "04tFQD2D-4M": {
    "id": "04tFQD2D-4M",
@@ -1064,24 +1064,44 @@
   "91T4RIpBjuw": {
    "id": "91T4RIpBjuw",
    "title": "【MERRY CHRISTMAS】CLOCKING ANOTHER SHIFT THIS CHRISTMAS LOL",
-   "status": "live_now",
+   "kind": "live",
+   "start_ts": 1798250486.5216238,
+   "start_jst": "2026-12-26 11:01",
+   "duration_sec": 14968,
+   "view_count": 9511,
+   "like_count": 553,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-27 05:34",
+   "info_limited": true,
    "seen_live_at": "2026-12-26 11:22",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "start_from_chat": true,
+   "status": "ok"
   },
   "9zTm9wWcIoM": {
    "id": "9zTm9wWcIoM",
    "title": "working ~  ! 1 hour member stream ~",
-   "status": "error",
-   "error": "ERROR: [youtube] 9zTm9wWcIoM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-   "failed_since_ts": 1798251756.0198536
+   "kind": "live",
+   "start_ts": 1798239259,
+   "start_jst": "2026-12-26 07:54",
+   "duration_sec": 5341,
+   "view_count": null,
+   "like_count": 39,
+   "live_status": "was_live",
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-27 05:35",
+   "status": "no_chat"
   }
  },
  "channel": "Millie Parfait【NIJISANJI EN】",
  "channel_id": "UC47rNmkDcNgbOcM-2BwzJTQ",
  "handle": "@MillieParfait",
  "subscribers": 487000,
- "fetched_at": "2026-12-26 11:22",
- "fetched_at_ts": 1798251756.0198536,
- "checked_from": "2026-12-19 11:22",
+ "fetched_at": "2026-12-27 05:34",
+ "fetched_at_ts": 1798317294.7377174,
+ "checked_from": "2026-12-20 05:34",
  "initial_fetch_done": true
 }

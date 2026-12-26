@@ -3025,8 +3025,8 @@
    "checked_at": "2026-12-07 05:34",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1798230968.4453855,
-   "likes_checked_at": "2026-12-26 05:36"
+   "likes_checked_ts": 1798317187.8551455,
+   "likes_checked_at": "2026-12-27 05:33"
   },
   "ziLTEKS9nxQ": {
    "id": "ziLTEKS9nxQ",
@@ -3513,17 +3513,15 @@
    "start_ts": 1797951600.0,
    "start_jst": "2026-12-23 00:00",
    "duration_sec": null,
-   "view_count": 124783,
-   "like_count": 6087,
+   "view_count": 136504,
+   "like_count": 6437,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-26 05:36",
+   "checked_at": "2026-12-27 05:33",
    "info_limited": true,
-   "error": "ERROR: [youtube] ZPgzBuchllM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1798058005.9935958
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "P9pJUPDPcQo": {
    "id": "P9pJUPDPcQo",
@@ -3592,14 +3590,31 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "tOiotRNuqWU": {
+   "id": "tOiotRNuqWU",
+   "title": "✧︎*  #にじ24ラジオ ┊6番手！美紅のノクターにゃルラジオ🌙〖猫屋敷美紅 / にじさんじ〗",
+   "kind": "live",
+   "start_ts": 1798297249.921085,
+   "start_jst": "2026-12-27 00:00",
+   "duration_sec": 5346,
+   "view_count": 37981,
+   "like_count": 1835,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-27 05:33",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "猫屋敷美紅 / Nekoyashiki Miku【にじさんじ】",
  "channel_id": "UCaAu0DXNSPXCZPg6iHVwRVw",
  "handle": "@NekoyashikiMiku",
  "subscribers": 159000,
- "fetched_at": "2026-12-26 11:21",
- "fetched_at_ts": 1798251704.7894268,
- "checked_from": "2026-12-19 11:21",
+ "fetched_at": "2026-12-27 05:33",
+ "fetched_at_ts": 1798317187.8551455,
+ "checked_from": "2026-12-20 05:33",
  "initial_fetch_done": true
 }

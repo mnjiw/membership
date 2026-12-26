@@ -3,19 +3,19 @@
  "channel_id": "UCHX7YpFG8rVwhsHCx34xt7w",
  "handle": "@YukishiroMahiro",
  "subscribers": 213000,
- "fetched_at": "2026-12-26 05:24",
- "generated_at": "2026-12-26 05:24",
+ "fetched_at": "2026-12-27 05:22",
+ "generated_at": "2026-12-27 05:22",
  "period": {
-  "from": "2026-11-26 05:24",
-  "to": "2026-12-26 05:24",
+  "from": "2026-11-27 05:22",
+  "to": "2026-12-27 05:22",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 0,
- "unique_chatters": 979,
- "members_confirmed": 267,
+ "unique_chatters": 1196,
+ "members_confirmed": 271,
  "member_classes": {
-  "unknown": 204,
+  "unknown": 208,
   "known": 15,
   "gift": 48
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 6
+   "members": 7
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 15
+   "members": 16
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 178
+   "members": 180
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 20.0,
-   "allocated_unknown": 40.8,
-   "estimated_members": 43.8,
+   "allocated_unknown": 41.6,
+   "estimated_members": 44.6,
    "monthly_net_confirmed": 935,
-   "monthly_net_estimated": 13658
+   "monthly_net_estimated": 13907
   },
   {
    "tier": "ぬまひとも",
@@ -78,10 +78,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 80.0,
-   "allocated_unknown": 163.2,
-   "estimated_members": 175.2,
+   "allocated_unknown": 166.4,
+   "estimated_members": 178.4,
    "monthly_net_confirmed": 9087,
-   "monthly_net_estimated": 132674
+   "monthly_net_estimated": 135097
   },
   {
    "tier": "まひろはうす",
@@ -96,12 +96,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 73634,
-  "monthly_est": 146332,
+  "monthly_low": 74881,
+  "monthly_est": 149005,
   "gift_once": 15279,
-  "total_low": 88913,
-  "total_est": 161611,
-  "paying_members": 219,
+  "total_low": 90160,
+  "total_est": 164284,
+  "paying_members": 223,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -249,6 +249,16 @@
    "member_chatters": 145,
    "new_members": 0,
    "gifted_total": 31
+  },
+  {
+   "video_id": "Qb7tq1tBPr8",
+   "start": "2026-12-26 22:31",
+   "title": "【#ぶるくだラジオ】第16回『#にじ24ラジオ でもくだんねえハナシをするだけ』 【にじさんじ／空星きらめ＆雪城眞尋】",
+   "kind": "配信",
+   "chatters": 331,
+   "member_chatters": 68,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -492,18 +502,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 13,
+   "streams_analyzed": 14,
    "streams_missed": 0,
-   "unique_chatters": 955,
-   "members_confirmed": 265,
+   "unique_chatters": 1176,
+   "members_confirmed": 270,
    "member_classes": {
-    "unknown": 202,
+    "unknown": 207,
     "known": 15,
     "gift": 48
    },
-   "long_term_members": 191,
+   "long_term_members": 195,
    "badges": [
     {
      "months": 0,
@@ -515,7 +525,7 @@
     },
     {
      "months": 2,
-     "members": 6
+     "members": 7
     },
     {
      "months": 6,
@@ -523,11 +533,11 @@
     },
     {
      "months": 12,
-     "members": 15
+     "members": 16
     },
     {
      "months": 24,
-     "members": 176
+     "members": 179
     }
    ],
    "events": {
@@ -541,13 +551,13 @@
      "tier": "まひとも",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 43.4
+     "estimated_members": 44.4
     },
     {
      "tier": "ぬまひとも",
      "price": 1190,
      "confirmed_members": 12,
-     "estimated_members": 173.6
+     "estimated_members": 177.6
     },
     {
      "tier": "まひろはうす",
@@ -557,11 +567,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 73010,
-    "monthly_est": 144995,
+    "monthly_low": 74569,
+    "monthly_est": 148336,
     "gift_once": 15279
    },
-   "avg_member_chatters": 85.5,
+   "avg_member_chatters": 84.2,
    "partial": true,
    "finalized": false
   }

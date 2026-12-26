@@ -3,47 +3,47 @@
  "channel_id": "UC5dJFf4m-mEcoyJRfhBljoA",
  "handle": "@SeraphDazzlegarden",
  "subscribers": 433000,
- "fetched_at": "2026-12-26 05:31",
- "generated_at": "2026-12-26 05:31",
+ "fetched_at": "2026-12-27 05:27",
+ "generated_at": "2026-12-27 05:28",
  "period": {
-  "from": "2026-11-26 05:31",
-  "to": "2026-12-26 05:31",
+  "from": "2026-11-27 05:27",
+  "to": "2026-12-27 05:27",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 2,
- "unique_chatters": 2262,
- "members_confirmed": 1114,
+ "unique_chatters": 2377,
+ "members_confirmed": 1147,
  "member_classes": {
-  "known": 185,
-  "unknown": 927,
+  "known": 188,
+  "unknown": 957,
   "gift": 2
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 57
+   "members": 56
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 41
+   "members": 39
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 140
+   "members": 147
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 185
+   "members": 189
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 691
+   "members": 716
   }
  ],
  "events": {
@@ -61,31 +61,31 @@
    "price": 140,
    "net_per_member": 89.1,
    "confirmed_members": 17,
-   "share_of_confirmed_pct": 9.2,
-   "allocated_unknown": 85.2,
-   "estimated_members": 102.2,
+   "share_of_confirmed_pct": 9.0,
+   "allocated_unknown": 86.5,
+   "estimated_members": 103.5,
    "monthly_net_confirmed": 1515,
-   "monthly_net_estimated": 9104
+   "monthly_net_estimated": 9224
   },
   {
    "tier": "バディエージェント",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 168,
-   "share_of_confirmed_pct": 90.8,
-   "allocated_unknown": 841.8,
-   "estimated_members": 1009.8,
-   "monthly_net_confirmed": 52385,
-   "monthly_net_estimated": 314879
+   "confirmed_members": 171,
+   "share_of_confirmed_pct": 91.0,
+   "allocated_unknown": 870.5,
+   "estimated_members": 1041.5,
+   "monthly_net_confirmed": 53321,
+   "monthly_net_estimated": 324747
   }
  ],
  "revenue": {
-  "monthly_low": 136487,
-  "monthly_est": 323983,
+  "monthly_low": 140095,
+  "monthly_est": 333971,
   "gift_once": 178,
-  "total_low": 136665,
-  "total_est": 324161,
-  "paying_members": 1112,
+  "total_low": 140274,
+  "total_est": 334149,
+  "paying_members": 1145,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -291,6 +291,16 @@
    "kind": "配信",
    "chatters": 359,
    "member_chatters": 280,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "pe457sS2TuI",
+   "start": "2026-12-26 19:02",
+   "title": "【検証】7日間毎日1000本スリーポイントシュートを打ち続けたらどれくらい確率が上がるのか？",
+   "kind": "プレミア",
+   "chatters": 450,
+   "member_chatters": 292,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -552,22 +562,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 1,
-   "unique_chatters": 1901,
-   "members_confirmed": 1035,
+   "unique_chatters": 2025,
+   "members_confirmed": 1072,
    "member_classes": {
-    "known": 169,
-    "unknown": 865,
+    "known": 174,
+    "unknown": 897,
     "gift": 1
    },
-   "long_term_members": 642,
+   "long_term_members": 669,
    "badges": [
     {
      "months": 0,
-     "members": 49
+     "members": 48
     },
     {
      "months": 1,
@@ -575,15 +585,15 @@
     },
     {
      "months": 2,
-     "members": 132
+     "members": 139
     },
     {
      "months": 6,
-     "members": 174
+     "members": 178
     },
     {
      "months": 12,
-     "members": 642
+     "members": 669
     }
    ],
    "events": {
@@ -597,21 +607,21 @@
      "tier": "アシスタントエージェント",
      "price": 140,
      "confirmed_members": 15,
-     "estimated_members": 91.8
+     "estimated_members": 92.3
     },
     {
      "tier": "バディエージェント",
      "price": 490,
-     "confirmed_members": 154,
-     "estimated_members": 942.2
+     "confirmed_members": 159,
+     "estimated_members": 978.7
     }
    ],
    "revenue": {
-    "monthly_low": 126420,
-    "monthly_est": 301979,
+    "monthly_low": 130830,
+    "monthly_est": 313393,
     "gift_once": 89
    },
-   "avg_member_chatters": 310.3,
+   "avg_member_chatters": 309.1,
    "partial": true,
    "finalized": false
   }

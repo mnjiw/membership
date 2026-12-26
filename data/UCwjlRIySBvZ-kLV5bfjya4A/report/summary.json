@@ -3,48 +3,48 @@
  "channel_id": "UCwjlRIySBvZ-kLV5bfjya4A",
  "handle": "@MikogamiKotone_Y4T4",
  "subscribers": 271000,
- "fetched_at": "2026-12-26 05:37",
- "generated_at": "2026-12-26 05:37",
+ "fetched_at": "2026-12-27 05:34",
+ "generated_at": "2026-12-27 05:34",
  "period": {
-  "from": "2026-11-26 05:37",
-  "to": "2026-12-26 05:37",
+  "from": "2026-11-27 05:34",
+  "to": "2026-12-27 05:34",
   "days": 30
  },
  "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 6144,
- "members_confirmed": 1149,
+ "unique_chatters": 5684,
+ "members_confirmed": 1080,
  "member_classes": {
-  "unknown": 928,
-  "known": 214,
+  "known": 205,
+  "unknown": 868,
   "gift": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 159
+   "members": 136
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 122
+   "members": 124
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 367
+   "members": 317
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 501
+   "members": 503
   }
  ],
  "events": {
-  "new_members": 22,
-  "rejoins": 7,
-  "milestones": 26,
+  "new_members": 20,
+  "rejoins": 6,
+  "milestones": 23,
   "gift_purchases": 3,
   "gifted_total": 7,
   "gift_redemptions": 7
@@ -55,21 +55,21 @@
    "tier": "御子神家使用人",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 214,
+   "confirmed_members": 205,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 928.0,
-   "estimated_members": 1142.0,
-   "monthly_net_confirmed": 66729,
-   "monthly_net_estimated": 356096
+   "allocated_unknown": 868.0,
+   "estimated_members": 1073.0,
+   "monthly_net_confirmed": 63923,
+   "monthly_net_estimated": 334581
   }
  ],
  "revenue": {
-  "monthly_low": 356096,
-  "monthly_est": 356096,
+  "monthly_low": 334581,
+  "monthly_est": 334581,
   "gift_once": 2183,
-  "total_low": 358279,
-  "total_est": 358279,
-  "paying_members": 1142,
+  "total_low": 336764,
+  "total_est": 336764,
+  "paying_members": 1073,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "O7GYBlV1qis",
-   "start": "2026-11-26 20:00",
-   "title": "【#にじONELIFE】エリートサバイバー御子神、参ります。【御子神琴音 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 1440,
-   "member_chatters": 489,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "NLEI9UYlgKY",
    "start": "2026-11-29 20:59",
@@ -177,6 +167,16 @@
    "member_chatters": 162,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "oSU32su3H2g",
+   "start": "2026-12-26 22:00",
+   "title": "【 #白銀の城 】ついに正式リリース開始！改めてプレイしてみましょう✨【御子神琴音 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 309,
+   "member_chatters": 151,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -189,7 +189,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 510,
+   "like_count": 511,
    "view_count": null
   }
  ],
@@ -201,7 +201,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 510,
+   "like_count": 511,
    "view_count": null
   }
  ],
@@ -372,14 +372,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 8,
+   "streams_analyzed": 9,
    "streams_missed": 1,
-   "unique_chatters": 5568,
-   "members_confirmed": 1061,
+   "unique_chatters": 5628,
+   "members_confirmed": 1063,
    "member_classes": {
-    "unknown": 853,
+    "unknown": 855,
     "known": 201,
     "gift": 7
    },
@@ -387,19 +387,19 @@
    "badges": [
     {
      "months": 0,
-     "members": 131
+     "members": 128
     },
     {
      "months": 1,
-     "members": 116
+     "members": 120
     },
     {
      "months": 2,
-     "members": 313
+     "members": 312
     },
     {
      "months": 6,
-     "members": 501
+     "members": 503
     }
    ],
    "events": {
@@ -413,15 +413,15 @@
      "tier": "御子神家使用人",
      "price": 490,
      "confirmed_members": 201,
-     "estimated_members": 1054.0
+     "estimated_members": 1056.0
     }
    ],
    "revenue": {
-    "monthly_low": 328656,
-    "monthly_est": 328656,
+    "monthly_low": 329280,
+    "monthly_est": 329280,
     "gift_once": 2183
    },
-   "avg_member_chatters": 384.2,
+   "avg_member_chatters": 358.3,
    "partial": true,
    "finalized": false
   }

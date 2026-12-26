@@ -3,27 +3,27 @@
  "channel_id": "UCpNH2Zk2gw3JBjWAKSyZcQQ",
  "handle": "@EliConifer",
  "subscribers": 247000,
- "fetched_at": "2026-12-26 11:19",
- "generated_at": "2026-12-26 11:20",
+ "fetched_at": "2026-12-27 05:23",
+ "generated_at": "2026-12-27 05:23",
  "period": {
-  "from": "2026-11-26 11:19",
-  "to": "2026-12-26 11:19",
+  "from": "2026-11-27 05:23",
+  "to": "2026-12-27 05:23",
   "days": 30
  },
  "streams_analyzed": 4,
- "streams_missed": 1,
- "unique_chatters": 429,
- "members_confirmed": 131,
+ "streams_missed": 0,
+ "unique_chatters": 267,
+ "members_confirmed": 142,
  "member_classes": {
-  "unknown": 36,
-  "known": 24,
-  "gift": 71
+  "known": 25,
+  "unknown": 38,
+  "gift": 79
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 70
+   "members": 78
   },
   {
    "months": 1,
@@ -38,21 +38,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 1
+   "members": 2
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 55
+   "members": 57
   }
  ],
  "events": {
   "new_members": 1,
   "rejoins": 1,
-  "milestones": 13,
-  "gift_purchases": 3,
-  "gifted_total": 71,
-  "gift_redemptions": 71
+  "milestones": 14,
+  "gift_purchases": 8,
+  "gifted_total": 80,
+  "gift_redemptions": 79
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,12 +60,12 @@
    "tier": "エリ草",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 20,
-   "share_of_confirmed_pct": 83.3,
-   "allocated_unknown": 30.0,
-   "estimated_members": 50.0,
-   "monthly_net_confirmed": 6236,
-   "monthly_net_estimated": 15591
+   "confirmed_members": 21,
+   "share_of_confirmed_pct": 84.0,
+   "allocated_unknown": 31.9,
+   "estimated_members": 52.9,
+   "monthly_net_confirmed": 6548,
+   "monthly_net_estimated": 16501
   },
   {
    "tier": "ハイエリ草",
@@ -83,31 +83,31 @@
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 2,
-   "share_of_confirmed_pct": 8.3,
+   "share_of_confirmed_pct": 8.0,
    "allocated_unknown": 3.0,
    "estimated_members": 5.0,
    "monthly_net_confirmed": 4442,
-   "monthly_net_estimated": 11105
+   "monthly_net_estimated": 11193
   },
   {
    "tier": "この木なんの木エリーの木🎄",
    "price": 6300,
    "net_per_member": 4009.1,
    "confirmed_members": 2,
-   "share_of_confirmed_pct": 8.3,
+   "share_of_confirmed_pct": 8.0,
    "allocated_unknown": 3.0,
    "estimated_members": 5.0,
    "monthly_net_confirmed": 8018,
-   "monthly_net_estimated": 20045
+   "monthly_net_estimated": 20206
   }
  ],
  "revenue": {
-  "monthly_low": 29922,
-  "monthly_est": 46741,
-  "gift_once": 22139,
-  "total_low": 52061,
-  "total_est": 68880,
-  "paying_members": 60,
+  "monthly_low": 30857,
+  "monthly_est": 47901,
+  "gift_once": 24945,
+  "total_low": 55803,
+  "total_est": 72846,
+  "paying_members": 63,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "uDSR-6J3OuI",
-   "start": "2026-11-26 19:29",
-   "title": "【楽団V!VO】スタジオ練習会🎼❕️課題曲、最終回！『名探偵コナン メインテーマ』ゲスト：樋口楓さま【にじさんじ】",
-   "kind": "配信",
-   "chatters": 285,
-   "member_chatters": 12,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "AZYhOQJCHDE",
    "start": "2026-12-19 17:56",
@@ -155,22 +145,19 @@
    "member_chatters": 62,
    "new_members": 1,
    "gifted_total": 21
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "HHQhoSKIwp4",
-   "start": "2026-12-25 00:00",
+   "start": "2026-12-26 01:31",
    "title": "【雑談】クリスマス　２日目――🎄【#エリーコニファー/#にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 825,
-   "view_count": 14787
+   "kind": "配信",
+   "chatters": 140,
+   "member_chatters": 39,
+   "new_members": 0,
+   "gifted_total": 9
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -404,22 +391,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 3,
-   "streams_missed": 1,
-   "unique_chatters": 166,
-   "members_confirmed": 126,
+   "streams_analyzed": 4,
+   "streams_missed": 0,
+   "unique_chatters": 267,
+   "members_confirmed": 142,
    "member_classes": {
-    "known": 23,
-    "unknown": 32,
-    "gift": 71
+    "known": 25,
+    "unknown": 38,
+    "gift": 79
    },
-   "long_term_members": 50,
+   "long_term_members": 57,
    "badges": [
     {
      "months": 0,
-     "members": 70
+     "members": 78
     },
     {
      "months": 1,
@@ -431,25 +418,25 @@
     },
     {
      "months": 6,
-     "members": 1
+     "members": 2
     },
     {
      "months": 12,
-     "members": 50
+     "members": 57
     }
    ],
    "events": {
     "new_members": 1,
     "rejoins": 1,
-    "milestones": 13,
-    "gifted_total": 71
+    "milestones": 14,
+    "gifted_total": 80
    },
    "tiers": [
     {
      "tier": "エリ草",
      "price": 490,
-     "confirmed_members": 19,
-     "estimated_members": 45.4
+     "confirmed_members": 21,
+     "estimated_members": 52.9
     },
     {
      "tier": "ハイエリ草",
@@ -461,21 +448,21 @@
      "tier": "ラストエリ草",
      "price": 3490,
      "confirmed_members": 2,
-     "estimated_members": 4.8
+     "estimated_members": 5.0
     },
     {
      "tier": "この木なんの木エリーの木🎄",
      "price": 6300,
      "confirmed_members": 2,
-     "estimated_members": 4.8
+     "estimated_members": 5.0
     }
    ],
    "revenue": {
-    "monthly_low": 28363,
-    "monthly_est": 43963,
-    "gift_once": 22139
+    "monthly_low": 30857,
+    "monthly_est": 47901,
+    "gift_once": 24945
    },
-   "avg_member_chatters": 51.3,
+   "avg_member_chatters": 48.2,
    "partial": true,
    "finalized": false
   }
