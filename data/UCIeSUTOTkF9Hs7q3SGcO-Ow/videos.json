@@ -1831,7 +1831,7 @@
    "status": "error",
    "seen_live_at": "2026-12-25 11:34",
    "was_public_when_live": true,
-   "error": "ERROR: [youtube] Private video. If the owner of this video has granted you access, please sign in. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://githu",
+   "error": "ERROR: [youtube] L36sNxbcj6Y: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "unavailable": true,
    "failed_since_ts": 1798231053.6957772
   },
@@ -1855,17 +1855,19 @@
   "8YiiTkHrG1Q": {
    "id": "8YiiTkHrG1Q",
    "title": "【REBROADCAST KARAOKE | 歌枠】 ♫⋆｡🎅 ₊˚♬ ﾟ.IT'S CHRISTMAS TIME ♫⋆｡🎅 ₊˚♬ ﾟ. 【NIJISANJI EN | Elira Pendora】",
-   "status": "live_now",
+   "status": "error",
    "seen_live_at": "2026-12-26 05:37",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "error": "ERROR: [youtube] 8YiiTkHrG1Q: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1798251751.482386
   }
  },
  "channel": "Elira Pendora 【NIJISANJI EN】",
  "channel_id": "UCIeSUTOTkF9Hs7q3SGcO-Ow",
  "handle": "@EliraPendora",
  "subscribers": 513000,
- "fetched_at": "2026-12-26 05:37",
- "fetched_at_ts": 1798231053.6957772,
- "checked_from": "2026-12-19 05:37",
+ "fetched_at": "2026-12-26 11:22",
+ "fetched_at_ts": 1798251751.482386,
+ "checked_from": "2026-12-19 11:22",
  "initial_fetch_done": true
 }

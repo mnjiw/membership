@@ -833,18 +833,25 @@
    "has_chat": false,
    "checked_at": "2026-12-26 06:26",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "error": "ERROR: [youtube] BW3Hi1V9FGE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
    "tab": "video",
    "status": "error",
    "failed_since_ts": 1798233959.996364
+  },
+  "fazvmuyUG10": {
+   "id": "fazvmuyUG10",
+   "title": "【 ＃朝ガオ vol.26】今週いろいろありました・・・【虎金妃笑虎】",
+   "status": "error",
+   "error": "ERROR: [youtube] fazvmuyUG10: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "failed_since_ts": 1798251839.1034482
   }
  },
  "channel": "Niko Ch. 虎金妃笑虎 - FLOW GLOW",
  "channel_id": "UCuI_opAVX6qbxZY-a-AxFuQ",
  "handle": "@KoganeiNiko",
  "subscribers": 677000,
- "fetched_at": "2026-12-26 06:25",
- "fetched_at_ts": 1798233959.996364,
- "checked_from": "2026-12-19 06:25",
+ "fetched_at": "2026-12-26 11:23",
+ "fetched_at_ts": 1798251839.1034482,
+ "checked_from": "2026-12-19 11:23",
  "initial_fetch_done": true
 }
