@@ -3,26 +3,26 @@
  "channel_id": "UCEy9cYULQrC2cRlVqJPCcSw",
  "handle": "@minase9505",
  "subscribers": 180000,
- "fetched_at": "2026-12-26 06:39",
- "generated_at": "2026-12-26 06:39",
+ "fetched_at": "2026-12-27 06:47",
+ "generated_at": "2026-12-27 06:48",
  "period": {
-  "from": "2026-11-26 06:39",
-  "to": "2026-12-26 06:39",
+  "from": "2026-11-27 06:47",
+  "to": "2026-12-27 06:47",
   "days": 30
  },
- "streams_analyzed": 8,
- "streams_missed": 0,
- "unique_chatters": 173,
- "members_confirmed": 72,
+ "streams_analyzed": 9,
+ "streams_missed": 1,
+ "unique_chatters": 183,
+ "members_confirmed": 77,
  "member_classes": {
-  "unknown": 65,
+  "unknown": 70,
   "known": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 5
+   "members": 6
   },
   {
    "months": 1,
@@ -47,7 +47,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 38
+   "members": 42
   }
  ],
  "events": {
@@ -66,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 65.0,
-   "estimated_members": 72.0,
+   "allocated_unknown": 70.0,
+   "estimated_members": 77.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 22451
+   "monthly_net_estimated": 24010
   }
  ],
  "revenue": {
-  "monthly_low": 22451,
-  "monthly_est": 22451,
+  "monthly_low": 24010,
+  "monthly_est": 24010,
   "gift_once": 0,
-  "total_low": 22451,
-  "total_est": 22451,
-  "paying_members": 72,
+  "total_low": 24010,
+  "total_est": 24010,
+  "paying_members": 77,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -166,9 +166,32 @@
    "member_chatters": 37,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "FPjxAMUubQk",
+   "start": "2026-12-26 20:01",
+   "title": "ウミユリ海底譚 歌ってみた【水無瀬 / 八神ツクモ】",
+   "kind": "プレミア",
+   "chatters": 28,
+   "member_chatters": 20,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "RvzQKqIZUaY",
+   "start": "2026-12-26 00:00",
+   "title": "なんとあの立川さんにヴァイパーをコーチングしてもらいます。本気でヴァイパーと共に骨をうずめると決めました￤ スト６【 Neo-Porte / 水無瀬 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 129,
+   "view_count": 4527
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -359,21 +382,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 8,
-   "streams_missed": 0,
-   "unique_chatters": 173,
-   "members_confirmed": 72,
+   "streams_analyzed": 9,
+   "streams_missed": 1,
+   "unique_chatters": 183,
+   "members_confirmed": 77,
    "member_classes": {
-    "unknown": 65,
+    "unknown": 70,
     "known": 7
    },
-   "long_term_members": 50,
+   "long_term_members": 54,
    "badges": [
     {
      "months": 0,
-     "members": 5
+     "members": 6
     },
     {
      "months": 1,
@@ -393,7 +416,7 @@
     },
     {
      "months": 24,
-     "members": 38
+     "members": 42
     }
    ],
    "events": {
@@ -407,15 +430,15 @@
      "tier": "ウォッチャー",
      "price": 490,
      "confirmed_members": 7,
-     "estimated_members": 72.0
+     "estimated_members": 77.0
     }
    ],
    "revenue": {
-    "monthly_low": 22451,
-    "monthly_est": 22451,
+    "monthly_low": 24010,
+    "monthly_est": 24010,
     "gift_once": 0
    },
-   "avg_member_chatters": 30.8,
+   "avg_member_chatters": 29.6,
    "partial": true,
    "finalized": false
   }

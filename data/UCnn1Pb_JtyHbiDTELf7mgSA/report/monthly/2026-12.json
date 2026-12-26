@@ -2,22 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-26"
+  "to": "2026-12-27"
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 9,
  "streams_missed": 1,
- "unique_chatters": 1247,
- "members_confirmed": 286,
+ "unique_chatters": 1296,
+ "members_confirmed": 385,
  "member_classes": {
-  "unknown": 215,
-  "known": 7,
-  "gift": 64
+  "unknown": 227,
+  "known": 8,
+  "gift": 150
  },
- "long_term_members": 193,
+ "long_term_members": 205,
  "badges": [
   {
    "months": 0,
-   "members": 68
+   "members": 154
   },
   {
    "months": 1,
@@ -29,31 +29,31 @@
   },
   {
    "months": 6,
-   "members": 14
+   "members": 15
   },
   {
    "months": 12,
-   "members": 193
+   "members": 205
   }
  ],
  "events": {
   "new_members": 3,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 74
+  "gifted_total": 160
  },
  "tiers": [
   {
    "tier": "ようこそブレンド",
    "price": 390,
    "confirmed_members": 3,
-   "estimated_members": 95.1
+   "estimated_members": 88.1
   },
   {
    "tier": "ゆうばりブレンド",
    "price": 690,
    "confirmed_members": 4,
-   "estimated_members": 126.9
+   "estimated_members": 117.5
   },
   {
    "tier": "ゆうばりご支援ブレンド",
@@ -64,16 +64,16 @@
   {
    "tier": "プレミアムご支援ブレンド",
    "price": 3490,
-   "confirmed_members": 0,
-   "estimated_members": 0.0
+   "confirmed_members": 1,
+   "estimated_members": 29.4
   }
  ],
  "revenue": {
-  "monthly_low": 55860,
-  "monthly_est": 79315,
-  "gift_once": 18365
+  "monthly_low": 61059,
+  "monthly_est": 138703,
+  "gift_once": 39709
  },
- "avg_member_chatters": 83.8,
+ "avg_member_chatters": 93.3,
  "partial": true,
  "finalized": false
 }

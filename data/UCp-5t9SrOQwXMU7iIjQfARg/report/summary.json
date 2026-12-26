@@ -3,76 +3,76 @@
  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
  "handle": "@OokamiMio",
  "subscribers": 1370000,
- "fetched_at": "2026-12-26 06:18",
- "generated_at": "2026-12-26 06:18",
+ "fetched_at": "2026-12-27 06:19",
+ "generated_at": "2026-12-27 06:21",
  "period": {
-  "from": "2026-11-26 06:18",
-  "to": "2026-12-26 06:18",
+  "from": "2026-11-27 06:19",
+  "to": "2026-12-27 06:19",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 15066,
- "members_confirmed": 5420,
+ "unique_chatters": 15030,
+ "members_confirmed": 5565,
  "member_classes": {
-  "unknown": 2778,
-  "known": 1364,
-  "gift": 1278
+  "known": 1372,
+  "unknown": 2832,
+  "gift": 1361
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1418
+   "members": 1500
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 59
+   "members": 60
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 219
+   "members": 221
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 254
+   "members": 257
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 932
+   "members": 949
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 722
+   "members": 736
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 476
+   "members": 480
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 490
+   "members": 495
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 850
+   "members": 867
   }
  ],
  "events": {
-  "new_members": 77,
-  "rejoins": 51,
-  "milestones": 1048,
-  "gift_purchases": 223,
-  "gifted_total": 1301,
-  "gift_redemptions": 1279
+  "new_members": 80,
+  "rejoins": 54,
+  "milestones": 1057,
+  "gift_purchases": 229,
+  "gifted_total": 1387,
+  "gift_redemptions": 1363
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "ミオファの森のミオファ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1364,
+   "confirmed_members": 1372,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2778.0,
-   "estimated_members": 4142.0,
-   "monthly_net_confirmed": 425320,
-   "monthly_net_estimated": 1291551
+   "allocated_unknown": 2832.0,
+   "estimated_members": 4204.0,
+   "monthly_net_confirmed": 427815,
+   "monthly_net_estimated": 1310884
   }
  ],
  "revenue": {
-  "monthly_low": 1291551,
-  "monthly_est": 1291551,
-  "gift_once": 405675,
-  "total_low": 1697226,
-  "total_est": 1697226,
-  "paying_members": 4142,
+  "monthly_low": 1310884,
+  "monthly_est": 1310884,
+  "gift_once": 432492,
+  "total_low": 1743375,
+  "total_est": 1743375,
+  "paying_members": 4204,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "OMUaaPX95Xk",
-   "start": "2026-11-26 18:01",
-   "title": "[HoloJan] Apparently there's a wolf who already earned two titles before the release [Hololive / ...",
-   "kind": "配信",
-   "chatters": 2087,
-   "member_chatters": 822,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "EX9EaP9D5lA",
    "start": "2026-11-28 17:00",
@@ -282,6 +272,16 @@
    "member_chatters": 2030,
    "new_members": 11,
    "gifted_total": 516
+  },
+  {
+   "video_id": "ChPZ9qn3mys",
+   "start": "2026-12-26 16:11",
+   "title": "[Singing Stream] In the mood to sing wintery songs [Hololive / Ookami Mio]",
+   "kind": "配信",
+   "chatters": 2459,
+   "member_chatters": 1267,
+   "new_members": 3,
+   "gifted_total": 86
   }
  ],
  "missed_streams": [
@@ -294,7 +294,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1319,
+   "like_count": 1320,
    "view_count": null
   }
  ],
@@ -306,7 +306,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1319,
+   "like_count": 1320,
    "view_count": null
   }
  ],
@@ -549,76 +549,76 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 0,
-   "unique_chatters": 13610,
-   "members_confirmed": 5265,
+   "unique_chatters": 14309,
+   "members_confirmed": 5464,
    "member_classes": {
-    "known": 1346,
-    "unknown": 2660,
-    "gift": 1259
+    "known": 1357,
+    "unknown": 2765,
+    "gift": 1342
    },
-   "long_term_members": 3362,
+   "long_term_members": 3461,
    "badges": [
     {
      "months": 0,
-     "members": 1396
+     "members": 1481
     },
     {
      "months": 1,
-     "members": 55
+     "members": 58
     },
     {
      "months": 2,
-     "members": 209
+     "members": 215
     },
     {
      "months": 6,
-     "members": 243
+     "members": 249
     },
     {
      "months": 12,
-     "members": 897
+     "members": 925
     },
     {
      "months": 24,
-     "members": 704
+     "members": 726
     },
     {
      "months": 36,
-     "members": 455
+     "members": 469
     },
     {
      "months": 48,
-     "members": 478
+     "members": 490
     },
     {
      "months": 60,
-     "members": 828
+     "members": 851
     }
    ],
    "events": {
-    "new_members": 74,
-    "rejoins": 50,
-    "milestones": 1007,
-    "gifted_total": 1280
+    "new_members": 77,
+    "rejoins": 53,
+    "milestones": 1020,
+    "gifted_total": 1366
    },
    "tiers": [
     {
      "tier": "ミオファの森のミオファ",
      "price": 490,
-     "confirmed_members": 1346,
-     "estimated_members": 4006.0
+     "confirmed_members": 1357,
+     "estimated_members": 4122.0
     }
    ],
    "revenue": {
-    "monthly_low": 1249144,
-    "monthly_est": 1249144,
-    "gift_once": 399127
+    "monthly_low": 1285315,
+    "monthly_est": 1285315,
+    "gift_once": 425944
    },
-   "avg_member_chatters": 1137.7,
+   "avg_member_chatters": 1145.8,
    "partial": true,
    "finalized": false
   }

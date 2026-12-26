@@ -1368,8 +1368,8 @@
    "checked_at": "2026-11-30 06:43",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1798234520.532062,
-   "likes_checked_at": "2026-12-26 06:35"
+   "likes_checked_ts": 1798321478.1251178,
+   "likes_checked_at": "2026-12-27 06:44"
   },
   "33GwksH-Avk": {
    "id": "33GwksH-Avk",
@@ -1403,8 +1403,8 @@
    "checked_at": "2026-12-05 06:37",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1798234520.532062,
-   "likes_checked_at": "2026-12-26 06:35"
+   "likes_checked_ts": 1798321478.1251178,
+   "likes_checked_at": "2026-12-27 06:44"
   },
   "WdU1_A7lQFc": {
    "id": "WdU1_A7lQFc",
@@ -1697,8 +1697,8 @@
    "checked_at": "2026-12-22 06:29",
    "members_level": "",
    "status": "members_only",
-   "likes_checked_ts": 1798234520.532062,
-   "likes_checked_at": "2026-12-26 06:35"
+   "likes_checked_ts": 1798321478.1251178,
+   "likes_checked_at": "2026-12-27 06:44"
   },
   "_0ra_Fzcq5Y": {
    "id": "_0ra_Fzcq5Y",
@@ -1741,17 +1741,15 @@
    "start_ts": 1797951600.0,
    "start_jst": "2026-12-23 00:00",
    "duration_sec": null,
-   "view_count": 74155,
+   "view_count": 84625,
    "like_count": null,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-26 06:35",
+   "checked_at": "2026-12-27 06:45",
    "info_limited": true,
-   "error": "ERROR: [youtube] mljvWrDL-II: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1798061570.6118784
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "fd9Y8QzGkBI": {
    "id": "fd9Y8QzGkBI",
@@ -1811,14 +1809,14 @@
    "start_ts": 1798038000.0,
    "start_jst": "2026-12-24 00:00",
    "duration_sec": null,
-   "view_count": 8761,
+   "view_count": 9237,
    "like_count": null,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2026-12-26 06:35",
+   "checked_at": "2026-12-27 06:45",
    "info_limited": true,
-   "error": "ERROR: [youtube] FU0lNZ348Rk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
    "tab": "video",
    "status": "error",
    "failed_since_ts": 1798148220.131738
@@ -1856,14 +1854,50 @@
    "info_limited": true,
    "start_from_chat": true,
    "status": "ok"
+  },
+  "67C4XeRneXg": {
+   "id": "67C4XeRneXg",
+   "title": "ボイス執筆します、お金稼がせてください【 GTA / VCR STORY / 11日目 】#山黒音玄",
+   "kind": "live",
+   "start_ts": 1798275627.081989,
+   "start_jst": "2026-12-26 18:00",
+   "duration_sec": 32833,
+   "view_count": 44589,
+   "like_count": null,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2026-12-27 06:44",
+   "info_limited": true,
+   "start_from_chat": true,
+   "status": "ok"
+  },
+  "TL7Xf1Rhowo": {
+   "id": "TL7Xf1Rhowo",
+   "title": "【VCR STORY】Yamakuro Negen pushes through with a two-person puppet style after being unable to use...",
+   "kind": "video",
+   "start_ts": 1798210800.0,
+   "start_jst": "2026-12-26 00:00",
+   "duration_sec": null,
+   "view_count": 4265,
+   "like_count": null,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": false,
+   "checked_at": "2026-12-27 06:45",
+   "info_limited": true,
+   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
+   "tab": "video",
+   "status": "error",
+   "failed_since_ts": 1798321478.1251178
   }
  },
  "channel": "ねくろちゃん -Yamaguro Nekuro- /あおぎり高校",
  "channel_id": "UCs-lYkwb-NYKE9_ssTRDK3Q",
  "handle": "@nekuro0412",
  "subscribers": 312000,
- "fetched_at": "2026-12-26 11:26",
- "fetched_at_ts": 1798251985.4253328,
- "checked_from": "2026-12-19 11:26",
+ "fetched_at": "2026-12-27 06:44",
+ "fetched_at_ts": 1798321478.1251178,
+ "checked_from": "2026-12-20 06:44",
  "initial_fetch_done": true
 }

@@ -3,41 +3,41 @@
  "channel_id": "UCSjQDxud2HkAO2DVD3lwxmw",
  "handle": "@HyakutoKyoko",
  "subscribers": 365000,
- "fetched_at": "2026-12-26 06:27",
- "generated_at": "2026-12-26 06:29",
+ "fetched_at": "2026-12-27 06:35",
+ "generated_at": "2026-12-27 06:36",
  "period": {
-  "from": "2026-11-26 06:27",
-  "to": "2026-12-26 06:27",
+  "from": "2026-11-27 06:35",
+  "to": "2026-12-27 06:35",
   "days": 30
  },
- "streams_analyzed": 45,
- "streams_missed": 4,
- "unique_chatters": 17472,
- "members_confirmed": 2771,
+ "streams_analyzed": 46,
+ "streams_missed": 3,
+ "unique_chatters": 17736,
+ "members_confirmed": 2783,
  "member_classes": {
-  "known": 954,
-  "unknown": 705,
-  "gift": 1112
+  "unknown": 714,
+  "known": 959,
+  "gift": 1110
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1504
+   "members": 1498
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1267
+   "members": 1285
   }
  ],
  "events": {
-  "new_members": 107,
+  "new_members": 109,
   "rejoins": 0,
-  "milestones": 207,
-  "gift_purchases": 95,
-  "gifted_total": 1149,
-  "gift_redemptions": 1114
+  "milestones": 208,
+  "gift_purchases": 98,
+  "gifted_total": 1147,
+  "gift_redemptions": 1112
  },
  "tiers_configured": true,
  "tiers": [
@@ -45,21 +45,21 @@
    "tier": "百灯派出所 // Chembership",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 954,
+   "confirmed_members": 959,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 705.0,
-   "estimated_members": 1659.0,
-   "monthly_net_confirmed": 297475,
-   "monthly_net_estimated": 517306
+   "allocated_unknown": 714.0,
+   "estimated_members": 1673.0,
+   "monthly_net_confirmed": 299034,
+   "monthly_net_estimated": 521672
   }
  ],
  "revenue": {
-  "monthly_low": 517306,
-  "monthly_est": 517306,
-  "gift_once": 358279,
-  "total_low": 875585,
-  "total_est": 875585,
-  "paying_members": 1659,
+  "monthly_low": 521672,
+  "monthly_est": 521672,
+  "gift_once": 357655,
+  "total_low": 879327,
+  "total_est": 879327,
+  "paying_members": 1673,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -68,16 +68,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4-k63J7kn24",
-   "start": "2026-11-26 12:04",
-   "title": "【EN】4K COLLAB!!!! WHOOOOOHOOOOO!!!!  | PEAK【Hyakuto Kyoko/Hololive/ASOBI★MAWARI-TAI!】",
-   "kind": "配信",
-   "chatters": 1000,
-   "member_chatters": 316,
-   "new_members": 3,
-   "gifted_total": 15
-  },
   {
    "video_id": "FJa4cChECms",
    "start": "2026-11-27 12:00",
@@ -517,21 +507,29 @@
    "member_chatters": 242,
    "new_members": 2,
    "gifted_total": 5
+  },
+  {
+   "video_id": "Vikvi-bDS4w",
+   "start": "2026-12-26 12:00",
+   "title": "【EN】CUTE HOG TIME!? ...well, maybe...  | Overwatch【Hyakuto Kyoko/Hololive】",
+   "kind": "配信",
+   "chatters": 1174,
+   "member_chatters": 280,
+   "new_members": 4,
+   "gifted_total": 10
+  },
+  {
+   "video_id": "qVc25xvjlHE",
+   "start": "2026-12-26 22:58",
+   "title": "#12 レベル上げ禁止！死んだら最初から！の縛りでダークソウル！！※ネタバレ注意【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "配信",
+   "chatters": 785,
+   "member_chatters": 252,
+   "new_members": 1,
+   "gifted_total": 3
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "Cqx8KBSwyDA",
-   "start": "2026-11-27 00:00",
-   "title": "【ホロドリ】ストーリーにミニゲームに…いろいろたのしみた～～い！！ | Hololive Dreams【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-   "kind": "live",
-   "status": "no_chat",
-   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 5907,
-   "view_count": 151603
-  },
   {
    "video_id": "opMAKWmx0Gk",
    "start": "2026-12-16 09:59",
@@ -541,7 +539,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 435,
+   "like_count": 437,
    "view_count": null
   },
   {
@@ -553,7 +551,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 498,
+   "like_count": 499,
    "view_count": null
   },
   {
@@ -565,7 +563,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 278,
+   "like_count": 297,
    "view_count": null
   }
  ],
@@ -577,7 +575,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 435,
+   "like_count": 437,
    "view_count": null
   },
   {
@@ -587,7 +585,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "百灯派出所 // Chembership",
-   "like_count": 498,
+   "like_count": 499,
    "view_count": null
   },
   {
@@ -597,7 +595,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 278,
+   "like_count": 297,
    "view_count": null
   }
  ],
@@ -728,48 +726,48 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 39,
+   "streams_analyzed": 41,
    "streams_missed": 3,
-   "unique_chatters": 15451,
-   "members_confirmed": 2612,
+   "unique_chatters": 15915,
+   "members_confirmed": 2652,
    "member_classes": {
-    "known": 907,
-    "unknown": 651,
-    "gift": 1054
+    "known": 918,
+    "unknown": 667,
+    "gift": 1067
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 1371
+     "members": 1393
     },
     {
      "months": 1,
-     "members": 1241
+     "members": 1259
     }
    ],
    "events": {
-    "new_members": 89,
+    "new_members": 94,
     "rejoins": 0,
-    "milestones": 149,
-    "gifted_total": 1091
+    "milestones": 150,
+    "gifted_total": 1104
    },
    "tiers": [
     {
      "tier": "百灯派出所 // Chembership",
      "price": 490,
-     "confirmed_members": 907,
-     "estimated_members": 1558.0
+     "confirmed_members": 918,
+     "estimated_members": 1585.0
     }
    ],
    "revenue": {
-    "monthly_low": 485813,
-    "monthly_est": 485813,
-    "gift_once": 340194
+    "monthly_low": 494232,
+    "monthly_est": 494232,
+    "gift_once": 344247
    },
-   "avg_member_chatters": 278.2,
+   "avg_member_chatters": 277.6,
    "partial": true,
    "finalized": false
   }

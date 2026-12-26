@@ -3,22 +3,27 @@
  "channel_id": "UC2kyQhzGOB-JPgcQX9OMgEw",
  "handle": "@Ichika_Souya",
  "subscribers": 129000,
- "fetched_at": "2026-12-26 06:30",
- "generated_at": "2026-12-26 06:30",
+ "fetched_at": "2026-12-27 06:37",
+ "generated_at": "2026-12-27 06:38",
  "period": {
-  "from": "2026-11-26 06:30",
-  "to": "2026-12-26 06:30",
+  "from": "2026-11-27 06:37",
+  "to": "2026-12-27 06:37",
   "days": 30
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 2,
  "streams_missed": 1,
- "unique_chatters": 346,
- "members_confirmed": 116,
+ "unique_chatters": 388,
+ "members_confirmed": 141,
  "member_classes": {
-  "unknown": 99,
-  "known": 17
+  "unknown": 121,
+  "known": 20
  },
  "badges": [
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
+  },
   {
    "months": 2,
    "label": "2ヶ月",
@@ -27,17 +32,17 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 6
+   "members": 7
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 6
+   "members": 10
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 103
+   "members": 122
   }
  ],
  "events": {
@@ -54,21 +59,21 @@
    "tier": "♡ そ や ふ ぁ む ♡",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 17,
+   "confirmed_members": 20,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 99.0,
-   "estimated_members": 116.0,
-   "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 36171
+   "allocated_unknown": 121.0,
+   "estimated_members": 141.0,
+   "monthly_net_confirmed": 6236,
+   "monthly_net_estimated": 43966
   }
  ],
  "revenue": {
-  "monthly_low": 36171,
-  "monthly_est": 36171,
+  "monthly_low": 43966,
+  "monthly_est": 43966,
   "gift_once": 0,
-  "total_low": 36171,
-  "total_est": 36171,
-  "paying_members": 116,
+  "total_low": 43966,
+  "total_est": 43966,
+  "paying_members": 141,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -84,6 +89,16 @@
    "kind": "配信",
    "chatters": 346,
    "member_chatters": 116,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "dlEiStlG5Nw",
+   "start": "2026-12-26 14:04",
+   "title": "【＃ななしポカチェ大会】🔥🔥顔に出る女たち🔥🔥【柘榴シロ / おなつのにびたし / 柚原いづみ / 天羽衣 / 宗谷いちか / ななしいんく】",
+   "kind": "配信",
+   "chatters": 113,
+   "member_chatters": 78,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -295,33 +310,37 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 1,
+   "streams_analyzed": 2,
    "streams_missed": 1,
-   "unique_chatters": 346,
-   "members_confirmed": 116,
+   "unique_chatters": 388,
+   "members_confirmed": 141,
    "member_classes": {
-    "unknown": 99,
-    "known": 17
+    "unknown": 121,
+    "known": 20
    },
-   "long_term_members": 109,
+   "long_term_members": 132,
    "badges": [
+    {
+     "months": 1,
+     "members": 1
+    },
     {
      "months": 2,
      "members": 1
     },
     {
      "months": 6,
-     "members": 6
+     "members": 7
     },
     {
      "months": 12,
-     "members": 6
+     "members": 10
     },
     {
      "months": 24,
-     "members": 103
+     "members": 122
     }
    ],
    "events": {
@@ -334,16 +353,16 @@
     {
      "tier": "♡ そ や ふ ぁ む ♡",
      "price": 490,
-     "confirmed_members": 17,
-     "estimated_members": 116.0
+     "confirmed_members": 20,
+     "estimated_members": 141.0
     }
    ],
    "revenue": {
-    "monthly_low": 36171,
-    "monthly_est": 36171,
+    "monthly_low": 43966,
+    "monthly_est": 43966,
     "gift_once": 0
    },
-   "avg_member_chatters": 116,
+   "avg_member_chatters": 97,
    "partial": true,
    "finalized": false
   }

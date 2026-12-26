@@ -3,21 +3,21 @@
  "channel_id": "UC4oIghT3W9Y99nyiNCTXwlg",
  "handle": "@Azri_0822",
  "subscribers": 14900,
- "fetched_at": "2026-12-26 06:31",
- "generated_at": "2026-12-26 06:32",
+ "fetched_at": "2026-12-27 06:39",
+ "generated_at": "2026-12-27 06:39",
  "period": {
-  "from": "2026-11-26 06:31",
-  "to": "2026-12-26 06:31",
+  "from": "2026-11-27 06:39",
+  "to": "2026-12-27 06:39",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 477,
- "members_confirmed": 207,
+ "unique_chatters": 473,
+ "members_confirmed": 205,
  "member_classes": {
-  "unknown": 153,
+  "unknown": 150,
   "known": 13,
-  "gift": 41
+  "gift": 42
  },
  "badges": [
   {
@@ -28,26 +28,26 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 16
+   "members": 14
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 84
+   "members": 72
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 62
+   "members": 74
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 0,
   "milestones": 4,
-  "gift_purchases": 12,
-  "gifted_total": 42,
-  "gift_redemptions": 41
+  "gift_purchases": 13,
+  "gifted_total": 43,
+  "gift_redemptions": 42
  },
  "tiers_configured": true,
  "tiers": [
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 153.0,
-   "estimated_members": 166.0,
+   "allocated_unknown": 150.0,
+   "estimated_members": 163.0,
    "monthly_net_confirmed": 4054,
-   "monthly_net_estimated": 51762
+   "monthly_net_estimated": 50826
   }
  ],
  "revenue": {
-  "monthly_low": 51762,
-  "monthly_est": 51762,
-  "gift_once": 13096,
-  "total_low": 64858,
-  "total_est": 64858,
-  "paying_members": 166,
+  "monthly_low": 50826,
+  "monthly_est": 50826,
+  "gift_once": 13408,
+  "total_low": 64235,
+  "total_est": 64235,
+  "paying_members": 163,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "C8fPqJLWGVs",
-   "start": "2026-11-26 21:58",
-   "title": "第11回 人からの見られ方を気にする。 - #天使の告解室【ななしいんく/アズリ】",
-   "kind": "配信",
-   "chatters": 102,
-   "member_chatters": 68,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "a-2cq2WsAmg",
    "start": "2026-11-27 21:58",
@@ -267,6 +257,16 @@
    "member_chatters": 107,
    "new_members": 0,
    "gifted_total": 32
+  },
+  {
+   "video_id": "i714OvB3azQ",
+   "start": "2026-12-26 22:00",
+   "title": "【3dio/ASMR】バイノーラルマイクでオノマトペ囁く🎶【ななしいんく/アズリ】",
+   "kind": "配信",
+   "chatters": 88,
+   "member_chatters": 63,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -451,22 +451,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-26"
+    "to": "2026-12-27"
    },
-   "streams_analyzed": 16,
+   "streams_analyzed": 17,
    "streams_missed": 0,
-   "unique_chatters": 442,
-   "members_confirmed": 197,
+   "unique_chatters": 451,
+   "members_confirmed": 200,
    "member_classes": {
-    "unknown": 143,
+    "unknown": 145,
     "known": 13,
-    "gift": 41
+    "gift": 42
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 43
+     "members": 44
     },
     {
      "months": 1,
@@ -474,33 +474,33 @@
     },
     {
      "months": 2,
-     "members": 79
+     "members": 69
     },
     {
      "months": 6,
-     "members": 62
+     "members": 74
     }
    ],
    "events": {
     "new_members": 2,
     "rejoins": 0,
     "milestones": 4,
-    "gifted_total": 42
+    "gifted_total": 43
    },
    "tiers": [
     {
      "tier": "あずりのえでん",
      "price": 490,
      "confirmed_members": 13,
-     "estimated_members": 156.0
+     "estimated_members": 158.0
     }
    ],
    "revenue": {
-    "monthly_low": 48644,
-    "monthly_est": 48644,
-    "gift_once": 13096
+    "monthly_low": 49267,
+    "monthly_est": 49267,
+    "gift_once": 13408
    },
-   "avg_member_chatters": 59.7,
+   "avg_member_chatters": 59.9,
    "partial": true,
    "finalized": false
   }
