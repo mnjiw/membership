@@ -3,20 +3,20 @@
  "channel_id": "UCTxoJgb4DzMd7tiM8cvf4PA",
  "handle": "@Shino_Asakura",
  "subscribers": 82100,
- "fetched_at": "2026-12-27 06:48",
- "generated_at": "2026-12-27 06:49",
+ "fetched_at": "2026-12-28 06:43",
+ "generated_at": "2026-12-28 06:44",
  "period": {
-  "from": "2026-11-27 06:48",
-  "to": "2026-12-27 06:48",
+  "from": "2026-11-28 06:43",
+  "to": "2026-12-28 06:43",
   "days": 30
  },
  "streams_analyzed": 37,
  "streams_missed": 1,
- "unique_chatters": 2057,
- "members_confirmed": 340,
+ "unique_chatters": 2030,
+ "members_confirmed": 339,
  "member_classes": {
+  "unknown": 125,
   "known": 68,
-  "unknown": 126,
   "gift": 146
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 27
+   "members": 26
   },
   {
    "months": 6,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 68,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 126.0,
-   "estimated_members": 194.0,
+   "allocated_unknown": 125.0,
+   "estimated_members": 193.0,
    "monthly_net_confirmed": 21204,
-   "monthly_net_estimated": 60493
+   "monthly_net_estimated": 60181
   }
  ],
  "revenue": {
-  "monthly_low": 60493,
-  "monthly_est": 60493,
+  "monthly_low": 60181,
+  "monthly_est": 60181,
   "gift_once": 45525,
-  "total_low": 106018,
-  "total_est": 106018,
-  "paying_members": 194,
+  "total_low": 105706,
+  "total_est": 105706,
+  "paying_members": 193,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "IP8sY2gn4_w",
-   "start": "2026-11-27 12:55",
-   "title": "【APEX LEGENDS】昼活である w/ エニ、ミミさん【麻倉シノ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 78,
-   "member_chatters": 26,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "V_OtSFZWZ9E",
    "start": "2026-11-28 19:36",
@@ -457,6 +447,16 @@
    "member_chatters": 37,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "UrIeGArgpA8",
+   "start": "2026-12-27 19:47",
+   "title": "【 VCR STORY 】2度寝からの起床である #5【麻倉シノ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 45,
+   "member_chatters": 27,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -676,11 +676,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 33,
+   "streams_analyzed": 34,
    "streams_missed": 1,
-   "unique_chatters": 1885,
+   "unique_chatters": 1887,
    "members_confirmed": 336,
    "member_classes": {
     "known": 67,
@@ -733,7 +733,7 @@
     "monthly_est": 59245,
     "gift_once": 45525
    },
-   "avg_member_chatters": 46.5,
+   "avg_member_chatters": 45.9,
    "partial": true,
    "finalized": false
   }

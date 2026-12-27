@@ -3,27 +3,27 @@
  "channel_id": "UCIPYZHEvSEEpEIQQBt--yNA",
  "handle": "@urara_ai",
  "subscribers": 20500,
- "fetched_at": "2026-12-27 06:46",
- "generated_at": "2026-12-27 06:46",
+ "fetched_at": "2026-12-28 06:41",
+ "generated_at": "2026-12-28 06:41",
  "period": {
-  "from": "2026-11-27 06:46",
-  "to": "2026-12-27 06:46",
+  "from": "2026-11-28 06:41",
+  "to": "2026-12-28 06:41",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 2,
- "unique_chatters": 696,
+ "unique_chatters": 692,
  "members_confirmed": 173,
  "member_classes": {
-  "unknown": 105,
   "known": 54,
+  "unknown": 105,
   "gift": 14
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 24
+   "members": 23
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 84
+   "members": 85
   }
  ],
  "events": {
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "uAKHzPVJor8",
-   "start": "2026-11-27 22:01",
-   "title": "【 ARK: Survival Ascended 】ARKゆらら鯖！愛をこめてブリーディングを＃１０【 あいうらら / すぺしゃりて 】",
-   "kind": "配信",
-   "chatters": 125,
-   "member_chatters": 67,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "zWGtxqPan3A",
    "start": "2026-11-28 22:04",
@@ -312,6 +302,16 @@
    "member_chatters": 74,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "CmpZOeLH1Gg",
+   "start": "2026-12-27 15:07",
+   "title": "【 Prison Escape Simulator: Dig Out 】脱獄スプーンください【 あいうらら / すぺしゃりて 】",
+   "kind": "配信",
+   "chatters": 90,
+   "member_chatters": 58,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -336,7 +336,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 52,
+   "like_count": 53,
    "view_count": null
   }
  ],
@@ -358,7 +358,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 52,
+   "like_count": 53,
    "view_count": null
   }
  ],
@@ -542,18 +542,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 19,
+   "streams_analyzed": 20,
    "streams_missed": 2,
-   "unique_chatters": 632,
-   "members_confirmed": 156,
+   "unique_chatters": 636,
+   "members_confirmed": 157,
    "member_classes": {
     "known": 51,
-    "unknown": 96,
+    "unknown": 97,
     "gift": 9
    },
-   "long_term_members": 84,
+   "long_term_members": 85,
    "badges": [
     {
      "months": 0,
@@ -573,7 +573,7 @@
     },
     {
      "months": 12,
-     "members": 84
+     "members": 85
     }
    ],
    "events": {
@@ -587,15 +587,15 @@
      "tier": "うららの天界",
      "price": 490,
      "confirmed_members": 51,
-     "estimated_members": 147.0
+     "estimated_members": 148.0
     }
    ],
    "revenue": {
-    "monthly_low": 45837,
-    "monthly_est": 45837,
+    "monthly_low": 46149,
+    "monthly_est": 46149,
     "gift_once": 3118
    },
-   "avg_member_chatters": 64.9,
+   "avg_member_chatters": 64.6,
    "partial": true,
    "finalized": false
   }

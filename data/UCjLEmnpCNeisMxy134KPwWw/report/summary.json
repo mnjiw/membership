@@ -3,15 +3,15 @@
  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
  "handle": "@KoboKanaeru",
  "subscribers": 2800000,
- "fetched_at": "2026-12-27 06:37",
- "generated_at": "2026-12-27 06:37",
+ "fetched_at": "2026-12-28 06:33",
+ "generated_at": "2026-12-28 06:33",
  "period": {
-  "from": "2026-11-27 06:37",
-  "to": "2026-12-27 06:37",
+  "from": "2026-11-28 06:33",
+  "to": "2026-12-28 06:33",
   "days": 30
  },
  "streams_analyzed": 10,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 8421,
  "members_confirmed": 526,
  "member_classes": {
@@ -210,8 +210,32 @@
    "gifted_total": 10
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "n_Yokk6d7Fw",
+   "start": "2026-12-28 01:32",
+   "title": "【Kobolonimbus】work and planning, and blablablabla",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "Kobolonimbus",
+   "like_count": 130,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "n_Yokk6d7Fw",
+   "start": "2026-12-28 01:32",
+   "title": "【Kobolonimbus】work and planning, and blablablabla",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "Kobolonimbus",
+   "like_count": 130,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -440,10 +464,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 10,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 8421,
    "members_confirmed": 526,
    "member_classes": {

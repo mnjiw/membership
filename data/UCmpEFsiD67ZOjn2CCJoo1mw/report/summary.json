@@ -3,27 +3,27 @@
  "channel_id": "UCmpEFsiD67ZOjn2CCJoo1mw",
  "handle": "@kugaleo_Q",
  "subscribers": 92800,
- "fetched_at": "2026-12-27 06:48",
- "generated_at": "2026-12-27 06:48",
+ "fetched_at": "2026-12-28 06:43",
+ "generated_at": "2026-12-28 06:43",
  "period": {
-  "from": "2026-11-27 06:48",
-  "to": "2026-12-27 06:48",
+  "from": "2026-11-28 06:43",
+  "to": "2026-12-28 06:43",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 10,
  "streams_missed": 2,
- "unique_chatters": 809,
- "members_confirmed": 269,
+ "unique_chatters": 751,
+ "members_confirmed": 252,
  "member_classes": {
-  "unknown": 75,
   "known": 81,
-  "gift": 113
+  "unknown": 75,
+  "gift": 96
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 126
+   "members": 109
   },
   {
    "months": 1,
@@ -57,12 +57,12 @@
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 4,
   "rejoins": 3,
-  "milestones": 57,
-  "gift_purchases": 20,
-  "gifted_total": 116,
-  "gift_redemptions": 116
+  "milestones": 56,
+  "gift_purchases": 16,
+  "gifted_total": 99,
+  "gift_redemptions": 99
  },
  "tiers_configured": true,
  "tiers": [
@@ -92,9 +92,9 @@
  "revenue": {
   "monthly_low": 71998,
   "monthly_est": 75239,
-  "gift_once": 50935,
-  "total_low": 122933,
-  "total_est": 126173,
+  "gift_once": 43470,
+  "total_low": 115468,
+  "total_est": 118709,
   "paying_members": 156,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -104,16 +104,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "AoHMZ1RQeuY",
-   "start": "2026-11-27 15:05",
-   "title": "【DEADLOCK】 PP GANG OG MEMBER DEADLOCK!! #PPRISEUP 【Leo Kuga / Neo-Porte】",
-   "kind": "配信",
-   "chatters": 135,
-   "member_chatters": 57,
-   "new_members": 1,
-   "gifted_total": 17
-  },
   {
    "video_id": "VB-3pp_Dbxk",
    "start": "2026-11-29 14:34",
@@ -237,7 +227,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "久我ゼミ",
-   "like_count": 52,
+   "like_count": 53,
    "view_count": null
   }
  ],
@@ -249,7 +239,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "久我ゼミ",
-   "like_count": 52,
+   "like_count": 53,
    "view_count": null
   }
  ],
@@ -469,7 +459,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 8,
    "streams_missed": 2,

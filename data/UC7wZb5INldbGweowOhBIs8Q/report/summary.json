@@ -3,15 +3,15 @@
  "channel_id": "UC7wZb5INldbGweowOhBIs8Q",
  "handle": "@akari0415",
  "subscribers": 204000,
- "fetched_at": "2026-12-27 06:44",
- "generated_at": "2026-12-27 06:44",
+ "fetched_at": "2026-12-28 06:39",
+ "generated_at": "2026-12-28 06:39",
  "period": {
-  "from": "2026-11-27 06:44",
-  "to": "2026-12-27 06:44",
+  "from": "2026-11-28 06:39",
+  "to": "2026-12-28 06:39",
   "days": 30
  },
  "streams_analyzed": 16,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 434,
  "members_confirmed": 111,
  "member_classes": {
@@ -248,7 +248,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "v99iYdEJuDE",
+   "start": "2026-12-27 00:00",
+   "title": "【VCR STORY】11日目 少しでも役に立てますように #FoxyTempest",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 497,
+   "view_count": 21085
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -452,10 +465,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 16,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 434,
    "members_confirmed": 111,
    "member_classes": {

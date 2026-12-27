@@ -3,61 +3,62 @@
  "channel_id": "UCvUc0m317LWTTPZoBQV479A",
  "handle": "@hinanotachiba7",
  "subscribers": 1030000,
- "fetched_at": "2026-12-27 06:40",
- "generated_at": "2026-12-27 06:42",
+ "fetched_at": "2026-12-28 06:36",
+ "generated_at": "2026-12-28 06:38",
  "period": {
-  "from": "2026-11-27 06:40",
-  "to": "2026-12-27 06:40",
+  "from": "2026-11-28 06:36",
+  "to": "2026-12-28 06:36",
   "days": 30
  },
  "streams_analyzed": 39,
  "streams_missed": 0,
- "unique_chatters": 6850,
- "members_confirmed": 1173,
+ "unique_chatters": 7048,
+ "members_confirmed": 1229,
  "member_classes": {
-  "unknown": 989,
-  "known": 184
+  "unknown": 995,
+  "known": 184,
+  "gift": 50
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 43
+   "members": 92
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 27
+   "members": 28
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 77
+   "members": 76
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 176
+   "members": 179
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 245
+   "members": 247
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 225
+   "members": 226
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 173
+   "members": 175
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 123
+   "members": 122
   },
   {
    "months": 60,
@@ -73,10 +74,10 @@
  "events": {
   "new_members": 23,
   "rejoins": 31,
-  "milestones": 35,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "milestones": 34,
+  "gift_purchases": 1,
+  "gifted_total": 50,
+  "gift_redemptions": 50
  },
  "tiers_configured": true,
  "tiers": [
@@ -86,19 +87,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 184,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 989.0,
-   "estimated_members": 1173.0,
+   "allocated_unknown": 995.0,
+   "estimated_members": 1179.0,
    "monthly_net_confirmed": 57375,
-   "monthly_net_estimated": 365763
+   "monthly_net_estimated": 367634
   }
  ],
  "revenue": {
-  "monthly_low": 365763,
-  "monthly_est": 365763,
-  "gift_once": 0,
-  "total_low": 365763,
-  "total_est": 365763,
-  "paying_members": 1173,
+  "monthly_low": 367634,
+  "monthly_est": 367634,
+  "gift_once": 15591,
+  "total_low": 383225,
+  "total_est": 383225,
+  "paying_members": 1179,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -107,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "cpbRUaovjVY",
-   "start": "2026-11-27 20:03",
-   "title": "【 Apex Legends 】 今日はAPEXはしご w / なずリサ →えんてぃー３、ゆーじお３ 【ぶいすぽっ！/橘ひなの】",
-   "kind": "配信",
-   "chatters": 645,
-   "member_chatters": 243,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "Em5dsa2qKi8",
    "start": "2026-11-28 17:50",
@@ -496,6 +487,16 @@
    "member_chatters": 283,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "GmmR9fZX_zs",
+   "start": "2026-12-27 18:09",
+   "title": "【 VCR STORY 】 うおおおおおおおおお【ぶいすぽっ！/橘ひなの】",
+   "kind": "配信",
+   "chatters": 1197,
+   "member_chatters": 365,
+   "new_members": 1,
+   "gifted_total": 50
   }
  ],
  "missed_streams": [],
@@ -738,49 +739,50 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 36,
+   "streams_analyzed": 37,
    "streams_missed": 0,
-   "unique_chatters": 6506,
-   "members_confirmed": 1128,
+   "unique_chatters": 6823,
+   "members_confirmed": 1196,
    "member_classes": {
-    "known": 175,
-    "unknown": 953
+    "known": 177,
+    "unknown": 969,
+    "gift": 50
    },
-   "long_term_members": 824,
+   "long_term_members": 836,
    "badges": [
     {
      "months": 0,
-     "members": 37
+     "members": 87
     },
     {
      "months": 1,
-     "members": 25
+     "members": 26
     },
     {
      "months": 2,
-     "members": 73
+     "members": 74
     },
     {
      "months": 6,
-     "members": 169
+     "members": 173
     },
     {
      "months": 12,
-     "members": 234
+     "members": 239
     },
     {
      "months": 24,
-     "members": 215
+     "members": 218
     },
     {
      "months": 36,
-     "members": 171
+     "members": 174
     },
     {
      "months": 48,
-     "members": 120
+     "members": 121
     },
     {
      "months": 60,
@@ -792,25 +794,25 @@
     }
    ],
    "events": {
-    "new_members": 19,
+    "new_members": 20,
     "rejoins": 30,
     "milestones": 34,
-    "gifted_total": 0
+    "gifted_total": 50
    },
    "tiers": [
     {
      "tier": "ひななー",
      "price": 490,
-     "confirmed_members": 175,
-     "estimated_members": 1128.0
+     "confirmed_members": 177,
+     "estimated_members": 1146.0
     }
    ],
    "revenue": {
-    "monthly_low": 351731,
-    "monthly_est": 351731,
-    "gift_once": 0
+    "monthly_low": 357344,
+    "monthly_est": 357344,
+    "gift_once": 15591
    },
-   "avg_member_chatters": 211.4,
+   "avg_member_chatters": 215.6,
    "partial": true,
    "finalized": false
   }

@@ -3,86 +3,86 @@
  "channel_id": "UC-hM6YJuNYVAmUWxeIr9FeA",
  "handle": "@SakuraMiko",
  "subscribers": 2470000,
- "fetched_at": "2026-12-27 06:20",
- "generated_at": "2026-12-27 06:25",
+ "fetched_at": "2026-12-28 06:18",
+ "generated_at": "2026-12-28 06:22",
  "period": {
-  "from": "2026-11-27 06:20",
-  "to": "2026-12-27 06:20",
+  "from": "2026-11-28 06:18",
+  "to": "2026-12-28 06:18",
   "days": 30
  },
  "streams_analyzed": 28,
  "streams_missed": 1,
- "unique_chatters": 32380,
- "members_confirmed": 10138,
+ "unique_chatters": 33199,
+ "members_confirmed": 10196,
  "member_classes": {
-  "unknown": 8884,
-  "known": 343,
-  "gift": 911
+  "unknown": 8950,
+  "known": 341,
+  "gift": 905
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1121
+   "members": 1113
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 221
+   "members": 219
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 421
+   "members": 434
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 712
+   "members": 705
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1968
+   "members": 1993
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 2139
+   "members": 2155
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1280
+   "members": 1292
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1036
+   "members": 1040
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 828
+   "members": 832
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 354
+   "members": 353
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 58
+   "members": 60
   }
  ],
  "events": {
   "new_members": 68,
-  "rejoins": 86,
+  "rejoins": 83,
   "milestones": 0,
-  "gift_purchases": 132,
-  "gifted_total": 970,
-  "gift_redemptions": 911
+  "gift_purchases": 130,
+  "gifted_total": 968,
+  "gift_redemptions": 905
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "さくら組",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 343,
+   "confirmed_members": 341,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 8884.0,
-   "estimated_members": 9227.0,
-   "monthly_net_confirmed": 106954,
-   "monthly_net_estimated": 2877146
+   "allocated_unknown": 8950.0,
+   "estimated_members": 9291.0,
+   "monthly_net_confirmed": 106330,
+   "monthly_net_estimated": 2897103
   }
  ],
  "revenue": {
-  "monthly_low": 2877146,
-  "monthly_est": 2877146,
-  "gift_once": 302464,
-  "total_low": 3179610,
-  "total_est": 3179610,
-  "paying_members": 9227,
+  "monthly_low": 2897103,
+  "monthly_est": 2897103,
+  "gift_once": 301840,
+  "total_low": 3198943,
+  "total_est": 3198943,
+  "paying_members": 9291,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "UW1MeGJw8Kw",
-   "start": "2026-11-27 21:03",
-   "title": "【GTAⅥ】待望のついに始まるみこのバイスシティ生活DAY8！！！！！【ホロライブ/さくらみこ】",
-   "kind": "配信",
-   "chatters": 4775,
-   "member_chatters": 2531,
-   "new_members": 1,
-   "gifted_total": 12
-  },
   {
    "video_id": "PhaSyPoF098",
    "start": "2026-11-28 18:57",
@@ -392,6 +382,16 @@
    "member_chatters": 2655,
    "new_members": 2,
    "gifted_total": 66
+  },
+  {
+   "video_id": "PMkroS8jvhc",
+   "start": "2026-12-27 20:03",
+   "title": "【3D】白上フブキをわからせ隊☆！！！！！！！！！！！！！！！【ホロライブ/さくらみこ/大神ミオ/白上フブキ/星街すいせい】",
+   "kind": "配信",
+   "chatters": 5947,
+   "member_chatters": 2598,
+   "new_members": 1,
+   "gifted_total": 10
   }
  ],
  "missed_streams": [
@@ -404,7 +404,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 5188,
+   "like_count": 5203,
    "view_count": null
   }
  ],
@@ -416,7 +416,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 5188,
+   "like_count": 5203,
    "view_count": null
   }
  ],
@@ -683,84 +683,84 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 23,
    "streams_missed": 1,
-   "unique_chatters": 26878,
-   "members_confirmed": 8660,
+   "unique_chatters": 28280,
+   "members_confirmed": 8841,
    "member_classes": {
-    "unknown": 7969,
-    "known": 310,
-    "gift": 381
+    "unknown": 8142,
+    "known": 313,
+    "gift": 386
    },
-   "long_term_members": 6889,
+   "long_term_members": 7034,
    "badges": [
     {
      "months": 0,
-     "members": 592
+     "members": 605
     },
     {
      "months": 1,
-     "members": 195
+     "members": 194
     },
     {
      "months": 2,
-     "members": 384
+     "members": 401
     },
     {
      "months": 6,
-     "members": 600
+     "members": 607
     },
     {
      "months": 12,
-     "members": 1740
+     "members": 1787
     },
     {
      "months": 24,
-     "members": 1934
+     "members": 1968
     },
     {
      "months": 36,
-     "members": 1141
+     "members": 1166
     },
     {
      "months": 48,
-     "members": 942
+     "members": 958
     },
     {
      "months": 60,
-     "members": 759
+     "members": 775
     },
     {
      "months": 72,
-     "members": 319
+     "members": 323
     },
     {
      "months": 84,
-     "members": 54
+     "members": 57
     }
    ],
    "events": {
-    "new_members": 48,
+    "new_members": 49,
     "rejoins": 63,
     "milestones": 0,
-    "gifted_total": 437
+    "gifted_total": 447
    },
    "tiers": [
     {
      "tier": "さくら組",
      "price": 490,
-     "confirmed_members": 310,
-     "estimated_members": 8279.0
+     "confirmed_members": 313,
+     "estimated_members": 8455.0
     }
    ],
    "revenue": {
-    "monthly_low": 2581543,
-    "monthly_est": 2581543,
-    "gift_once": 136265
+    "monthly_low": 2636423,
+    "monthly_est": 2636423,
+    "gift_once": 139383
    },
-   "avg_member_chatters": 2299.1,
+   "avg_member_chatters": 2312.1,
    "partial": true,
    "finalized": false
   }

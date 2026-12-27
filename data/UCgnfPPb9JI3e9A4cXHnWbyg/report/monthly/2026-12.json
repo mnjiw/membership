@@ -2,22 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-27"
+  "to": "2026-12-28"
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 5348,
- "members_confirmed": 1621,
+ "unique_chatters": 5572,
+ "members_confirmed": 1744,
  "member_classes": {
-  "known": 612,
-  "unknown": 718,
-  "gift": 291
+  "known": 628,
+  "unknown": 742,
+  "gift": 374
  },
- "long_term_members": 997,
+ "long_term_members": 1023,
  "badges": [
   {
    "months": 0,
-   "members": 322
+   "members": 410
   },
   {
    "months": 1,
@@ -29,49 +29,49 @@
   },
   {
    "months": 6,
-   "members": 157
+   "members": 166
   },
   {
    "months": 12,
-   "members": 298
+   "members": 311
   },
   {
    "months": 24,
-   "members": 699
+   "members": 712
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 12,
-  "milestones": 380,
-  "gifted_total": 507
+  "new_members": 14,
+  "rejoins": 14,
+  "milestones": 406,
+  "gifted_total": 595
  },
  "tiers": [
   {
    "tier": "Page",
    "price": 390,
-   "confirmed_members": 52,
-   "estimated_members": 113.0
+   "confirmed_members": 59,
+   "estimated_members": 128.7
   },
   {
    "tier": "Bookwyrm",
    "price": 690,
-   "confirmed_members": 279,
-   "estimated_members": 606.3
+   "confirmed_members": 284,
+   "estimated_members": 619.6
   },
   {
    "tier": "Novelknights",
    "price": 1290,
-   "confirmed_members": 281,
-   "estimated_members": 610.7
+   "confirmed_members": 285,
+   "estimated_members": 621.7
   }
  ],
  "revenue": {
-  "monthly_low": 544282,
-  "monthly_est": 795582,
-  "gift_once": 125828
+  "monthly_low": 557455,
+  "monthly_est": 814373,
+  "gift_once": 147668
  },
- "avg_member_chatters": 493.9,
+ "avg_member_chatters": 493.6,
  "partial": true,
  "finalized": false
 }
