@@ -3,15 +3,15 @@
  "channel_id": "UCgmFrRcyH7d1zR9sIVQhFow",
  "handle": "@LaurenIroas",
  "subscribers": 1070000,
- "fetched_at": "2026-12-27 05:26",
- "generated_at": "2026-12-27 05:29",
+ "fetched_at": "2026-12-28 05:25",
+ "generated_at": "2026-12-28 05:25",
  "period": {
-  "from": "2026-11-27 05:26",
-  "to": "2026-12-27 05:26",
+  "from": "2026-11-28 05:25",
+  "to": "2026-12-28 05:25",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 16039,
  "members_confirmed": 5554,
  "member_classes": {
@@ -319,7 +319,20 @@
    "gifted_total": 41
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "RW8B-z_QrNI",
+   "start": "2026-12-27 00:00",
+   "title": "【VCR STORY】月見で一杯花見で一杯【ローレン・イロアス/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 4301,
+   "view_count": 439193
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -524,10 +537,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 22,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 15389,
    "members_confirmed": 5322,
    "member_classes": {

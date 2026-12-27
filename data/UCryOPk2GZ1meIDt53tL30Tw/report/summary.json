@@ -3,20 +3,20 @@
  "channel_id": "UCryOPk2GZ1meIDt53tL30Tw",
  "handle": "@SuzukiMasaru",
  "subscribers": 332000,
- "fetched_at": "2026-12-27 05:20",
- "generated_at": "2026-12-27 05:20",
+ "fetched_at": "2026-12-28 05:20",
+ "generated_at": "2026-12-28 05:20",
  "period": {
-  "from": "2026-11-27 05:20",
-  "to": "2026-12-27 05:20",
+  "from": "2026-11-28 05:20",
+  "to": "2026-12-28 05:20",
   "days": 30
  },
- "streams_analyzed": 7,
- "streams_missed": 5,
- "unique_chatters": 642,
- "members_confirmed": 226,
+ "streams_analyzed": 6,
+ "streams_missed": 6,
+ "unique_chatters": 566,
+ "members_confirmed": 206,
  "member_classes": {
-  "unknown": 212,
-  "known": 9,
+  "unknown": 193,
+  "known": 8,
   "gift": 5
  },
  "badges": [
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 5
+   "members": 4
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 208
+   "members": 189
   }
  ],
  "events": {
   "new_members": 3,
-  "rejoins": 4,
+  "rejoins": 3,
   "milestones": 0,
   "gift_purchases": 1,
   "gifted_total": 5,
@@ -55,21 +55,21 @@
    "tier": "特別観測者",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 9,
+   "confirmed_members": 8,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 212.0,
-   "estimated_members": 221.0,
-   "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 68912
+   "allocated_unknown": 193.0,
+   "estimated_members": 201.0,
+   "monthly_net_confirmed": 2495,
+   "monthly_net_estimated": 62675
   }
  ],
  "revenue": {
-  "monthly_low": 68912,
-  "monthly_est": 68912,
+  "monthly_low": 62675,
+  "monthly_est": 62675,
   "gift_once": 1559,
-  "total_low": 70471,
-  "total_est": 70471,
-  "paying_members": 221,
+  "total_low": 64235,
+  "total_est": 64235,
+  "paying_members": 201,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "JJEZ1nwktGk",
-   "start": "2026-11-27 23:00",
-   "title": "【Assetto Corsa】360°VR配信！夜の首都高でドライブしようぜ【鈴木勝/にじさんじ】",
-   "kind": "配信",
-   "chatters": 190,
-   "member_chatters": 103,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "tusVtL4bK5A",
    "start": "2026-12-02 00:04",
@@ -209,6 +199,18 @@
    "members_level": "",
    "like_count": 30,
    "view_count": null
+  },
+  {
+   "video_id": "rA3XPucPJdA",
+   "start": "2026-12-27 21:06",
+   "title": "【メン限】『トゥルーマン・ショー』 同時視聴する 2026.12.27",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 28,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -260,6 +262,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 30,
+   "view_count": null
+  },
+  {
+   "video_id": "rA3XPucPJdA",
+   "start": "2026-12-27 21:06",
+   "title": "【メン限】『トゥルーマン・ショー』 同時視聴する 2026.12.27",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 28,
    "view_count": null
   }
  ],
@@ -435,10 +447,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 6,
-   "streams_missed": 4,
+   "streams_missed": 5,
    "unique_chatters": 566,
    "members_confirmed": 206,
    "member_classes": {

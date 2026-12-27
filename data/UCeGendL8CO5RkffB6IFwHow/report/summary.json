@@ -3,32 +3,32 @@
  "channel_id": "UCeGendL8CO5RkffB6IFwHow",
  "handle": "@Seffyna",
  "subscribers": 239000,
- "fetched_at": "2026-12-27 10:30",
- "generated_at": "2026-12-27 10:30",
+ "fetched_at": "2026-12-28 05:27",
+ "generated_at": "2026-12-28 05:27",
  "period": {
-  "from": "2026-11-27 10:30",
-  "to": "2026-12-27 10:30",
+  "from": "2026-11-28 05:27",
+  "to": "2026-12-28 05:27",
   "days": 30
  },
  "streams_analyzed": 16,
- "streams_missed": 2,
- "unique_chatters": 482,
- "members_confirmed": 85,
+ "streams_missed": 1,
+ "unique_chatters": 562,
+ "members_confirmed": 93,
  "member_classes": {
+  "unknown": 67,
   "known": 15,
-  "unknown": 64,
-  "gift": 6
+  "gift": 11
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 9
+   "members": 13
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2
+   "members": 1
   },
   {
    "months": 2,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 8
+   "members": 9
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 11
+   "members": 13
   },
   {
    "months": 24,
@@ -53,21 +53,21 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 15
+   "members": 16
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 24
+   "members": 25
   }
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 1,
+  "rejoins": 2,
   "milestones": 6,
-  "gift_purchases": 2,
-  "gifted_total": 6,
-  "gift_redemptions": 6
+  "gift_purchases": 3,
+  "gifted_total": 11,
+  "gift_redemptions": 11
  },
  "tiers_configured": true,
  "tiers": [
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 15,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 64.0,
-   "estimated_members": 79.0,
+   "allocated_unknown": 67.0,
+   "estimated_members": 82.0,
    "monthly_net_confirmed": 4677,
-   "monthly_net_estimated": 24634
+   "monthly_net_estimated": 25569
   }
  ],
  "revenue": {
-  "monthly_low": 24634,
-  "monthly_est": 24634,
-  "gift_once": 1871,
-  "total_low": 26505,
-  "total_est": 26505,
-  "paying_members": 79,
+  "monthly_low": 25569,
+  "monthly_est": 25569,
+  "gift_once": 3430,
+  "total_low": 28999,
+  "total_est": 28999,
+  "paying_members": 82,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ClfzmOWFu9c",
-   "start": "2026-11-27 19:01",
-   "title": "【Minecraft | 🌈 にじ鯖 】にじ鯖観光！案内させていただきます✨【にじさんじ | セフィナ 男虎 小々波いるか 】",
-   "kind": "配信",
-   "chatters": 111,
-   "member_chatters": 24,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "gI7Jb9YWqSs",
    "start": "2026-12-01 14:00",
@@ -257,21 +247,19 @@
    "member_chatters": 19,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Q8ExpJKu7OQ",
+   "start": "2026-12-27 11:00",
+   "title": "【 #にじ24ラジオ ⚡きらかつらじお 】にじさんじ24時間ラジオリレー「スペシャル回」【にじさんじ | セフィナ】",
+   "kind": "配信",
+   "chatters": 174,
+   "member_chatters": 30,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "qx4yyAan3EQ",
-   "start": "2026-12-23 00:00",
-   "title": "メリクリ - BoA / セフィナ COVER",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1380,
-   "view_count": 16572
-  },
   {
    "video_id": "WgqnIV9trfc",
    "start": "2026-12-24 20:01",
@@ -514,22 +502,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 15,
-   "streams_missed": 2,
-   "unique_chatters": 429,
-   "members_confirmed": 83,
+   "streams_analyzed": 16,
+   "streams_missed": 1,
+   "unique_chatters": 562,
+   "members_confirmed": 93,
    "member_classes": {
-    "unknown": 63,
-    "known": 14,
-    "gift": 6
+    "unknown": 67,
+    "known": 15,
+    "gift": 11
    },
-   "long_term_members": 63,
+   "long_term_members": 67,
    "badges": [
     {
      "months": 0,
-     "members": 8
+     "members": 13
     },
     {
      "months": 1,
@@ -541,11 +529,11 @@
     },
     {
      "months": 6,
-     "members": 8
+     "members": 9
     },
     {
      "months": 12,
-     "members": 11
+     "members": 13
     },
     {
      "months": 24,
@@ -553,33 +541,33 @@
     },
     {
      "months": 36,
-     "members": 15
+     "members": 16
     },
     {
      "months": 48,
-     "members": 24
+     "members": 25
     }
    ],
    "events": {
     "new_members": 1,
-    "rejoins": 1,
+    "rejoins": 2,
     "milestones": 6,
-    "gifted_total": 6
+    "gifted_total": 11
    },
    "tiers": [
     {
      "tier": "セフィナイトの温室",
      "price": 490,
-     "confirmed_members": 14,
-     "estimated_members": 77.0
+     "confirmed_members": 15,
+     "estimated_members": 82.0
     }
    ],
    "revenue": {
-    "monthly_low": 24010,
-    "monthly_est": 24010,
-    "gift_once": 1871
+    "monthly_low": 25569,
+    "monthly_est": 25569,
+    "gift_once": 3430
    },
-   "avg_member_chatters": 21.5,
+   "avg_member_chatters": 22,
    "partial": true,
    "finalized": false
   }

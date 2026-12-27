@@ -3,15 +3,15 @@
  "channel_id": "UCBiqkFJljoxAj10SoP2w2Cg",
  "handle": "@FuminoTamaki",
  "subscribers": 441000,
- "fetched_at": "2026-12-27 05:19",
- "generated_at": "2026-12-27 05:19",
+ "fetched_at": "2026-12-28 05:18",
+ "generated_at": "2026-12-28 05:19",
  "period": {
-  "from": "2026-11-27 05:19",
-  "to": "2026-12-27 05:19",
+  "from": "2026-11-28 05:18",
+  "to": "2026-12-28 05:18",
   "days": 30
  },
  "streams_analyzed": 0,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 0,
  "members_confirmed": 0,
  "member_classes": {},
@@ -53,8 +53,54 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "ZILk__OvMBw",
+   "start": "2026-12-27 22:49",
+   "title": "2026　11月2回目メンバー湿布【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 61,
+   "view_count": null
+  },
+  {
+   "video_id": "7hmyg3GWFvA",
+   "start": "2026-12-27 22:52",
+   "title": "2026　12月1回目メンバー湿布【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 86,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "ZILk__OvMBw",
+   "start": "2026-12-27 22:49",
+   "title": "2026　11月2回目メンバー湿布【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 61,
+   "view_count": null
+  },
+  {
+   "video_id": "7hmyg3GWFvA",
+   "start": "2026-12-27 22:52",
+   "title": "2026　12月1回目メンバー湿布【にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 86,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",

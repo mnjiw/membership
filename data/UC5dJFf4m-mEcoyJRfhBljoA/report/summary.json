@@ -3,20 +3,20 @@
  "channel_id": "UC5dJFf4m-mEcoyJRfhBljoA",
  "handle": "@SeraphDazzlegarden",
  "subscribers": 433000,
- "fetched_at": "2026-12-27 05:27",
- "generated_at": "2026-12-27 05:28",
+ "fetched_at": "2026-12-28 05:26",
+ "generated_at": "2026-12-28 05:26",
  "period": {
-  "from": "2026-11-27 05:27",
-  "to": "2026-12-27 05:27",
+  "from": "2026-11-28 05:26",
+  "to": "2026-12-28 05:26",
   "days": 30
  },
- "streams_analyzed": 21,
- "streams_missed": 2,
- "unique_chatters": 2377,
- "members_confirmed": 1147,
+ "streams_analyzed": 20,
+ "streams_missed": 3,
+ "unique_chatters": 2348,
+ "members_confirmed": 1145,
  "member_classes": {
+  "unknown": 955,
   "known": 188,
-  "unknown": 957,
   "gift": 2
  },
  "badges": [
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 716
+   "members": 714
   }
  ],
  "events": {
   "new_members": 22,
-  "rejoins": 9,
+  "rejoins": 8,
   "milestones": 54,
   "gift_purchases": 2,
   "gifted_total": 2,
@@ -62,10 +62,10 @@
    "net_per_member": 89.1,
    "confirmed_members": 17,
    "share_of_confirmed_pct": 9.0,
-   "allocated_unknown": 86.5,
-   "estimated_members": 103.5,
+   "allocated_unknown": 86.4,
+   "estimated_members": 103.4,
    "monthly_net_confirmed": 1515,
-   "monthly_net_estimated": 9224
+   "monthly_net_estimated": 9208
   },
   {
    "tier": "バディエージェント",
@@ -73,19 +73,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 171,
    "share_of_confirmed_pct": 91.0,
-   "allocated_unknown": 870.5,
-   "estimated_members": 1041.5,
+   "allocated_unknown": 868.6,
+   "estimated_members": 1039.6,
    "monthly_net_confirmed": 53321,
-   "monthly_net_estimated": 324747
+   "monthly_net_estimated": 324180
   }
  ],
  "revenue": {
-  "monthly_low": 140095,
-  "monthly_est": 333971,
+  "monthly_low": 139917,
+  "monthly_est": 333388,
   "gift_once": 178,
-  "total_low": 140274,
-  "total_est": 334149,
-  "paying_members": 1145,
+  "total_low": 140095,
+  "total_est": 333566,
+  "paying_members": 1143,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -94,16 +94,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MBPKDp6HPlA",
-   "start": "2026-11-27 18:00",
-   "title": "【Splatoon3】XPを計測。でももうシーズン終わるってマジ…？【セラフ・ダズルガーデン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 319,
-   "member_chatters": 224,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "w2k7HFWu2y4",
    "start": "2026-11-28 16:04",
@@ -327,7 +317,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "バディエージェント",
-   "like_count": 421,
+   "like_count": 425,
+   "view_count": null
+  },
+  {
+   "video_id": "hXVyPraoVL8",
+   "start": "2026-12-28 01:11",
+   "title": "【メン限】2026年最後のBDC【セラフ・ダズルガーデン/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "バディエージェント",
+   "like_count": 285,
    "view_count": null
   }
  ],
@@ -349,7 +351,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "バディエージェント",
-   "like_count": 421,
+   "like_count": 425,
+   "view_count": null
+  },
+  {
+   "video_id": "hXVyPraoVL8",
+   "start": "2026-12-28 01:11",
+   "title": "【メン限】2026年最後のBDC【セラフ・ダズルガーデン/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "バディエージェント",
+   "like_count": 285,
    "view_count": null
   }
  ],
@@ -562,10 +574,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 16,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 2025,
    "members_confirmed": 1072,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UCGGIGlgxXoVu1ZzbQ2XBxqQ",
  "handle": "@KokonamiIruka_Y4T4",
  "subscribers": 96600,
- "fetched_at": "2026-12-27 05:33",
- "generated_at": "2026-12-27 05:34",
+ "fetched_at": "2026-12-28 05:33",
+ "generated_at": "2026-12-28 05:33",
  "period": {
-  "from": "2026-11-27 05:33",
-  "to": "2026-12-27 05:33",
+  "from": "2026-11-28 05:33",
+  "to": "2026-12-28 05:33",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 2106,
- "members_confirmed": 176,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 2052,
+ "members_confirmed": 173,
  "member_classes": {
-  "unknown": 129,
+  "unknown": 126,
   "known": 26,
   "gift": 21
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 32
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 70
+   "members": 68
   },
   {
    "months": 6,
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 26,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 129.0,
-   "estimated_members": 155.0,
+   "allocated_unknown": 126.0,
+   "estimated_members": 152.0,
    "monthly_net_confirmed": 8107,
-   "monthly_net_estimated": 48332
+   "monthly_net_estimated": 47396
   }
  ],
  "revenue": {
-  "monthly_low": 48332,
-  "monthly_est": 48332,
+  "monthly_low": 47396,
+  "monthly_est": 47396,
   "gift_once": 6548,
-  "total_low": 54880,
-  "total_est": 54880,
-  "paying_members": 155,
+  "total_low": 53945,
+  "total_est": 53945,
+  "paying_members": 152,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "zh5KUJrknpY",
-   "start": "2026-11-27 19:01",
-   "title": "【 にじ鯖観光 】はじめてのにじ鯖！みんなで観光 w/セフィナ先輩、男虎【 にじさんじ  / 小々波いるか 】#マインクラフト",
-   "kind": "配信",
-   "chatters": 178,
-   "member_chatters": 51,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "dMqMCE1oHcc",
    "start": "2026-11-28 18:08",
@@ -281,6 +271,18 @@
    "members_level": "",
    "like_count": 54,
    "view_count": null
+  },
+  {
+   "video_id": "4tHNRwirf7U",
+   "start": "2026-12-27 22:50",
+   "title": "【 メン限 】のんびり穏やか【 にじさんじ  / 小々波いるか 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 45,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -292,6 +294,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 54,
+   "view_count": null
+  },
+  {
+   "video_id": "4tHNRwirf7U",
+   "start": "2026-12-27 22:50",
+   "title": "【 メン限 】のんびり穏やか【 にじさんじ  / 小々波いるか 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 45,
    "view_count": null
   }
  ],
@@ -462,10 +474,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 16,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 1601,
    "members_confirmed": 166,
    "member_classes": {

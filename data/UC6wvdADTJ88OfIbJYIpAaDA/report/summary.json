@@ -3,26 +3,26 @@
  "channel_id": "UC6wvdADTJ88OfIbJYIpAaDA",
  "handle": "@FuwaMinato",
  "subscribers": 1210000,
- "fetched_at": "2026-12-27 05:24",
- "generated_at": "2026-12-27 05:27",
+ "fetched_at": "2026-12-28 05:23",
+ "generated_at": "2026-12-28 05:26",
  "period": {
-  "from": "2026-11-27 05:24",
-  "to": "2026-12-27 05:24",
+  "from": "2026-11-28 05:23",
+  "to": "2026-12-28 05:23",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 3,
- "unique_chatters": 7752,
- "members_confirmed": 3372,
+ "unique_chatters": 7795,
+ "members_confirmed": 3383,
  "member_classes": {
-  "unknown": 3255,
+  "unknown": 3266,
   "known": 117
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 103
+   "members": 104
   },
   {
    "months": 1,
@@ -32,27 +32,27 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 187
+   "members": 185
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 356
+   "members": 358
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 591
+   "members": 592
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1015
+   "members": 1020
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 1071
+   "members": 1075
   }
  ],
  "events": {
@@ -71,19 +71,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 117,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3255.0,
-   "estimated_members": 3372.0,
+   "allocated_unknown": 3266.0,
+   "estimated_members": 3383.0,
    "monthly_net_confirmed": 36483,
-   "monthly_net_estimated": 1051451
+   "monthly_net_estimated": 1054881
   }
  ],
  "revenue": {
-  "monthly_low": 1051451,
-  "monthly_est": 1051451,
+  "monthly_low": 1054881,
+  "monthly_est": 1054881,
   "gift_once": 0,
-  "total_low": 1051451,
-  "total_est": 1051451,
-  "paying_members": 3372,
+  "total_low": 1054881,
+  "total_est": 1054881,
+  "paying_members": 3383,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -259,6 +259,16 @@
    "kind": "配信",
    "chatters": 1269,
    "member_chatters": 918,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "EQ2IX7DCwcw",
+   "start": "2026-12-27 20:02",
+   "title": "【VCR STORY】あと少しどうなるか【不破湊/にじさんじ】",
+   "kind": "配信",
+   "chatters": 1193,
+   "member_chatters": 905,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -545,21 +555,21 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 16,
+   "streams_analyzed": 17,
    "streams_missed": 2,
-   "unique_chatters": 5997,
-   "members_confirmed": 2849,
+   "unique_chatters": 6043,
+   "members_confirmed": 2862,
    "member_classes": {
-    "unknown": 2749,
+    "unknown": 2762,
     "known": 100
    },
-   "long_term_members": 2275,
+   "long_term_members": 2287,
    "badges": [
     {
      "months": 0,
-     "members": 90
+     "members": 91
     },
     {
      "months": 1,
@@ -567,23 +577,23 @@
     },
     {
      "months": 2,
-     "members": 140
+     "members": 138
     },
     {
      "months": 6,
-     "members": 301
+     "members": 303
     },
     {
      "months": 12,
-     "members": 489
+     "members": 490
     },
     {
      "months": 24,
-     "members": 867
+     "members": 872
     },
     {
      "months": 48,
-     "members": 919
+     "members": 925
     }
    ],
    "events": {
@@ -597,15 +607,15 @@
      "tier": "不破狂",
      "price": 490,
      "confirmed_members": 100,
-     "estimated_members": 2849.0
+     "estimated_members": 2862.0
     }
    ],
    "revenue": {
-    "monthly_low": 888370,
-    "monthly_est": 888370,
+    "monthly_low": 892424,
+    "monthly_est": 892424,
     "gift_once": 0
    },
-   "avg_member_chatters": 1044.8,
+   "avg_member_chatters": 1036.5,
    "partial": true,
    "finalized": false
   }

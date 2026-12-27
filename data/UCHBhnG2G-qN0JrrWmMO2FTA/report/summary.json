@@ -3,19 +3,19 @@
  "channel_id": "UCHBhnG2G-qN0JrrWmMO2FTA",
  "handle": "@ShellinBurgundy",
  "subscribers": 408000,
- "fetched_at": "2026-12-27 05:24",
- "generated_at": "2026-12-27 05:24",
+ "fetched_at": "2026-12-28 05:23",
+ "generated_at": "2026-12-28 05:23",
  "period": {
-  "from": "2026-11-27 05:24",
-  "to": "2026-12-27 05:24",
+  "from": "2026-11-28 05:23",
+  "to": "2026-12-28 05:23",
   "days": 30
  },
  "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 1046,
- "members_confirmed": 257,
+ "unique_chatters": 1041,
+ "members_confirmed": 267,
  "member_classes": {
-  "unknown": 255,
+  "unknown": 265,
   "known": 2
  },
  "badges": [
@@ -25,24 +25,29 @@
    "members": 4
   },
   {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
+  },
+  {
    "months": 2,
    "label": "2ヶ月",
-   "members": 4
+   "members": 5
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 34
+   "members": 35
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 37
+   "members": 36
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 178
+   "members": 186
   }
  ],
  "events": {
@@ -61,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 255.0,
-   "estimated_members": 257.0,
+   "allocated_unknown": 265.0,
+   "estimated_members": 267.0,
    "monthly_net_confirmed": 624,
-   "monthly_net_estimated": 80137
+   "monthly_net_estimated": 83255
   }
  ],
  "revenue": {
-  "monthly_low": 80137,
-  "monthly_est": 80137,
+  "monthly_low": 83255,
+  "monthly_est": 83255,
   "gift_once": 0,
-  "total_low": 80137,
-  "total_est": 80137,
-  "paying_members": 257,
+  "total_low": 83255,
+  "total_est": 83255,
+  "paying_members": 267,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -82,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "KRUGrBxVJJs",
-   "start": "2026-11-27 17:01",
-   "title": "【ゼルダの伝説 時のオカリナ リメイク】懐かしの伝説の伝説のこだわりのソースをゾーラ姫の膝にのせて【シェリン/にじさんじ】",
-   "kind": "配信",
-   "chatters": 310,
-   "member_chatters": 109,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "GZxu2sa514I",
    "start": "2026-12-01 16:57",
@@ -199,6 +194,16 @@
    "kind": "配信",
    "chatters": 199,
    "member_chatters": 105,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "43YZJppaNAc",
+   "start": "2026-12-27 17:00",
+   "title": "【マリオカートワールド】にじさんじ学院へ行けっ！【シェリン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 260,
+   "member_chatters": 130,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -405,37 +410,41 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 0,
-   "unique_chatters": 982,
-   "members_confirmed": 253,
+   "unique_chatters": 1041,
+   "members_confirmed": 267,
    "member_classes": {
-    "unknown": 251,
+    "unknown": 265,
     "known": 2
    },
-   "long_term_members": 212,
+   "long_term_members": 222,
    "badges": [
     {
      "months": 0,
      "members": 4
     },
     {
+     "months": 1,
+     "members": 1
+    },
+    {
      "months": 2,
-     "members": 4
+     "members": 5
     },
     {
      "months": 6,
-     "members": 33
+     "members": 35
     },
     {
      "months": 12,
-     "members": 37
+     "members": 36
     },
     {
      "months": 24,
-     "members": 175
+     "members": 186
     }
    ],
    "events": {
@@ -449,15 +458,15 @@
      "tier": "調査員",
      "price": 490,
      "confirmed_members": 2,
-     "estimated_members": 253.0
+     "estimated_members": 267.0
     }
    ],
    "revenue": {
-    "monthly_low": 78890,
-    "monthly_est": 78890,
+    "monthly_low": 83255,
+    "monthly_est": 83255,
     "gift_once": 0
    },
-   "avg_member_chatters": 121.5,
+   "avg_member_chatters": 122.2,
    "partial": true,
    "finalized": false
   }

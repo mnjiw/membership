@@ -3,27 +3,27 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 482000,
- "fetched_at": "2026-12-27 05:35",
- "generated_at": "2026-12-27 05:35",
+ "fetched_at": "2026-12-28 05:34",
+ "generated_at": "2026-12-28 05:35",
  "period": {
-  "from": "2026-11-27 05:35",
-  "to": "2026-12-27 05:35",
+  "from": "2026-11-28 05:34",
+  "to": "2026-12-28 05:34",
   "days": 30
  },
  "streams_analyzed": 28,
- "streams_missed": 1,
- "unique_chatters": 3309,
- "members_confirmed": 580,
+ "streams_missed": 2,
+ "unique_chatters": 3255,
+ "members_confirmed": 576,
  "member_classes": {
-  "known": 89,
-  "unknown": 114,
-  "gift": 377
+  "known": 88,
+  "unknown": 112,
+  "gift": 376
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 373
+   "members": 371
   },
   {
    "months": 1,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 103
+   "members": 101
   }
  ],
  "events": {
   "new_members": 11,
   "rejoins": 6,
-  "milestones": 72,
-  "gift_purchases": 49,
-  "gifted_total": 387,
-  "gift_redemptions": 378
+  "milestones": 66,
+  "gift_purchases": 48,
+  "gifted_total": 386,
+  "gift_redemptions": 377
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "The Dollhouse",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 89,
+   "confirmed_members": 88,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 114.0,
-   "estimated_members": 203.0,
-   "monthly_net_confirmed": 27752,
-   "monthly_net_estimated": 63299
+   "allocated_unknown": 112.0,
+   "estimated_members": 200.0,
+   "monthly_net_confirmed": 27440,
+   "monthly_net_estimated": 62364
   }
  ],
  "revenue": {
-  "monthly_low": 63299,
-  "monthly_est": 63299,
-  "gift_once": 120674,
-  "total_low": 183973,
-  "total_est": 183973,
-  "paying_members": 203,
+  "monthly_low": 62364,
+  "monthly_est": 62364,
+  "gift_once": 120362,
+  "total_low": 182725,
+  "total_est": 182725,
+  "paying_members": 200,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "hb0DZrDJW4E",
-   "start": "2026-11-27 16:01",
-   "title": "MY FIRST EVER ZELDA GAME! - The Legend of Zelda: Ocarina of Time【Maria Marionette | NIJISANJI EN】",
-   "kind": "配信",
-   "chatters": 227,
-   "member_chatters": 50,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "g1z053V0IYo",
    "start": "2026-11-28 16:01",
@@ -367,6 +357,16 @@
    "member_chatters": 35,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "T7EjdF_8C5w",
+   "start": "2026-12-27 16:00",
+   "title": "Medowlyn Came Home^^ Petit Planet【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 68,
+   "member_chatters": 21,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -381,6 +381,18 @@
    "members_level": "",
    "like_count": 22,
    "view_count": null
+  },
+  {
+   "video_id": "xXmUIiT5c80",
+   "start": "2026-12-27 00:00",
+   "title": "Slaying with Millie Senpai! - Slay the Spire 2【Maria Marionette | NIJISANJI EN】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 449,
+   "view_count": 7687
   }
  ],
  "members_only_content": [
@@ -598,11 +610,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 24,
-   "streams_missed": 1,
-   "unique_chatters": 2944,
+   "streams_analyzed": 25,
+   "streams_missed": 2,
+   "unique_chatters": 2961,
    "members_confirmed": 485,
    "member_classes": {
     "known": 86,
@@ -655,7 +667,7 @@
     "monthly_est": 60805,
     "gift_once": 93545
    },
-   "avg_member_chatters": 51.0,
+   "avg_member_chatters": 49.8,
    "partial": true,
    "finalized": false
   }

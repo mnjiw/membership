@@ -3,19 +3,19 @@
  "channel_id": "UCiBBDZ-ndtBgE4xKbswlgXQ",
  "handle": "@ItsukiSakyo",
  "subscribers": 171000,
- "fetched_at": "2026-12-27 05:32",
- "generated_at": "2026-12-27 05:32",
+ "fetched_at": "2026-12-28 05:32",
+ "generated_at": "2026-12-28 05:32",
  "period": {
-  "from": "2026-11-27 05:32",
-  "to": "2026-12-27 05:32",
+  "from": "2026-11-28 05:32",
+  "to": "2026-12-28 05:32",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 9160,
- "members_confirmed": 589,
+ "unique_chatters": 9445,
+ "members_confirmed": 591,
  "member_classes": {
-  "unknown": 437,
+  "unknown": 439,
   "known": 107,
   "gift": 45
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 83
+   "members": 84
   },
   {
    "months": 1,
@@ -38,18 +38,18 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 98
+   "members": 97
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 339
+   "members": 341
   }
  ],
  "events": {
   "new_members": 15,
-  "rejoins": 3,
-  "milestones": 61,
+  "rejoins": 2,
+  "milestones": 57,
   "gift_purchases": 7,
   "gifted_total": 46,
   "gift_redemptions": 45
@@ -62,19 +62,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 107,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 437.0,
-   "estimated_members": 544.0,
+   "allocated_unknown": 439.0,
+   "estimated_members": 546.0,
    "monthly_net_confirmed": 33365,
-   "monthly_net_estimated": 169629
+   "monthly_net_estimated": 170253
   }
  ],
  "revenue": {
-  "monthly_low": 169629,
-  "monthly_est": 169629,
+  "monthly_low": 170253,
+  "monthly_est": 170253,
   "gift_once": 14344,
-  "total_low": 183973,
-  "total_est": 183973,
-  "paying_members": 544,
+  "total_low": 184596,
+  "total_est": 184596,
+  "paying_members": 546,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ejF0Byva_sk",
-   "start": "2026-11-27 20:00",
-   "title": "【雑談】2026年はあと34日です【にじさんじ / 五木左京】",
-   "kind": "配信",
-   "chatters": 415,
-   "member_chatters": 197,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "TINJKGzztXo",
    "start": "2026-11-28 21:06",
@@ -232,6 +222,16 @@
    "member_chatters": 167,
    "new_members": 1,
    "gifted_total": 5
+  },
+  {
+   "video_id": "YI8rvSzp5tM",
+   "start": "2026-12-27 18:00",
+   "title": "【 #えりぶりRADIO 】第17回：25時間目のれいでぃお  #にじ24ラジオ【 にじさんじ / えりぶり / 一橋綾人 / 五木左京 】",
+   "kind": "配信",
+   "chatters": 997,
+   "member_chatters": 197,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -450,22 +450,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 13,
+   "streams_analyzed": 14,
    "streams_missed": 0,
-   "unique_chatters": 9087,
-   "members_confirmed": 587,
+   "unique_chatters": 9437,
+   "members_confirmed": 591,
    "member_classes": {
-    "unknown": 435,
+    "unknown": 439,
     "known": 107,
     "gift": 45
    },
-   "long_term_members": 337,
+   "long_term_members": 341,
    "badges": [
     {
      "months": 0,
-     "members": 83
+     "members": 84
     },
     {
      "months": 1,
@@ -477,11 +477,11 @@
     },
     {
      "months": 6,
-     "members": 98
+     "members": 97
     },
     {
      "months": 12,
-     "members": 337
+     "members": 341
     }
    ],
    "events": {
@@ -495,15 +495,15 @@
      "tier": "うさ部員総会",
      "price": 490,
      "confirmed_members": 107,
-     "estimated_members": 542.0
+     "estimated_members": 546.0
     }
    ],
    "revenue": {
-    "monthly_low": 169005,
-    "monthly_est": 169005,
+    "monthly_low": 170253,
+    "monthly_est": 170253,
     "gift_once": 14344
    },
-   "avg_member_chatters": 212.2,
+   "avg_member_chatters": 211.1,
    "partial": true,
    "finalized": false
   }

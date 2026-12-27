@@ -3,59 +3,59 @@
  "channel_id": "UCspv01oxUFf_MTSipURRhkA",
  "handle": "@Kanae",
  "subscribers": 1660000,
- "fetched_at": "2026-12-27 10:28",
- "generated_at": "2026-12-27 10:28",
+ "fetched_at": "2026-12-28 05:19",
+ "generated_at": "2026-12-28 05:21",
  "period": {
-  "from": "2026-11-27 10:28",
-  "to": "2026-12-27 10:28",
+  "from": "2026-11-28 05:19",
+  "to": "2026-12-28 05:19",
   "days": 30
  },
- "streams_analyzed": 30,
- "streams_missed": 2,
- "unique_chatters": 11612,
- "members_confirmed": 3388,
+ "streams_analyzed": 32,
+ "streams_missed": 3,
+ "unique_chatters": 11815,
+ "members_confirmed": 3434,
  "member_classes": {
-  "unknown": 3213,
-  "known": 141,
+  "unknown": 3234,
+  "known": 166,
   "gift": 34
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 107
+   "members": 119
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 24
+   "members": 25
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 398
+   "members": 410
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 324
+   "members": 332
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 573
+   "members": 570
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1962
+   "members": 1978
   }
  ],
  "events": {
-  "new_members": 39,
-  "rejoins": 48,
+  "new_members": 50,
+  "rejoins": 63,
   "milestones": 0,
-  "gift_purchases": 7,
+  "gift_purchases": 9,
   "gifted_total": 34,
   "gift_redemptions": 34
  },
@@ -65,21 +65,21 @@
    "tier": "叶え隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 141,
+   "confirmed_members": 166,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 3213.0,
-   "estimated_members": 3354.0,
-   "monthly_net_confirmed": 43966,
-   "monthly_net_estimated": 1045838
+   "allocated_unknown": 3234.0,
+   "estimated_members": 3400.0,
+   "monthly_net_confirmed": 51762,
+   "monthly_net_estimated": 1060182
   }
  ],
  "revenue": {
-  "monthly_low": 1045838,
-  "monthly_est": 1045838,
+  "monthly_low": 1060182,
+  "monthly_est": 1060182,
   "gift_once": 10602,
-  "total_low": 1056440,
-  "total_est": 1056440,
-  "paying_members": 3354,
+  "total_low": 1070784,
+  "total_est": 1070784,
+  "paying_members": 3400,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "llQk5ueoVR0",
-   "start": "2026-11-27 21:32",
-   "title": "LTKお疲れさまでした  | 振り返り【にじさんじ/叶】",
-   "kind": "配信",
-   "chatters": 1622,
-   "member_chatters": 1090,
-   "new_members": 1,
-   "gifted_total": 20
-  },
   {
    "video_id": "h7P8OcuYcJU",
    "start": "2026-11-28 23:32",
@@ -387,21 +377,39 @@
    "member_chatters": 809,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "D3MVX3surrg",
+   "start": "2026-12-27 18:34",
+   "title": "＃13 あと何回大型ができるんでしょうか | #VCRSTORY【にじさんじ/叶】",
+   "kind": "配信",
+   "chatters": 2243,
+   "member_chatters": 1179,
+   "new_members": 8,
+   "gifted_total": 20
+  },
+  {
+   "video_id": "SM7QfWzjMMg",
+   "start": "2026-12-27 23:02",
+   "title": "【AION2】シーズン2 新ダンジョン行きます【にじさんじ/叶】",
+   "kind": "配信",
+   "chatters": 892,
+   "member_chatters": 712,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "yajY853Tl-s",
+   "start": "2026-12-28 01:11",
+   "title": "＃13-2 パシフィック銀行だ～～～！！！ | #VCRSTORY【にじさんじ/叶】",
+   "kind": "配信",
+   "chatters": 1500,
+   "member_chatters": 824,
+   "new_members": 3,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "kZml5Q7YdbM",
-   "start": "2026-12-24 00:00",
-   "title": "【#VCRSTORY】＃9 タクシー代とアトラクション代…？ 謎の借金で大混乱のFoxy Tempest【にじさんじ/叶/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 722,
-   "view_count": 28882
-  },
   {
    "video_id": "m-RuIOoYeeQ",
    "start": "2026-12-26 00:00",
@@ -411,8 +419,32 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 895,
-   "view_count": 62489
+   "like_count": 1019,
+   "view_count": 76322
+  },
+  {
+   "video_id": "RcypKQ-iVRc",
+   "start": "2026-12-27 00:00",
+   "title": "【#VCRSTORY】＃12 脚本家の橘ひなのにボイス収録のための台本を依頼する叶【にじさんじ/叶/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 598,
+   "view_count": 33062
+  },
+  {
+   "video_id": "GSTPoSlGFGo",
+   "start": "2026-12-27 00:00",
+   "title": "【#VCRSTORY】＃11 メリークリスマス！お嬢たちからのプレゼントに大喜びの叶じいや【にじさんじ/叶/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 686,
+   "view_count": 34348
   }
  ],
  "members_only_content": [],
@@ -619,64 +651,64 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
-   "streams_analyzed": 26,
-   "streams_missed": 2,
-   "unique_chatters": 9881,
-   "members_confirmed": 3178,
+   "streams_analyzed": 29,
+   "streams_missed": 3,
+   "unique_chatters": 10332,
+   "members_confirmed": 3285,
    "member_classes": {
-    "unknown": 3031,
-    "known": 138,
-    "gift": 9
+    "unknown": 3091,
+    "known": 165,
+    "gift": 29
    },
-   "long_term_members": 2388,
+   "long_term_members": 2438,
    "badges": [
     {
      "months": 0,
-     "members": 79
+     "members": 109
     },
     {
      "months": 1,
-     "members": 22
+     "members": 25
     },
     {
      "months": 2,
-     "members": 381
+     "members": 396
     },
     {
      "months": 6,
-     "members": 308
+     "members": 317
     },
     {
      "months": 12,
-     "members": 546
+     "members": 550
     },
     {
      "months": 24,
-     "members": 1842
+     "members": 1888
     }
    ],
    "events": {
-    "new_members": 37,
-    "rejoins": 46,
+    "new_members": 49,
+    "rejoins": 61,
     "milestones": 0,
-    "gifted_total": 9
+    "gifted_total": 29
    },
    "tiers": [
     {
      "tier": "叶え隊",
      "price": 490,
-     "confirmed_members": 138,
-     "estimated_members": 3169.0
+     "confirmed_members": 165,
+     "estimated_members": 3256.0
     }
    ],
    "revenue": {
-    "monthly_low": 988152,
-    "monthly_est": 988152,
-    "gift_once": 2806
+    "monthly_low": 1015280,
+    "monthly_est": 1015280,
+    "gift_once": 9043
    },
-   "avg_member_chatters": 1039.7,
+   "avg_member_chatters": 1025.8,
    "partial": true,
    "finalized": false
   }

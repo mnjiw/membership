@@ -3,15 +3,15 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-27 05:28",
- "generated_at": "2026-12-27 05:28",
+ "fetched_at": "2026-12-28 05:27",
+ "generated_at": "2026-12-28 05:27",
  "period": {
-  "from": "2026-11-27 05:28",
-  "to": "2026-12-27 05:28",
+  "from": "2026-11-28 05:27",
+  "to": "2026-12-28 05:27",
   "days": 30
  },
  "streams_analyzed": 27,
- "streams_missed": 0,
+ "streams_missed": 2,
  "unique_chatters": 273,
  "members_confirmed": 128,
  "member_classes": {
@@ -359,7 +359,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "sbwekrHx_Y4",
+   "start": "2026-12-27 00:00",
+   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 154,
+   "view_count": 6087
+  },
+  {
+   "video_id": "asJA_q2-FQE",
+   "start": "2026-12-27 00:00",
+   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 147,
+   "view_count": 3819
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -560,10 +585,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
    },
    "streams_analyzed": 25,
-   "streams_missed": 0,
+   "streams_missed": 2,
    "unique_chatters": 265,
    "members_confirmed": 127,
    "member_classes": {
