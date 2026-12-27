@@ -3,19 +3,19 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-27 05:28",
- "generated_at": "2026-12-27 05:28",
+ "fetched_at": "2026-12-27 10:30",
+ "generated_at": "2026-12-27 10:30",
  "period": {
-  "from": "2026-11-27 05:28",
-  "to": "2026-12-27 05:28",
+  "from": "2026-11-27 10:30",
+  "to": "2026-12-27 10:30",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 2,
- "unique_chatters": 521,
- "members_confirmed": 76,
+ "streams_analyzed": 14,
+ "streams_missed": 1,
+ "unique_chatters": 530,
+ "members_confirmed": 77,
  "member_classes": {
-  "unknown": 44,
+  "unknown": 45,
   "known": 22,
   "gift": 10
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 23
+   "members": 24
   },
   {
    "months": 1,
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 54.5,
-   "allocated_unknown": 24.0,
-   "estimated_members": 36.0,
+   "allocated_unknown": 24.5,
+   "estimated_members": 36.5,
    "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 11225
+   "monthly_net_estimated": 11396
   },
   {
    "tier": "🅑🅘🅖宇宙アイドル応援パック",
@@ -78,19 +78,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 10,
    "share_of_confirmed_pct": 45.5,
-   "allocated_unknown": 20.0,
-   "estimated_members": 30.0,
+   "allocated_unknown": 20.5,
+   "estimated_members": 30.5,
    "monthly_net_confirmed": 4391,
-   "monthly_net_estimated": 13173
+   "monthly_net_estimated": 13372
   }
  ],
  "revenue": {
-  "monthly_low": 21853,
-  "monthly_est": 24398,
+  "monthly_low": 22165,
+  "monthly_est": 24768,
   "gift_once": 3118,
-  "total_low": 24971,
-  "total_est": 27516,
-  "paying_members": 66,
+  "total_low": 25283,
+  "total_est": 27886,
+  "paying_members": 67,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -228,6 +228,16 @@
    "member_chatters": 8,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "WWNpkLzE0EM",
+   "start": "2026-12-26 19:00",
+   "title": "⧛ VCR STORY  ⧚  冬の町と宇宙アイドる＃6〖 にじさんじ / イロハ 〗",
+   "kind": "配信",
+   "chatters": 33,
+   "member_chatters": 7,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -242,18 +252,6 @@
    "members_level": "宇宙アイドル応援パック",
    "like_count": 20,
    "view_count": null
-  },
-  {
-   "video_id": "WWNpkLzE0EM",
-   "start": "2026-12-26 00:00",
-   "title": "⧛ VCR STORY  ⧚  冬の町と宇宙アイドる＃6〖 にじさんじ / イロハ 〗",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 359,
-   "view_count": 10830
   }
  ],
  "members_only_content": [
@@ -491,12 +489,12 @@
     "from": "2026-12-01",
     "to": "2026-12-27"
    },
-   "streams_analyzed": 11,
-   "streams_missed": 2,
-   "unique_chatters": 412,
-   "members_confirmed": 66,
+   "streams_analyzed": 12,
+   "streams_missed": 1,
+   "unique_chatters": 422,
+   "members_confirmed": 67,
    "member_classes": {
-    "unknown": 37,
+    "unknown": 38,
     "known": 19,
     "gift": 10
    },
@@ -504,7 +502,7 @@
    "badges": [
     {
      "months": 0,
-     "members": 20
+     "members": 21
     },
     {
      "months": 1,
@@ -538,21 +536,21 @@
      "tier": "宇宙アイドル応援パック",
      "price": 490,
      "confirmed_members": 11,
-     "estimated_members": 32.4
+     "estimated_members": 33.0
     },
     {
      "tier": "🅑🅘🅖宇宙アイドル応援パック",
      "price": 690,
      "confirmed_members": 8,
-     "estimated_members": 23.6
+     "estimated_members": 24.0
     }
    ],
    "revenue": {
-    "monthly_low": 18480,
-    "monthly_est": 20463,
+    "monthly_low": 18792,
+    "monthly_est": 20828,
     "gift_once": 3118
    },
-   "avg_member_chatters": 18.7,
+   "avg_member_chatters": 17.8,
    "partial": true,
    "finalized": false
   }
