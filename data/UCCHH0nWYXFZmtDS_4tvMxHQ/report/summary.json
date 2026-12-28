@@ -3,26 +3,76 @@
  "channel_id": "UCCHH0nWYXFZmtDS_4tvMxHQ",
  "handle": "@YangNari",
  "subscribers": 338000,
- "fetched_at": "2026-12-28 05:27",
- "generated_at": "2026-12-28 05:27",
+ "fetched_at": "2026-12-29 05:28",
+ "generated_at": "2026-12-29 05:28",
  "period": {
-  "from": "2026-11-28 05:27",
-  "to": "2026-12-28 05:27",
+  "from": "2026-11-29 05:28",
+  "to": "2026-12-29 05:28",
   "days": 30
  },
- "streams_analyzed": 0,
+ "streams_analyzed": 1,
  "streams_missed": 0,
- "unique_chatters": 0,
- "members_confirmed": 0,
- "member_classes": {},
- "badges": [],
+ "unique_chatters": 444,
+ "members_confirmed": 333,
+ "member_classes": {
+  "unknown": 273,
+  "known": 5,
+  "gift": 55
+ },
+ "badges": [
+  {
+   "months": 0,
+   "label": "新規(1ヶ月未満)",
+   "members": 54
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
+  },
+  {
+   "months": 2,
+   "label": "2ヶ月",
+   "members": 4
+  },
+  {
+   "months": 6,
+   "label": "6ヶ月",
+   "members": 34
+  },
+  {
+   "months": 12,
+   "label": "1年",
+   "members": 26
+  },
+  {
+   "months": 24,
+   "label": "2年",
+   "members": 54
+  },
+  {
+   "months": 36,
+   "label": "3年",
+   "members": 86
+  },
+  {
+   "months": 48,
+   "label": "4年",
+   "members": 62
+  },
+  {
+   "months": 60,
+   "label": "5年",
+   "members": 12
+  }
+ ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 0,
-  "gifted_total": 0,
-  "gift_redemptions": 0
+  "gift_purchases": 4,
+  "gifted_total": 55,
+  "gift_redemptions": 55
  },
  "tiers_configured": true,
  "tiers": [
@@ -30,21 +80,21 @@
    "tier": "옆집 양📌おとなり羊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 0,
-   "share_of_confirmed_pct": "",
-   "allocated_unknown": 0.0,
-   "estimated_members": 0.0,
-   "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 0
+   "confirmed_members": 5,
+   "share_of_confirmed_pct": 100.0,
+   "allocated_unknown": 273.0,
+   "estimated_members": 278.0,
+   "monthly_net_confirmed": 1559,
+   "monthly_net_estimated": 86685
   }
  ],
  "revenue": {
-  "monthly_low": 0,
-  "monthly_est": 0,
-  "gift_once": 0,
-  "total_low": 0,
-  "total_est": 0,
-  "paying_members": 0,
+  "monthly_low": 86685,
+  "monthly_est": 86685,
+  "gift_once": 17150,
+  "total_low": 103835,
+  "total_est": 103835,
+  "paying_members": 278,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -52,7 +102,18 @@
   "currency": "JPY",
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
- "streams": [],
+ "streams": [
+  {
+   "video_id": "zI2GtcxGTGU",
+   "start": "2026-12-28 20:03",
+   "title": "【😈ざつ】　月曜日よいよしざつ　【ナリ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 444,
+   "member_chatters": 333,
+   "new_members": 0,
+   "gifted_total": 55
+  }
+ ],
  "missed_streams": [],
  "members_only_content": [],
  "history": [
@@ -211,9 +272,86 @@
    "partial": false,
    "finalized": true,
    "finalized_at": "2026-12-08 05:30"
+  },
+  {
+   "month": "2026-12",
+   "coverage": {
+    "from": "2026-12-01",
+    "to": "2026-12-29"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 444,
+   "members_confirmed": 333,
+   "member_classes": {
+    "unknown": 273,
+    "known": 5,
+    "gift": 55
+   },
+   "long_term_members": 240,
+   "badges": [
+    {
+     "months": 0,
+     "members": 54
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 34
+    },
+    {
+     "months": 12,
+     "members": 26
+    },
+    {
+     "months": 24,
+     "members": 54
+    },
+    {
+     "months": 36,
+     "members": 86
+    },
+    {
+     "months": 48,
+     "members": 62
+    },
+    {
+     "months": 60,
+     "members": 12
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 3,
+    "milestones": 0,
+    "gifted_total": 55
+   },
+   "tiers": [
+    {
+     "tier": "옆집 양📌おとなり羊",
+     "price": 490,
+     "confirmed_members": 5,
+     "estimated_members": 278.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 86685,
+    "monthly_est": 86685,
+    "gift_once": 17150
+   },
+   "avg_member_chatters": 333,
+   "partial": true,
+   "finalized": false
   }
  ],
- "no_streams": true,
+ "no_streams": false,
  "membership": true,
  "price_history": [
   {

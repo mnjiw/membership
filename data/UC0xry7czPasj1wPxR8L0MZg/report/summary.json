@@ -3,15 +3,15 @@
  "channel_id": "UC0xry7czPasj1wPxR8L0MZg",
  "handle": "@Saotomeberry",
  "subscribers": 343000,
- "fetched_at": "2026-12-28 05:31",
- "generated_at": "2026-12-28 05:31",
+ "fetched_at": "2026-12-29 05:32",
+ "generated_at": "2026-12-29 05:32",
  "period": {
-  "from": "2026-11-28 05:31",
-  "to": "2026-12-28 05:31",
+  "from": "2026-11-29 05:32",
+  "to": "2026-12-29 05:32",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 3420,
  "members_confirmed": 500,
  "member_classes": {
@@ -238,8 +238,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "2tV1sAa6OxQ",
+   "start": "2026-12-28 23:03",
+   "title": "【メン限】年超す前にお部屋を片さなきゃ！！【早乙女ベリー/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "べりーばたけ",
+   "like_count": 152,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "2tV1sAa6OxQ",
+   "start": "2026-12-28 23:03",
+   "title": "【メン限】年超す前にお部屋を片さなきゃ！！【早乙女ベリー/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "べりーばたけ",
+   "like_count": 152,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -442,10 +466,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3420,
    "members_confirmed": 500,
    "member_classes": {

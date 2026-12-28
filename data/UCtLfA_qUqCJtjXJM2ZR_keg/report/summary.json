@@ -3,61 +3,60 @@
  "channel_id": "UCtLfA_qUqCJtjXJM2ZR_keg",
  "handle": "@IshigamiNozomi",
  "subscribers": 448000,
- "fetched_at": "2026-12-28 05:27",
- "generated_at": "2026-12-28 05:28",
+ "fetched_at": "2026-12-29 05:28",
+ "generated_at": "2026-12-29 05:29",
  "period": {
-  "from": "2026-11-28 05:27",
-  "to": "2026-12-28 05:27",
+  "from": "2026-11-29 05:28",
+  "to": "2026-12-29 05:28",
   "days": 30
  },
- "streams_analyzed": 9,
+ "streams_analyzed": 8,
  "streams_missed": 2,
- "unique_chatters": 6294,
- "members_confirmed": 1663,
+ "unique_chatters": 6035,
+ "members_confirmed": 1636,
  "member_classes": {
-  "unknown": 1591,
-  "known": 67,
-  "gift": 5
+  "unknown": 1570,
+  "known": 66
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 79
+   "members": 73
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 62
+   "members": 60
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 153
+   "members": 148
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 236
+   "members": 233
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 371
+   "members": 366
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 762
+   "members": 756
   }
  ],
  "events": {
-  "new_members": 28,
+  "new_members": 27,
   "rejoins": 4,
   "milestones": 0,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +64,21 @@
    "tier": "神者たち",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 67,
+   "confirmed_members": 66,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1591.0,
-   "estimated_members": 1658.0,
-   "monthly_net_confirmed": 20892,
-   "monthly_net_estimated": 516995
+   "allocated_unknown": 1570.0,
+   "estimated_members": 1636.0,
+   "monthly_net_confirmed": 20580,
+   "monthly_net_estimated": 510135
   }
  ],
  "revenue": {
-  "monthly_low": 516995,
-  "monthly_est": 516995,
-  "gift_once": 1559,
-  "total_low": 518554,
-  "total_est": 518554,
-  "paying_members": 1658,
+  "monthly_low": 510135,
+  "monthly_est": 510135,
+  "gift_once": 0,
+  "total_low": 510135,
+  "total_est": 510135,
+  "paying_members": 1636,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "z_dmke-4gcw",
-   "start": "2026-11-28 21:32",
-   "title": "【 時オカリメイク #10 】大人時代突入！！ついに魂の神殿！！【 にじさんじ所属 ／ 石神のぞみ 】",
-   "kind": "配信",
-   "chatters": 1146,
-   "member_chatters": 420,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "0G7Q3wCNZ4I",
    "start": "2026-12-06 00:01",
@@ -189,7 +178,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 745,
+   "like_count": 748,
    "view_count": null
   },
   {
@@ -201,7 +190,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 458,
+   "like_count": 460,
    "view_count": null
   }
  ],
@@ -213,7 +202,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 745,
+   "like_count": 748,
    "view_count": null
   },
   {
@@ -223,7 +212,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 458,
+   "like_count": 460,
    "view_count": null
   }
  ],
@@ -429,7 +418,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 8,
    "streams_missed": 1,

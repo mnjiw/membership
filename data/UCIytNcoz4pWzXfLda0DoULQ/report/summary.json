@@ -3,27 +3,27 @@
  "channel_id": "UCIytNcoz4pWzXfLda0DoULQ",
  "handle": "@ExAlbio",
  "subscribers": 597000,
- "fetched_at": "2026-12-28 11:08",
- "generated_at": "2026-12-28 11:14",
+ "fetched_at": "2026-12-29 05:23",
+ "generated_at": "2026-12-29 05:23",
  "period": {
-  "from": "2026-11-28 11:08",
-  "to": "2026-12-28 11:08",
+  "from": "2026-11-29 05:23",
+  "to": "2026-12-29 05:23",
   "days": 30
  },
- "streams_analyzed": 31,
- "streams_missed": 0,
- "unique_chatters": 15881,
- "members_confirmed": 3465,
+ "streams_analyzed": 30,
+ "streams_missed": 1,
+ "unique_chatters": 15792,
+ "members_confirmed": 3459,
  "member_classes": {
-  "unknown": 2424,
-  "known": 378,
+  "unknown": 2419,
+  "known": 377,
   "gift": 663
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 814
+   "members": 813
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 805
+   "members": 800
   },
   {
    "months": 24,
@@ -65,21 +65,21 @@
    "tier": "英友",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 378,
+   "confirmed_members": 377,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2424.0,
-   "estimated_members": 2802.0,
-   "monthly_net_confirmed": 117867,
-   "monthly_net_estimated": 873715
+   "allocated_unknown": 2419.0,
+   "estimated_members": 2796.0,
+   "monthly_net_confirmed": 117555,
+   "monthly_net_estimated": 871844
   }
  ],
  "revenue": {
-  "monthly_low": 873715,
-  "monthly_est": 873715,
+  "monthly_low": 871844,
+  "monthly_est": 871844,
   "gift_once": 231057,
-  "total_low": 1104772,
-  "total_est": 1104772,
-  "paying_members": 2802,
+  "total_low": 1102901,
+  "total_est": 1102901,
+  "paying_members": 2796,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "gPYFrPJMbcc",
-   "start": "2026-11-28 22:03",
-   "title": "自分が描いたものが実物になる、重力と物理演算を使った面白すぎるパズル『 Q REMASTERED 』【 エビオ/にじさんじ 】",
-   "kind": "配信",
-   "chatters": 818,
-   "member_chatters": 481,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "aie_tfH4bG8",
    "start": "2026-11-29 22:10",
@@ -399,7 +389,20 @@
    "gifted_total": 20
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "gb0_iOh5UgQ",
+   "start": "2026-12-28 00:00",
+   "title": "大型のギャング傭兵が解禁されたぞ～！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3427,
+   "view_count": 435399
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -604,10 +607,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 28,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 15301,
    "members_confirmed": 3420,
    "member_classes": {

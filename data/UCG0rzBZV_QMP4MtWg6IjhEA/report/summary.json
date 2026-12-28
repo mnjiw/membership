@@ -3,27 +3,27 @@
  "channel_id": "UCG0rzBZV_QMP4MtWg6IjhEA",
  "handle": "@ShuYamino",
  "subscribers": 985000,
- "fetched_at": "2026-12-28 05:34",
- "generated_at": "2026-12-28 05:34",
+ "fetched_at": "2026-12-29 05:34",
+ "generated_at": "2026-12-29 05:34",
  "period": {
-  "from": "2026-11-28 05:34",
-  "to": "2026-12-28 05:34",
+  "from": "2026-11-29 05:34",
+  "to": "2026-12-29 05:34",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 3289,
- "members_confirmed": 1388,
+ "unique_chatters": 3047,
+ "members_confirmed": 1354,
  "member_classes": {
-  "known": 429,
-  "unknown": 412,
-  "gift": 547
+  "known": 426,
+  "unknown": 386,
+  "gift": 542
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 585
+   "members": 578
   },
   {
    "months": 1,
@@ -33,41 +33,41 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 42
+   "members": 40
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 43
+   "members": 42
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 104
+   "members": 99
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 99
+   "members": 96
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 127
+   "members": 123
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 364
+   "members": 352
   }
  ],
  "events": {
   "new_members": 17,
   "rejoins": 12,
-  "milestones": 315,
-  "gift_purchases": 48,
-  "gifted_total": 552,
-  "gift_redemptions": 547
+  "milestones": 309,
+  "gift_purchases": 47,
+  "gifted_total": 547,
+  "gift_redemptions": 542
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,21 +75,21 @@
    "tier": "Yaminions",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 429,
+   "confirmed_members": 426,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 412.0,
-   "estimated_members": 841.0,
-   "monthly_net_confirmed": 133770,
-   "monthly_net_estimated": 262239
+   "allocated_unknown": 386.0,
+   "estimated_members": 812.0,
+   "monthly_net_confirmed": 132835,
+   "monthly_net_estimated": 253196
   }
  ],
  "revenue": {
-  "monthly_low": 262239,
-  "monthly_est": 262239,
-  "gift_once": 172124,
-  "total_low": 434363,
-  "total_est": 434363,
-  "paying_members": 841,
+  "monthly_low": 253196,
+  "monthly_est": 253196,
+  "gift_once": 170565,
+  "total_low": 423761,
+  "total_est": 423761,
+  "paying_members": 812,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -98,16 +98,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4Hxd6xXuFAU",
-   "start": "2026-11-28 09:00",
-   "title": "【日本語雑談】ブラックフライデーってセールじゃなくても買っちゃうのよね【闇ノシュウ | NIJISANJI EN】",
-   "kind": "配信",
-   "chatters": 536,
-   "member_chatters": 208,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "jTVNzzUT4O0",
    "start": "2026-11-30 22:30",
@@ -249,7 +239,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 369,
+   "like_count": 370,
    "view_count": null
   }
  ],
@@ -261,7 +251,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 369,
+   "like_count": 370,
    "view_count": null
   }
  ],
@@ -492,7 +482,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 12,
    "streams_missed": 1,

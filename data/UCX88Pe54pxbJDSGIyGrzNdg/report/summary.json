@@ -3,15 +3,15 @@
  "channel_id": "UCX88Pe54pxbJDSGIyGrzNdg",
  "handle": "@NaSera",
  "subscribers": 86200,
- "fetched_at": "2026-12-28 05:27",
- "generated_at": "2026-12-28 05:27",
+ "fetched_at": "2026-12-29 05:28",
+ "generated_at": "2026-12-29 05:28",
  "period": {
-  "from": "2026-11-28 05:27",
-  "to": "2026-12-28 05:27",
+  "from": "2026-11-29 05:28",
+  "to": "2026-12-29 05:28",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 493,
  "members_confirmed": 117,
  "member_classes": {
@@ -229,7 +229,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Bo0X55vDjGg",
+   "start": "2026-12-28 00:00",
+   "title": "【#VCRSTORY】#１０ 残りの時間も頑張りましょうか!!!!💎🔫🚖【ナセラ/にじさんじ🌸🌙】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 345,
+   "view_count": 9594
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -384,10 +397,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 13,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 493,
    "members_confirmed": 117,
    "member_classes": {

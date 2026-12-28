@@ -3,27 +3,27 @@
  "channel_id": "UCmZ1Rbthn-6Jm_qOGjYsh5A",
  "handle": "@Ibrahim",
  "subscribers": 934000,
- "fetched_at": "2026-12-28 05:24",
- "generated_at": "2026-12-28 05:25",
+ "fetched_at": "2026-12-29 05:25",
+ "generated_at": "2026-12-29 05:25",
  "period": {
-  "from": "2026-11-28 05:24",
-  "to": "2026-12-28 05:24",
+  "from": "2026-11-29 05:25",
+  "to": "2026-12-29 05:25",
   "days": 30
  },
  "streams_analyzed": 20,
  "streams_missed": 0,
- "unique_chatters": 11075,
- "members_confirmed": 1743,
+ "unique_chatters": 9251,
+ "members_confirmed": 1633,
  "member_classes": {
-  "known": 219,
-  "unknown": 1230,
-  "gift": 294
+  "known": 214,
+  "unknown": 1195,
+  "gift": 224
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 322
+   "members": 248
   },
   {
    "months": 1,
@@ -38,26 +38,26 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 94
+   "members": 91
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 194
+   "members": 186
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1049
+   "members": 1024
   }
  ],
  "events": {
-  "new_members": 5,
+  "new_members": 4,
   "rejoins": 12,
-  "milestones": 113,
-  "gift_purchases": 23,
-  "gifted_total": 291,
-  "gift_redemptions": 294
+  "milestones": 109,
+  "gift_purchases": 16,
+  "gifted_total": 221,
+  "gift_redemptions": 224
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "イブラヒムのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 219,
+   "confirmed_members": 214,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1230.0,
-   "estimated_members": 1449.0,
-   "monthly_net_confirmed": 68288,
-   "monthly_net_estimated": 451825
+   "allocated_unknown": 1195.0,
+   "estimated_members": 1409.0,
+   "monthly_net_confirmed": 66729,
+   "monthly_net_estimated": 439352
   }
  ],
  "revenue": {
-  "monthly_low": 451825,
-  "monthly_est": 451825,
-  "gift_once": 90739,
-  "total_low": 542564,
-  "total_est": 542564,
-  "paying_members": 1449,
+  "monthly_low": 439352,
+  "monthly_est": 439352,
+  "gift_once": 68912,
+  "total_low": 508264,
+  "total_est": 508264,
+  "paying_members": 1409,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "39ZhrwfZHDk",
-   "start": "2026-11-28 23:03",
-   "title": "にじさんじDAYZ:ONE LIFE│神による振り返りぶり返し",
-   "kind": "配信",
-   "chatters": 3297,
-   "member_chatters": 712,
-   "new_members": 1,
-   "gifted_total": 70
-  },
   {
    "video_id": "kSrI4EDO0QY",
    "start": "2026-12-02 21:20",
@@ -285,6 +275,16 @@
    "kind": "配信",
    "chatters": 1282,
    "member_chatters": 499,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "NVGNiiMdR2k",
+   "start": "2026-12-28 22:00",
+   "title": "【13Z-十三座戦記-】俺が13番目の干支ってワケ【にじさんじ/イブラヒム】",
+   "kind": "配信",
+   "chatters": 292,
+   "member_chatters": 225,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -494,18 +494,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 19,
+   "streams_analyzed": 20,
    "streams_missed": 0,
-   "unique_chatters": 9242,
-   "members_confirmed": 1631,
+   "unique_chatters": 9251,
+   "members_confirmed": 1633,
    "member_classes": {
     "known": 214,
-    "unknown": 1193,
+    "unknown": 1195,
     "gift": 224
    },
-   "long_term_members": 1209,
+   "long_term_members": 1210,
    "badges": [
     {
      "months": 0,
@@ -517,7 +517,7 @@
     },
     {
      "months": 2,
-     "members": 66
+     "members": 67
     },
     {
      "months": 6,
@@ -529,7 +529,7 @@
     },
     {
      "months": 24,
-     "members": 1023
+     "members": 1024
     }
    ],
    "events": {
@@ -543,15 +543,15 @@
      "tier": "イブラヒムのメンバーシップ",
      "price": 490,
      "confirmed_members": 214,
-     "estimated_members": 1407.0
+     "estimated_members": 1409.0
     }
    ],
    "revenue": {
-    "monthly_low": 438728,
-    "monthly_est": 438728,
+    "monthly_low": 439352,
+    "monthly_est": 439352,
     "gift_once": 68912
    },
-   "avg_member_chatters": 520.8,
+   "avg_member_chatters": 506.1,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-28 11:11",
- "generated_at": "2026-12-28 11:11",
+ "fetched_at": "2026-12-29 05:28",
+ "generated_at": "2026-12-29 05:28",
  "period": {
-  "from": "2026-11-28 11:11",
-  "to": "2026-12-28 11:11",
+  "from": "2026-11-29 05:28",
+  "to": "2026-12-29 05:28",
   "days": 30
  },
- "streams_analyzed": 28,
+ "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 274,
+ "unique_chatters": 276,
  "members_confirmed": 128,
  "member_classes": {
   "known": 31,
@@ -367,20 +367,30 @@
    "member_chatters": 17,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "sbwekrHx_Y4",
+   "start": "2026-12-27 20:59",
+   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 34,
+   "member_chatters": 21,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
   {
-   "video_id": "sbwekrHx_Y4",
-   "start": "2026-12-27 00:00",
-   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
-   "kind": "live",
-   "status": "processing",
-   "reason": "アーカイブ処理中（次回再確認）",
+   "video_id": "fkzaO7V0C4k",
+   "start": "2026-12-28 00:00",
+   "title": "【VCR STORY - Day12】犯罪だ  【ハユン/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 156,
-   "view_count": 6449
+   "like_count": 210,
+   "view_count": 8469
   }
  ],
  "members_only_content": [],
@@ -583,11 +593,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 26,
+   "streams_analyzed": 27,
    "streams_missed": 1,
-   "unique_chatters": 266,
+   "unique_chatters": 268,
    "members_confirmed": 127,
    "member_classes": {
     "known": 31,
@@ -640,7 +650,7 @@
     "monthly_est": 27128,
     "gift_once": 12473
    },
-   "avg_member_chatters": 27,
+   "avg_member_chatters": 26.8,
    "partial": true,
    "finalized": false
   }
