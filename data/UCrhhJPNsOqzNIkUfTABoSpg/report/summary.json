@@ -3,16 +3,16 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-28 05:27",
- "generated_at": "2026-12-28 05:27",
+ "fetched_at": "2026-12-28 11:11",
+ "generated_at": "2026-12-28 11:11",
  "period": {
-  "from": "2026-11-28 05:27",
-  "to": "2026-12-28 05:27",
+  "from": "2026-11-28 11:11",
+  "to": "2026-12-28 11:11",
   "days": 30
  },
- "streams_analyzed": 27,
- "streams_missed": 2,
- "unique_chatters": 273,
+ "streams_analyzed": 28,
+ "streams_missed": 1,
+ "unique_chatters": 274,
  "members_confirmed": 128,
  "member_classes": {
   "known": 31,
@@ -357,6 +357,16 @@
    "member_chatters": 24,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "asJA_q2-FQE",
+   "start": "2026-12-27 18:18",
+   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 25,
+   "member_chatters": 17,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -364,25 +374,13 @@
    "video_id": "sbwekrHx_Y4",
    "start": "2026-12-27 00:00",
    "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
+   "kind": "live",
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 154,
-   "view_count": 6087
-  },
-  {
-   "video_id": "asJA_q2-FQE",
-   "start": "2026-12-27 00:00",
-   "title": "【VCR STORY - Day11】いっぱい 【ハユン/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 147,
-   "view_count": 3819
+   "like_count": 156,
+   "view_count": 6449
   }
  ],
  "members_only_content": [],
@@ -587,9 +585,9 @@
     "from": "2026-12-01",
     "to": "2026-12-28"
    },
-   "streams_analyzed": 25,
-   "streams_missed": 2,
-   "unique_chatters": 265,
+   "streams_analyzed": 26,
+   "streams_missed": 1,
+   "unique_chatters": 266,
    "members_confirmed": 127,
    "member_classes": {
     "known": 31,
@@ -642,7 +640,7 @@
     "monthly_est": 27128,
     "gift_once": 12473
    },
-   "avg_member_chatters": 27.4,
+   "avg_member_chatters": 27,
    "partial": true,
    "finalized": false
   }
