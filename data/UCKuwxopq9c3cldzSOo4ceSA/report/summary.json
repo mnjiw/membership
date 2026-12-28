@@ -3,20 +3,20 @@
  "channel_id": "UCKuwxopq9c3cldzSOo4ceSA",
  "handle": "@tsukumo_yagami",
  "subscribers": 46500,
- "fetched_at": "2026-12-28 06:43",
- "generated_at": "2026-12-28 06:43",
+ "fetched_at": "2026-12-29 06:43",
+ "generated_at": "2026-12-29 06:43",
  "period": {
-  "from": "2026-11-28 06:43",
-  "to": "2026-12-28 06:43",
+  "from": "2026-11-29 06:43",
+  "to": "2026-12-29 06:43",
   "days": 30
  },
- "streams_analyzed": 17,
- "streams_missed": 0,
- "unique_chatters": 270,
+ "streams_analyzed": 16,
+ "streams_missed": 1,
+ "unique_chatters": 253,
  "members_confirmed": 82,
  "member_classes": {
-  "unknown": 40,
   "known": 17,
+  "unknown": 40,
   "gift": 25
  },
  "badges": [
@@ -49,7 +49,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 0,
-  "milestones": 12,
+  "milestones": 11,
   "gift_purchases": 4,
   "gifted_total": 25,
   "gift_redemptions": 25
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "Y4ly5J-k1Ew",
-   "start": "2026-11-28 23:04",
-   "title": "【 遊戯王マスターデュエル】ランクやるよ～～～エルフェンノーツ【八神ツクモ/ネオポルテ】→エニきた",
-   "kind": "配信",
-   "chatters": 43,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "XQe_s5xJhSU",
    "start": "2026-11-30 00:38",
@@ -254,7 +244,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "IZed3FymF8g",
+   "start": "2026-12-28 00:00",
+   "title": "【歌枠】今夜はしっぽり弾き語り 【八神ツクモ / ネオポルテ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 107,
+   "view_count": 2165
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -446,10 +449,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 14,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 247,
    "members_confirmed": 78,
    "member_classes": {

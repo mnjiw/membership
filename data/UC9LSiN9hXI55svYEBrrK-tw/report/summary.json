@@ -3,47 +3,47 @@
  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
  "handle": "@IsakiRiona",
  "subscribers": 551000,
- "fetched_at": "2026-12-28 06:28",
- "generated_at": "2026-12-28 06:29",
+ "fetched_at": "2026-12-29 06:28",
+ "generated_at": "2026-12-29 06:29",
  "period": {
-  "from": "2026-11-28 06:28",
-  "to": "2026-12-28 06:28",
+  "from": "2026-11-29 06:28",
+  "to": "2026-12-29 06:28",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 2,
- "unique_chatters": 10169,
- "members_confirmed": 2517,
+ "streams_analyzed": 24,
+ "streams_missed": 3,
+ "unique_chatters": 9758,
+ "members_confirmed": 2488,
  "member_classes": {
-  "unknown": 1756,
-  "known": 468,
-  "gift": 293
+  "unknown": 1734,
+  "known": 466,
+  "gift": 288
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 475
+   "members": 469
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 124
+   "members": 123
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 220
+   "members": 218
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 600
+   "members": 591
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 872
+   "members": 861
   },
   {
    "months": 24,
@@ -53,11 +53,11 @@
  ],
  "events": {
   "new_members": 52,
-  "rejoins": 24,
-  "milestones": 112,
-  "gift_purchases": 62,
-  "gifted_total": 555,
-  "gift_redemptions": 294
+  "rejoins": 23,
+  "milestones": 108,
+  "gift_purchases": 61,
+  "gifted_total": 550,
+  "gift_redemptions": 289
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "響咲連合の溜まり場",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 468,
+   "confirmed_members": 466,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1756.0,
-   "estimated_members": 2224.0,
-   "monthly_net_confirmed": 145931,
-   "monthly_net_estimated": 693484
+   "allocated_unknown": 1734.0,
+   "estimated_members": 2200.0,
+   "monthly_net_confirmed": 145307,
+   "monthly_net_estimated": 686000
   }
  ],
  "revenue": {
-  "monthly_low": 693484,
-  "monthly_est": 693484,
-  "gift_once": 173059,
-  "total_low": 866543,
-  "total_est": 866543,
-  "paying_members": 2224,
+  "monthly_low": 686000,
+  "monthly_est": 686000,
+  "gift_once": 171500,
+  "total_low": 857500,
+  "total_est": 857500,
+  "paying_members": 2200,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "58HYCSWLRk0",
-   "start": "2026-11-28 18:59",
-   "title": "[#HoloJan] My first time playing mahjong ♡ So happy to have FG here!! [Hololive Hibiki Riona]",
-   "kind": "配信",
-   "chatters": 1277,
-   "member_chatters": 563,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "zV1ERf0BbR0",
    "start": "2026-12-01 22:00",
@@ -361,8 +351,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 719,
+   "like_count": 730,
    "view_count": null
+  },
+  {
+   "video_id": "kum0Q_NVf78",
+   "start": "2026-12-28 00:00",
+   "title": "[Hand-Drawn Clip Watchalong] It's the end of the year, so let's look back together♡ [Hibikisaki R...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 5324,
+   "view_count": 108531
   }
  ],
  "members_only_content": [
@@ -373,7 +375,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 719,
+   "like_count": 730,
    "view_count": null
   }
  ],
@@ -568,10 +570,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 24,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 9758,
    "members_confirmed": 2488,
    "member_classes": {

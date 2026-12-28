@@ -3,15 +3,15 @@
  "channel_id": "UCCra1t-eIlO3ULyXQQMD9Xw",
  "handle": "@RemiaAotsuki",
  "subscribers": 81800,
- "fetched_at": "2026-12-28 06:38",
- "generated_at": "2026-12-28 06:39",
+ "fetched_at": "2026-12-29 06:39",
+ "generated_at": "2026-12-29 06:40",
  "period": {
-  "from": "2026-11-28 06:38",
-  "to": "2026-12-28 06:38",
+  "from": "2026-11-29 06:39",
+  "to": "2026-12-29 06:39",
   "days": 30
  },
  "streams_analyzed": 14,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 432,
  "members_confirmed": 358,
  "member_classes": {
@@ -226,6 +226,18 @@
  ],
  "missed_streams": [
   {
+   "video_id": "wlEXvbbCPFg",
+   "start": "2026-12-28 00:00",
+   "title": "【4.0 #RemiaNewOutfit】 Ohoho～ Your lady has arrived, peasants! 【#VspoEN #RemiaAotsuki】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 739,
+   "view_count": 9351
+  },
+  {
    "video_id": "L0nmJ8fZptA",
    "start": "2026-12-28 01:00",
    "title": "【HANGING OUT】 It's been a while since it's just us...! 【#VSPOEN #RemiaAotsuki】",
@@ -234,7 +246,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 34,
+   "like_count": 35,
    "view_count": null
   }
  ],
@@ -246,7 +258,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 34,
+   "like_count": 35,
    "view_count": null
   }
  ],
@@ -442,10 +454,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
    "streams_analyzed": 12,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 403,
    "members_confirmed": 356,
    "member_classes": {

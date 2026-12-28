@@ -3,61 +3,61 @@
  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
  "handle": "@MizumiyaSu",
  "subscribers": 768000,
- "fetched_at": "2026-12-28 06:29",
- "generated_at": "2026-12-28 06:31",
+ "fetched_at": "2026-12-29 06:29",
+ "generated_at": "2026-12-29 06:32",
  "period": {
-  "from": "2026-11-28 06:29",
-  "to": "2026-12-28 06:29",
+  "from": "2026-11-29 06:29",
+  "to": "2026-12-29 06:29",
   "days": 30
  },
  "streams_analyzed": 36,
- "streams_missed": 3,
- "unique_chatters": 14451,
- "members_confirmed": 4071,
+ "streams_missed": 2,
+ "unique_chatters": 14489,
+ "members_confirmed": 3877,
  "member_classes": {
-  "unknown": 1973,
-  "known": 872,
-  "gift": 1226
+  "unknown": 1952,
+  "known": 833,
+  "gift": 1092
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1604
+   "members": 1465
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 144
+   "members": 140
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 406
+   "members": 382
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 596
+   "members": 588
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 915
+   "members": 891
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 406
+   "members": 411
   }
  ],
  "events": {
-  "new_members": 246,
-  "rejoins": 125,
-  "milestones": 120,
-  "gift_purchases": 186,
-  "gifted_total": 1352,
-  "gift_redemptions": 1230
+  "new_members": 216,
+  "rejoins": 103,
+  "milestones": 115,
+  "gift_purchases": 184,
+  "gifted_total": 1216,
+  "gift_redemptions": 1095
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "しゅぴ通信",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 872,
+   "confirmed_members": 833,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1973.0,
-   "estimated_members": 2845.0,
-   "monthly_net_confirmed": 271905,
-   "monthly_net_estimated": 887123
+   "allocated_unknown": 1952.0,
+   "estimated_members": 2785.0,
+   "monthly_net_confirmed": 259745,
+   "monthly_net_estimated": 868414
   }
  ],
  "revenue": {
-  "monthly_low": 887123,
-  "monthly_est": 887123,
-  "gift_once": 421578,
-  "total_low": 1308701,
-  "total_est": 1308701,
-  "paying_members": 2845,
+  "monthly_low": 868414,
+  "monthly_est": 868414,
+  "gift_once": 379171,
+  "total_low": 1247585,
+  "total_est": 1247585,
+  "paying_members": 2785,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "c_ByBrdNn5c",
-   "start": "2026-11-28 23:03",
-   "title": "[ASMR] Member-only trial version - A little sweet? [Mizumiya Suzu / Hololive DEV_IS]",
-   "kind": "配信",
-   "chatters": 959,
-   "member_chatters": 815,
-   "new_members": 36,
-   "gifted_total": 246
-  },
   {
    "video_id": "X-BHGI5pv-U",
    "start": "2026-11-29 22:01",
@@ -447,21 +437,19 @@
    "member_chatters": 650,
    "new_members": 4,
    "gifted_total": 27
+  },
+  {
+   "video_id": "NEBApr1VhYU",
+   "start": "2026-12-28 22:31",
+   "title": "【ホロじゃん】今年最後のガチャだあああああ【水宮枢／ホロライブ】",
+   "kind": "配信",
+   "chatters": 1531,
+   "member_chatters": 743,
+   "new_members": 6,
+   "gifted_total": 110
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "MvHLYKX7bOA",
-   "start": "2026-11-28 23:23",
-   "title": "【ASMR】メン限甘々睡眠導入🩵甘く振り回されて？【水宮枢／ホロライブDEV_IS】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 1612,
-   "view_count": null
-  },
   {
    "video_id": "CL5yqEyd8wY",
    "start": "2026-12-12 22:32",
@@ -483,22 +471,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1315,
+   "like_count": 1331,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "MvHLYKX7bOA",
-   "start": "2026-11-28 23:23",
-   "title": "【ASMR】メン限甘々睡眠導入🩵甘く振り回されて？【水宮枢／ホロライブDEV_IS】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 1612,
-   "view_count": null
-  },
-  {
    "video_id": "CL5yqEyd8wY",
    "start": "2026-12-12 22:32",
    "title": "【メン限】しゅぴ通信2年💙飲酒雑談〜❕【水宮枢／ホロライブ】",
@@ -515,7 +493,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1315,
+   "like_count": 1331,
    "view_count": null
   }
  ],
@@ -710,64 +688,64 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 32,
+   "streams_analyzed": 33,
    "streams_missed": 2,
-   "unique_chatters": 13671,
-   "members_confirmed": 3557,
+   "unique_chatters": 13981,
+   "members_confirmed": 3700,
    "member_classes": {
-    "known": 716,
-    "unknown": 1903,
-    "gift": 938
+    "known": 725,
+    "unknown": 1927,
+    "gift": 1048
    },
-   "long_term_members": 1274,
+   "long_term_members": 1284,
    "badges": [
     {
      "months": 0,
-     "members": 1246
+     "members": 1362
     },
     {
      "months": 1,
-     "members": 119
+     "members": 124
     },
     {
      "months": 2,
-     "members": 348
+     "members": 354
     },
     {
      "months": 6,
-     "members": 570
+     "members": 576
     },
     {
      "months": 12,
-     "members": 868
+     "members": 873
     },
     {
      "months": 24,
-     "members": 406
+     "members": 411
     }
    ],
    "events": {
-    "new_members": 134,
-    "rejoins": 65,
-    "milestones": 111,
-    "gifted_total": 1061
+    "new_members": 140,
+    "rejoins": 67,
+    "milestones": 112,
+    "gifted_total": 1171
    },
    "tiers": [
     {
      "tier": "しゅぴ通信",
      "price": 490,
-     "confirmed_members": 716,
-     "estimated_members": 2619.0
+     "confirmed_members": 725,
+     "estimated_members": 2652.0
     }
    ],
    "revenue": {
-    "monthly_low": 816652,
-    "monthly_est": 816652,
-    "gift_once": 330839
+    "monthly_low": 826942,
+    "monthly_est": 826942,
+    "gift_once": 365139
    },
-   "avg_member_chatters": 517.1,
+   "avg_member_chatters": 523.9,
    "partial": true,
    "finalized": false
   }

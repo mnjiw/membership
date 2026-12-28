@@ -3,27 +3,27 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27800,
- "fetched_at": "2026-12-28 11:20",
- "generated_at": "2026-12-28 11:20",
+ "fetched_at": "2026-12-29 06:41",
+ "generated_at": "2026-12-29 06:42",
  "period": {
-  "from": "2026-11-28 11:20",
-  "to": "2026-12-28 11:20",
+  "from": "2026-11-29 06:41",
+  "to": "2026-12-29 06:41",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 4,
- "unique_chatters": 306,
- "members_confirmed": 226,
+ "unique_chatters": 298,
+ "members_confirmed": 205,
  "member_classes": {
+  "unknown": 36,
   "known": 9,
-  "unknown": 37,
-  "gift": 180
+  "gift": 160
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 182
+   "members": 162
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 6
+   "members": 5
   },
   {
    "months": 12,
@@ -55,9 +55,9 @@
   "new_members": 0,
   "rejoins": 0,
   "milestones": 2,
-  "gift_purchases": 12,
-  "gifted_total": 180,
-  "gift_redemptions": 180
+  "gift_purchases": 11,
+  "gifted_total": 160,
+  "gift_redemptions": 160
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 37.0,
-   "estimated_members": 46.0,
+   "allocated_unknown": 36.0,
+   "estimated_members": 45.0,
    "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 14344
+   "monthly_net_estimated": 14032
   }
  ],
  "revenue": {
-  "monthly_low": 14344,
-  "monthly_est": 14344,
-  "gift_once": 56127,
-  "total_low": 70471,
-  "total_est": 70471,
-  "paying_members": 46,
+  "monthly_low": 14032,
+  "monthly_est": 14032,
+  "gift_once": 49891,
+  "total_low": 63923,
+  "total_est": 63923,
+  "paying_members": 45,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "eXpeujPY0pY",
-   "start": "2026-11-28 22:01",
-   "title": "*❅ #Valheim┊YOUtopiaメンバーでサバイバル🔥DAY3〖 雪芽るみ┊すぺしゃりて 〗",
-   "kind": "配信",
-   "chatters": 36,
-   "member_chatters": 32,
-   "new_members": 0,
-   "gifted_total": 20
-  },
   {
    "video_id": "iFP5nsA1KNk",
    "start": "2026-11-29 21:00",
@@ -347,6 +337,16 @@
    "member_chatters": 9,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "vwZxgIckrLs",
+   "start": "2026-12-29 00:38",
+   "title": "*❅ #Valheim┊霧の地ボス倒したい🔥YOUtopiaメンバーでサバイバルDAY7〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "配信",
+   "chatters": 19,
+   "member_chatters": 9,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -395,8 +395,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 68,
-   "view_count": 2341
+   "like_count": 69,
+   "view_count": 2549
   }
  ],
  "members_only_content": [
@@ -613,11 +613,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 23,
+   "streams_analyzed": 24,
    "streams_missed": 4,
-   "unique_chatters": 264,
+   "unique_chatters": 265,
    "members_confirmed": 179,
    "member_classes": {
     "unknown": 25,
@@ -670,7 +670,7 @@
     "monthly_est": 10602,
     "gift_once": 45214
    },
-   "avg_member_chatters": 17.1,
+   "avg_member_chatters": 16.8,
    "partial": true,
    "finalized": false
   }

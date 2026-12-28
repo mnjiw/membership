@@ -3,62 +3,62 @@
  "channel_id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
  "handle": "@ShirakamiFubuki",
  "subscribers": 2690000,
- "fetched_at": "2026-12-28 11:16",
- "generated_at": "2026-12-28 11:16",
+ "fetched_at": "2026-12-29 06:18",
+ "generated_at": "2026-12-29 06:20",
  "period": {
-  "from": "2026-11-28 11:16",
-  "to": "2026-12-28 11:16",
+  "from": "2026-11-29 06:18",
+  "to": "2026-12-29 06:18",
   "days": 30
  },
  "streams_analyzed": 27,
  "streams_missed": 3,
- "unique_chatters": 22088,
- "members_confirmed": 5227,
+ "unique_chatters": 21550,
+ "members_confirmed": 5256,
  "member_classes": {
-  "unknown": 2868,
-  "known": 2009,
-  "gift": 350
+  "known": 2028,
+  "unknown": 2863,
+  "gift": 365
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 517
+   "members": 541
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 112
+   "members": 109
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 410
+   "members": 417
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 484
+   "members": 483
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 895
+   "members": 903
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 875
+   "members": 878
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 618
+   "members": 619
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 534
+   "members": 531
   },
   {
    "months": 60,
@@ -68,21 +68,21 @@
   {
    "months": 72,
    "label": "6年",
-   "members": 258
+   "members": 253
   },
   {
    "months": 84,
    "label": "7年",
-   "members": 121
+   "members": 119
   }
  ],
  "events": {
-  "new_members": 63,
-  "rejoins": 63,
-  "milestones": 270,
+  "new_members": 64,
+  "rejoins": 64,
+  "milestones": 280,
   "gift_purchases": 43,
-  "gifted_total": 422,
-  "gift_redemptions": 350
+  "gifted_total": 417,
+  "gift_redemptions": 365
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "フブキングダム総会への参加を確認致しました👑",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 2009,
+   "confirmed_members": 2028,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2868.0,
-   "estimated_members": 4877.0,
-   "monthly_net_confirmed": 626443,
-   "monthly_net_estimated": 1520737
+   "allocated_unknown": 2863.0,
+   "estimated_members": 4891.0,
+   "monthly_net_confirmed": 632367,
+   "monthly_net_estimated": 1525103
   }
  ],
  "revenue": {
-  "monthly_low": 1520737,
-  "monthly_est": 1520737,
-  "gift_once": 131587,
-  "total_low": 1652325,
-  "total_est": 1652325,
-  "paying_members": 4877,
+  "monthly_low": 1525103,
+  "monthly_est": 1525103,
+  "gift_once": 130028,
+  "total_low": 1655131,
+  "total_est": 1655131,
+  "paying_members": 4891,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "tu6V4O21tH8",
-   "start": "2026-11-28 21:00",
-   "title": "【#ホロじゃん】＼参　加　型／　第１回ホロ修羅麻雀【ホロライブ/白上フブキ】",
-   "kind": "配信",
-   "chatters": 2787,
-   "member_chatters": 1186,
-   "new_members": 3,
-   "gifted_total": 25
-  },
   {
    "video_id": "MOhb3LvFTM0",
    "start": "2026-11-29 20:01",
@@ -382,6 +372,16 @@
    "member_chatters": 950,
    "new_members": 2,
    "gifted_total": 50
+  },
+  {
+   "video_id": "kh_lrxeg72M",
+   "start": "2026-12-28 20:00",
+   "title": "【雑談】雑談８割　歌枠２割　ゆったり配信です。【ホロライブ/白上フブキ】",
+   "kind": "配信",
+   "chatters": 1910,
+   "member_chatters": 1369,
+   "new_members": 4,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -394,7 +394,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2322,
+   "like_count": 2325,
    "view_count": null
   },
   {
@@ -418,8 +418,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 3743,
-   "view_count": 57848
+   "like_count": 3849,
+   "view_count": 61823
   }
  ],
  "members_only_content": [
@@ -430,7 +430,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "フブキングダム総会への参加を確認致しました👑",
-   "like_count": 2322,
+   "like_count": 2325,
    "view_count": null
   }
  ],
@@ -697,84 +697,84 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 24,
+   "streams_analyzed": 25,
    "streams_missed": 2,
-   "unique_chatters": 19855,
-   "members_confirmed": 4787,
+   "unique_chatters": 20174,
+   "members_confirmed": 4955,
    "member_classes": {
-    "unknown": 2569,
-    "known": 1899,
-    "gift": 319
+    "unknown": 2661,
+    "known": 1955,
+    "gift": 339
    },
-   "long_term_members": 3413,
+   "long_term_members": 3519,
    "badges": [
     {
      "months": 0,
-     "members": 469
+     "members": 504
     },
     {
      "months": 1,
-     "members": 90
+     "members": 92
     },
     {
      "months": 2,
-     "members": 372
+     "members": 387
     },
     {
      "months": 6,
-     "members": 443
+     "members": 453
     },
     {
      "months": 12,
-     "members": 829
+     "members": 856
     },
     {
      "months": 24,
-     "members": 813
+     "members": 839
     },
     {
      "months": 36,
-     "members": 573
+     "members": 592
     },
     {
      "months": 48,
-     "members": 490
+     "members": 499
     },
     {
      "months": 60,
-     "members": 367
+     "members": 381
     },
     {
      "months": 72,
-     "members": 231
+     "members": 238
     },
     {
      "months": 84,
-     "members": 110
+     "members": 114
     }
    ],
    "events": {
-    "new_members": 49,
-    "rejoins": 52,
-    "milestones": 212,
-    "gifted_total": 371
+    "new_members": 53,
+    "rejoins": 54,
+    "milestones": 232,
+    "gifted_total": 391
    },
    "tiers": [
     {
      "tier": "フブキングダム総会への参加を確認致しました👑",
      "price": 490,
-     "confirmed_members": 1899,
-     "estimated_members": 4468.0
+     "confirmed_members": 1955,
+     "estimated_members": 4616.0
     }
    ],
    "revenue": {
-    "monthly_low": 1393204,
-    "monthly_est": 1393204,
-    "gift_once": 115685
+    "monthly_low": 1439353,
+    "monthly_est": 1439353,
+    "gift_once": 121921
    },
-   "avg_member_chatters": 967.3,
+   "avg_member_chatters": 983.4,
    "partial": true,
    "finalized": false
   }

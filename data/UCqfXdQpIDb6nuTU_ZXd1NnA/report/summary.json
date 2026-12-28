@@ -3,46 +3,46 @@
  "channel_id": "UCqfXdQpIDb6nuTU_ZXd1NnA",
  "handle": "@YugiriRay",
  "subscribers": 162000,
- "fetched_at": "2026-12-28 06:44",
- "generated_at": "2026-12-28 06:44",
+ "fetched_at": "2026-12-29 06:44",
+ "generated_at": "2026-12-29 06:45",
  "period": {
-  "from": "2026-11-28 06:44",
-  "to": "2026-12-28 06:44",
+  "from": "2026-11-29 06:44",
+  "to": "2026-12-29 06:44",
   "days": 30
  },
  "streams_analyzed": 24,
- "streams_missed": 1,
- "unique_chatters": 2060,
- "members_confirmed": 246,
+ "streams_missed": 0,
+ "unique_chatters": 2141,
+ "members_confirmed": 257,
  "member_classes": {
-  "unknown": 191,
-  "known": 35,
-  "gift": 20
+  "unknown": 189,
+  "known": 38,
+  "gift": 30
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 68
+   "members": 80
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 15
+   "members": 16
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 163
+   "members": 161
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 3,
+  "new_members": 21,
+  "rejoins": 4,
   "milestones": 0,
-  "gift_purchases": 3,
-  "gifted_total": 70,
-  "gift_redemptions": 20
+  "gift_purchases": 4,
+  "gifted_total": 80,
+  "gift_redemptions": 30
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,21 +50,21 @@
    "tier": "ターゲットのみなさん",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 35,
+   "confirmed_members": 38,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 191.0,
-   "estimated_members": 226.0,
-   "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 70471
+   "allocated_unknown": 189.0,
+   "estimated_members": 227.0,
+   "monthly_net_confirmed": 11849,
+   "monthly_net_estimated": 70783
   }
  ],
  "revenue": {
-  "monthly_low": 70471,
-  "monthly_est": 70471,
-  "gift_once": 21827,
-  "total_low": 92298,
-  "total_est": 92298,
-  "paying_members": 226,
+  "monthly_low": 70783,
+  "monthly_est": 70783,
+  "gift_once": 24945,
+  "total_low": 95728,
+  "total_est": 95728,
+  "paying_members": 227,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "TcPIMfoooaw",
-   "start": "2026-11-28 19:04",
-   "title": "【 Potato Please 】剥く。すべてを。⟡.· 【 夕霧レイ/ミリプロ 】",
-   "kind": "配信",
-   "chatters": 279,
-   "member_chatters": 86,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "en0uqeqsaeo",
    "start": "2026-12-04 19:00",
@@ -312,34 +302,20 @@
    "member_chatters": 55,
    "new_members": 1,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
-   "video_id": "AkmJpEFi-4A",
-   "start": "2026-11-28 23:06",
-   "title": "【 冒頭無料枠あり！メン限 】さて、乾杯 ⟡.· 【 夕霧レイ/ミリプロ 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 499,
-   "view_count": null
+   "video_id": "tQR_JlaOwPk",
+   "start": "2026-12-28 19:57",
+   "title": "【 #14 VCRSTORY 】サーバールーム！⟡.· 【 夕霧レイ/ミリプロ 】",
+   "kind": "配信",
+   "chatters": 423,
+   "member_chatters": 72,
+   "new_members": 3,
+   "gifted_total": 10
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "AkmJpEFi-4A",
-   "start": "2026-11-28 23:06",
-   "title": "【 冒頭無料枠あり！メン限 】さて、乾杯 ⟡.· 【 夕霧レイ/ミリプロ 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 499,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -496,52 +472,52 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 23,
+   "streams_analyzed": 24,
    "streams_missed": 0,
-   "unique_chatters": 1957,
-   "members_confirmed": 238,
+   "unique_chatters": 2141,
+   "members_confirmed": 257,
    "member_classes": {
-    "unknown": 184,
-    "known": 34,
-    "gift": 20
+    "unknown": 189,
+    "known": 38,
+    "gift": 30
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 65
+     "members": 80
     },
     {
      "months": 1,
-     "members": 14
+     "members": 16
     },
     {
      "months": 2,
-     "members": 159
+     "members": 161
     }
    ],
    "events": {
-    "new_members": 18,
-    "rejoins": 3,
+    "new_members": 21,
+    "rejoins": 4,
     "milestones": 0,
-    "gifted_total": 70
+    "gifted_total": 80
    },
    "tiers": [
     {
      "tier": "ターゲットのみなさん",
      "price": 490,
-     "confirmed_members": 34,
-     "estimated_members": 218.0
+     "confirmed_members": 38,
+     "estimated_members": 227.0
     }
    ],
    "revenue": {
-    "monthly_low": 67976,
-    "monthly_est": 67976,
-    "gift_once": 21827
+    "monthly_low": 70783,
+    "monthly_est": 70783,
+    "gift_once": 24945
    },
-   "avg_member_chatters": 62.9,
+   "avg_member_chatters": 63.2,
    "partial": true,
    "finalized": false
   }

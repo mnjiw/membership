@@ -3,27 +3,27 @@
  "channel_id": "UCyVypf7vg9KqoDiXkDIvetg",
  "handle": "@mishiomolf",
  "subscribers": 49300,
- "fetched_at": "2026-12-28 06:44",
- "generated_at": "2026-12-28 06:45",
+ "fetched_at": "2026-12-29 06:45",
+ "generated_at": "2026-12-29 06:46",
  "period": {
-  "from": "2026-11-28 06:44",
-  "to": "2026-12-28 06:44",
+  "from": "2026-11-29 06:45",
+  "to": "2026-12-29 06:45",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 5,
- "unique_chatters": 845,
- "members_confirmed": 603,
+ "unique_chatters": 850,
+ "members_confirmed": 647,
  "member_classes": {
-  "unknown": 124,
-  "gift": 475,
-  "known": 4
+  "unknown": 120,
+  "known": 3,
+  "gift": 524
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 394
+   "members": 440
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 34
+   "members": 33
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 50
+   "members": 49
   },
   {
    "months": 24,
@@ -53,11 +53,11 @@
  ],
  "events": {
   "new_members": 1,
-  "rejoins": 1,
+  "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 29,
-  "gifted_total": 476,
-  "gift_redemptions": 475
+  "gift_purchases": 30,
+  "gifted_total": 526,
+  "gift_redemptions": 524
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,12 +65,12 @@
    "tier": "海汐海賊団　見習い",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 4,
+   "confirmed_members": 3,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 124.0,
-   "estimated_members": 128.0,
-   "monthly_net_confirmed": 1247,
-   "monthly_net_estimated": 39913
+   "allocated_unknown": 120.0,
+   "estimated_members": 123.0,
+   "monthly_net_confirmed": 935,
+   "monthly_net_estimated": 38354
   },
   {
    "tier": "海汐海賊団　お掃除係",
@@ -107,12 +107,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 39913,
-  "monthly_est": 39913,
-  "gift_once": 148425,
-  "total_low": 188338,
-  "total_est": 188338,
-  "paying_members": 128,
+  "monthly_low": 38354,
+  "monthly_est": 38354,
+  "gift_once": 164016,
+  "total_low": 202370,
+  "total_est": 202370,
+  "paying_members": 123,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -121,16 +121,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "C2CM7Q8ymfM",
-   "start": "2026-11-28 12:00",
-   "title": "【Minecraft】お昼からまったり建築だ～【海汐もるふ/Varium】",
-   "kind": "配信",
-   "chatters": 87,
-   "member_chatters": 57,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "pD1I0-EaCVQ",
    "start": "2026-11-29 13:06",
@@ -410,6 +400,16 @@
    "member_chatters": 69,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "l7ppP9YayV0",
+   "start": "2026-12-28 20:00",
+   "title": "【PUKEY GODDESS SHOT TRICK】トゥルーエンドがみたい...！！【海汐もるふ/Varium】",
+   "kind": "配信",
+   "chatters": 71,
+   "member_chatters": 90,
+   "new_members": 0,
+   "gifted_total": 50
   }
  ],
  "missed_streams": [
@@ -422,7 +422,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 99,
+   "like_count": 101,
    "view_count": null
   },
   {
@@ -446,7 +446,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 78,
+   "like_count": 79,
    "view_count": null
   },
   {
@@ -482,7 +482,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 99,
+   "like_count": 101,
    "view_count": null
   },
   {
@@ -502,7 +502,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 78,
+   "like_count": 79,
    "view_count": null
   },
   {
@@ -754,30 +754,30 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 26,
+   "streams_analyzed": 27,
    "streams_missed": 4,
-   "unique_chatters": 823,
-   "members_confirmed": 585,
+   "unique_chatters": 833,
+   "members_confirmed": 634,
    "member_classes": {
     "unknown": 117,
-    "gift": 465,
+    "gift": 514,
     "known": 3
    },
    "long_term_members": 98,
    "badges": [
     {
      "months": 0,
-     "members": 387
+     "members": 434
     },
     {
      "months": 1,
-     "members": 18
+     "members": 19
     },
     {
      "months": 2,
-     "members": 53
+     "members": 54
     },
     {
      "months": 6,
@@ -796,7 +796,7 @@
     "new_members": 1,
     "rejoins": 0,
     "milestones": 0,
-    "gifted_total": 466
+    "gifted_total": 516
    },
    "tiers": [
     {
@@ -827,9 +827,9 @@
    "revenue": {
     "monthly_low": 37418,
     "monthly_est": 37418,
-    "gift_once": 145307
+    "gift_once": 160898
    },
-   "avg_member_chatters": 55.7,
+   "avg_member_chatters": 57.0,
    "partial": true,
    "finalized": false
   }

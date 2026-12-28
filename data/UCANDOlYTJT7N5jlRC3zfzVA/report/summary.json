@@ -3,20 +3,20 @@
  "channel_id": "UCANDOlYTJT7N5jlRC3zfzVA",
  "handle": "@YukokuRoberu",
  "subscribers": 389000,
- "fetched_at": "2026-12-28 06:48",
- "generated_at": "2026-12-28 06:48",
+ "fetched_at": "2026-12-29 06:49",
+ "generated_at": "2026-12-29 06:50",
  "period": {
-  "from": "2026-11-28 06:48",
-  "to": "2026-12-28 06:48",
+  "from": "2026-11-29 06:49",
+  "to": "2026-12-29 06:49",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 0,
- "unique_chatters": 6010,
- "members_confirmed": 607,
+ "unique_chatters": 5978,
+ "members_confirmed": 606,
  "member_classes": {
+  "unknown": 439,
   "known": 20,
-  "unknown": 440,
   "gift": 147
  },
  "badges": [
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 2,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 85
+   "members": 84
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 270
+   "members": 271
   }
  ],
  "events": {
@@ -67,10 +67,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 17,
    "share_of_confirmed_pct": 85.0,
-   "allocated_unknown": 374.0,
-   "estimated_members": 391.0,
+   "allocated_unknown": 373.1,
+   "estimated_members": 390.1,
    "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 121921
+   "monthly_net_estimated": 121656
   },
   {
    "tier": "ダブル",
@@ -78,10 +78,10 @@
    "net_per_member": 630.0,
    "confirmed_members": 2,
    "share_of_confirmed_pct": 10.0,
-   "allocated_unknown": 44.0,
-   "estimated_members": 46.0,
+   "allocated_unknown": 43.9,
+   "estimated_members": 45.9,
    "monthly_net_confirmed": 1260,
-   "monthly_net_estimated": 28980
+   "monthly_net_estimated": 28917
   },
   {
    "tier": "ボトルキープ",
@@ -92,16 +92,16 @@
    "allocated_unknown": 22.0,
    "estimated_members": 23.0,
    "monthly_net_confirmed": 2221,
-   "monthly_net_estimated": 51081
+   "monthly_net_estimated": 50970
   }
  ],
  "revenue": {
-  "monthly_low": 145982,
-  "monthly_est": 201982,
+  "monthly_low": 145670,
+  "monthly_est": 201543,
   "gift_once": 64546,
-  "total_low": 210528,
-  "total_est": 266528,
-  "paying_members": 460,
+  "total_low": 210216,
+  "total_est": 266089,
+  "paying_members": 459,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -110,16 +110,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "UAfsCTmLnWo",
-   "start": "2026-11-28 13:00",
-   "title": "【勝利の女神:NIKKE】ストーリー27章から進めていく男　※アプリ版でやります※【夕刻ロベル/ホロスターズ】",
-   "kind": "配信",
-   "chatters": 487,
-   "member_chatters": 52,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "SbdXK40fyyU",
    "start": "2026-11-30 13:00",
@@ -369,6 +359,16 @@
    "member_chatters": 127,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "9N4sETPjLU4",
+   "start": "2026-12-28 21:00",
+   "title": "【VCR STORY】めかにっくすんぞ！少し早めに終わるカモ　11日目【夕刻ロベル/ホロスターズ】",
+   "kind": "配信",
+   "chatters": 724,
+   "member_chatters": 141,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -588,18 +588,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
    },
-   "streams_analyzed": 24,
+   "streams_analyzed": 25,
    "streams_missed": 0,
-   "unique_chatters": 5862,
-   "members_confirmed": 604,
+   "unique_chatters": 5927,
+   "members_confirmed": 605,
    "member_classes": {
-    "unknown": 437,
+    "unknown": 438,
     "known": 20,
     "gift": 147
    },
-   "long_term_members": 354,
+   "long_term_members": 355,
    "badges": [
     {
      "months": 0,
@@ -623,7 +623,7 @@
     },
     {
      "months": 24,
-     "members": 270
+     "members": 271
     }
    ],
    "events": {
@@ -637,13 +637,13 @@
      "tier": "シングル",
      "price": 490,
      "confirmed_members": 17,
-     "estimated_members": 388.4
+     "estimated_members": 389.3
     },
     {
      "tier": "ダブル",
      "price": 990,
      "confirmed_members": 2,
-     "estimated_members": 45.7
+     "estimated_members": 45.8
     },
     {
      "tier": "ボトルキープ",
@@ -653,11 +653,11 @@
     }
    ],
    "revenue": {
-    "monthly_low": 145046,
-    "monthly_est": 200665,
+    "monthly_low": 145358,
+    "monthly_est": 201104,
     "gift_once": 64546
    },
-   "avg_member_chatters": 124.0,
+   "avg_member_chatters": 124.7,
    "partial": true,
    "finalized": false
   }
