@@ -3,16 +3,16 @@
  "channel_id": "UCnuAMfQpNCNT6ZHAL60kHwA",
  "handle": "@Pikamaru_NS-PT01",
  "subscribers": 17200,
- "fetched_at": "2026-12-29 06:37",
- "generated_at": "2026-12-29 06:37",
+ "fetched_at": "2026-12-30 06:36",
+ "generated_at": "2026-12-30 06:36",
  "period": {
-  "from": "2026-11-29 06:37",
-  "to": "2026-12-29 06:37",
+  "from": "2026-11-30 06:36",
+  "to": "2026-12-30 06:36",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 0,
- "unique_chatters": 226,
+ "streams_analyzed": 14,
+ "streams_missed": 1,
+ "unique_chatters": 220,
  "members_confirmed": 0,
  "member_classes": {},
  "badges": [],
@@ -28,16 +28,6 @@
  "tiers": [],
  "revenue": null,
  "streams": [
-  {
-   "video_id": "XoNHDI0r7kA",
-   "start": "2026-11-29 20:00",
-   "title": "【Skate Story】#2 グルメスケボー悪魔、美味しい月にありつきたい【ぴかまる NS-PT01/ななしいんく】",
-   "kind": "配信",
-   "chatters": 47,
-   "member_chatters": 0,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "dhj_T0rmh4s",
    "start": "2026-12-01 20:00",
@@ -179,7 +169,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "Z1ZoQSYGMsE",
+   "start": "2026-12-29 00:00",
+   "title": "【ゼルダの伝説 トワイライトプリンセス】#7 オオカミ勇者はカカリコ村を駆け抜けて【ぴかまる NS-PT01/ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 229,
+   "view_count": 2542
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -264,10 +267,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 14,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 220,
    "members_confirmed": 0,
    "member_classes": {},

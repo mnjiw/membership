@@ -3,15 +3,15 @@
  "channel_id": "UC5KnT0tNsYVVh44lQj-S1JQ",
  "handle": "@chitamu_omo",
  "subscribers": 16000,
- "fetched_at": "2026-12-29 06:41",
- "generated_at": "2026-12-29 06:42",
+ "fetched_at": "2026-12-30 06:40",
+ "generated_at": "2026-12-30 06:40",
  "period": {
-  "from": "2026-11-29 06:41",
-  "to": "2026-12-29 06:41",
+  "from": "2026-11-30 06:40",
+  "to": "2026-12-30 06:40",
   "days": 30
  },
  "streams_analyzed": 5,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 303,
  "members_confirmed": 113,
  "member_classes": {
@@ -134,8 +134,32 @@
    "gifted_total": 10
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "e6xfiBty4DQ",
+   "start": "2026-12-29 20:14",
+   "title": "【 メン限✦ ݁˖同時視聴 】チェンソーマンレゼ編一緒にみよ！ボンッ【すぺしゃりて / 王猛ちたむ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "e6xfiBty4DQ",
+   "start": "2026-12-29 20:14",
+   "title": "【 メン限✦ ݁˖同時視聴 】チェンソーマンレゼ編一緒にみよ！ボンッ【すぺしゃりて / 王猛ちたむ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": null,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -316,10 +340,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 5,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 303,
    "members_confirmed": 113,
    "member_classes": {

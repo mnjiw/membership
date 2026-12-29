@@ -3,16 +3,16 @@
  "channel_id": "UCR2Sp9fMxurwtmXQneAMTVg",
  "handle": "@magomo_magomori",
  "subscribers": 14200,
- "fetched_at": "2026-12-29 06:42",
- "generated_at": "2026-12-29 06:43",
+ "fetched_at": "2026-12-30 06:41",
+ "generated_at": "2026-12-30 06:41",
  "period": {
-  "from": "2026-11-29 06:42",
-  "to": "2026-12-29 06:42",
+  "from": "2026-11-30 06:41",
+  "to": "2026-12-30 06:41",
   "days": 30
  },
- "streams_analyzed": 35,
- "streams_missed": 8,
- "unique_chatters": 547,
+ "streams_analyzed": 34,
+ "streams_missed": 9,
+ "unique_chatters": 545,
  "members_confirmed": 102,
  "member_classes": {
   "unknown": 66,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "dUWQ21a0Gjg",
-   "start": "2026-11-29 18:58",
-   "title": "【XP3122】1セット負けたら終わるエリア【すぺしゃりて  / 新人vtuber  孫守まごも】スプラトゥーン3",
-   "kind": "配信",
-   "chatters": 37,
-   "member_chatters": 17,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "U5Yf3lper7E",
    "start": "2026-11-30 15:00",
@@ -528,8 +518,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 19,
+   "like_count": 22,
    "view_count": null
+  },
+  {
+   "video_id": "r1k3zwGngJw",
+   "start": "2026-12-29 00:00",
+   "title": "【スプラ3】コーチングが抽象的すぎるXP3100超えVTuber 【孫守まごも/すぺしゃりて】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 89,
+   "view_count": 2075
   }
  ],
  "members_only_content": [
@@ -610,7 +612,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 19,
+   "like_count": 22,
    "view_count": null
   }
  ],
@@ -790,10 +792,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 32,
-   "streams_missed": 8,
+   "streams_missed": 9,
    "unique_chatters": 520,
    "members_confirmed": 102,
    "member_classes": {

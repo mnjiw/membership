@@ -3,16 +3,16 @@
  "channel_id": "UC7wZb5INldbGweowOhBIs8Q",
  "handle": "@akari0415",
  "subscribers": 204000,
- "fetched_at": "2026-12-29 06:40",
- "generated_at": "2026-12-29 06:40",
+ "fetched_at": "2026-12-30 06:39",
+ "generated_at": "2026-12-30 06:39",
  "period": {
-  "from": "2026-11-29 06:40",
-  "to": "2026-12-29 06:40",
+  "from": "2026-11-30 06:39",
+  "to": "2026-12-30 06:39",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 0,
- "unique_chatters": 443,
+ "unique_chatters": 451,
  "members_confirmed": 112,
  "member_classes": {
   "unknown": 95,
@@ -22,7 +22,12 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 7
+   "members": 6
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
   },
   {
    "months": 2,
@@ -266,6 +271,16 @@
    "member_chatters": 42,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "KlH2_MvV7Ok",
+   "start": "2026-12-29 18:54",
+   "title": "【VCR STORY】13日目 悔いのない一日を #FoxyTempest",
+   "kind": "配信",
+   "chatters": 105,
+   "member_chatters": 53,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -472,11 +487,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 18,
+   "streams_analyzed": 19,
    "streams_missed": 0,
-   "unique_chatters": 443,
+   "unique_chatters": 451,
    "members_confirmed": 112,
    "member_classes": {
     "unknown": 95,
@@ -486,7 +501,11 @@
    "badges": [
     {
      "months": 0,
-     "members": 7
+     "members": 6
+    },
+    {
+     "months": 1,
+     "members": 1
     },
     {
      "months": 2,
@@ -528,7 +547,7 @@
     "monthly_est": 34924,
     "gift_once": 0
    },
-   "avg_member_chatters": 47.8,
+   "avg_member_chatters": 48.1,
    "partial": true,
    "finalized": false
   }

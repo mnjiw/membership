@@ -3,76 +3,76 @@
  "channel_id": "UCt30jJgChL8qeT9VPadidSw",
  "handle": "@ui_shig",
  "subscribers": 2310000,
- "fetched_at": "2026-12-29 06:49",
- "generated_at": "2026-12-29 06:49",
+ "fetched_at": "2026-12-30 06:45",
+ "generated_at": "2026-12-30 06:46",
  "period": {
-  "from": "2026-11-29 06:49",
-  "to": "2026-12-29 06:49",
+  "from": "2026-11-30 06:45",
+  "to": "2026-12-30 06:45",
   "days": 30
  },
- "streams_analyzed": 3,
+ "streams_analyzed": 2,
  "streams_missed": 2,
- "unique_chatters": 9651,
- "members_confirmed": 2196,
+ "unique_chatters": 6624,
+ "members_confirmed": 1756,
  "member_classes": {
-  "unknown": 2142,
-  "known": 32,
-  "gift": 22
+  "unknown": 1715,
+  "known": 30,
+  "gift": 11
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 55
+   "members": 41
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 15
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 286
+   "members": 181
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 490
+   "members": 417
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 304
+   "members": 242
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 422
+   "members": 334
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 180
+   "members": 150
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 175
+   "members": 144
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 266
+   "members": 232
   }
  ],
  "events": {
-  "new_members": 9,
-  "rejoins": 7,
+  "new_members": 8,
+  "rejoins": 6,
   "milestones": 0,
-  "gift_purchases": 5,
-  "gifted_total": 22,
-  "gift_redemptions": 22
+  "gift_purchases": 3,
+  "gifted_total": 11,
+  "gift_redemptions": 11
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "原稿部屋",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 32,
+   "confirmed_members": 30,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2142.0,
-   "estimated_members": 2174.0,
-   "monthly_net_confirmed": 9978,
-   "monthly_net_estimated": 677893
+   "allocated_unknown": 1715.0,
+   "estimated_members": 1745.0,
+   "monthly_net_confirmed": 9355,
+   "monthly_net_estimated": 544123
   }
  ],
  "revenue": {
-  "monthly_low": 677893,
-  "monthly_est": 677893,
-  "gift_once": 6860,
-  "total_low": 684753,
-  "total_est": 684753,
-  "paying_members": 2174,
+  "monthly_low": 544123,
+  "monthly_est": 544123,
+  "gift_once": 3430,
+  "total_low": 547553,
+  "total_est": 547553,
+  "paying_members": 1745,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "DopLJEn7kk8",
-   "start": "2026-11-29 22:02",
-   "title": "【#しぐれういオータム2026】安価で秋服考えようぜ",
-   "kind": "配信",
-   "chatters": 4894,
-   "member_chatters": 1354,
-   "new_members": 1,
-   "gifted_total": 11
-  },
   {
    "video_id": "hwuPW0qZo9A",
    "start": "2026-12-06 22:01",
@@ -156,7 +146,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1493,
+   "like_count": 1499,
    "view_count": null
   }
  ],
@@ -178,7 +168,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1493,
+   "like_count": 1499,
    "view_count": null
   }
  ],
@@ -410,7 +400,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 2,
    "streams_missed": 1,

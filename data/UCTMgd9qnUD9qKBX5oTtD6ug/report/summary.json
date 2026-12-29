@@ -3,16 +3,16 @@
  "channel_id": "UCTMgd9qnUD9qKBX5oTtD6ug",
  "handle": "@virtual_obachan",
  "subscribers": 313000,
- "fetched_at": "2026-12-29 06:49",
- "generated_at": "2026-12-29 06:49",
+ "fetched_at": "2026-12-30 06:46",
+ "generated_at": "2026-12-30 06:46",
  "period": {
-  "from": "2026-11-29 06:49",
-  "to": "2026-12-29 06:49",
+  "from": "2026-11-30 06:46",
+  "to": "2026-12-30 06:46",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 0,
- "unique_chatters": 3400,
+ "unique_chatters": 3440,
  "members_confirmed": 78,
  "member_classes": {
   "unknown": 78
@@ -61,16 +61,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "AyvpoGtjMgA",
-   "start": "2026-11-29 06:59",
-   "title": "Good Morning, Virtual Grandma [November 29, 2026 Issue]",
-   "kind": "配信",
-   "chatters": 479,
-   "member_chatters": 14,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "Xnz4VT7m1es",
    "start": "2026-12-01 21:00",
@@ -188,6 +178,16 @@
    "kind": "配信",
    "chatters": 432,
    "member_chatters": 20,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "MV4SOcLD29o",
+   "start": "2026-12-29 22:00",
+   "title": "年末なのでおまえらの実家晒します2026【ジオゲッサー】",
+   "kind": "配信",
+   "chatters": 644,
+   "member_chatters": 25,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -320,26 +320,26 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 0,
-   "unique_chatters": 3269,
-   "members_confirmed": 76,
+   "unique_chatters": 3440,
+   "members_confirmed": 78,
    "member_classes": {
-    "unknown": 76
+    "unknown": 78
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 76
+     "members": 78
     }
    ],
    "events": {
     "new_members": 6,
     "rejoins": 0,
-    "milestones": 9,
+    "milestones": 10,
     "gifted_total": 0
    },
    "tiers": [
@@ -347,15 +347,15 @@
      "tier": "メンバーシップ",
      "price": 490,
      "confirmed_members": 0,
-     "estimated_members": 76.0
+     "estimated_members": 78.0
     }
    ],
    "revenue": {
-    "monthly_low": 23698,
-    "monthly_est": 23698,
+    "monthly_low": 24322,
+    "monthly_est": 24322,
     "gift_once": 0
    },
-   "avg_member_chatters": 21.8,
+   "avg_member_chatters": 22,
    "partial": true,
    "finalized": false
   }

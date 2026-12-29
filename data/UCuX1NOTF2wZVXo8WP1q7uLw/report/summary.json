@@ -3,32 +3,32 @@
  "channel_id": "UCuX1NOTF2wZVXo8WP1q7uLw",
  "handle": "@Sasaha_Amatsuna",
  "subscribers": 44100,
- "fetched_at": "2026-12-29 06:37",
- "generated_at": "2026-12-29 06:37",
+ "fetched_at": "2026-12-30 06:35",
+ "generated_at": "2026-12-30 06:35",
  "period": {
-  "from": "2026-11-29 06:37",
-  "to": "2026-12-29 06:37",
+  "from": "2026-11-30 06:35",
+  "to": "2026-12-30 06:35",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 644,
- "members_confirmed": 326,
+ "streams_analyzed": 18,
+ "streams_missed": 0,
+ "unique_chatters": 641,
+ "members_confirmed": 305,
  "member_classes": {
-  "unknown": 98,
   "known": 65,
-  "gift": 163
+  "unknown": 98,
+  "gift": 142
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 155
+   "members": 136
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 2,
@@ -48,7 +48,7 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 6
+   "members": 5
   },
   {
    "months": 36,
@@ -58,11 +58,11 @@
  ],
  "events": {
   "new_members": 2,
-  "rejoins": 4,
+  "rejoins": 3,
   "milestones": 37,
-  "gift_purchases": 21,
-  "gifted_total": 164,
-  "gift_redemptions": 164
+  "gift_purchases": 19,
+  "gifted_total": 143,
+  "gift_redemptions": 143
  },
  "tiers_configured": true,
  "tiers": [
@@ -81,9 +81,9 @@
  "revenue": {
   "monthly_low": 50826,
   "monthly_est": 50826,
-  "gift_once": 51138,
-  "total_low": 101965,
-  "total_est": 101965,
+  "gift_once": 44590,
+  "total_low": 95416,
+  "total_est": 95416,
   "paying_members": 163,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "P5KNNvjw8HQ",
-   "start": "2026-11-29 22:41",
-   "title": "[ ASMR ] My first time playing with sounds for your ears... stay still, okay? Black 3dio🎧 (Member...",
-   "kind": "配信",
-   "chatters": 71,
-   "member_chatters": 71,
-   "new_members": 0,
-   "gifted_total": 21
-  },
   {
    "video_id": "8SHyLfwVdvs",
    "start": "2026-12-03 06:59",
@@ -284,32 +274,8 @@
    "gifted_total": 10
   }
  ],
- "missed_streams": [
-  {
-   "video_id": "UfXOvS6m87Y",
-   "start": "2026-11-29 23:29",
-   "title": "【 ASMR￤メンバー限定】延長戦...です…もふもふ。黒3dio🎧 Binaural ASMRwhisper 【天絆ささは￤ななしいんく】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ささのこの里",
-   "like_count": 59,
-   "view_count": null
-  }
- ],
- "members_only_content": [
-  {
-   "video_id": "UfXOvS6m87Y",
-   "start": "2026-11-29 23:29",
-   "title": "【 ASMR￤メンバー限定】延長戦...です…もふもふ。黒3dio🎧 Binaural ASMRwhisper 【天絆ささは￤ななしいんく】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ささのこの里",
-   "like_count": 59,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -509,7 +475,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 18,
    "streams_missed": 0,

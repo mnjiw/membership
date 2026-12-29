@@ -3,32 +3,32 @@
  "channel_id": "UC8eitCE9Z6EwUCs-VUi1blg",
  "handle": "@AchichiMela",
  "subscribers": 438000,
- "fetched_at": "2026-12-29 13:18",
- "generated_at": "2026-12-29 13:18",
+ "fetched_at": "2026-12-30 06:30",
+ "generated_at": "2026-12-30 06:30",
  "period": {
-  "from": "2026-11-29 13:18",
-  "to": "2026-12-29 13:18",
+  "from": "2026-11-30 06:30",
+  "to": "2026-12-30 06:30",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 1,
- "unique_chatters": 18588,
- "members_confirmed": 4423,
+ "streams_analyzed": 22,
+ "streams_missed": 2,
+ "unique_chatters": 16978,
+ "members_confirmed": 4261,
  "member_classes": {
-  "known": 1439,
-  "unknown": 2720,
-  "gift": 264
+  "known": 1396,
+  "unknown": 2641,
+  "gift": 224
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 646
+   "members": 582
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 2159
+   "members": 2061
   },
   {
    "months": 2,
@@ -37,12 +37,12 @@
   }
  ],
  "events": {
-  "new_members": 99,
+  "new_members": 96,
   "rejoins": 9,
-  "milestones": 211,
-  "gift_purchases": 51,
-  "gifted_total": 309,
-  "gift_redemptions": 265
+  "milestones": 203,
+  "gift_purchases": 47,
+  "gifted_total": 269,
+  "gift_redemptions": 225
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,21 +50,21 @@
    "tier": "安全地帯",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1439,
+   "confirmed_members": 1396,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2720.0,
-   "estimated_members": 4159.0,
-   "monthly_net_confirmed": 448706,
-   "monthly_net_estimated": 1296852
+   "allocated_unknown": 2641.0,
+   "estimated_members": 4037.0,
+   "monthly_net_confirmed": 435298,
+   "monthly_net_estimated": 1258810
   }
  ],
  "revenue": {
-  "monthly_low": 1296852,
-  "monthly_est": 1296852,
-  "gift_once": 96352,
-  "total_low": 1393204,
-  "total_est": 1393204,
-  "paying_members": 4159,
+  "monthly_low": 1258810,
+  "monthly_est": 1258810,
+  "gift_once": 83879,
+  "total_low": 1342689,
+  "total_est": 1342689,
+  "paying_members": 4037,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "7C-pjZpPWfM",
-   "start": "2026-11-29 18:57",
-   "title": "【アソビ大全】「ドパマンダー」の熱千めら VS「PONヤギ」の鈴鳴つづり【ホロライブ】",
-   "kind": "配信",
-   "chatters": 4402,
-   "member_chatters": 1383,
-   "new_members": 3,
-   "gifted_total": 40
-  },
   {
    "video_id": "ikySBdfCJI0",
    "start": "2026-11-30 13:22",
@@ -314,7 +304,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2217,
+   "like_count": 2223,
+   "view_count": null
+  },
+  {
+   "video_id": "H-FTjeks3Qs",
+   "start": "2026-12-29 17:58",
+   "title": "【🔒メン限】上級者向け！言語化しまくり雑談【ホロライブ/熱千めら】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 1942,
    "view_count": null
   }
  ],
@@ -326,7 +328,17 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2217,
+   "like_count": 2223,
+   "view_count": null
+  },
+  {
+   "video_id": "H-FTjeks3Qs",
+   "start": "2026-12-29 17:58",
+   "title": "【🔒メン限】上級者向け！言語化しまくり雑談【ホロライブ/熱千めら】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 1942,
    "view_count": null
   }
  ],
@@ -457,10 +469,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 20,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 15754,
    "members_confirmed": 4003,
    "member_classes": {

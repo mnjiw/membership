@@ -3,76 +3,76 @@
  "channel_id": "UC0TXe_LYZ4scaW2XMyi5_kw",
  "handle": "@AZKi",
  "subscribers": 1350000,
- "fetched_at": "2026-12-29 06:18",
- "generated_at": "2026-12-29 06:19",
+ "fetched_at": "2026-12-30 06:19",
+ "generated_at": "2026-12-30 06:19",
  "period": {
-  "from": "2026-11-29 06:18",
-  "to": "2026-12-29 06:18",
+  "from": "2026-11-30 06:19",
+  "to": "2026-12-30 06:19",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 11755,
- "members_confirmed": 4458,
+ "unique_chatters": 11213,
+ "members_confirmed": 4264,
  "member_classes": {
-  "unknown": 2899,
-  "known": 920,
-  "gift": 639
+  "known": 896,
+  "unknown": 2730,
+  "gift": 638
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 713
+   "members": 703
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 108
+   "members": 98
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 314
+   "members": 296
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 323
+   "members": 306
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 975
+   "members": 921
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 948
+   "members": 893
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 841
+   "members": 815
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 129
+   "members": 127
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 107
+   "members": 105
   }
  ],
  "events": {
   "new_members": 20,
-  "rejoins": 19,
-  "milestones": 199,
-  "gift_purchases": 53,
-  "gifted_total": 655,
-  "gift_redemptions": 643
+  "rejoins": 17,
+  "milestones": 197,
+  "gift_purchases": 51,
+  "gifted_total": 649,
+  "gift_redemptions": 642
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "開拓者組合",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 920,
+   "confirmed_members": 896,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2899.0,
-   "estimated_members": 3819.0,
-   "monthly_net_confirmed": 286873,
-   "monthly_net_estimated": 1190834
+   "allocated_unknown": 2730.0,
+   "estimated_members": 3626.0,
+   "monthly_net_confirmed": 279389,
+   "monthly_net_estimated": 1130653
   }
  ],
  "revenue": {
-  "monthly_low": 1190834,
-  "monthly_est": 1190834,
-  "gift_once": 204241,
-  "total_low": 1395075,
-  "total_est": 1395075,
-  "paying_members": 3819,
+  "monthly_low": 1130653,
+  "monthly_est": 1130653,
+  "gift_once": 202370,
+  "total_low": 1333023,
+  "total_est": 1333023,
+  "paying_members": 3626,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "nFBVHD8I8hI",
-   "start": "2026-11-29 22:01",
-   "title": "【GeoGuessr】いい肉の日！お肉を食べに行こう【ホロライブ / AZKi】",
-   "kind": "配信",
-   "chatters": 1937,
-   "member_chatters": 1304,
-   "new_members": 0,
-   "gifted_total": 6
-  },
   {
    "video_id": "O2SzO2rOigU",
    "start": "2026-12-02 21:00",
@@ -224,7 +214,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2489,
+   "like_count": 2491,
    "view_count": null
   }
  ],
@@ -236,7 +226,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2489,
+   "like_count": 2491,
    "view_count": null
   }
  ],
@@ -479,7 +469,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 10,
    "streams_missed": 1,
