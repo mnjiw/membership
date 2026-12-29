@@ -3,27 +3,27 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-29 05:28",
- "generated_at": "2026-12-29 05:28",
+ "fetched_at": "2026-12-30 05:34",
+ "generated_at": "2026-12-30 05:34",
  "period": {
-  "from": "2026-11-29 05:28",
-  "to": "2026-12-29 05:28",
+  "from": "2026-11-30 05:34",
+  "to": "2026-12-30 05:34",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 534,
- "members_confirmed": 77,
+ "streams_analyzed": 14,
+ "streams_missed": 2,
+ "unique_chatters": 504,
+ "members_confirmed": 74,
  "member_classes": {
-  "unknown": 45,
-  "known": 22,
+  "unknown": 43,
+  "known": 21,
   "gift": 10
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 24
+   "members": 23
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 24
+   "members": 23
   },
   {
    "months": 36,
@@ -48,7 +48,7 @@
   {
    "months": 60,
    "label": "5年",
-   "members": 7
+   "members": 6
   }
  ],
  "events": {
@@ -65,32 +65,32 @@
    "tier": "宇宙アイドル応援パック",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 12,
-   "share_of_confirmed_pct": 54.5,
-   "allocated_unknown": 24.5,
-   "estimated_members": 36.5,
-   "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 11396
+   "confirmed_members": 11,
+   "share_of_confirmed_pct": 52.4,
+   "allocated_unknown": 22.5,
+   "estimated_members": 33.5,
+   "monthly_net_confirmed": 3430,
+   "monthly_net_estimated": 10453
   },
   {
    "tier": "🅑🅘🅖宇宙アイドル応援パック",
    "price": 690,
    "net_per_member": 439.1,
    "confirmed_members": 10,
-   "share_of_confirmed_pct": 45.5,
+   "share_of_confirmed_pct": 47.6,
    "allocated_unknown": 20.5,
    "estimated_members": 30.5,
    "monthly_net_confirmed": 4391,
-   "monthly_net_estimated": 13372
+   "monthly_net_estimated": 13382
   }
  ],
  "revenue": {
-  "monthly_low": 22165,
-  "monthly_est": 24768,
+  "monthly_low": 21229,
+  "monthly_est": 23835,
   "gift_once": 3118,
-  "total_low": 25283,
-  "total_est": 27886,
-  "paying_members": 67,
+  "total_low": 24347,
+  "total_est": 26953,
+  "paying_members": 64,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "h2HFaFJRXjU",
-   "start": "2026-11-29 21:47",
-   "title": "⧛ 空気読み ⧚  宇宙は空気がないのに、みんなは空気と会話するらしい　〖 にじさんじ / イロハ 〗",
-   "kind": "配信",
-   "chatters": 83,
-   "member_chatters": 23,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "t15r4v3R83s",
    "start": "2026-11-30 22:02",
@@ -262,6 +252,18 @@
    "members_level": "宇宙アイドル応援パック",
    "like_count": 20,
    "view_count": null
+  },
+  {
+   "video_id": "7BGyFgOOmKo",
+   "start": "2026-12-29 00:00",
+   "title": "⧛ VCR STORY  ⧚  あたし、きれい❓＃8〖 にじさんじ / イロハ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 318,
+   "view_count": 8110
   }
  ],
  "members_only_content": [
@@ -497,10 +499,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 13,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 426,
    "members_confirmed": 67,
    "member_classes": {

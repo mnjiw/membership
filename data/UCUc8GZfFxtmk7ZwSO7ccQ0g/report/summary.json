@@ -3,32 +3,32 @@
  "channel_id": "UCUc8GZfFxtmk7ZwSO7ccQ0g",
  "handle": "@NuiSociere",
  "subscribers": 718000,
- "fetched_at": "2026-12-29 05:23",
- "generated_at": "2026-12-29 05:24",
+ "fetched_at": "2026-12-30 05:25",
+ "generated_at": "2026-12-30 05:25",
  "period": {
-  "from": "2026-11-29 05:23",
-  "to": "2026-12-29 05:23",
+  "from": "2026-11-30 05:25",
+  "to": "2026-12-30 05:25",
   "days": 30
  },
  "streams_analyzed": 18,
  "streams_missed": 1,
- "unique_chatters": 4742,
- "members_confirmed": 828,
+ "unique_chatters": 4548,
+ "members_confirmed": 818,
  "member_classes": {
-  "known": 97,
-  "unknown": 706,
+  "unknown": 698,
+  "known": 95,
   "gift": 25
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 33
+   "members": 32
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 10
+   "members": 8
   },
   {
    "months": 2,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 70
+   "members": 64
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 673
+   "members": 672
   }
  ],
  "events": {
@@ -65,21 +65,21 @@
    "tier": "めんばーしっぷ！",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 97,
+   "confirmed_members": 95,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 706.0,
-   "estimated_members": 803.0,
-   "monthly_net_confirmed": 30246,
-   "monthly_net_estimated": 250390
+   "allocated_unknown": 698.0,
+   "estimated_members": 793.0,
+   "monthly_net_confirmed": 29623,
+   "monthly_net_estimated": 247272
   }
  ],
  "revenue": {
-  "monthly_low": 250390,
-  "monthly_est": 250390,
+  "monthly_low": 247272,
+  "monthly_est": 247272,
   "gift_once": 7795,
-  "total_low": 258185,
-  "total_est": 258185,
-  "paying_members": 803,
+  "total_low": 255067,
+  "total_est": 255067,
+  "paying_members": 793,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "gZTcWn0AgmE",
-   "start": "2026-11-29 14:32",
-   "title": "【競馬同時視聴】2026年 ジャパンカップ 同時視聴【ニュイ・ソシエール/にじさんじ】",
-   "kind": "配信",
-   "chatters": 992,
-   "member_chatters": 288,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "TpeF3PDKQzE",
    "start": "2026-12-02 12:06",
@@ -266,6 +256,16 @@
    "chatters": 734,
    "member_chatters": 193,
    "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "mrHZ4W7TJ88",
+   "start": "2026-12-29 20:00",
+   "title": "【Google Play 大感謝祭 2026】ウマ娘謎解きに挑戦します！解けるかな？【ニュイ・ソシエール / にじさんじ】",
+   "kind": "配信",
+   "chatters": 317,
+   "member_chatters": 181,
+   "new_members": 0,
    "gifted_total": 0
   }
  ],
@@ -498,18 +498,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 17,
+   "streams_analyzed": 18,
    "streams_missed": 1,
-   "unique_chatters": 4486,
-   "members_confirmed": 803,
+   "unique_chatters": 4548,
+   "members_confirmed": 818,
    "member_classes": {
-    "unknown": 683,
+    "unknown": 698,
     "known": 95,
     "gift": 25
    },
-   "long_term_members": 721,
+   "long_term_members": 736,
    "badges": [
     {
      "months": 0,
@@ -529,17 +529,17 @@
     },
     {
      "months": 12,
-     "members": 63
+     "members": 64
     },
     {
      "months": 24,
-     "members": 658
+     "members": 672
     }
    ],
    "events": {
     "new_members": 4,
     "rejoins": 6,
-    "milestones": 12,
+    "milestones": 14,
     "gifted_total": 25
    },
    "tiers": [
@@ -547,15 +547,15 @@
      "tier": "めんばーしっぷ！",
      "price": 490,
      "confirmed_members": 95,
-     "estimated_members": 778.0
+     "estimated_members": 793.0
     }
    ],
    "revenue": {
-    "monthly_low": 242595,
-    "monthly_est": 242595,
+    "monthly_low": 247272,
+    "monthly_est": 247272,
     "gift_once": 7795
    },
-   "avg_member_chatters": 198.5,
+   "avg_member_chatters": 197.6,
    "partial": true,
    "finalized": false
   }

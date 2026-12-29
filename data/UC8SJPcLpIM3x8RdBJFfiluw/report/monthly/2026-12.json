@@ -2,22 +2,22 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 21,
  "streams_missed": 3,
- "unique_chatters": 3785,
- "members_confirmed": 1150,
+ "unique_chatters": 3820,
+ "members_confirmed": 1164,
  "member_classes": {
-  "unknown": 1090,
-  "known": 55,
+  "unknown": 1102,
+  "known": 57,
   "gift": 5
  },
- "long_term_members": 737,
+ "long_term_members": 745,
  "badges": [
   {
    "months": 0,
-   "members": 54
+   "members": 56
   },
   {
    "months": 1,
@@ -25,19 +25,23 @@
   },
   {
    "months": 2,
-   "members": 138
+   "members": 141
   },
   {
    "months": 6,
-   "members": 191
+   "members": 192
   },
   {
    "months": 12,
-   "members": 737
+   "members": 630
+  },
+  {
+   "months": 24,
+   "members": 115
   }
  ],
  "events": {
-  "new_members": 12,
+  "new_members": 14,
   "rejoins": 7,
   "milestones": 0,
   "gifted_total": 5
@@ -46,16 +50,16 @@
   {
    "tier": "ファンキーな錠連",
    "price": 490,
-   "confirmed_members": 55,
-   "estimated_members": 1145.0
+   "confirmed_members": 57,
+   "estimated_members": 1159.0
   }
  ],
  "revenue": {
-  "monthly_low": 357032,
-  "monthly_est": 357032,
+  "monthly_low": 361397,
+  "monthly_est": 361397,
   "gift_once": 1559
  },
- "avg_member_chatters": 291.9,
+ "avg_member_chatters": 291.4,
  "partial": true,
  "finalized": false
 }

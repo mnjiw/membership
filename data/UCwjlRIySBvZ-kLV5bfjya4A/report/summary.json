@@ -3,37 +3,37 @@
  "channel_id": "UCwjlRIySBvZ-kLV5bfjya4A",
  "handle": "@MikogamiKotone_Y4T4",
  "subscribers": 271000,
- "fetched_at": "2026-12-29 13:16",
- "generated_at": "2026-12-29 13:16",
+ "fetched_at": "2026-12-30 05:44",
+ "generated_at": "2026-12-30 05:44",
  "period": {
-  "from": "2026-11-29 13:16",
-  "to": "2026-12-29 13:16",
+  "from": "2026-11-30 05:44",
+  "to": "2026-12-30 05:44",
   "days": 30
  },
- "streams_analyzed": 10,
- "streams_missed": 2,
- "unique_chatters": 5684,
- "members_confirmed": 1080,
+ "streams_analyzed": 9,
+ "streams_missed": 3,
+ "unique_chatters": 5628,
+ "members_confirmed": 1063,
  "member_classes": {
-  "known": 205,
-  "unknown": 868,
+  "unknown": 855,
+  "known": 201,
   "gift": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 136
+   "members": 128
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 124
+   "members": 120
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 317
+   "members": 312
   },
   {
    "months": 6,
@@ -42,7 +42,7 @@
   }
  ],
  "events": {
-  "new_members": 20,
+  "new_members": 19,
   "rejoins": 6,
   "milestones": 23,
   "gift_purchases": 3,
@@ -55,21 +55,21 @@
    "tier": "御子神家使用人",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 205,
+   "confirmed_members": 201,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 868.0,
-   "estimated_members": 1073.0,
-   "monthly_net_confirmed": 63923,
-   "monthly_net_estimated": 334581
+   "allocated_unknown": 855.0,
+   "estimated_members": 1056.0,
+   "monthly_net_confirmed": 62675,
+   "monthly_net_estimated": 329280
   }
  ],
  "revenue": {
-  "monthly_low": 334581,
-  "monthly_est": 334581,
+  "monthly_low": 329280,
+  "monthly_est": 329280,
   "gift_once": 2183,
-  "total_low": 336764,
-  "total_est": 336764,
-  "paying_members": 1073,
+  "total_low": 331463,
+  "total_est": 331463,
+  "paying_members": 1056,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "NLEI9UYlgKY",
-   "start": "2026-11-29 20:59",
-   "title": "【Overwatch】にじさんじの誇り高きタンク使いの皆様 ＆ TQQさんと！【御子神琴音 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 361,
-   "member_chatters": 219,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "n95Mc__KqTM",
    "start": "2026-12-02 21:42",
@@ -201,8 +191,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 417,
-   "view_count": 26465
+   "like_count": 435,
+   "view_count": 28780
+  },
+  {
+   "video_id": "yaU05gCUN6w",
+   "start": "2026-12-29 23:33",
+   "title": "終わるのか？2026年──。",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 356,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -214,6 +216,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 511,
+   "view_count": null
+  },
+  {
+   "video_id": "yaU05gCUN6w",
+   "start": "2026-12-29 23:33",
+   "title": "終わるのか？2026年──。",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 356,
    "view_count": null
   }
  ],
@@ -384,10 +396,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 9,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 5628,
    "members_confirmed": 1063,
    "member_classes": {

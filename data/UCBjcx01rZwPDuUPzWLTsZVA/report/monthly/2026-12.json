@@ -2,59 +2,60 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 2662,
- "members_confirmed": 246,
+ "unique_chatters": 3227,
+ "members_confirmed": 318,
  "member_classes": {
-  "unknown": 219,
-  "known": 27
+  "unknown": 240,
+  "known": 37,
+  "gift": 41
  },
- "long_term_members": 81,
+ "long_term_members": 91,
  "badges": [
   {
    "months": 0,
-   "members": 41
+   "members": 77
   },
   {
    "months": 1,
-   "members": 15
+   "members": 30
   },
   {
    "months": 2,
-   "members": 65
+   "members": 70
   },
   {
    "months": 6,
-   "members": 44
+   "members": 50
   },
   {
    "months": 12,
-   "members": 81
+   "members": 91
   }
  ],
  "events": {
-  "new_members": 7,
-  "rejoins": 0,
+  "new_members": 16,
+  "rejoins": 2,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 41
  },
  "tiers": [
   {
    "tier": "詩乃餌付け隊",
    "price": 490,
-   "confirmed_members": 27,
-   "estimated_members": 246.0
+   "confirmed_members": 37,
+   "estimated_members": 277.0
   }
  ],
  "revenue": {
-  "monthly_low": 76707,
-  "monthly_est": 76707,
-  "gift_once": 0
+  "monthly_low": 86374,
+  "monthly_est": 86374,
+  "gift_once": 12785
  },
- "avg_member_chatters": 82.4,
+ "avg_member_chatters": 89.1,
  "partial": true,
  "finalized": false
 }

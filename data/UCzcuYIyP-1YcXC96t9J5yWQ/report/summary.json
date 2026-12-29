@@ -3,19 +3,19 @@
  "channel_id": "UCzcuYIyP-1YcXC96t9J5yWQ",
  "handle": "@KuriEita_Y4T4",
  "subscribers": 80300,
- "fetched_at": "2026-12-29 05:33",
- "generated_at": "2026-12-29 05:34",
+ "fetched_at": "2026-12-30 05:43",
+ "generated_at": "2026-12-30 05:44",
  "period": {
-  "from": "2026-11-29 05:33",
-  "to": "2026-12-29 05:33",
+  "from": "2026-11-30 05:43",
+  "to": "2026-12-30 05:43",
   "days": 30
  },
- "streams_analyzed": 32,
- "streams_missed": 2,
- "unique_chatters": 1646,
- "members_confirmed": 143,
+ "streams_analyzed": 33,
+ "streams_missed": 1,
+ "unique_chatters": 1665,
+ "members_confirmed": 145,
  "member_classes": {
-  "unknown": 112,
+  "unknown": 114,
   "known": 27,
   "gift": 4
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 34
+   "members": 35
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 41
+   "members": 40
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 60
+   "members": 62
   }
  ],
  "events": {
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 112.0,
-   "estimated_members": 139.0,
+   "allocated_unknown": 114.0,
+   "estimated_members": 141.0,
    "monthly_net_confirmed": 8419,
-   "monthly_net_estimated": 43343
+   "monthly_net_estimated": 43966
   }
  ],
  "revenue": {
-  "monthly_low": 43343,
-  "monthly_est": 43343,
+  "monthly_low": 43966,
+  "monthly_est": 43966,
   "gift_once": 1247,
-  "total_low": 44590,
-  "total_est": 44590,
-  "paying_members": 139,
+  "total_low": 45214,
+  "total_est": 45214,
+  "paying_members": 141,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -397,21 +397,19 @@
    "member_chatters": 33,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "HX3zKlrYTUo",
+   "start": "2026-12-29 20:33",
+   "title": "【VCR STORY】まだまだ素敵な思い出を紡ぎたい 14日目【九里詠太 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 102,
+   "member_chatters": 37,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "sXNg8WXG1sA",
-   "start": "2026-11-30 00:00",
-   "title": "【メン限雑談】今月は色々ありましたね【九里詠太 / にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 78,
-   "view_count": null
-  },
   {
    "video_id": "LgM1geVz6oQ",
    "start": "2026-12-14 00:00",
@@ -425,18 +423,7 @@
    "view_count": 64611
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "sXNg8WXG1sA",
-   "start": "2026-11-30 00:00",
-   "title": "【メン限雑談】今月は色々ありましたね【九里詠太 / にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 78,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -604,14 +591,14 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 31,
+   "streams_analyzed": 32,
    "streams_missed": 1,
-   "unique_chatters": 1620,
-   "members_confirmed": 142,
+   "unique_chatters": 1639,
+   "members_confirmed": 144,
    "member_classes": {
-    "unknown": 112,
+    "unknown": 114,
     "known": 26,
     "gift": 4
    },
@@ -619,7 +606,7 @@
    "badges": [
     {
      "months": 0,
-     "members": 33
+     "members": 34
     },
     {
      "months": 1,
@@ -627,11 +614,11 @@
     },
     {
      "months": 2,
-     "members": 41
+     "members": 40
     },
     {
      "months": 6,
-     "members": 60
+     "members": 62
     }
    ],
    "events": {
@@ -645,15 +632,15 @@
      "tier": "便利屋会員",
      "price": 490,
      "confirmed_members": 26,
-     "estimated_members": 138.0
+     "estimated_members": 140.0
     }
    ],
    "revenue": {
-    "monthly_low": 43031,
-    "monthly_est": 43031,
+    "monthly_low": 43655,
+    "monthly_est": 43655,
     "gift_once": 1247
    },
-   "avg_member_chatters": 40.5,
+   "avg_member_chatters": 40.4,
    "partial": true,
    "finalized": false
   }

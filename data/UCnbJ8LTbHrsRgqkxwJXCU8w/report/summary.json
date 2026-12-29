@@ -3,16 +3,16 @@
  "channel_id": "UCnbJ8LTbHrsRgqkxwJXCU8w",
  "handle": "@TachitsuteToto",
  "subscribers": 186000,
- "fetched_at": "2026-12-29 05:30",
- "generated_at": "2026-12-29 05:31",
+ "fetched_at": "2026-12-30 05:38",
+ "generated_at": "2026-12-30 05:39",
  "period": {
-  "from": "2026-11-29 05:30",
-  "to": "2026-12-29 05:30",
+  "from": "2026-11-30 05:38",
+  "to": "2026-12-30 05:38",
   "days": 30
  },
  "streams_analyzed": 13,
  "streams_missed": 2,
- "unique_chatters": 2269,
+ "unique_chatters": 2257,
  "members_confirmed": 505,
  "member_classes": {
   "unknown": 321,
@@ -52,7 +52,7 @@
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 9,
   "rejoins": 5,
   "milestones": 0,
   "gift_purchases": 4,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "KC6BXq96mHg",
-   "start": "2026-11-29 19:04",
-   "title": "#5【メタファー：リファンタジオ】王に選ばれるための物語👑元騎士凶悪誘拐犯って肩書とんでもないな【立伝都々/にじさんじ】",
-   "kind": "配信",
-   "chatters": 297,
-   "member_chatters": 66,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "VVAL9Tws94g",
    "start": "2026-11-30 19:02",
@@ -217,6 +207,16 @@
    "member_chatters": 128,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Q5P9RXTH_cc",
+   "start": "2026-12-29 20:07",
+   "title": "#12【メタファー：リファンタジオ】王に選ばれるための物語👑ところで、ここは、なんですか（混乱）【立伝都々/にじさんじ】",
+   "kind": "配信",
+   "chatters": 247,
+   "member_chatters": 72,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -241,7 +241,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 149,
+   "like_count": 150,
    "view_count": null
   }
  ],
@@ -263,7 +263,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 149,
+   "like_count": 150,
    "view_count": null
   }
  ],
@@ -470,11 +470,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 11,
+   "streams_analyzed": 12,
    "streams_missed": 2,
-   "unique_chatters": 2171,
+   "unique_chatters": 2204,
    "members_confirmed": 504,
    "member_classes": {
     "unknown": 321,
@@ -527,7 +527,7 @@
     "monthly_est": 108825,
     "gift_once": 48332
    },
-   "avg_member_chatters": 124.4,
+   "avg_member_chatters": 120,
    "partial": true,
    "finalized": false
   }

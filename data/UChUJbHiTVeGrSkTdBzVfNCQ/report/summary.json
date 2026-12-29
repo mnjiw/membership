@@ -3,19 +3,19 @@
  "channel_id": "UChUJbHiTVeGrSkTdBzVfNCQ",
  "handle": "@JoeRikiichi",
  "subscribers": 670000,
- "fetched_at": "2026-12-29 05:22",
- "generated_at": "2026-12-29 05:22",
+ "fetched_at": "2026-12-30 05:23",
+ "generated_at": "2026-12-30 05:23",
  "period": {
-  "from": "2026-11-29 05:22",
-  "to": "2026-12-29 05:22",
+  "from": "2026-11-30 05:23",
+  "to": "2026-12-30 05:23",
   "days": 30
  },
- "streams_analyzed": 11,
- "streams_missed": 0,
- "unique_chatters": 4484,
- "members_confirmed": 704,
+ "streams_analyzed": 10,
+ "streams_missed": 1,
+ "unique_chatters": 4276,
+ "members_confirmed": 694,
  "member_classes": {
-  "unknown": 643,
+  "unknown": 633,
   "known": 56,
   "gift": 5
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 55
+   "members": 53
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 102
+   "members": 101
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 440
+   "members": 433
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 56,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 643.0,
-   "estimated_members": 699.0,
+   "allocated_unknown": 633.0,
+   "estimated_members": 689.0,
    "monthly_net_confirmed": 17462,
-   "monthly_net_estimated": 217961
+   "monthly_net_estimated": 214843
   }
  ],
  "revenue": {
-  "monthly_low": 217961,
-  "monthly_est": 217961,
+  "monthly_low": 214843,
+  "monthly_est": 214843,
   "gift_once": 1559,
-  "total_low": 219520,
-  "total_est": 219520,
-  "paying_members": 699,
+  "total_low": 216402,
+  "total_est": 216402,
+  "paying_members": 689,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2m-SChI5mHc",
-   "start": "2026-11-29 22:05",
-   "title": "【ラジオ】ジョー・力一の空昼ブランコ番外編 ふつおた大激論 #22【にじさんじ】",
-   "kind": "配信",
-   "chatters": 647,
-   "member_chatters": 211,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "i2brSPYQl9Y",
    "start": "2026-11-30 19:59",
@@ -199,7 +189,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "IpdxtBxSI-E",
+   "start": "2026-12-29 00:00",
+   "title": "【テツだけ見る】リスナーから寄せられたバカ過ぎる我慢の方法にツッコミが耐えられないジョー・力一【にじさんじ切り抜き/空昼ブランコ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2780,
+   "view_count": 111716
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -404,10 +407,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 9,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 3452,
    "members_confirmed": 596,
    "member_classes": {

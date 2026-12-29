@@ -3,27 +3,27 @@
  "channel_id": "UClMYGvekJOb51eBOCK-d4Dw",
  "handle": "@ZealGinjoka",
  "subscribers": 193000,
- "fetched_at": "2026-12-29 05:35",
- "generated_at": "2026-12-29 05:36",
+ "fetched_at": "2026-12-30 05:46",
+ "generated_at": "2026-12-30 05:47",
  "period": {
-  "from": "2026-11-29 05:35",
-  "to": "2026-12-29 05:35",
+  "from": "2026-11-30 05:46",
+  "to": "2026-12-30 05:46",
   "days": 30
  },
- "streams_analyzed": 30,
- "streams_missed": 5,
- "unique_chatters": 1819,
- "members_confirmed": 928,
+ "streams_analyzed": 29,
+ "streams_missed": 4,
+ "unique_chatters": 1788,
+ "members_confirmed": 875,
  "member_classes": {
-  "known": 365,
-  "unknown": 315,
-  "gift": 248
+  "unknown": 314,
+  "known": 362,
+  "gift": 199
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 297
+   "members": 249
   },
   {
    "months": 1,
@@ -33,26 +33,26 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 84
+   "members": 82
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 88
+   "members": 87
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 426
+   "members": 424
   }
  ],
  "events": {
-  "new_members": 17,
-  "rejoins": 20,
-  "milestones": 234,
-  "gift_purchases": 28,
-  "gifted_total": 249,
-  "gift_redemptions": 248
+  "new_members": 16,
+  "rejoins": 18,
+  "milestones": 224,
+  "gift_purchases": 21,
+  "gifted_total": 200,
+  "gift_redemptions": 199
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "Zuper Epic Awesome Legend",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 365,
+   "confirmed_members": 362,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 315.0,
-   "estimated_members": 680.0,
-   "monthly_net_confirmed": 160268,
-   "monthly_net_estimated": 298582
+   "allocated_unknown": 314.0,
+   "estimated_members": 676.0,
+   "monthly_net_confirmed": 158951,
+   "monthly_net_estimated": 296825
   }
  ],
  "revenue": {
-  "monthly_low": 298582,
-  "monthly_est": 298582,
-  "gift_once": 109334,
-  "total_low": 407915,
-  "total_est": 407915,
-  "paying_members": 680,
+  "monthly_low": 296825,
+  "monthly_est": 296825,
+  "gift_once": 87818,
+  "total_low": 384644,
+  "total_est": 384644,
+  "paying_members": 676,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "DbCXo38gH0w",
-   "start": "2026-11-29 08:57",
-   "title": "good day",
-   "kind": "配信",
-   "chatters": 199,
-   "member_chatters": 186,
-   "new_members": 1,
-   "gifted_total": 49
-  },
   {
    "video_id": "PkAjmfpqPvQ",
    "start": "2026-12-01 08:57",
@@ -386,18 +376,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Hq_4dyUOhxw",
-   "start": "2026-11-29 10:04",
-   "title": "【Music Production】 Maybe ... 【NIJISANJI EN | Zeal Ginjoka】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 232,
-   "view_count": null
-  },
-  {
    "video_id": "AMwJMdb6Jqs",
    "start": "2026-12-05 10:03",
    "title": "【Playful Chat】 Sleep 【NIJISANJI EN | Zeal Ginjoka】",
@@ -406,7 +384,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 230,
+   "like_count": 231,
    "view_count": null
   },
   {
@@ -442,29 +420,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 129,
+   "like_count": 131,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Hq_4dyUOhxw",
-   "start": "2026-11-29 10:04",
-   "title": "【Music Production】 Maybe ... 【NIJISANJI EN | Zeal Ginjoka】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 232,
-   "view_count": null
-  },
-  {
    "video_id": "AMwJMdb6Jqs",
    "start": "2026-12-05 10:03",
    "title": "【Playful Chat】 Sleep 【NIJISANJI EN | Zeal Ginjoka】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 230,
+   "like_count": 231,
    "view_count": null
   },
   {
@@ -494,7 +462,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 129,
+   "like_count": 131,
    "view_count": null
   }
  ],
@@ -689,7 +657,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 29,
    "streams_missed": 4,

@@ -3,15 +3,15 @@
  "channel_id": "UCGYAYLDE7TZiiC8U6teciDQ",
  "handle": "@HakaseFuyuki",
  "subscribers": 479000,
- "fetched_at": "2026-12-29 05:23",
- "generated_at": "2026-12-29 05:23",
+ "fetched_at": "2026-12-30 05:25",
+ "generated_at": "2026-12-30 05:25",
  "period": {
-  "from": "2026-11-29 05:23",
-  "to": "2026-12-29 05:23",
+  "from": "2026-11-30 05:25",
+  "to": "2026-12-30 05:25",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2700,
  "members_confirmed": 466,
  "member_classes": {
@@ -239,8 +239,32 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "gg2aHsFFKUc",
+   "start": "2026-12-30 00:04",
+   "title": "【 メン限 】視聴者参加型麻雀【にじさんじ / 葉加瀬冬雪】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "葉加瀬のラボメン",
+   "like_count": 104,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "gg2aHsFFKUc",
+   "start": "2026-12-30 00:04",
+   "title": "【 メン限 】視聴者参加型麻雀【にじさんじ / 葉加瀬冬雪】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "葉加瀬のラボメン",
+   "like_count": 104,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -441,10 +465,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
    "streams_analyzed": 15,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2700,
    "members_confirmed": 466,
    "member_classes": {

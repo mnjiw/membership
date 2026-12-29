@@ -3,16 +3,16 @@
  "channel_id": "UCiBBDZ-ndtBgE4xKbswlgXQ",
  "handle": "@ItsukiSakyo",
  "subscribers": 171000,
- "fetched_at": "2026-12-29 05:32",
- "generated_at": "2026-12-29 05:32",
+ "fetched_at": "2026-12-30 05:42",
+ "generated_at": "2026-12-30 05:43",
  "period": {
-  "from": "2026-11-29 05:32",
-  "to": "2026-12-29 05:32",
+  "from": "2026-11-30 05:42",
+  "to": "2026-12-30 05:42",
   "days": 30
  },
- "streams_analyzed": 14,
- "streams_missed": 1,
- "unique_chatters": 9437,
+ "streams_analyzed": 15,
+ "streams_missed": 0,
+ "unique_chatters": 9447,
  "members_confirmed": 591,
  "member_classes": {
   "unknown": 439,
@@ -23,27 +23,27 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 84
+   "members": 82
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 25
+   "members": 24
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 44
+   "members": 47
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 97
+   "members": 96
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 341
+   "members": 342
   }
  ],
  "events": {
@@ -222,34 +222,20 @@
    "member_chatters": 197,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
-   "video_id": "XwFHnT71k9U",
-   "start": "2026-11-29 21:03",
-   "title": "【メン限】メン限ならなんでもできると聞いて【にじさんじ / 五木左京】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 199,
-   "view_count": null
+   "video_id": "Boi-9y99OUs",
+   "start": "2026-12-29 21:01",
+   "title": "【AMONG US】仕事納め記念！ドタバタ宇宙旅行！ w/にじさんじの皆さん【にじさんじ / 五木左京】",
+   "kind": "配信",
+   "chatters": 197,
+   "member_chatters": 132,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "XwFHnT71k9U",
-   "start": "2026-11-29 21:03",
-   "title": "【メン限】メン限ならなんでもできると聞いて【にじさんじ / 五木左京】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 199,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -440,38 +426,38 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 0,
-   "unique_chatters": 9437,
+   "unique_chatters": 9447,
    "members_confirmed": 591,
    "member_classes": {
     "unknown": 439,
     "known": 107,
     "gift": 45
    },
-   "long_term_members": 341,
+   "long_term_members": 342,
    "badges": [
     {
      "months": 0,
-     "members": 84
+     "members": 82
     },
     {
      "months": 1,
-     "members": 25
+     "members": 24
     },
     {
      "months": 2,
-     "members": 44
+     "members": 47
     },
     {
      "months": 6,
-     "members": 97
+     "members": 96
     },
     {
      "months": 12,
-     "members": 341
+     "members": 342
     }
    ],
    "events": {
@@ -493,7 +479,7 @@
     "monthly_est": 170253,
     "gift_once": 14344
    },
-   "avg_member_chatters": 211.1,
+   "avg_member_chatters": 205.9,
    "partial": true,
    "finalized": false
   }
