@@ -3,55 +3,55 @@
  "channel_id": "UCXRlIK3Cw_TJIQC5kSJJQMg",
  "handle": "@InuiToko",
  "subscribers": 1040000,
- "fetched_at": "2026-12-30 05:24",
- "generated_at": "2026-12-30 05:25",
+ "fetched_at": "2026-12-31 05:23",
+ "generated_at": "2026-12-31 05:24",
  "period": {
-  "from": "2026-11-30 05:24",
-  "to": "2026-12-30 05:24",
+  "from": "2026-12-01 05:23",
+  "to": "2026-12-31 05:23",
   "days": 30
  },
  "streams_analyzed": 19,
  "streams_missed": 5,
- "unique_chatters": 7091,
- "members_confirmed": 1852,
+ "unique_chatters": 7196,
+ "members_confirmed": 1836,
  "member_classes": {
-  "unknown": 1852
+  "unknown": 1836
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 80
+   "members": 75
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 45
+   "members": 44
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 155
+   "members": 148
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 181
+   "members": 182
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 282
+   "members": 284
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1109
+   "members": 1103
   }
  ],
  "events": {
-  "new_members": 35,
-  "rejoins": 33,
+  "new_members": 32,
+  "rejoins": 32,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -65,19 +65,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 0,
    "share_of_confirmed_pct": "",
-   "allocated_unknown": 1852.0,
-   "estimated_members": 1852.0,
+   "allocated_unknown": 1836.0,
+   "estimated_members": 1836.0,
    "monthly_net_confirmed": 0,
-   "monthly_net_estimated": 577487
+   "monthly_net_estimated": 572498
   }
  ],
  "revenue": {
-  "monthly_low": 577487,
-  "monthly_est": 577487,
+  "monthly_low": 572498,
+  "monthly_est": 572498,
   "gift_once": 0,
-  "total_low": 577487,
-  "total_est": 577487,
-  "paying_members": 1852,
+  "total_low": 572498,
+  "total_est": 572498,
+  "paying_members": 1836,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -86,16 +86,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "jGbT2Ldet5c",
-   "start": "2026-11-30 23:30",
-   "title": "【A Place for Every Potion】音が良すぎるチルゲー。第三回【戌亥とこ/にじさんじ】",
-   "kind": "配信",
-   "chatters": 1070,
-   "member_chatters": 408,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "dg_VrMMTyaU",
    "start": "2026-12-01 21:01",
@@ -275,6 +265,16 @@
    "member_chatters": 361,
    "new_members": 3,
    "gifted_total": 0
+  },
+  {
+   "video_id": "bwp8xNv09Io",
+   "start": "2026-12-30 18:00",
+   "title": "【#もぐもぐオッドアイ】うちらの12月といえばさ、やっぱりみかんでしょうよ【戌亥とこ/石神のぞみ/にじさんじ】",
+   "kind": "配信",
+   "chatters": 1011,
+   "member_chatters": 367,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -287,7 +287,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 356,
+   "like_count": 357,
    "view_count": null
   },
   {
@@ -323,7 +323,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 583,
+   "like_count": 584,
    "view_count": null
   },
   {
@@ -335,7 +335,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 383,
+   "like_count": 384,
    "view_count": null
   }
  ],
@@ -347,7 +347,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 356,
+   "like_count": 357,
    "view_count": null
   },
   {
@@ -377,7 +377,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 583,
+   "like_count": 584,
    "view_count": null
   },
   {
@@ -387,7 +387,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 383,
+   "like_count": 384,
    "view_count": null
   }
  ],
@@ -588,16 +588,16 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 18,
+   "streams_analyzed": 19,
    "streams_missed": 5,
-   "unique_chatters": 6717,
-   "members_confirmed": 1804,
+   "unique_chatters": 7196,
+   "members_confirmed": 1836,
    "member_classes": {
-    "unknown": 1804
+    "unknown": 1836
    },
-   "long_term_members": 1359,
+   "long_term_members": 1387,
    "badges": [
     {
      "months": 0,
@@ -605,23 +605,23 @@
     },
     {
      "months": 1,
-     "members": 43
+     "members": 44
     },
     {
      "months": 2,
-     "members": 151
+     "members": 148
     },
     {
      "months": 6,
-     "members": 176
+     "members": 182
     },
     {
      "months": 12,
-     "members": 277
+     "members": 284
     },
     {
      "months": 24,
-     "members": 1082
+     "members": 1103
     }
    ],
    "events": {
@@ -635,15 +635,15 @@
      "tier": "メンバーシップ",
      "price": 490,
      "confirmed_members": 0,
-     "estimated_members": 1804.0
+     "estimated_members": 1836.0
     }
    ],
    "revenue": {
-    "monthly_low": 562520,
-    "monthly_est": 562520,
+    "monthly_low": 572498,
+    "monthly_est": 572498,
     "gift_once": 0
    },
-   "avg_member_chatters": 403.6,
+   "avg_member_chatters": 401.6,
    "partial": true,
    "finalized": false
   }

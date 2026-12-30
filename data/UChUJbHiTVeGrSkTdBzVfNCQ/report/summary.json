@@ -3,61 +3,60 @@
  "channel_id": "UChUJbHiTVeGrSkTdBzVfNCQ",
  "handle": "@JoeRikiichi",
  "subscribers": 670000,
- "fetched_at": "2026-12-30 11:40",
- "generated_at": "2026-12-30 11:41",
+ "fetched_at": "2026-12-31 05:22",
+ "generated_at": "2026-12-31 05:23",
  "period": {
-  "from": "2026-11-30 11:40",
-  "to": "2026-12-30 11:40",
+  "from": "2026-12-01 05:22",
+  "to": "2026-12-31 05:22",
   "days": 30
  },
  "streams_analyzed": 10,
  "streams_missed": 1,
- "unique_chatters": 4276,
- "members_confirmed": 694,
+ "unique_chatters": 3737,
+ "members_confirmed": 613,
  "member_classes": {
-  "unknown": 633,
-  "known": 56,
-  "gift": 5
+  "unknown": 560,
+  "known": 53
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 23
+   "members": 20
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 11
+   "members": 9
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 53
+   "members": 48
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 73
+   "members": 69
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 101
+   "members": 95
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 433
+   "members": 372
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 7,
   "rejoins": 5,
-  "milestones": 17,
-  "gift_purchases": 1,
-  "gifted_total": 5,
-  "gift_redemptions": 5
+  "milestones": 12,
+  "gift_purchases": 0,
+  "gifted_total": 0,
+  "gift_redemptions": 0
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +64,21 @@
    "tier": "ジョー・力一のメン・バー",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 56,
+   "confirmed_members": 53,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 633.0,
-   "estimated_members": 689.0,
-   "monthly_net_confirmed": 17462,
-   "monthly_net_estimated": 214843
+   "allocated_unknown": 560.0,
+   "estimated_members": 613.0,
+   "monthly_net_confirmed": 16526,
+   "monthly_net_estimated": 191145
   }
  ],
  "revenue": {
-  "monthly_low": 214843,
-  "monthly_est": 214843,
-  "gift_once": 1559,
-  "total_low": 216402,
-  "total_est": 216402,
-  "paying_members": 689,
+  "monthly_low": 191145,
+  "monthly_est": 191145,
+  "gift_once": 0,
+  "total_low": 191145,
+  "total_est": 191145,
+  "paying_members": 613,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +87,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "i2brSPYQl9Y",
-   "start": "2026-11-30 19:59",
-   "title": "【にじさんじ】舞元力一 初！カラオケ歌枠 【舞元啓介/ジョー・力一】",
-   "kind": "配信",
-   "chatters": 1450,
-   "member_chatters": 381,
-   "new_members": 1,
-   "gifted_total": 5
-  },
   {
    "video_id": "mVwzhTil-FU",
    "start": "2026-12-06 14:06",
@@ -187,6 +176,16 @@
    "member_chatters": 174,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "GUf68oc4lA0",
+   "start": "2026-12-30 14:04",
+   "title": "【ラジオ】ジョー・力一の空昼ブランコ #114【にじさんじ】",
+   "kind": "配信",
+   "chatters": 820,
+   "member_chatters": 203,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -199,8 +198,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 3862,
-   "view_count": 167218
+   "like_count": 5444,
+   "view_count": 294749
   }
  ],
  "members_only_content": [],
@@ -407,29 +406,29 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 9,
+   "streams_analyzed": 10,
    "streams_missed": 1,
-   "unique_chatters": 3452,
-   "members_confirmed": 596,
+   "unique_chatters": 3737,
+   "members_confirmed": 613,
    "member_classes": {
-    "unknown": 545,
-    "known": 51
+    "unknown": 560,
+    "known": 53
    },
-   "long_term_members": 453,
+   "long_term_members": 467,
    "badges": [
     {
      "months": 0,
-     "members": 19
+     "members": 20
     },
     {
      "months": 1,
-     "members": 8
+     "members": 9
     },
     {
      "months": 2,
-     "members": 47
+     "members": 48
     },
     {
      "months": 6,
@@ -437,33 +436,33 @@
     },
     {
      "months": 12,
-     "members": 90
+     "members": 95
     },
     {
      "months": 24,
-     "members": 363
+     "members": 372
     }
    ],
    "events": {
     "new_members": 7,
     "rejoins": 5,
-    "milestones": 8,
+    "milestones": 12,
     "gifted_total": 0
    },
    "tiers": [
     {
      "tier": "ジョー・力一のメン・バー",
      "price": 490,
-     "confirmed_members": 51,
-     "estimated_members": 596.0
+     "confirmed_members": 53,
+     "estimated_members": 613.0
     }
    ],
    "revenue": {
-    "monthly_low": 185844,
-    "monthly_est": 185844,
+    "monthly_low": 191145,
+    "monthly_est": 191145,
     "gift_once": 0
    },
-   "avg_member_chatters": 204.9,
+   "avg_member_chatters": 204.7,
    "partial": true,
    "finalized": false
   }

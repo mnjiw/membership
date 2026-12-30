@@ -3,11 +3,11 @@
  "channel_id": "UCIxiVz8JLYTMXexmLh92S6A",
  "handle": "@PurinLalaMode",
  "subscribers": 118000,
- "fetched_at": "2026-12-30 11:43",
- "generated_at": "2026-12-30 11:43",
+ "fetched_at": "2026-12-31 05:42",
+ "generated_at": "2026-12-31 05:42",
  "period": {
-  "from": "2026-11-30 11:43",
-  "to": "2026-12-30 11:43",
+  "from": "2026-12-01 05:42",
+  "to": "2026-12-31 05:42",
   "days": 30
  },
  "streams_analyzed": 25,
@@ -326,19 +326,30 @@
  ],
  "missed_streams": [
   {
-   "video_id": "ZyIdK-xwwyM",
-   "start": "2026-12-27 00:00",
-   "title": "[Yuuwara After-Party R.E.P.O.] Purin Lala Mode having fun with her senior colleagues [Purin Lala ...",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
+   "video_id": "eykgKUlrVOs",
+   "start": "2026-12-30 21:02",
+   "title": "【今年最後のメン限同時視聴】『劇場版カードキャプターさくら 封印されたカード』🍮💌【ぷりん・らら・もーど / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
    "members_level": "",
-   "like_count": 292,
-   "view_count": 8875
+   "like_count": 22,
+   "view_count": null
   }
  ],
- "members_only_content": [],
+ "members_only_content": [
+  {
+   "video_id": "eykgKUlrVOs",
+   "start": "2026-12-30 21:02",
+   "title": "【今年最後のメン限同時視聴】『劇場版カードキャプターさくら 封印されたカード』🍮💌【ぷりん・らら・もーど / にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 22,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -502,7 +513,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 25,
    "streams_missed": 1,

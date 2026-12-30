@@ -3,20 +3,20 @@
  "channel_id": "UCUc8GZfFxtmk7ZwSO7ccQ0g",
  "handle": "@NuiSociere",
  "subscribers": 718000,
- "fetched_at": "2026-12-30 05:25",
- "generated_at": "2026-12-30 05:25",
+ "fetched_at": "2026-12-31 05:25",
+ "generated_at": "2026-12-31 05:25",
  "period": {
-  "from": "2026-11-30 05:25",
-  "to": "2026-12-30 05:25",
+  "from": "2026-12-01 05:25",
+  "to": "2026-12-31 05:25",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 1,
- "unique_chatters": 4548,
- "members_confirmed": 818,
+ "unique_chatters": 4666,
+ "members_confirmed": 832,
  "member_classes": {
-  "unknown": 698,
-  "known": 95,
+  "unknown": 711,
+  "known": 96,
   "gift": 25
  },
  "badges": [
@@ -38,17 +38,17 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 33
+   "members": 34
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 64
+   "members": 66
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 672
+   "members": 683
   }
  ],
  "events": {
@@ -65,21 +65,21 @@
    "tier": "めんばーしっぷ！",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 95,
+   "confirmed_members": 96,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 698.0,
-   "estimated_members": 793.0,
-   "monthly_net_confirmed": 29623,
-   "monthly_net_estimated": 247272
+   "allocated_unknown": 711.0,
+   "estimated_members": 807.0,
+   "monthly_net_confirmed": 29935,
+   "monthly_net_estimated": 251637
   }
  ],
  "revenue": {
-  "monthly_low": 247272,
-  "monthly_est": 247272,
+  "monthly_low": 251637,
+  "monthly_est": 251637,
   "gift_once": 7795,
-  "total_low": 255067,
-  "total_est": 255067,
-  "paying_members": 793,
+  "total_low": 259433,
+  "total_est": 259433,
+  "paying_members": 807,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -265,6 +265,16 @@
    "kind": "配信",
    "chatters": 317,
    "member_chatters": 181,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "9IT_aUbMECQ",
+   "start": "2026-12-30 12:01",
+   "title": "【ウマ娘プリティーダービー】限界突破∞ ニューイヤーへ辿り着け ～イベントガチャ&ストーリー～【ニュイ・ソシエール/にじさんじ】",
+   "kind": "配信",
+   "chatters": 445,
+   "member_chatters": 175,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -498,18 +508,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 18,
+   "streams_analyzed": 19,
    "streams_missed": 1,
-   "unique_chatters": 4548,
-   "members_confirmed": 818,
+   "unique_chatters": 4666,
+   "members_confirmed": 832,
    "member_classes": {
-    "unknown": 698,
-    "known": 95,
+    "unknown": 711,
+    "known": 96,
     "gift": 25
    },
-   "long_term_members": 736,
+   "long_term_members": 749,
    "badges": [
     {
      "months": 0,
@@ -525,15 +535,15 @@
     },
     {
      "months": 6,
-     "members": 33
+     "members": 34
     },
     {
      "months": 12,
-     "members": 64
+     "members": 66
     },
     {
      "months": 24,
-     "members": 672
+     "members": 683
     }
    ],
    "events": {
@@ -546,16 +556,16 @@
     {
      "tier": "めんばーしっぷ！",
      "price": 490,
-     "confirmed_members": 95,
-     "estimated_members": 793.0
+     "confirmed_members": 96,
+     "estimated_members": 807.0
     }
    ],
    "revenue": {
-    "monthly_low": 247272,
-    "monthly_est": 247272,
+    "monthly_low": 251637,
+    "monthly_est": 251637,
     "gift_once": 7795
    },
-   "avg_member_chatters": 197.6,
+   "avg_member_chatters": 196.4,
    "partial": true,
    "finalized": false
   }

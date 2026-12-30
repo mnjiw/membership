@@ -3,11 +3,11 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2026-12-30 11:40",
- "generated_at": "2026-12-30 11:40",
+ "fetched_at": "2026-12-31 05:18",
+ "generated_at": "2026-12-31 05:19",
  "period": {
-  "from": "2026-11-30 11:40",
-  "to": "2026-12-30 11:40",
+  "from": "2026-12-01 05:18",
+  "to": "2026-12-31 05:18",
   "days": 30
  },
  "streams_analyzed": 24,
@@ -341,18 +341,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Apq8DJj4qF8",
-   "start": "2026-11-30 21:51",
-   "title": "🟣M限 | 月末雑談 | 202611【静凛/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 136,
-   "view_count": null
-  },
-  {
    "video_id": "zdkgdkj8Kqk",
    "start": "2026-12-03 22:21",
    "title": "ポ",
@@ -411,19 +399,21 @@
    "members_level": "",
    "like_count": 46,
    "view_count": null
+  },
+  {
+   "video_id": "Fo27WyYHw3M",
+   "start": "2026-12-30 00:00",
+   "title": "POE2 16 | ウィッチ | act走りましょうかね | #pathofexile2【静凛/にじさんじ】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 586,
+   "view_count": 41484
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "Apq8DJj4qF8",
-   "start": "2026-11-30 21:51",
-   "title": "🟣M限 | 月末雑談 | 202611【静凛/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 136,
-   "view_count": null
-  },
   {
    "video_id": "zdkgdkj8Kqk",
    "start": "2026-12-03 22:21",
@@ -702,10 +692,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 24,
-   "streams_missed": 5,
+   "streams_missed": 6,
    "unique_chatters": 695,
    "members_confirmed": 223,
    "member_classes": {

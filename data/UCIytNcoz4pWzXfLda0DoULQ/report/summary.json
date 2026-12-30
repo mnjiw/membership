@@ -3,58 +3,58 @@
  "channel_id": "UCIytNcoz4pWzXfLda0DoULQ",
  "handle": "@ExAlbio",
  "subscribers": 597000,
- "fetched_at": "2026-12-30 05:24",
- "generated_at": "2026-12-30 05:29",
+ "fetched_at": "2026-12-31 05:24",
+ "generated_at": "2026-12-31 05:25",
  "period": {
-  "from": "2026-11-30 05:24",
-  "to": "2026-12-30 05:24",
+  "from": "2026-12-01 05:24",
+  "to": "2026-12-31 05:24",
   "days": 30
  },
- "streams_analyzed": 31,
- "streams_missed": 0,
- "unique_chatters": 16035,
- "members_confirmed": 3463,
+ "streams_analyzed": 30,
+ "streams_missed": 1,
+ "unique_chatters": 15724,
+ "members_confirmed": 3441,
  "member_classes": {
-  "unknown": 2422,
-  "known": 378,
+  "unknown": 2403,
+  "known": 375,
   "gift": 663
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 807
+   "members": 803
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 88
+   "members": 87
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 366
+   "members": 363
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 586
+   "members": 583
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 801
+   "members": 792
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 815
+   "members": 813
   }
  ],
  "events": {
-  "new_members": 99,
-  "rejoins": 67,
-  "milestones": 123,
+  "new_members": 97,
+  "rejoins": 65,
+  "milestones": 121,
   "gift_purchases": 47,
   "gifted_total": 741,
   "gift_redemptions": 664
@@ -65,21 +65,21 @@
    "tier": "英友",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 378,
+   "confirmed_members": 375,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2422.0,
-   "estimated_members": 2800.0,
-   "monthly_net_confirmed": 117867,
-   "monthly_net_estimated": 873091
+   "allocated_unknown": 2403.0,
+   "estimated_members": 2778.0,
+   "monthly_net_confirmed": 116932,
+   "monthly_net_estimated": 866231
   }
  ],
  "revenue": {
-  "monthly_low": 873091,
-  "monthly_est": 873091,
+  "monthly_low": 866231,
+  "monthly_est": 866231,
   "gift_once": 231057,
-  "total_low": 1104148,
-  "total_est": 1104148,
-  "paying_members": 2800,
+  "total_low": 1097288,
+  "total_est": 1097288,
+  "paying_members": 2778,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "s3Mzg9y6Z2E",
-   "start": "2026-11-30 22:20",
-   "title": "経年劣化で錆びてしまった思い出の骨董品を修復して再び命を吹き込むゲーム『 Reshine 』【 エビオ/にじさんじ 】",
-   "kind": "配信",
-   "chatters": 1521,
-   "member_chatters": 638,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "GJFEEaHscwU",
    "start": "2026-12-01 22:17",
@@ -399,7 +389,20 @@
    "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "lNfO9OJ7FIA",
+   "start": "2026-12-30 00:00",
+   "title": "VCRGTA最終日、最後までみんなと楽しむぞ！！『 Grand Theft Auto V 』【 エビオ/にじさんじ 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 4061,
+   "view_count": 433074
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -604,10 +607,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 30,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 15724,
    "members_confirmed": 3441,
    "member_classes": {

@@ -3,19 +3,19 @@
  "channel_id": "UCGLS7BOgNa6c03r7VYacblw",
  "handle": "@MinamoMadoka",
  "subscribers": 149000,
- "fetched_at": "2026-12-30 05:43",
- "generated_at": "2026-12-30 05:44",
+ "fetched_at": "2026-12-31 05:41",
+ "generated_at": "2026-12-31 05:41",
  "period": {
-  "from": "2026-11-30 05:43",
-  "to": "2026-12-30 05:43",
+  "from": "2026-12-01 05:41",
+  "to": "2026-12-31 05:41",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 1,
- "unique_chatters": 2260,
- "members_confirmed": 224,
+ "streams_analyzed": 22,
+ "streams_missed": 2,
+ "unique_chatters": 2229,
+ "members_confirmed": 220,
  "member_classes": {
-  "unknown": 205,
+  "unknown": 201,
   "known": 19
  },
  "badges": [
@@ -27,12 +27,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 42
+   "members": 41
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 164
+   "members": 161
   }
  ],
  "events": {
@@ -51,19 +51,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 19,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 205.0,
-   "estimated_members": 224.0,
+   "allocated_unknown": 201.0,
+   "estimated_members": 220.0,
    "monthly_net_confirmed": 5925,
-   "monthly_net_estimated": 69847
+   "monthly_net_estimated": 68600
   }
  ],
  "revenue": {
-  "monthly_low": 69847,
-  "monthly_est": 69847,
+  "monthly_low": 68600,
+  "monthly_est": 68600,
   "gift_once": 0,
-  "total_low": 69847,
-  "total_est": 69847,
-  "paying_members": 224,
+  "total_low": 68600,
+  "total_est": 68600,
+  "paying_members": 220,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -72,16 +72,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "RcLRqxr149E",
-   "start": "2026-11-30 07:02",
-   "title": "[ Morning Chat / #GoodMorningMyamy ] A Common After-School Scene 11/30/2026 #40 [ Ayane Shirasuna...",
-   "kind": "配信",
-   "chatters": 140,
-   "member_chatters": 56,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "pfAGbtuqoFE",
    "start": "2026-12-01 20:01",
@@ -315,6 +305,18 @@
    "members_level": "",
    "like_count": 87,
    "view_count": null
+  },
+  {
+   "video_id": "kvderTXWD5g",
+   "start": "2026-12-30 22:02",
+   "title": "【 年末メン限 】12月のボイス同時視聴＆お正月お絵描き🖊【 水面まどか / にじさんじ 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 61,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -326,6 +328,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 87,
+   "view_count": null
+  },
+  {
+   "video_id": "kvderTXWD5g",
+   "start": "2026-12-30 22:02",
+   "title": "【 年末メン限 】12月のボイス同時視聴＆お正月お絵描き🖊【 水面まどか / にじさんじ 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 61,
    "view_count": null
   }
  ],
@@ -495,10 +507,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 22,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 2229,
    "members_confirmed": 220,
    "member_classes": {

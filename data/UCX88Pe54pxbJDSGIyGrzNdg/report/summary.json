@@ -3,27 +3,27 @@
  "channel_id": "UCX88Pe54pxbJDSGIyGrzNdg",
  "handle": "@NaSera",
  "subscribers": 86200,
- "fetched_at": "2026-12-30 11:42",
- "generated_at": "2026-12-30 11:42",
+ "fetched_at": "2026-12-31 05:33",
+ "generated_at": "2026-12-31 05:33",
  "period": {
-  "from": "2026-11-30 11:42",
-  "to": "2026-12-30 11:42",
+  "from": "2026-12-01 05:33",
+  "to": "2026-12-31 05:33",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 499,
- "members_confirmed": 119,
+ "unique_chatters": 501,
+ "members_confirmed": 120,
  "member_classes": {
   "unknown": 61,
-  "known": 21,
+  "known": 22,
   "gift": 37
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 38
+   "members": 39
   },
   {
    "months": 1,
@@ -62,7 +62,7 @@
   }
  ],
  "events": {
-  "new_members": 4,
+  "new_members": 5,
   "rejoins": 3,
   "milestones": 8,
   "gift_purchases": 7,
@@ -75,21 +75,21 @@
    "tier": "🌸🌙 ケセラ魔法クラス🌟케세라 마법 클래스",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 21,
+   "confirmed_members": 22,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 61.0,
-   "estimated_members": 82.0,
-   "monthly_net_confirmed": 6548,
-   "monthly_net_estimated": 25569
+   "estimated_members": 83.0,
+   "monthly_net_confirmed": 6860,
+   "monthly_net_estimated": 25881
   }
  ],
  "revenue": {
-  "monthly_low": 25569,
-  "monthly_est": 25569,
+  "monthly_low": 25881,
+  "monthly_est": 25881,
   "gift_once": 11537,
-  "total_low": 37106,
-  "total_est": 37106,
-  "paying_members": 82,
+  "total_low": 37418,
+  "total_est": 37418,
+  "paying_members": 83,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -237,20 +237,30 @@
    "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 1
+  },
+  {
+   "video_id": "PRuU3TXpn9s",
+   "start": "2026-12-29 19:01",
+   "title": "【#VCRSTORY】#１１ あと二日！楽しみましょうか！！( •̀ᴗ•́ )و ̑̑✧【ナセラ/にじさんじ🌸🌙】",
+   "kind": "配信",
+   "chatters": 64,
+   "member_chatters": 25,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
   {
-   "video_id": "PRuU3TXpn9s",
-   "start": "2026-12-29 00:00",
-   "title": "【#VCRSTORY】#１１ あと二日！楽しみましょうか！！( •̀ᴗ•́ )و ̑̑✧【ナセラ/にじさんじ🌸🌙】",
+   "video_id": "ojyleL-cX0Q",
+   "start": "2026-12-30 00:00",
+   "title": "【#VCRSTORY】最終日 #１２ ありがとう湯ノ原幕府！💚最後のストーリー。【ナセラ/にじさんじ🌸🌙】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 421,
-   "view_count": 10745
+   "like_count": 430,
+   "view_count": 10459
   }
  ],
  "members_only_content": [],
@@ -407,22 +417,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 1,
-   "unique_chatters": 499,
-   "members_confirmed": 119,
+   "unique_chatters": 501,
+   "members_confirmed": 120,
    "member_classes": {
     "unknown": 61,
-    "known": 21,
+    "known": 22,
     "gift": 37
    },
    "long_term_members": 57,
    "badges": [
     {
      "months": 0,
-     "members": 38
+     "members": 39
     },
     {
      "months": 1,
@@ -454,7 +464,7 @@
     }
    ],
    "events": {
-    "new_members": 4,
+    "new_members": 5,
     "rejoins": 3,
     "milestones": 8,
     "gifted_total": 37
@@ -463,16 +473,16 @@
     {
      "tier": "🌸🌙 ケセラ魔法クラス🌟케세라 마법 클래스",
      "price": 490,
-     "confirmed_members": 21,
-     "estimated_members": 82.0
+     "confirmed_members": 22,
+     "estimated_members": 83.0
     }
    ],
    "revenue": {
-    "monthly_low": 25569,
-    "monthly_est": 25569,
+    "monthly_low": 25881,
+    "monthly_est": 25881,
     "gift_once": 11537
    },
-   "avg_member_chatters": 35.3,
+   "avg_member_chatters": 34.6,
    "partial": true,
    "finalized": false
   }

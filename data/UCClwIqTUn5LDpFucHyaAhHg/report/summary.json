@@ -3,27 +3,27 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-30 11:42",
- "generated_at": "2026-12-30 11:42",
+ "fetched_at": "2026-12-31 05:33",
+ "generated_at": "2026-12-31 05:33",
  "period": {
-  "from": "2026-11-30 11:42",
-  "to": "2026-12-30 11:42",
+  "from": "2026-12-01 05:33",
+  "to": "2026-12-31 05:33",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 1,
- "unique_chatters": 509,
- "members_confirmed": 79,
+ "unique_chatters": 436,
+ "members_confirmed": 72,
  "member_classes": {
-  "unknown": 43,
-  "known": 21,
+  "unknown": 38,
+  "known": 19,
   "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 28
+   "members": 26
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 3
+   "members": 2
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 23
+   "members": 19
   },
   {
    "months": 36,
@@ -52,9 +52,9 @@
   }
  ],
  "events": {
-  "new_members": 6,
-  "rejoins": 2,
-  "milestones": 6,
+  "new_members": 4,
+  "rejoins": 1,
+  "milestones": 4,
   "gift_purchases": 3,
   "gifted_total": 15,
   "gift_redemptions": 15
@@ -66,31 +66,31 @@
    "price": 490,
    "net_per_member": 311.8,
    "confirmed_members": 11,
-   "share_of_confirmed_pct": 52.4,
-   "allocated_unknown": 22.5,
-   "estimated_members": 33.5,
+   "share_of_confirmed_pct": 57.9,
+   "allocated_unknown": 22.0,
+   "estimated_members": 33.0,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 10453
+   "monthly_net_estimated": 10290
   },
   {
    "tier": "🅑🅘🅖宇宙アイドル応援パック",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 10,
-   "share_of_confirmed_pct": 47.6,
-   "allocated_unknown": 20.5,
-   "estimated_members": 30.5,
-   "monthly_net_confirmed": 4391,
-   "monthly_net_estimated": 13382
+   "confirmed_members": 8,
+   "share_of_confirmed_pct": 42.1,
+   "allocated_unknown": 16.0,
+   "estimated_members": 24.0,
+   "monthly_net_confirmed": 3513,
+   "monthly_net_estimated": 10538
   }
  ],
  "revenue": {
-  "monthly_low": 21229,
-  "monthly_est": 23835,
+  "monthly_low": 18792,
+  "monthly_est": 20828,
   "gift_once": 4677,
-  "total_low": 25906,
-  "total_est": 28512,
-  "paying_members": 64,
+  "total_low": 23469,
+  "total_est": 25505,
+  "paying_members": 57,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -99,16 +99,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "t15r4v3R83s",
-   "start": "2026-11-30 22:02",
-   "title": "⧛ にじ3D ⧚  🎀にじ３D🎀〖 にじさんじ / イロハ 〗",
-   "kind": "配信",
-   "chatters": 147,
-   "member_chatters": 31,
-   "new_members": 2,
-   "gifted_total": 0
-  },
   {
    "video_id": "HcytA2Rv39A",
    "start": "2026-12-04 23:06",
@@ -248,6 +238,16 @@
    "member_chatters": 9,
    "new_members": 0,
    "gifted_total": 5
+  },
+  {
+   "video_id": "7Rd4M39TkUc",
+   "start": "2026-12-30 23:09",
+   "title": "⧛ VCR STORY  ⧚ 最終日になってしまったよ🥺＃９〖 にじさんじ / イロハ 〗",
+   "kind": "配信",
+   "chatters": 26,
+   "member_chatters": 6,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -497,11 +497,11 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 1,
-   "unique_chatters": 431,
+   "unique_chatters": 436,
    "members_confirmed": 72,
    "member_classes": {
     "unknown": 38,
@@ -560,7 +560,7 @@
     "monthly_est": 20828,
     "gift_once": 4677
    },
-   "avg_member_chatters": 16.3,
+   "avg_member_chatters": 15.6,
    "partial": true,
    "finalized": false
   }

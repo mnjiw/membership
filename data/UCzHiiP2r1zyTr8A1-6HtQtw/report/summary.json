@@ -3,46 +3,46 @@
  "channel_id": "UCzHiiP2r1zyTr8A1-6HtQtw",
  "handle": "@YamadaRyuichiro",
  "subscribers": 203000,
- "fetched_at": "2026-12-30 05:47",
- "generated_at": "2026-12-30 05:49",
+ "fetched_at": "2026-12-31 05:44",
+ "generated_at": "2026-12-31 05:44",
  "period": {
-  "from": "2026-11-30 05:47",
-  "to": "2026-12-30 05:47",
+  "from": "2026-12-01 05:44",
+  "to": "2026-12-31 05:44",
   "days": 30
  },
- "streams_analyzed": 20,
+ "streams_analyzed": 19,
  "streams_missed": 3,
- "unique_chatters": 3787,
- "members_confirmed": 1343,
+ "unique_chatters": 3186,
+ "members_confirmed": 1168,
  "member_classes": {
-  "known": 465,
-  "unknown": 768,
-  "gift": 110
+  "unknown": 678,
+  "known": 410,
+  "gift": 80
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 297
+   "members": 255
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 115
+   "members": 103
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 931
+   "members": 810
   }
  ],
  "events": {
-  "new_members": 52,
-  "rejoins": 4,
+  "new_members": 47,
+  "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 14,
-  "gifted_total": 116,
-  "gift_redemptions": 111
+  "gift_purchases": 11,
+  "gifted_total": 86,
+  "gift_redemptions": 81
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,21 +50,21 @@
    "tier": "山田のメンバー",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 465,
+   "confirmed_members": 410,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 768.0,
-   "estimated_members": 1233.0,
-   "monthly_net_confirmed": 144995,
-   "monthly_net_estimated": 384472
+   "allocated_unknown": 678.0,
+   "estimated_members": 1088.0,
+   "monthly_net_confirmed": 127845,
+   "monthly_net_estimated": 339258
   }
  ],
  "revenue": {
-  "monthly_low": 384472,
-  "monthly_est": 384472,
-  "gift_once": 36171,
-  "total_low": 420643,
-  "total_est": 420643,
-  "paying_members": 1233,
+  "monthly_low": 339258,
+  "monthly_est": 339258,
+  "gift_once": 26816,
+  "total_low": 366075,
+  "total_est": 366075,
+  "paying_members": 1088,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -73,16 +73,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "hGIH2kY6LzM",
-   "start": "2026-11-30 18:59",
-   "title": "【初歌枠】歌詞が好き、演奏が好き、和音が好き【にじさんじ / 山田龍一郎】",
-   "kind": "配信",
-   "chatters": 1449,
-   "member_chatters": 765,
-   "new_members": 5,
-   "gifted_total": 30
-  },
   {
    "video_id": "EcUlVISuIqw",
    "start": "2026-12-01 18:02",
@@ -308,7 +298,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "山田のメンバー",
-   "like_count": 398,
+   "like_count": 399,
    "view_count": null
   }
  ],
@@ -340,7 +330,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "山田のメンバー",
-   "like_count": 398,
+   "like_count": 399,
    "view_count": null
   }
  ],
@@ -499,7 +489,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 19,
    "streams_missed": 3,

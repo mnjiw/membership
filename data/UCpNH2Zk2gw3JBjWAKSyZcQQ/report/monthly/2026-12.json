@@ -2,78 +2,78 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "streams_analyzed": 4,
+ "streams_analyzed": 5,
  "streams_missed": 1,
- "unique_chatters": 267,
- "members_confirmed": 142,
+ "unique_chatters": 960,
+ "members_confirmed": 207,
  "member_classes": {
-  "known": 25,
-  "unknown": 38,
-  "gift": 79
+  "known": 46,
+  "unknown": 62,
+  "gift": 99
  },
- "long_term_members": 57,
+ "long_term_members": 88,
  "badges": [
   {
    "months": 0,
-   "members": 78
+   "members": 106
   },
   {
    "months": 1,
-   "members": 1
-  },
-  {
-   "months": 2,
    "members": 4
   },
   {
+   "months": 2,
+   "members": 6
+  },
+  {
    "months": 6,
-   "members": 2
+   "members": 3
   },
   {
    "months": 12,
-   "members": 57
+   "members": 88
   }
  ],
  "events": {
-  "new_members": 1,
-  "rejoins": 1,
-  "milestones": 14,
-  "gifted_total": 80
+  "new_members": 8,
+  "rejoins": 5,
+  "milestones": 29,
+  "gifted_total": 100
  },
  "tiers": [
   {
    "tier": "エリ草",
    "price": 490,
-   "confirmed_members": 21,
-   "estimated_members": 52.9
+   "confirmed_members": 40,
+   "estimated_members": 93.9
   },
   {
    "tier": "ハイエリ草",
    "price": 1190,
-   "confirmed_members": 0,
-   "estimated_members": 0.0
+   "confirmed_members": 1,
+   "estimated_members": 2.3
   },
   {
    "tier": "ラストエリ草",
    "price": 3490,
-   "confirmed_members": 2,
-   "estimated_members": 5.0
+   "confirmed_members": 3,
+   "estimated_members": 7.0
   },
   {
    "tier": "この木なんの木エリーの木🎄",
    "price": 6300,
    "confirmed_members": 2,
-   "estimated_members": 5.0
+   "estimated_members": 4.7
   }
  ],
  "revenue": {
-  "monthly_low": 30857,
-  "monthly_est": 47901,
-  "gift_once": 24945
+  "monthly_low": 47244,
+  "monthly_est": 65530,
+  "gift_once": 31182
  },
- "avg_member_chatters": 48.2,
+ "avg_member_chatters": 60.2,
  "partial": true,
  "finalized": false
 }

@@ -3,66 +3,66 @@
  "channel_id": "UCqXxS-9x9Ha_UiH6hG4kh5Q",
  "handle": "@HibachiMana",
  "subscribers": 435000,
- "fetched_at": "2026-12-30 05:36",
- "generated_at": "2026-12-30 05:36",
+ "fetched_at": "2026-12-31 05:34",
+ "generated_at": "2026-12-31 05:38",
  "period": {
-  "from": "2026-11-30 05:36",
-  "to": "2026-12-30 05:36",
+  "from": "2026-12-01 05:34",
+  "to": "2026-12-31 05:34",
   "days": 30
  },
  "streams_analyzed": 20,
- "streams_missed": 2,
- "unique_chatters": 4246,
- "members_confirmed": 1468,
+ "streams_missed": 1,
+ "unique_chatters": 5559,
+ "members_confirmed": 1572,
  "member_classes": {
-  "unknown": 1193,
-  "known": 250,
-  "gift": 25
+  "unknown": 1249,
+  "known": 257,
+  "gift": 66
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 108
+   "members": 144
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 102
+   "members": 94
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 242
+   "members": 261
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 281
+   "members": 298
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 440
+   "members": 463
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 183
+   "members": 191
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 112
+   "members": 121
   }
  ],
  "events": {
-  "new_members": 29,
-  "rejoins": 9,
-  "milestones": 52,
-  "gift_purchases": 3,
-  "gifted_total": 25,
-  "gift_redemptions": 25
+  "new_members": 22,
+  "rejoins": 12,
+  "milestones": 55,
+  "gift_purchases": 10,
+  "gifted_total": 66,
+  "gift_redemptions": 66
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "第マナ世代",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 250,
+   "confirmed_members": 257,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1193.0,
-   "estimated_members": 1443.0,
-   "monthly_net_confirmed": 77955,
-   "monthly_net_estimated": 449954
+   "allocated_unknown": 1249.0,
+   "estimated_members": 1506.0,
+   "monthly_net_confirmed": 80137,
+   "monthly_net_estimated": 469598
   }
  ],
  "revenue": {
-  "monthly_low": 449954,
-  "monthly_est": 449954,
-  "gift_once": 7795,
-  "total_low": 457749,
-  "total_est": 457749,
-  "paying_members": 1443,
+  "monthly_low": 469598,
+  "monthly_est": 469598,
+  "gift_once": 20580,
+  "total_low": 490178,
+  "total_est": 490178,
+  "paying_members": 1506,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "XLXJWBQ2e9A",
-   "start": "2026-11-30 20:01",
-   "title": "【深夜ドライブイン】車ぶっ壊れたから不気味すぎるドライブインに泊まってみたwww【にじさんじ/緋八マナ】",
-   "kind": "配信",
-   "chatters": 523,
-   "member_chatters": 347,
-   "new_members": 10,
-   "gifted_total": 0
-  },
   {
    "video_id": "7svjdLgfyKA",
    "start": "2026-12-01 22:01",
@@ -292,21 +282,19 @@
    "member_chatters": 355,
    "new_members": 1,
    "gifted_total": 10
+  },
+  {
+   "video_id": "OEjsSr_AKrE",
+   "start": "2026-12-30 20:59",
+   "title": "【歌枠】年末にもう一度！皆さんを呼ばせていただきました！【にじさんじ / 緋八マナ / 甲斐田 晴 / 早乙女ベリー】",
+   "kind": "配信",
+   "chatters": 2108,
+   "member_chatters": 592,
+   "new_members": 3,
+   "gifted_total": 41
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "ZzB9K_uDyFI",
-   "start": "2026-11-30 22:18",
-   "title": "【メンバー限定】24時までの秘密雑談【にじさんじ/緋八マナ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 722,
-   "view_count": null
-  },
   {
    "video_id": "BO725VK_J5Y",
    "start": "2026-12-28 23:08",
@@ -316,29 +304,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "第マナ世代",
-   "like_count": 538,
+   "like_count": 551,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "ZzB9K_uDyFI",
-   "start": "2026-11-30 22:18",
-   "title": "【メンバー限定】24時までの秘密雑談【にじさんじ/緋八マナ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 722,
-   "view_count": null
-  },
-  {
    "video_id": "BO725VK_J5Y",
    "start": "2026-12-28 23:08",
    "title": "【メン限】年末ねるまえメン限ちょっとだけ！【にじさんじ/緋八マナ】",
    "kind": "live",
    "status": "members_only",
    "members_level": "第マナ世代",
-   "like_count": 538,
+   "like_count": 551,
    "view_count": null
   }
  ],
@@ -557,68 +535,68 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 19,
+   "streams_analyzed": 20,
    "streams_missed": 1,
-   "unique_chatters": 4171,
-   "members_confirmed": 1445,
+   "unique_chatters": 5559,
+   "members_confirmed": 1572,
    "member_classes": {
-    "unknown": 1179,
-    "known": 241,
-    "gift": 25
+    "unknown": 1249,
+    "known": 257,
+    "gift": 66
    },
-   "long_term_members": 731,
+   "long_term_members": 775,
    "badges": [
     {
      "months": 0,
-     "members": 101
+     "members": 144
     },
     {
      "months": 1,
-     "members": 97
+     "members": 94
     },
     {
      "months": 2,
-     "members": 240
+     "members": 261
     },
     {
      "months": 6,
-     "members": 276
+     "members": 298
     },
     {
      "months": 12,
-     "members": 438
+     "members": 463
     },
     {
      "months": 24,
-     "members": 182
+     "members": 191
     },
     {
      "months": 36,
-     "members": 111
+     "members": 121
     }
    ],
    "events": {
-    "new_members": 19,
-    "rejoins": 9,
-    "milestones": 43,
-    "gifted_total": 25
+    "new_members": 22,
+    "rejoins": 12,
+    "milestones": 55,
+    "gifted_total": 66
    },
    "tiers": [
     {
      "tier": "第マナ世代",
      "price": 490,
-     "confirmed_members": 241,
-     "estimated_members": 1420.0
+     "confirmed_members": 257,
+     "estimated_members": 1506.0
     }
    ],
    "revenue": {
-    "monthly_low": 442782,
-    "monthly_est": 442782,
-    "gift_once": 7795
+    "monthly_low": 469598,
+    "monthly_est": 469598,
+    "gift_once": 20580
    },
-   "avg_member_chatters": 379,
+   "avg_member_chatters": 389.6,
    "partial": true,
    "finalized": false
   }

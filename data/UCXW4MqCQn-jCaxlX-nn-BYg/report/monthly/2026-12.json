@@ -2,26 +2,26 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "streams_analyzed": 29,
+ "streams_analyzed": 30,
  "streams_missed": 2,
- "unique_chatters": 2915,
- "members_confirmed": 1035,
+ "unique_chatters": 2940,
+ "members_confirmed": 1055,
  "member_classes": {
-  "known": 360,
-  "unknown": 655,
-  "gift": 20
+  "known": 386,
+  "unknown": 641,
+  "gift": 28
  },
- "long_term_members": 802,
+ "long_term_members": 815,
  "badges": [
   {
    "months": 0,
-   "members": 40
+   "members": 48
   },
   {
    "months": 1,
-   "members": 12
+   "members": 11
   },
   {
    "months": 2,
@@ -33,45 +33,45 @@
   },
   {
    "months": 12,
-   "members": 165
+   "members": 168
   },
   {
    "months": 24,
-   "members": 637
+   "members": 647
   }
  ],
  "events": {
   "new_members": 6,
   "rejoins": 9,
-  "milestones": 11,
-  "gifted_total": 20
+  "milestones": 128,
+  "gifted_total": 35
  },
  "tiers": [
   {
    "tier": "ゆうしきしゃ8GB",
    "price": 140,
-   "confirmed_members": 24,
-   "estimated_members": 67.7
+   "confirmed_members": 25,
+   "estimated_members": 66.5
   },
   {
    "tier": "ゆうしきしゃ16GB",
    "price": 490,
-   "confirmed_members": 111,
-   "estimated_members": 313.0
+   "confirmed_members": 121,
+   "estimated_members": 321.9
   },
   {
    "tier": "ゆうしきしゃ32GB",
    "price": 1990,
-   "confirmed_members": 225,
-   "estimated_members": 634.4
+   "confirmed_members": 240,
+   "estimated_members": 638.5
   }
  ],
  "revenue": {
-  "monthly_low": 380036,
-  "monthly_est": 906964,
-  "gift_once": 1782
+  "monthly_low": 400992,
+  "monthly_est": 914947,
+  "gift_once": 3118
  },
- "avg_member_chatters": 295.0,
+ "avg_member_chatters": 298.1,
  "partial": true,
  "finalized": false
 }

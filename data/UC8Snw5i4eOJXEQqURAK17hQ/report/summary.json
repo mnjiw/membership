@@ -3,27 +3,27 @@
  "channel_id": "UC8Snw5i4eOJXEQqURAK17hQ",
  "handle": "@RaiGalilei",
  "subscribers": 57900,
- "fetched_at": "2026-12-30 11:42",
- "generated_at": "2026-12-30 11:42",
+ "fetched_at": "2026-12-31 05:32",
+ "generated_at": "2026-12-31 05:32",
  "period": {
-  "from": "2026-11-30 11:42",
-  "to": "2026-12-30 11:42",
+  "from": "2026-12-01 05:32",
+  "to": "2026-12-31 05:32",
   "days": 30
  },
- "streams_analyzed": 8,
- "streams_missed": 1,
- "unique_chatters": 128,
- "members_confirmed": 102,
+ "streams_analyzed": 9,
+ "streams_missed": 3,
+ "unique_chatters": 131,
+ "members_confirmed": 107,
  "member_classes": {
   "known": 6,
   "unknown": 5,
-  "gift": 91
+  "gift": 96
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 89
+   "members": 94
   },
   {
    "months": 2,
@@ -50,9 +50,9 @@
   "new_members": 1,
   "rejoins": 3,
   "milestones": 0,
-  "gift_purchases": 17,
-  "gifted_total": 104,
-  "gift_redemptions": 91
+  "gift_purchases": 18,
+  "gifted_total": 109,
+  "gift_redemptions": 96
  },
  "tiers_configured": true,
  "tiers": [
@@ -71,9 +71,9 @@
  "revenue": {
   "monthly_low": 3430,
   "monthly_est": 3430,
-  "gift_once": 32429,
-  "total_low": 35859,
-  "total_est": 35859,
+  "gift_once": 33988,
+  "total_low": 37418,
+  "total_est": 37418,
   "paying_members": 11,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -162,20 +162,54 @@
    "member_chatters": 17,
    "new_members": 0,
    "gifted_total": 10
+  },
+  {
+   "video_id": "Rk7Fk-ix8hk",
+   "start": "2026-12-30 02:09",
+   "title": "【Slay the Spire 2】 Rai Galilei's: \"What a whimsical and inviting creature\"【NIJISANJI】",
+   "kind": "配信",
+   "chatters": 12,
+   "member_chatters": 8,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
   {
-   "video_id": "Rk7Fk-ix8hk",
-   "start": "2026-12-29 00:00",
-   "title": "【Slay the Spire 2】 Rai Galilei's: \"What a whimsical and inviting creature\"【NIJISANJI】",
+   "video_id": "LTWRrwsqLX0",
+   "start": "2026-12-30 00:00",
+   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7 (2)【NIJISANJI】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 60,
-   "view_count": 583
+   "like_count": 44,
+   "view_count": 460
+  },
+  {
+   "video_id": "SdkWhpeqLAo",
+   "start": "2026-12-30 00:00",
+   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7【NIJISANJI】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 66,
+   "view_count": 540
+  },
+  {
+   "video_id": "pc_CLGN9RWw",
+   "start": "2026-12-30 00:00",
+   "title": "【Age of Empires II: DE】 Rai Galilei's: \"I dont remember how to wololo...\"【NIJISANJI】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 83,
+   "view_count": 770
   }
  ],
  "members_only_content": [],
@@ -378,22 +412,22 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 8,
-   "streams_missed": 1,
-   "unique_chatters": 128,
-   "members_confirmed": 102,
+   "streams_analyzed": 9,
+   "streams_missed": 3,
+   "unique_chatters": 131,
+   "members_confirmed": 107,
    "member_classes": {
     "known": 6,
     "unknown": 5,
-    "gift": 91
+    "gift": 96
    },
    "long_term_members": 9,
    "badges": [
     {
      "months": 0,
-     "members": 89
+     "members": 94
     },
     {
      "months": 2,
@@ -416,7 +450,7 @@
     "new_members": 1,
     "rejoins": 3,
     "milestones": 0,
-    "gifted_total": 104
+    "gifted_total": 109
    },
    "tiers": [
     {
@@ -429,9 +463,9 @@
    "revenue": {
     "monthly_low": 3430,
     "monthly_est": 3430,
-    "gift_once": 32429
+    "gift_once": 33988
    },
-   "avg_member_chatters": 15.6,
+   "avg_member_chatters": 14.8,
    "partial": true,
    "finalized": false
   }

@@ -3,16 +3,16 @@
  "channel_id": "UCzcuYIyP-1YcXC96t9J5yWQ",
  "handle": "@KuriEita_Y4T4",
  "subscribers": 80300,
- "fetched_at": "2026-12-30 05:43",
- "generated_at": "2026-12-30 05:44",
+ "fetched_at": "2026-12-31 05:41",
+ "generated_at": "2026-12-31 05:41",
  "period": {
-  "from": "2026-11-30 05:43",
-  "to": "2026-12-30 05:43",
+  "from": "2026-12-01 05:41",
+  "to": "2026-12-31 05:41",
   "days": 30
  },
  "streams_analyzed": 33,
  "streams_missed": 1,
- "unique_chatters": 1665,
+ "unique_chatters": 1661,
  "members_confirmed": 145,
  "member_classes": {
   "unknown": 114,
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 35
+   "members": 34
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 62
+   "members": 63
   }
  ],
  "events": {
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MArhe8L02uI",
-   "start": "2026-11-30 14:32",
-   "title": "【APEX】強くならないといけない...!!!【九里詠太 / にじさんじ】",
-   "kind": "配信",
-   "chatters": 99,
-   "member_chatters": 33,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "riouff9adfo",
    "start": "2026-12-01 21:04",
@@ -407,6 +397,16 @@
    "member_chatters": 37,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "HD8nvtx2974",
+   "start": "2026-12-30 19:21",
+   "title": "【VCR STORY】終わってしまいたくない 最終日【九里詠太 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 134,
+   "member_chatters": 53,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -591,15 +591,15 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 32,
+   "streams_analyzed": 33,
    "streams_missed": 1,
-   "unique_chatters": 1639,
-   "members_confirmed": 144,
+   "unique_chatters": 1661,
+   "members_confirmed": 145,
    "member_classes": {
     "unknown": 114,
-    "known": 26,
+    "known": 27,
     "gift": 4
    },
    "long_term_members": 0,
@@ -618,11 +618,11 @@
     },
     {
      "months": 6,
-     "members": 62
+     "members": 63
     }
    ],
    "events": {
-    "new_members": 12,
+    "new_members": 13,
     "rejoins": 2,
     "milestones": 0,
     "gifted_total": 4
@@ -631,16 +631,16 @@
     {
      "tier": "便利屋会員",
      "price": 490,
-     "confirmed_members": 26,
-     "estimated_members": 140.0
+     "confirmed_members": 27,
+     "estimated_members": 141.0
     }
    ],
    "revenue": {
-    "monthly_low": 43655,
-    "monthly_est": 43655,
+    "monthly_low": 43966,
+    "monthly_est": 43966,
     "gift_once": 1247
    },
-   "avg_member_chatters": 40.4,
+   "avg_member_chatters": 40.8,
    "partial": true,
    "finalized": false
   }
