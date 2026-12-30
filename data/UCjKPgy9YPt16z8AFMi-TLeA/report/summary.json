@@ -3,27 +3,27 @@
  "channel_id": "UCjKPgy9YPt16z8AFMi-TLeA",
  "handle": "@_YuraYuragi",
  "subscribers": 309000,
- "fetched_at": "2026-12-30 06:42",
- "generated_at": "2026-12-30 06:43",
+ "fetched_at": "2026-12-30 11:48",
+ "generated_at": "2026-12-30 11:50",
  "period": {
-  "from": "2026-11-30 06:42",
-  "to": "2026-12-30 06:42",
+  "from": "2026-11-30 11:48",
+  "to": "2026-12-30 11:48",
   "days": 30
  },
- "streams_analyzed": 28,
- "streams_missed": 2,
- "unique_chatters": 3157,
- "members_confirmed": 334,
+ "streams_analyzed": 29,
+ "streams_missed": 1,
+ "unique_chatters": 3793,
+ "members_confirmed": 362,
  "member_classes": {
-  "known": 173,
-  "unknown": 100,
-  "gift": 61
+  "known": 182,
+  "unknown": 99,
+  "gift": 81
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 119
+   "members": 143
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 55
+   "members": 57
   },
   {
    "months": 6,
@@ -43,21 +43,21 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 58
+   "members": 59
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 16
+   "members": 17
   }
  ],
  "events": {
-  "new_members": 46,
-  "rejoins": 17,
-  "milestones": 43,
-  "gift_purchases": 8,
-  "gifted_total": 61,
-  "gift_redemptions": 61
+  "new_members": 55,
+  "rejoins": 20,
+  "milestones": 45,
+  "gift_purchases": 9,
+  "gifted_total": 81,
+  "gift_redemptions": 81
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,43 +65,43 @@
    "tier": "ゆらのえふぃら",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 104,
-   "share_of_confirmed_pct": 60.1,
-   "allocated_unknown": 60.1,
-   "estimated_members": 164.1,
-   "monthly_net_confirmed": 32429,
-   "monthly_net_estimated": 51174
+   "confirmed_members": 109,
+   "share_of_confirmed_pct": 59.9,
+   "allocated_unknown": 59.3,
+   "estimated_members": 168.3,
+   "monthly_net_confirmed": 33988,
+   "monthly_net_estimated": 52476
   },
   {
    "tier": "ゆらとASMR",
    "price": 3490,
    "net_per_member": 2220.9,
-   "confirmed_members": 47,
-   "share_of_confirmed_pct": 27.2,
+   "confirmed_members": 50,
+   "share_of_confirmed_pct": 27.5,
    "allocated_unknown": 27.2,
-   "estimated_members": 74.2,
-   "monthly_net_confirmed": 104383,
-   "monthly_net_estimated": 164720
+   "estimated_members": 77.2,
+   "monthly_net_confirmed": 111045,
+   "monthly_net_estimated": 171449
   },
   {
    "tier": "ゆらとシチュボ",
    "price": 5600,
    "net_per_member": 3563.6,
-   "confirmed_members": 22,
-   "share_of_confirmed_pct": 12.7,
-   "allocated_unknown": 12.7,
-   "estimated_members": 34.7,
-   "monthly_net_confirmed": 78400,
-   "monthly_net_estimated": 123718
+   "confirmed_members": 23,
+   "share_of_confirmed_pct": 12.6,
+   "allocated_unknown": 12.5,
+   "estimated_members": 35.5,
+   "monthly_net_confirmed": 81964,
+   "monthly_net_estimated": 126548
   }
  ],
  "revenue": {
-  "monthly_low": 246394,
-  "monthly_est": 339612,
-  "gift_once": 19021,
-  "total_low": 265415,
-  "total_est": 358633,
-  "paying_members": 273,
+  "monthly_low": 257867,
+  "monthly_est": 350474,
+  "gift_once": 25257,
+  "total_low": 283125,
+  "total_est": 375731,
+  "paying_members": 281,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -389,6 +389,16 @@
    "member_chatters": 95,
    "new_members": 5,
    "gifted_total": 20
+  },
+  {
+   "video_id": "0t4dfWMfPbI",
+   "start": "2026-12-29 18:32",
+   "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
+   "kind": "配信",
+   "chatters": 1205,
+   "member_chatters": 120,
+   "new_members": 9,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -403,18 +413,6 @@
    "members_level": "ゆらのえふぃら",
    "like_count": 130,
    "view_count": null
-  },
-  {
-   "video_id": "0t4dfWMfPbI",
-   "start": "2026-12-29 00:00",
-   "title": "【VCR STORY┆DAY 15】車は直せても人生は直せない。【ゆらぎゆら/ミリプロ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 3730,
-   "view_count": 320393
   }
  ],
  "members_only_content": [
@@ -657,20 +655,20 @@
     "from": "2026-12-01",
     "to": "2026-12-30"
    },
-   "streams_analyzed": 28,
-   "streams_missed": 2,
-   "unique_chatters": 3157,
-   "members_confirmed": 334,
+   "streams_analyzed": 29,
+   "streams_missed": 1,
+   "unique_chatters": 3793,
+   "members_confirmed": 362,
    "member_classes": {
-    "known": 173,
-    "unknown": 100,
-    "gift": 61
+    "known": 182,
+    "unknown": 99,
+    "gift": 81
    },
-   "long_term_members": 74,
+   "long_term_members": 76,
    "badges": [
     {
      "months": 0,
-     "members": 119
+     "members": 143
     },
     {
      "months": 1,
@@ -678,7 +676,7 @@
     },
     {
      "months": 2,
-     "members": 55
+     "members": 57
     },
     {
      "months": 6,
@@ -686,45 +684,45 @@
     },
     {
      "months": 12,
-     "members": 58
+     "members": 59
     },
     {
      "months": 24,
-     "members": 16
+     "members": 17
     }
    ],
    "events": {
-    "new_members": 46,
-    "rejoins": 17,
-    "milestones": 43,
-    "gifted_total": 61
+    "new_members": 55,
+    "rejoins": 20,
+    "milestones": 45,
+    "gifted_total": 81
    },
    "tiers": [
     {
      "tier": "ゆらのえふぃら",
      "price": 490,
-     "confirmed_members": 104,
-     "estimated_members": 164.1
+     "confirmed_members": 109,
+     "estimated_members": 168.3
     },
     {
      "tier": "ゆらとASMR",
      "price": 3490,
-     "confirmed_members": 47,
-     "estimated_members": 74.2
+     "confirmed_members": 50,
+     "estimated_members": 77.2
     },
     {
      "tier": "ゆらとシチュボ",
      "price": 5600,
-     "confirmed_members": 22,
-     "estimated_members": 34.7
+     "confirmed_members": 23,
+     "estimated_members": 35.5
     }
    ],
    "revenue": {
-    "monthly_low": 246394,
-    "monthly_est": 339612,
-    "gift_once": 19021
+    "monthly_low": 257867,
+    "monthly_est": 350474,
+    "gift_once": 25257
    },
-   "avg_member_chatters": 71.2,
+   "avg_member_chatters": 72.9,
    "partial": true,
    "finalized": false
   }
