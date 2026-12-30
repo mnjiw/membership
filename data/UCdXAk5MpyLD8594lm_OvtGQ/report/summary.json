@@ -3,66 +3,66 @@
  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
  "handle": "@JuufuuteiRaden",
  "subscribers": 1280000,
- "fetched_at": "2026-12-30 06:28",
- "generated_at": "2026-12-30 06:28",
+ "fetched_at": "2026-12-31 06:24",
+ "generated_at": "2026-12-31 06:25",
  "period": {
-  "from": "2026-11-30 06:28",
-  "to": "2026-12-30 06:28",
+  "from": "2026-12-01 06:24",
+  "to": "2026-12-31 06:24",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 4,
- "unique_chatters": 10425,
- "members_confirmed": 3328,
+ "streams_missed": 3,
+ "unique_chatters": 10410,
+ "members_confirmed": 3138,
  "member_classes": {
-  "unknown": 2447,
-  "known": 431,
-  "gift": 450
+  "unknown": 2403,
+  "known": 421,
+  "gift": 314
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 504
+   "members": 371
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 61
+   "members": 60
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 160
+   "members": 150
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 296
+   "members": 289
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 617
+   "members": 599
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 755
+   "members": 744
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 935
+   "members": 925
   }
  ],
  "events": {
-  "new_members": 22,
-  "rejoins": 22,
-  "milestones": 117,
-  "gift_purchases": 64,
-  "gifted_total": 455,
-  "gift_redemptions": 450
+  "new_members": 18,
+  "rejoins": 14,
+  "milestones": 107,
+  "gift_purchases": 52,
+  "gifted_total": 334,
+  "gift_redemptions": 314
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "超でん同士",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 431,
+   "confirmed_members": 421,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2447.0,
-   "estimated_members": 2878.0,
-   "monthly_net_confirmed": 134394,
-   "monthly_net_estimated": 897413
+   "allocated_unknown": 2403.0,
+   "estimated_members": 2824.0,
+   "monthly_net_confirmed": 131275,
+   "monthly_net_estimated": 880575
   }
  ],
  "revenue": {
-  "monthly_low": 897413,
-  "monthly_est": 897413,
-  "gift_once": 141877,
-  "total_low": 1039290,
-  "total_est": 1039290,
-  "paying_members": 2878,
+  "monthly_low": 880575,
+  "monthly_est": 880575,
+  "gift_once": 104147,
+  "total_low": 984722,
+  "total_est": 984722,
+  "paying_members": 2824,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "q7QlugJ6BE0",
-   "start": "2026-11-30 22:01",
-   "title": "【晩酌雑談】オリジナル日本酒飲みながら！ライブお疲れ様でした！後半はメンバシップ限定！！【儒烏風亭らでん #ReGLOSS 】",
-   "kind": "配信",
-   "chatters": 1376,
-   "member_chatters": 1165,
-   "new_members": 5,
-   "gifted_total": 152
-  },
   {
    "video_id": "UffZWLiKccc",
    "start": "2026-12-01 22:00",
@@ -242,21 +232,19 @@
    "member_chatters": 958,
    "new_members": 2,
    "gifted_total": 5
+  },
+  {
+   "video_id": "da8UBvtyfsQ",
+   "start": "2026-12-30 22:06",
+   "title": "【晩酌】伊豆旅行記＆イーガンズで乾杯！！【儒烏風亭らでん / 虎金妃笑虎】",
+   "kind": "配信",
+   "chatters": 1279,
+   "member_chatters": 800,
+   "new_members": 1,
+   "gifted_total": 31
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "R-o9ahb6mT4",
-   "start": "2026-11-30 23:10",
-   "title": "【メン限晩酌雑談】オリジナル日本酒飲みながら！ライブお疲れ様でした！後半はメンバシップ限定！！【儒烏風亭らでん #ReGLOSS 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 1150,
-   "view_count": null
-  },
   {
    "video_id": "P5KcwGz3u9I",
    "start": "2026-12-12 23:01",
@@ -278,7 +266,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 664,
+   "like_count": 667,
    "view_count": null
   },
   {
@@ -290,22 +278,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1242,
+   "like_count": 1251,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "R-o9ahb6mT4",
-   "start": "2026-11-30 23:10",
-   "title": "【メン限晩酌雑談】オリジナル日本酒飲みながら！ライブお疲れ様でした！後半はメンバシップ限定！！【儒烏風亭らでん #ReGLOSS 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 1150,
-   "view_count": null
-  },
-  {
    "video_id": "P5KcwGz3u9I",
    "start": "2026-12-12 23:01",
    "title": "【メン限ASMR】コパール（若い琥珀）を磨きながらおしゃべり【儒烏風亭らでん #ReGLOSS 】",
@@ -322,7 +300,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 664,
+   "like_count": 667,
    "view_count": null
   },
   {
@@ -332,7 +310,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1242,
+   "like_count": 1251,
    "view_count": null
   }
  ],
@@ -547,68 +525,68 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 14,
+   "streams_analyzed": 15,
    "streams_missed": 3,
-   "unique_chatters": 10143,
-   "members_confirmed": 3039,
+   "unique_chatters": 10410,
+   "members_confirmed": 3138,
    "member_classes": {
-    "unknown": 2334,
-    "known": 407,
-    "gift": 298
+    "unknown": 2403,
+    "known": 421,
+    "gift": 314
    },
-   "long_term_members": 2207,
+   "long_term_members": 2268,
    "badges": [
     {
      "months": 0,
-     "members": 353
+     "members": 371
     },
     {
      "months": 1,
-     "members": 56
+     "members": 60
     },
     {
      "months": 2,
-     "members": 148
+     "members": 150
     },
     {
      "months": 6,
-     "members": 275
+     "members": 289
     },
     {
      "months": 12,
-     "members": 581
+     "members": 599
     },
     {
      "months": 24,
-     "members": 721
+     "members": 744
     },
     {
      "months": 36,
-     "members": 905
+     "members": 925
     }
    ],
    "events": {
-    "new_members": 17,
+    "new_members": 18,
     "rejoins": 14,
-    "milestones": 94,
-    "gifted_total": 303
+    "milestones": 107,
+    "gifted_total": 334
    },
    "tiers": [
     {
      "tier": "超でん同士",
      "price": 490,
-     "confirmed_members": 407,
-     "estimated_members": 2741.0
+     "confirmed_members": 421,
+     "estimated_members": 2824.0
     }
    ],
    "revenue": {
-    "monthly_low": 854694,
-    "monthly_est": 854694,
-    "gift_once": 94481
+    "monthly_low": 880575,
+    "monthly_est": 880575,
+    "gift_once": 104147
    },
-   "avg_member_chatters": 706.1,
+   "avg_member_chatters": 712.3,
    "partial": true,
    "finalized": false
   }

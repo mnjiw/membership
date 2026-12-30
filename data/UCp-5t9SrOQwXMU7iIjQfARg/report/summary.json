@@ -3,76 +3,76 @@
  "channel_id": "UCp-5t9SrOQwXMU7iIjQfARg",
  "handle": "@OokamiMio",
  "subscribers": 1370000,
- "fetched_at": "2026-12-30 06:19",
- "generated_at": "2026-12-30 06:19",
+ "fetched_at": "2026-12-31 06:19",
+ "generated_at": "2026-12-31 06:19",
  "period": {
-  "from": "2026-11-30 06:19",
-  "to": "2026-12-30 06:19",
+  "from": "2026-12-01 06:19",
+  "to": "2026-12-31 06:19",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 1,
- "unique_chatters": 15495,
- "members_confirmed": 5603,
+ "streams_analyzed": 17,
+ "streams_missed": 0,
+ "unique_chatters": 15071,
+ "members_confirmed": 5545,
  "member_classes": {
-  "unknown": 2871,
-  "known": 1378,
-  "gift": 1354
+  "known": 1369,
+  "unknown": 2828,
+  "gift": 1348
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1498
+   "members": 1491
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 59
+   "members": 58
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 216
+   "members": 211
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 262
+   "members": 258
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 962
+   "members": 945
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 752
+   "members": 745
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 484
+   "members": 479
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 494
+   "members": 492
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 876
+   "members": 866
   }
  ],
  "events": {
-  "new_members": 81,
-  "rejoins": 56,
-  "milestones": 1069,
-  "gift_purchases": 229,
-  "gifted_total": 1378,
-  "gift_redemptions": 1355
+  "new_members": 78,
+  "rejoins": 55,
+  "milestones": 1035,
+  "gift_purchases": 227,
+  "gifted_total": 1372,
+  "gift_redemptions": 1349
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "ミオファの森のミオファ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1378,
+   "confirmed_members": 1369,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2871.0,
-   "estimated_members": 4249.0,
-   "monthly_net_confirmed": 429685,
-   "monthly_net_estimated": 1324915
+   "allocated_unknown": 2828.0,
+   "estimated_members": 4197.0,
+   "monthly_net_confirmed": 426879,
+   "monthly_net_estimated": 1308701
   }
  ],
  "revenue": {
-  "monthly_low": 1324915,
-  "monthly_est": 1324915,
-  "gift_once": 429685,
-  "total_low": 1754601,
-  "total_est": 1754601,
-  "paying_members": 4249,
+  "monthly_low": 1308701,
+  "monthly_est": 1308701,
+  "gift_once": 427815,
+  "total_low": 1736515,
+  "total_est": 1736515,
+  "paying_members": 4197,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "mc_TBPejr3s",
-   "start": "2026-11-30 07:31",
-   "title": "【#AsaMio】It’s Monday~~! Ohamion!",
-   "kind": "配信",
-   "chatters": 2285,
-   "member_chatters": 979,
-   "new_members": 3,
-   "gifted_total": 6
-  },
   {
    "video_id": "y09F57NdKNo",
    "start": "2026-12-02 21:52",
@@ -284,32 +274,8 @@
    "gifted_total": 6
   }
  ],
- "missed_streams": [
-  {
-   "video_id": "07xOB0-ZOQQ",
-   "start": "2026-11-30 23:02",
-   "title": "【メンバーシップ限定】朗読でまったりのんびり安眠すや～【月１ASMR】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 1323,
-   "view_count": null
-  }
- ],
- "members_only_content": [
-  {
-   "video_id": "07xOB0-ZOQQ",
-   "start": "2026-11-30 23:02",
-   "title": "【メンバーシップ限定】朗読でまったりのんびり安眠すや～【月１ASMR】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 1323,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -549,7 +515,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 17,
    "streams_missed": 0,

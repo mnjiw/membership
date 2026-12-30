@@ -2,48 +2,52 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "streams_analyzed": 43,
+ "streams_analyzed": 45,
  "streams_missed": 3,
- "unique_chatters": 16169,
- "members_confirmed": 2671,
+ "unique_chatters": 17199,
+ "members_confirmed": 2783,
  "member_classes": {
-  "known": 925,
-  "unknown": 674,
-  "gift": 1072
+  "known": 954,
+  "unknown": 691,
+  "gift": 1138
  },
  "long_term_members": 0,
  "badges": [
   {
    "months": 0,
-   "members": 1402
+   "members": 1475
   },
   {
    "months": 1,
-   "members": 1269
+   "members": 1048
+  },
+  {
+   "months": 2,
+   "members": 260
   }
  ],
  "events": {
-  "new_members": 96,
-  "rejoins": 0,
-  "milestones": 151,
-  "gifted_total": 1109
+  "new_members": 100,
+  "rejoins": 4,
+  "milestones": 172,
+  "gifted_total": 1185
  },
  "tiers": [
   {
    "tier": "百灯派出所 // Chembership",
    "price": 490,
-   "confirmed_members": 925,
-   "estimated_members": 1599.0
+   "confirmed_members": 954,
+   "estimated_members": 1645.0
   }
  ],
  "revenue": {
-  "monthly_low": 498597,
-  "monthly_est": 498597,
-  "gift_once": 345806
+  "monthly_low": 512941,
+  "monthly_est": 512941,
+  "gift_once": 369505
  },
- "avg_member_chatters": 274.6,
+ "avg_member_chatters": 277.6,
  "partial": true,
  "finalized": false
 }

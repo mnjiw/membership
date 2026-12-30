@@ -3,81 +3,81 @@
  "channel_id": "UCK9V2B22uJYu3N7eR_BT9QA",
  "handle": "@OmaruPolka",
  "subscribers": 1380000,
- "fetched_at": "2026-12-30 06:24",
- "generated_at": "2026-12-30 06:24",
+ "fetched_at": "2026-12-31 06:22",
+ "generated_at": "2026-12-31 06:23",
  "period": {
-  "from": "2026-11-30 06:24",
-  "to": "2026-12-30 06:24",
+  "from": "2026-12-01 06:22",
+  "to": "2026-12-31 06:22",
   "days": 30
  },
- "streams_analyzed": 23,
+ "streams_analyzed": 24,
  "streams_missed": 1,
- "unique_chatters": 8322,
- "members_confirmed": 2048,
+ "unique_chatters": 8201,
+ "members_confirmed": 1932,
  "member_classes": {
-  "known": 421,
-  "unknown": 1529,
-  "gift": 98
+  "unknown": 1445,
+  "known": 402,
+  "gift": 85
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 133
+   "members": 123
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 29
+   "members": 23
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 126
+   "members": 123
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 211
+   "members": 190
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 335
+   "members": 311
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 407
+   "members": 396
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 216
+   "members": 197
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 218
+   "members": 204
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 204
+   "members": 197
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 169
+   "members": 168
   }
  ],
  "events": {
-  "new_members": 32,
-  "rejoins": 17,
-  "milestones": 235,
-  "gift_purchases": 32,
-  "gifted_total": 114,
-  "gift_redemptions": 98
+  "new_members": 26,
+  "rejoins": 14,
+  "milestones": 102,
+  "gift_purchases": 27,
+  "gifted_total": 101,
+  "gift_redemptions": 85
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,21 +85,21 @@
    "tier": "おまる座",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 421,
+   "confirmed_members": 402,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1529.0,
-   "estimated_members": 1950.0,
-   "monthly_net_confirmed": 131275,
-   "monthly_net_estimated": 608045
+   "allocated_unknown": 1445.0,
+   "estimated_members": 1847.0,
+   "monthly_net_confirmed": 125351,
+   "monthly_net_estimated": 575928
   }
  ],
  "revenue": {
-  "monthly_low": 608045,
-  "monthly_est": 608045,
-  "gift_once": 35547,
-  "total_low": 643593,
-  "total_est": 643593,
-  "paying_members": 1950,
+  "monthly_low": 575928,
+  "monthly_est": 575928,
+  "gift_once": 31494,
+  "total_low": 607422,
+  "total_est": 607422,
+  "paying_members": 1847,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "3qOG4Sc6cm8",
-   "start": "2026-11-30 22:01",
-   "title": "【雑談】体調不良からただいま～！今月が終わっちゃうよおおおお！【尾丸ポルカ/ホロライブ】",
-   "kind": "配信",
-   "chatters": 1532,
-   "member_chatters": 960,
-   "new_members": 7,
-   "gifted_total": 15
-  },
   {
    "video_id": "U7WZj9_rbN8",
    "start": "2026-12-01 21:01",
@@ -337,6 +327,26 @@
    "member_chatters": 255,
    "new_members": 6,
    "gifted_total": 5
+  },
+  {
+   "video_id": "tTnqH8uCJmQ",
+   "start": "2026-12-30 15:59",
+   "title": "【WINTICKET】The Once-a-Year KEIRIN Grand Prix! Let’s All Win Big!!!【Omaru Polka/Hololive】",
+   "kind": "配信",
+   "chatters": 438,
+   "member_chatters": 231,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "l8Y185n1SEI",
+   "start": "2026-12-30 22:01",
+   "title": "【#ホロドリ】ガチャ納め枠！！！全員引くｚ！！！！今年最後の自枠でふりかえり～～！！【尾丸ポルカ/ホロライブ】",
+   "kind": "配信",
+   "chatters": 770,
+   "member_chatters": 463,
+   "new_members": 1,
+   "gifted_total": 2
   }
  ],
  "missed_streams": [
@@ -349,7 +359,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1314,
+   "like_count": 1321,
    "view_count": null
   }
  ],
@@ -361,7 +371,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1314,
+   "like_count": 1321,
    "view_count": null
   }
  ],
@@ -616,80 +626,80 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 22,
+   "streams_analyzed": 24,
    "streams_missed": 1,
-   "unique_chatters": 7897,
-   "members_confirmed": 1886,
+   "unique_chatters": 8201,
+   "members_confirmed": 1932,
    "member_classes": {
-    "unknown": 1422,
-    "known": 381,
-    "gift": 83
+    "unknown": 1445,
+    "known": 402,
+    "gift": 85
    },
-   "long_term_members": 1444,
+   "long_term_members": 1473,
    "badges": [
     {
      "months": 0,
-     "members": 121
+     "members": 123
     },
     {
      "months": 1,
-     "members": 22
+     "members": 23
     },
     {
      "months": 2,
-     "members": 117
+     "members": 123
     },
     {
      "months": 6,
-     "members": 182
+     "members": 190
     },
     {
      "months": 12,
-     "members": 308
+     "members": 311
     },
     {
      "months": 24,
-     "members": 385
+     "members": 396
     },
     {
      "months": 36,
-     "members": 194
+     "members": 197
     },
     {
      "months": 48,
-     "members": 199
+     "members": 204
     },
     {
      "months": 60,
-     "members": 194
+     "members": 197
     },
     {
      "months": 72,
-     "members": 164
+     "members": 168
     }
    ],
    "events": {
-    "new_members": 25,
-    "rejoins": 13,
-    "milestones": 73,
-    "gifted_total": 99
+    "new_members": 26,
+    "rejoins": 14,
+    "milestones": 102,
+    "gifted_total": 101
    },
    "tiers": [
     {
      "tier": "おまる座",
      "price": 490,
-     "confirmed_members": 381,
-     "estimated_members": 1803.0
+     "confirmed_members": 402,
+     "estimated_members": 1847.0
     }
    ],
    "revenue": {
-    "monthly_low": 562208,
-    "monthly_est": 562208,
-    "gift_once": 30870
+    "monthly_low": 575928,
+    "monthly_est": 575928,
+    "gift_once": 31494
    },
-   "avg_member_chatters": 374.8,
+   "avg_member_chatters": 372.5,
    "partial": true,
    "finalized": false
   }

@@ -3,20 +3,20 @@
  "channel_id": "UCEk1_ZVGRiVV-gxHT9wdNMg",
  "handle": "@Kasukano_Utsuro",
  "subscribers": 73700,
- "fetched_at": "2026-12-30 06:42",
- "generated_at": "2026-12-30 06:42",
+ "fetched_at": "2026-12-31 06:39",
+ "generated_at": "2026-12-31 06:39",
  "period": {
-  "from": "2026-11-30 06:42",
-  "to": "2026-12-30 06:42",
+  "from": "2026-12-01 06:39",
+  "to": "2026-12-31 06:39",
   "days": 30
  },
- "streams_analyzed": 25,
- "streams_missed": 4,
- "unique_chatters": 349,
- "members_confirmed": 141,
+ "streams_analyzed": 24,
+ "streams_missed": 3,
+ "unique_chatters": 337,
+ "members_confirmed": 138,
  "member_classes": {
-  "known": 35,
-  "unknown": 96,
+  "unknown": 94,
+  "known": 34,
   "gift": 10
  },
  "badges": [
@@ -28,7 +28,7 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 7
+   "members": 5
   },
   {
    "months": 2,
@@ -53,7 +53,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 43
+   "members": 42
   }
  ],
  "events": {
@@ -70,21 +70,21 @@
    "tier": "ひょういたいしょう",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 35,
+   "confirmed_members": 34,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 96.0,
-   "estimated_members": 131.0,
-   "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 40848
+   "allocated_unknown": 94.0,
+   "estimated_members": 128.0,
+   "monthly_net_confirmed": 10602,
+   "monthly_net_estimated": 39913
   }
  ],
  "revenue": {
-  "monthly_low": 40848,
-  "monthly_est": 40848,
+  "monthly_low": 39913,
+  "monthly_est": 39913,
   "gift_once": 3118,
-  "total_low": 43966,
-  "total_est": 43966,
-  "paying_members": 131,
+  "total_low": 43031,
+  "total_est": 43031,
+  "paying_members": 128,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "7R_C77p48co",
-   "start": "2026-11-30 12:15",
-   "title": "【 APEX 】プラチナいくぞーのソロランク【 幽乃うつろ / ネオポルテ 】",
-   "kind": "配信",
-   "chatters": 73,
-   "member_chatters": 34,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "FVHWW2SWRTw",
    "start": "2026-12-01 11:46",
@@ -346,18 +336,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "MlfwW0M653E",
-   "start": "2026-11-30 23:07",
-   "title": "11月のお疲れさま会場",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "ひょういたいしょう",
-   "like_count": 54,
-   "view_count": null
-  },
-  {
    "video_id": "gmuglWN4q6k",
    "start": "2026-12-05 00:00",
    "title": "【 セカンドツー 】11月のお疲れさま会【 リベンジ回 】",
@@ -366,7 +344,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 58,
+   "like_count": 59,
    "view_count": null
   },
   {
@@ -396,23 +374,13 @@
  ],
  "members_only_content": [
   {
-   "video_id": "MlfwW0M653E",
-   "start": "2026-11-30 23:07",
-   "title": "11月のお疲れさま会場",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "ひょういたいしょう",
-   "like_count": 54,
-   "view_count": null
-  },
-  {
    "video_id": "gmuglWN4q6k",
    "start": "2026-12-05 00:00",
    "title": "【 セカンドツー 】11月のお疲れさま会【 リベンジ回 】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 58,
+   "like_count": 59,
    "view_count": null
   },
   {
@@ -639,7 +607,7 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 24,
    "streams_missed": 3,

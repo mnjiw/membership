@@ -3,11 +3,11 @@
  "channel_id": "UCrS80YZ_-a_BaH_d8XL-3og",
  "handle": "@HimamoriPota",
  "subscribers": 45800,
- "fetched_at": "2026-12-30 06:44",
- "generated_at": "2026-12-30 06:45",
+ "fetched_at": "2026-12-31 06:42",
+ "generated_at": "2026-12-31 06:42",
  "period": {
-  "from": "2026-11-30 06:44",
-  "to": "2026-12-30 06:44",
+  "from": "2026-12-01 06:42",
+  "to": "2026-12-31 06:42",
   "days": 30
  },
  "streams_analyzed": 30,
@@ -414,18 +414,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "3zPdTSmbVSw",
-   "start": "2026-11-30 23:00",
-   "title": "【 メン限 / 黒dio 】距離近めのあまあま！【向日守ぽた/ Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 231,
-   "view_count": null
-  },
-  {
    "video_id": "SFlMWg_ivvE",
    "start": "2026-12-01 23:00",
    "title": "【 メン限 】1からお絵描き屋さん.ᐟ【向日守ぽた/ Varium】",
@@ -446,7 +434,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 229,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -458,22 +446,24 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 247,
+   "like_count": 248,
    "view_count": null
+  },
+  {
+   "video_id": "A8o2eR75K2o",
+   "start": "2026-12-30 00:00",
+   "title": "【 歌枠 】年越し前にお歌を練習する.ᐟ.ᐟ【向日守ぽた/ Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 573,
+   "view_count": 7887
   }
  ],
  "members_only_content": [
   {
-   "video_id": "3zPdTSmbVSw",
-   "start": "2026-11-30 23:00",
-   "title": "【 メン限 / 黒dio 】距離近めのあまあま！【向日守ぽた/ Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 231,
-   "view_count": null
-  },
-  {
    "video_id": "SFlMWg_ivvE",
    "start": "2026-12-01 23:00",
    "title": "【 メン限 】1からお絵描き屋さん.ᐟ【向日守ぽた/ Varium】",
@@ -490,7 +480,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 229,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -500,7 +490,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 247,
+   "like_count": 248,
    "view_count": null
   }
  ],
@@ -696,10 +686,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 30,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 2037,
    "members_confirmed": 1110,
    "member_classes": {

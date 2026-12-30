@@ -2,88 +2,88 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 11,
  "streams_missed": 2,
- "unique_chatters": 10226,
- "members_confirmed": 2016,
+ "unique_chatters": 10510,
+ "members_confirmed": 2082,
  "member_classes": {
-  "unknown": 1070,
-  "known": 576,
-  "gift": 370
+  "unknown": 1099,
+  "known": 585,
+  "gift": 398
  },
- "long_term_members": 1259,
+ "long_term_members": 1282,
  "badges": [
   {
    "months": 0,
-   "members": 411
+   "members": 444
   },
   {
    "months": 1,
-   "members": 27
+   "members": 29
   },
   {
    "months": 2,
-   "members": 120
+   "members": 125
   },
   {
    "months": 6,
-   "members": 199
+   "members": 202
   },
   {
    "months": 12,
-   "members": 328
+   "members": 334
   },
   {
    "months": 24,
-   "members": 233
+   "members": 236
   },
   {
    "months": 36,
-   "members": 152
+   "members": 157
   },
   {
    "months": 48,
-   "members": 193
+   "members": 196
   },
   {
    "months": 60,
-   "members": 353
+   "members": 359
   }
  ],
  "events": {
-  "new_members": 11,
+  "new_members": 13,
   "rejoins": 12,
-  "milestones": 228,
-  "gifted_total": 374
+  "milestones": 236,
+  "gifted_total": 408
  },
  "tiers": [
   {
    "tier": "Second",
    "price": 690,
-   "confirmed_members": 537,
-   "estimated_members": 1534.6
+   "confirmed_members": 546,
+   "estimated_members": 1571.7
   },
   {
    "tier": "Minute",
    "price": 1290,
    "confirmed_members": 22,
-   "estimated_members": 62.9
+   "estimated_members": 63.3
   },
   {
    "tier": "Hour",
    "price": 3490,
    "confirmed_members": 17,
-   "estimated_members": 48.6
+   "estimated_members": 48.9
   }
  ],
  "revenue": {
-  "monthly_low": 761435,
-  "monthly_est": 833308,
-  "gift_once": 164220
+  "monthly_low": 778120,
+  "monthly_est": 850806,
+  "gift_once": 179149
  },
- "avg_member_chatters": 563.2,
+ "avg_member_chatters": 555.1,
  "partial": true,
  "finalized": false
 }

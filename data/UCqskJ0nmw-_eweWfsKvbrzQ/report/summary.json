@@ -3,21 +3,21 @@
  "channel_id": "UCqskJ0nmw-_eweWfsKvbrzQ",
  "handle": "@Tirol_Tsukinoki",
  "subscribers": 55400,
- "fetched_at": "2026-12-30 06:35",
- "generated_at": "2026-12-30 06:35",
+ "fetched_at": "2026-12-31 06:31",
+ "generated_at": "2026-12-31 06:31",
  "period": {
-  "from": "2026-11-30 06:35",
-  "to": "2026-12-30 06:35",
+  "from": "2026-12-01 06:31",
+  "to": "2026-12-31 06:31",
   "days": 30
  },
- "streams_analyzed": 19,
- "streams_missed": 1,
- "unique_chatters": 764,
- "members_confirmed": 1528,
+ "streams_analyzed": 18,
+ "streams_missed": 2,
+ "unique_chatters": 754,
+ "members_confirmed": 1527,
  "member_classes": {
-  "known": 113,
-  "unknown": 154,
-  "gift": 1261
+  "known": 112,
+  "unknown": 155,
+  "gift": 1260
  },
  "badges": [
   {
@@ -38,16 +38,16 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 195
+   "members": 194
   }
  ],
  "events": {
   "new_members": 9,
   "rejoins": 7,
-  "milestones": 65,
-  "gift_purchases": 94,
-  "gifted_total": 1285,
-  "gift_redemptions": 1261
+  "milestones": 55,
+  "gift_purchases": 93,
+  "gifted_total": 1284,
+  "gift_redemptions": 1260
  },
  "tiers_configured": true,
  "tiers": [
@@ -55,20 +55,20 @@
    "tier": "〒774-1009 おとぎの森の月野木家",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 113,
+   "confirmed_members": 112,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 154.0,
+   "allocated_unknown": 155.0,
    "estimated_members": 267.0,
-   "monthly_net_confirmed": 35235,
+   "monthly_net_confirmed": 34924,
    "monthly_net_estimated": 83255
   }
  ],
  "revenue": {
   "monthly_low": 83255,
   "monthly_est": 83255,
-  "gift_once": 400686,
-  "total_low": 483942,
-  "total_est": 483942,
+  "gift_once": 400375,
+  "total_low": 483630,
+  "total_est": 483630,
   "paying_members": 267,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "n_vuLLj4LZY",
-   "start": "2026-11-30 23:48",
-   "title": "【ASMR┆バイノーラル雑談】ほんの数日会えなかったぐらいで…。って思ってます？　whisper ┆Binaural　【月野木ちろる/ななしいんく】",
-   "kind": "配信",
-   "chatters": 105,
-   "member_chatters": 63,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "FxmkOvmZHuU",
    "start": "2026-12-01 21:18",
@@ -279,8 +269,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "〒774-1009 おとぎの森の月野木家",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
+  },
+  {
+   "video_id": "q8XEb2JFeMo",
+   "start": "2026-12-30 00:00",
+   "title": "【歌枠】オタクのオタクによるオタクのためのオタカラ忘年会　【月野木ちろる‐Tirol Tsukinoki‐/ななしいんく】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 550,
+   "view_count": 8055
   }
  ],
  "members_only_content": [
@@ -291,7 +293,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "〒774-1009 おとぎの森の月野木家",
-   "like_count": 197,
+   "like_count": 198,
    "view_count": null
   }
  ],
@@ -463,10 +465,10 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
    "streams_analyzed": 18,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 754,
    "members_confirmed": 1527,
    "member_classes": {

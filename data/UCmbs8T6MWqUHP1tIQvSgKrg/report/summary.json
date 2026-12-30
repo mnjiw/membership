@@ -3,76 +3,76 @@
  "channel_id": "UCmbs8T6MWqUHP1tIQvSgKrg",
  "handle": "@OuroKronii",
  "subscribers": 1170000,
- "fetched_at": "2026-12-30 11:45",
- "generated_at": "2026-12-30 11:45",
+ "fetched_at": "2026-12-31 06:30",
+ "generated_at": "2026-12-31 06:30",
  "period": {
-  "from": "2026-11-30 11:45",
-  "to": "2026-12-30 11:45",
+  "from": "2026-12-01 06:30",
+  "to": "2026-12-31 06:30",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 11,
  "streams_missed": 2,
- "unique_chatters": 10226,
- "members_confirmed": 2016,
+ "unique_chatters": 10510,
+ "members_confirmed": 2082,
  "member_classes": {
-  "unknown": 1070,
-  "known": 576,
-  "gift": 370
+  "unknown": 1099,
+  "known": 585,
+  "gift": 398
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 411
+   "members": 444
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 27
+   "members": 29
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 120
+   "members": 125
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 199
+   "members": 202
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 328
+   "members": 334
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 233
+   "members": 236
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 152
+   "members": 157
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 193
+   "members": 196
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 353
+   "members": 359
   }
  ],
  "events": {
-  "new_members": 11,
+  "new_members": 13,
   "rejoins": 12,
-  "milestones": 228,
-  "gift_purchases": 94,
-  "gifted_total": 374,
-  "gift_redemptions": 374
+  "milestones": 236,
+  "gift_purchases": 101,
+  "gifted_total": 408,
+  "gift_redemptions": 402
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,12 +80,12 @@
    "tier": "Second",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 537,
-   "share_of_confirmed_pct": 93.2,
-   "allocated_unknown": 997.6,
-   "estimated_members": 1534.6,
-   "monthly_net_confirmed": 235792,
-   "monthly_net_estimated": 673808
+   "confirmed_members": 546,
+   "share_of_confirmed_pct": 93.3,
+   "allocated_unknown": 1025.7,
+   "estimated_members": 1571.7,
+   "monthly_net_confirmed": 239744,
+   "monthly_net_estimated": 690134
   },
   {
    "tier": "Minute",
@@ -93,30 +93,30 @@
    "net_per_member": 820.9,
    "confirmed_members": 22,
    "share_of_confirmed_pct": 3.8,
-   "allocated_unknown": 40.9,
-   "estimated_members": 62.9,
+   "allocated_unknown": 41.3,
+   "estimated_members": 63.3,
    "monthly_net_confirmed": 18060,
-   "monthly_net_estimated": 51609
+   "monthly_net_estimated": 51988
   },
   {
    "tier": "Hour",
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 17,
-   "share_of_confirmed_pct": 3.0,
-   "allocated_unknown": 31.6,
-   "estimated_members": 48.6,
+   "share_of_confirmed_pct": 2.9,
+   "allocated_unknown": 31.9,
+   "estimated_members": 48.9,
    "monthly_net_confirmed": 37755,
-   "monthly_net_estimated": 107891
+   "monthly_net_estimated": 108684
   }
  ],
  "revenue": {
-  "monthly_low": 761435,
-  "monthly_est": 833308,
-  "gift_once": 164220,
-  "total_low": 925655,
-  "total_est": 997528,
-  "paying_members": 1646,
+  "monthly_low": 778120,
+  "monthly_est": 850806,
+  "gift_once": 179149,
+  "total_low": 957269,
+  "total_est": 1029955,
+  "paying_members": 1684,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -224,6 +224,16 @@
    "member_chatters": 806,
    "new_members": 2,
    "gifted_total": 55
+  },
+  {
+   "video_id": "xQbjBGtJ4nY",
+   "start": "2026-12-30 11:04",
+   "title": "【Deep Dish Dungeon】Deep Dish Fantasy With @ShioriNovella @KoboKanaeru ​",
+   "kind": "配信",
+   "chatters": 1141,
+   "member_chatters": 474,
+   "new_members": 2,
+   "gifted_total": 34
   }
  ],
  "missed_streams": [
@@ -248,7 +258,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 760,
+   "like_count": 762,
    "view_count": null
   }
  ],
@@ -270,7 +280,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 760,
+   "like_count": 762,
    "view_count": null
   }
  ],
@@ -526,88 +536,88 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 10,
+   "streams_analyzed": 11,
    "streams_missed": 2,
-   "unique_chatters": 10226,
-   "members_confirmed": 2016,
+   "unique_chatters": 10510,
+   "members_confirmed": 2082,
    "member_classes": {
-    "unknown": 1070,
-    "known": 576,
-    "gift": 370
+    "unknown": 1099,
+    "known": 585,
+    "gift": 398
    },
-   "long_term_members": 1259,
+   "long_term_members": 1282,
    "badges": [
     {
      "months": 0,
-     "members": 411
+     "members": 444
     },
     {
      "months": 1,
-     "members": 27
+     "members": 29
     },
     {
      "months": 2,
-     "members": 120
+     "members": 125
     },
     {
      "months": 6,
-     "members": 199
+     "members": 202
     },
     {
      "months": 12,
-     "members": 328
+     "members": 334
     },
     {
      "months": 24,
-     "members": 233
+     "members": 236
     },
     {
      "months": 36,
-     "members": 152
+     "members": 157
     },
     {
      "months": 48,
-     "members": 193
+     "members": 196
     },
     {
      "months": 60,
-     "members": 353
+     "members": 359
     }
    ],
    "events": {
-    "new_members": 11,
+    "new_members": 13,
     "rejoins": 12,
-    "milestones": 228,
-    "gifted_total": 374
+    "milestones": 236,
+    "gifted_total": 408
    },
    "tiers": [
     {
      "tier": "Second",
      "price": 690,
-     "confirmed_members": 537,
-     "estimated_members": 1534.6
+     "confirmed_members": 546,
+     "estimated_members": 1571.7
     },
     {
      "tier": "Minute",
      "price": 1290,
      "confirmed_members": 22,
-     "estimated_members": 62.9
+     "estimated_members": 63.3
     },
     {
      "tier": "Hour",
      "price": 3490,
      "confirmed_members": 17,
-     "estimated_members": 48.6
+     "estimated_members": 48.9
     }
    ],
    "revenue": {
-    "monthly_low": 761435,
-    "monthly_est": 833308,
-    "gift_once": 164220
+    "monthly_low": 778120,
+    "monthly_est": 850806,
+    "gift_once": 179149
    },
-   "avg_member_chatters": 563.2,
+   "avg_member_chatters": 555.1,
    "partial": true,
    "finalized": false
   }

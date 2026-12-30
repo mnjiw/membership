@@ -3,42 +3,42 @@
  "channel_id": "UCDOiw6Z_yVE65XtgtcjJj5w",
  "handle": "@unohananonochi",
  "subscribers": 42800,
- "fetched_at": "2026-12-30 06:44",
- "generated_at": "2026-12-30 06:44",
+ "fetched_at": "2026-12-31 06:41",
+ "generated_at": "2026-12-31 06:42",
  "period": {
-  "from": "2026-11-30 06:44",
-  "to": "2026-12-30 06:44",
+  "from": "2026-12-01 06:41",
+  "to": "2026-12-31 06:41",
   "days": 30
  },
  "streams_analyzed": 30,
  "streams_missed": 2,
- "unique_chatters": 2081,
- "members_confirmed": 988,
+ "unique_chatters": 2027,
+ "members_confirmed": 984,
  "member_classes": {
   "unknown": 296,
   "known": 19,
-  "gift": 673
+  "gift": 669
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 662
+   "members": 661
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 35
+   "members": 32
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 85
+   "members": 86
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 55
+   "members": 54
   },
   {
    "months": 12,
@@ -51,8 +51,8 @@
   "rejoins": 4,
   "milestones": 0,
   "gift_purchases": 25,
-  "gifted_total": 741,
-  "gift_redemptions": 675
+  "gifted_total": 737,
+  "gift_redemptions": 671
  },
  "tiers_configured": true,
  "tiers": [
@@ -104,9 +104,9 @@
  "revenue": {
   "monthly_low": 98223,
   "monthly_est": 98223,
-  "gift_once": 231057,
-  "total_low": 329280,
-  "total_est": 329280,
+  "gift_once": 229810,
+  "total_low": 328033,
+  "total_est": 328033,
   "paying_members": 315,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "V7dl3DGo0iY",
-   "start": "2026-11-30 16:59",
-   "title": "#クリアまで【FF8】完全初見でファイナルファンタジー8の世界を冒険です…！【兎ノ花ののち/Varium】",
-   "kind": "配信",
-   "chatters": 505,
-   "member_chatters": 125,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "mTBVFF08vl4",
    "start": "2026-12-02 11:57",
@@ -415,6 +405,16 @@
    "member_chatters": 123,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "oHRjxqE3U0o",
+   "start": "2026-12-30 18:59",
+   "title": "【お料理配信/カメラ有】年越しそばを作りますよ～！！！【兎ノ花ののち/Varium】",
+   "kind": "配信",
+   "chatters": 329,
+   "member_chatters": 137,
+   "new_members": 0,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -439,7 +439,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 220,
+   "like_count": 223,
    "view_count": null
   }
  ],
@@ -461,7 +461,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 220,
+   "like_count": 223,
    "view_count": null
   }
  ],
@@ -681,16 +681,16 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 29,
+   "streams_analyzed": 30,
    "streams_missed": 2,
-   "unique_chatters": 1978,
-   "members_confirmed": 979,
+   "unique_chatters": 2027,
+   "members_confirmed": 984,
    "member_classes": {
-    "unknown": 292,
+    "unknown": 296,
     "known": 19,
-    "gift": 668
+    "gift": 669
    },
    "long_term_members": 151,
    "badges": [
@@ -700,11 +700,11 @@
     },
     {
      "months": 1,
-     "members": 31
+     "members": 32
     },
     {
      "months": 2,
-     "members": 82
+     "members": 86
     },
     {
      "months": 6,
@@ -719,14 +719,14 @@
     "new_members": 7,
     "rejoins": 4,
     "milestones": 0,
-    "gifted_total": 736
+    "gifted_total": 737
    },
    "tiers": [
     {
      "tier": "花束ちゃん",
      "price": 490,
      "confirmed_members": 19,
-     "estimated_members": 311.0
+     "estimated_members": 315.0
     },
     {
      "tier": "花束ちゃま",
@@ -748,9 +748,9 @@
     }
    ],
    "revenue": {
-    "monthly_low": 96975,
-    "monthly_est": 96975,
-    "gift_once": 229498
+    "monthly_low": 98223,
+    "monthly_est": 98223,
+    "gift_once": 229810
    },
    "avg_member_chatters": 135.6,
    "partial": true,

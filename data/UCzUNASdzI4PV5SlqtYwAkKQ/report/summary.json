@@ -3,19 +3,19 @@
  "channel_id": "UCzUNASdzI4PV5SlqtYwAkKQ",
  "handle": "@Met_Komori",
  "subscribers": 850000,
- "fetched_at": "2026-12-30 11:46",
- "generated_at": "2026-12-30 11:46",
+ "fetched_at": "2026-12-31 06:34",
+ "generated_at": "2026-12-31 06:34",
  "period": {
-  "from": "2026-11-30 11:46",
-  "to": "2026-12-30 11:46",
+  "from": "2026-12-01 06:34",
+  "to": "2026-12-31 06:34",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 2,
- "unique_chatters": 5827,
- "members_confirmed": 1411,
+ "streams_analyzed": 21,
+ "streams_missed": 0,
+ "unique_chatters": 5985,
+ "members_confirmed": 1420,
  "member_classes": {
-  "unknown": 873,
+  "unknown": 882,
   "known": 343,
   "gift": 195
  },
@@ -33,32 +33,32 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 130
+   "members": 131
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 67
+   "members": 66
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 212
+   "members": 213
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 191
+   "members": 195
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 211
+   "members": 212
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 122
+   "members": 125
   },
   {
    "months": 60,
@@ -87,19 +87,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 343,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 873.0,
-   "estimated_members": 1216.0,
+   "allocated_unknown": 882.0,
+   "estimated_members": 1225.0,
    "monthly_net_confirmed": 106954,
-   "monthly_net_estimated": 379171
+   "monthly_net_estimated": 381977
   }
  ],
  "revenue": {
-  "monthly_low": 379171,
-  "monthly_est": 379171,
+  "monthly_low": 381977,
+  "monthly_est": 381977,
   "gift_once": 60805,
-  "total_low": 439975,
-  "total_est": 439975,
-  "paying_members": 1216,
+  "total_low": 442782,
+  "total_est": 442782,
+  "paying_members": 1225,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -307,46 +307,20 @@
    "member_chatters": 257,
    "new_members": 2,
    "gifted_total": 7
-  }
- ],
- "missed_streams": [
-  {
-   "video_id": "7YlxwtVai8A",
-   "start": "2026-11-30 21:58",
-   "title": "さむい",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 238,
-   "view_count": null
   },
   {
    "video_id": "rkGT2chEKEc",
-   "start": "2026-12-29 00:00",
+   "start": "2026-12-30 06:26",
    "title": "【 APEX 】おはよ【 ぶいすぽっ！ / 小森めと 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 1471,
-   "view_count": 102864
+   "kind": "配信",
+   "chatters": 464,
+   "member_chatters": 144,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "7YlxwtVai8A",
-   "start": "2026-11-30 21:58",
-   "title": "さむい",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 238,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -587,18 +561,18 @@
    "month": "2026-12",
    "coverage": {
     "from": "2026-12-01",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
    },
-   "streams_analyzed": 20,
-   "streams_missed": 1,
-   "unique_chatters": 5827,
-   "members_confirmed": 1411,
+   "streams_analyzed": 21,
+   "streams_missed": 0,
+   "unique_chatters": 5985,
+   "members_confirmed": 1420,
    "member_classes": {
-    "unknown": 873,
+    "unknown": 882,
     "known": 343,
     "gift": 195
    },
-   "long_term_members": 802,
+   "long_term_members": 811,
    "badges": [
     {
      "months": 0,
@@ -610,27 +584,27 @@
     },
     {
      "months": 2,
-     "members": 130
+     "members": 131
     },
     {
      "months": 6,
-     "members": 67
+     "members": 66
     },
     {
      "months": 12,
-     "members": 212
+     "members": 213
     },
     {
      "months": 24,
-     "members": 191
+     "members": 195
     },
     {
      "months": 36,
-     "members": 211
+     "members": 212
     },
     {
      "months": 48,
-     "members": 122
+     "members": 125
     },
     {
      "months": 60,
@@ -652,15 +626,15 @@
      "tier": "ドロメイト",
      "price": 490,
      "confirmed_members": 343,
-     "estimated_members": 1216.0
+     "estimated_members": 1225.0
     }
    ],
    "revenue": {
-    "monthly_low": 379171,
-    "monthly_est": 379171,
+    "monthly_low": 381977,
+    "monthly_est": 381977,
     "gift_once": 60805
    },
-   "avg_member_chatters": 207.1,
+   "avg_member_chatters": 204.0,
    "partial": true,
    "finalized": false
   }

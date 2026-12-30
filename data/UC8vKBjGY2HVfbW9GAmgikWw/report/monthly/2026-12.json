@@ -2,63 +2,64 @@
  "month": "2026-12",
  "coverage": {
   "from": "2026-12-01",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 5,
- "unique_chatters": 765,
- "members_confirmed": 399,
+ "unique_chatters": 1023,
+ "members_confirmed": 468,
  "member_classes": {
-  "unknown": 374,
-  "known": 25
+  "unknown": 429,
+  "known": 29,
+  "gift": 10
  },
- "long_term_members": 301,
+ "long_term_members": 343,
  "badges": [
   {
    "months": 0,
-   "members": 3
+   "members": 14
   },
   {
    "months": 1,
-   "members": 23
+   "members": 26
   },
   {
    "months": 2,
-   "members": 25
+   "members": 31
   },
   {
    "months": 6,
-   "members": 47
+   "members": 54
   },
   {
    "months": 12,
-   "members": 142
+   "members": 158
   },
   {
    "months": 24,
-   "members": 159
+   "members": 185
   }
  ],
  "events": {
-  "new_members": 1,
+  "new_members": 2,
   "rejoins": 1,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "もかサンド",
    "price": 490,
-   "confirmed_members": 25,
-   "estimated_members": 399.0
+   "confirmed_members": 29,
+   "estimated_members": 458.0
   }
  ],
  "revenue": {
-  "monthly_low": 124415,
-  "monthly_est": 124415,
-  "gift_once": 0
+  "monthly_low": 142813,
+  "monthly_est": 142813,
+  "gift_once": 3118
  },
- "avg_member_chatters": 261,
+ "avg_member_chatters": 249.7,
  "partial": true,
  "finalized": false
 }
