@@ -3,20 +3,20 @@
  "channel_id": "UCgA2jKRkqpY_8eysPUs8sjw",
  "handle": "@petragurin",
  "subscribers": 506000,
- "fetched_at": "2026-12-31 05:42",
- "generated_at": "2026-12-31 05:43",
+ "fetched_at": "2027-01-01 05:39",
+ "generated_at": "2027-01-01 05:39",
  "period": {
-  "from": "2026-12-01 05:42",
-  "to": "2026-12-31 05:42",
+  "from": "2026-12-02 05:39",
+  "to": "2027-01-01 05:39",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 3400,
- "members_confirmed": 317,
+ "unique_chatters": 3420,
+ "members_confirmed": 319,
  "member_classes": {
   "known": 92,
-  "unknown": 128,
+  "unknown": 130,
   "gift": 97
  },
  "badges": [
@@ -53,7 +53,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 31
+   "members": 33
   },
   {
    "months": 48,
@@ -82,19 +82,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 92,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 128.0,
-   "estimated_members": 220.0,
+   "allocated_unknown": 130.0,
+   "estimated_members": 222.0,
    "monthly_net_confirmed": 28687,
-   "monthly_net_estimated": 68600
+   "monthly_net_estimated": 69224
   }
  ],
  "revenue": {
-  "monthly_low": 68600,
-  "monthly_est": 68600,
+  "monthly_low": 69224,
+  "monthly_est": 69224,
   "gift_once": 30870,
-  "total_low": 99470,
-  "total_est": 99470,
-  "paying_members": 220,
+  "total_low": 100094,
+  "total_est": 100094,
+  "paying_members": 222,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -222,6 +222,16 @@
    "member_chatters": 48,
    "new_members": 2,
    "gifted_total": 5
+  },
+  {
+   "video_id": "Qu3sDkV1Elc",
+   "start": "2026-12-31 12:01",
+   "title": "ARKNIGHTS: ENDFIELD┆2.0 IS COMING!!!! ✦ SPECIAL PROGRAM WATCHALONG 🐧✨",
+   "kind": "配信",
+   "chatters": 69,
+   "member_chatters": 32,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -234,7 +244,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 68,
+   "like_count": 69,
    "view_count": null
   }
  ],
@@ -246,7 +256,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 68,
+   "like_count": 69,
    "view_count": null
   }
  ],
@@ -487,16 +497,16 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 1,
-   "unique_chatters": 3400,
-   "members_confirmed": 317,
+   "unique_chatters": 3420,
+   "members_confirmed": 319,
    "member_classes": {
     "known": 92,
-    "unknown": 128,
+    "unknown": 130,
     "gift": 97
    },
-   "long_term_members": 170,
+   "long_term_members": 172,
    "badges": [
     {
      "months": 0,
@@ -524,7 +534,7 @@
     },
     {
      "months": 36,
-     "members": 31
+     "members": 33
     },
     {
      "months": 48,
@@ -546,16 +556,16 @@
      "tier": "Pentomo Family",
      "price": 490,
      "confirmed_members": 92,
-     "estimated_members": 220.0
+     "estimated_members": 222.0
     }
    ],
    "revenue": {
-    "monthly_low": 68600,
-    "monthly_est": 68600,
+    "monthly_low": 69224,
+    "monthly_est": 69224,
     "gift_once": 30870
    },
-   "avg_member_chatters": 69.6,
-   "partial": true,
+   "avg_member_chatters": 66.7,
+   "partial": false,
    "finalized": false
   }
  ],

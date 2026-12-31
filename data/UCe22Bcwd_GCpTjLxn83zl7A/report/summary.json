@@ -3,15 +3,15 @@
  "channel_id": "UCe22Bcwd_GCpTjLxn83zl7A",
  "handle": "@PontoNei",
  "subscribers": 323000,
- "fetched_at": "2026-12-31 05:29",
- "generated_at": "2026-12-31 05:29",
+ "fetched_at": "2027-01-01 05:28",
+ "generated_at": "2027-01-01 05:28",
  "period": {
-  "from": "2026-12-01 05:29",
-  "to": "2026-12-31 05:29",
+  "from": "2026-12-02 05:28",
+  "to": "2027-01-01 05:28",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 4,
+ "streams_missed": 3,
  "unique_chatters": 1484,
  "members_confirmed": 182,
  "member_classes": {
@@ -215,18 +215,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "PM9rkLO0204",
-   "start": "2026-12-01 22:03",
-   "title": "【メン限】もう12月！？(ｎ回目)SP【先斗寧/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 91,
-   "view_count": null
-  },
-  {
    "video_id": "Fb-GMkRk2Kw",
    "start": "2026-12-14 00:00",
    "title": "【メン限】まったりSP【先斗寧/にじさんじ】",
@@ -259,22 +247,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 83,
+   "like_count": 86,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "PM9rkLO0204",
-   "start": "2026-12-01 22:03",
-   "title": "【メン限】もう12月！？(ｎ回目)SP【先斗寧/にじさんじ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 91,
-   "view_count": null
-  },
-  {
    "video_id": "Fb-GMkRk2Kw",
    "start": "2026-12-14 00:00",
    "title": "【メン限】まったりSP【先斗寧/にじさんじ】",
@@ -301,7 +279,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 83,
+   "like_count": 86,
    "view_count": null
   }
  ],
@@ -546,7 +524,7 @@
     "gift_once": 0
    },
    "avg_member_chatters": 71.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 316000,
- "fetched_at": "2026-12-31 05:37",
- "generated_at": "2026-12-31 05:38",
+ "fetched_at": "2027-01-01 05:33",
+ "generated_at": "2027-01-01 05:34",
  "period": {
-  "from": "2026-12-01 05:37",
-  "to": "2026-12-31 05:37",
+  "from": "2026-12-02 05:33",
+  "to": "2027-01-01 05:33",
   "days": 30
  },
- "streams_analyzed": 32,
+ "streams_analyzed": 33,
  "streams_missed": 0,
- "unique_chatters": 2234,
- "members_confirmed": 905,
+ "unique_chatters": 2494,
+ "members_confirmed": 969,
  "member_classes": {
-  "unknown": 824,
-  "known": 74,
+  "unknown": 887,
+  "known": 75,
   "gift": 7
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 61
+   "members": 64
   },
   {
    "months": 1,
@@ -33,21 +33,21 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 105
+   "members": 111
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 226
+   "members": 242
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 475
+   "members": 514
   }
  ],
  "events": {
-  "new_members": 30,
+  "new_members": 31,
   "rejoins": 13,
   "milestones": 0,
   "gift_purchases": 2,
@@ -60,21 +60,21 @@
    "tier": "魔道の入門書",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 74,
+   "confirmed_members": 75,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 824.0,
-   "estimated_members": 898.0,
-   "monthly_net_confirmed": 23075,
-   "monthly_net_estimated": 280013
+   "allocated_unknown": 887.0,
+   "estimated_members": 962.0,
+   "monthly_net_confirmed": 23386,
+   "monthly_net_estimated": 299969
   }
  ],
  "revenue": {
-  "monthly_low": 280013,
-  "monthly_est": 280013,
+  "monthly_low": 299969,
+  "monthly_est": 299969,
   "gift_once": 3118,
-  "total_low": 283131,
-  "total_est": 283131,
-  "paying_members": 898,
+  "total_low": 303087,
+  "total_est": 303087,
+  "paying_members": 962,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -402,6 +402,16 @@
    "member_chatters": 282,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "M75CHrzbew8",
+   "start": "2026-12-31 23:57",
+   "title": "【2026⇒2027 年越し】伸び縮みするこの蕎麦のような時間【にじさんじ/ミラン・ケストレル】",
+   "kind": "配信",
+   "chatters": 826,
+   "member_chatters": 501,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -599,20 +609,20 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 32,
+   "streams_analyzed": 33,
    "streams_missed": 0,
-   "unique_chatters": 2234,
-   "members_confirmed": 905,
+   "unique_chatters": 2494,
+   "members_confirmed": 969,
    "member_classes": {
-    "unknown": 824,
-    "known": 74,
+    "unknown": 887,
+    "known": 75,
     "gift": 7
    },
-   "long_term_members": 475,
+   "long_term_members": 514,
    "badges": [
     {
      "months": 0,
-     "members": 61
+     "members": 64
     },
     {
      "months": 1,
@@ -620,19 +630,19 @@
     },
     {
      "months": 2,
-     "members": 105
+     "members": 111
     },
     {
      "months": 6,
-     "members": 226
+     "members": 242
     },
     {
      "months": 12,
-     "members": 475
+     "members": 514
     }
    ],
    "events": {
-    "new_members": 30,
+    "new_members": 31,
     "rejoins": 13,
     "milestones": 0,
     "gifted_total": 10
@@ -641,17 +651,17 @@
     {
      "tier": "魔道の入門書",
      "price": 490,
-     "confirmed_members": 74,
-     "estimated_members": 898.0
+     "confirmed_members": 75,
+     "estimated_members": 962.0
     }
    ],
    "revenue": {
-    "monthly_low": 280013,
-    "monthly_est": 280013,
+    "monthly_low": 299969,
+    "monthly_est": 299969,
     "gift_once": 3118
    },
-   "avg_member_chatters": 248.9,
-   "partial": true,
+   "avg_member_chatters": 256.6,
+   "partial": false,
    "finalized": false
   }
  ],

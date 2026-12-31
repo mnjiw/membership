@@ -3,53 +3,53 @@
  "channel_id": "UCcx3crxPFi006DUhb_YU-tw",
  "handle": "@KitamiYusei",
  "subscribers": 299000,
- "fetched_at": "2026-12-31 05:38",
- "generated_at": "2026-12-31 05:38",
+ "fetched_at": "2027-01-01 05:34",
+ "generated_at": "2027-01-01 05:35",
  "period": {
-  "from": "2026-12-01 05:38",
-  "to": "2026-12-31 05:38",
+  "from": "2026-12-02 05:34",
+  "to": "2027-01-01 05:34",
   "days": 30
  },
  "streams_analyzed": 17,
- "streams_missed": 0,
- "unique_chatters": 1786,
- "members_confirmed": 1003,
+ "streams_missed": 1,
+ "unique_chatters": 1811,
+ "members_confirmed": 1024,
  "member_classes": {
-  "unknown": 881,
-  "known": 107,
+  "known": 112,
+  "unknown": 897,
   "gift": 15
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 51
+   "members": 53
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 146
+   "members": 148
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 165
+   "members": 171
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 281
+   "members": 289
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 360
+   "members": 363
   }
  ],
  "events": {
-  "new_members": 8,
+  "new_members": 11,
   "rejoins": 6,
-  "milestones": 32,
+  "milestones": 38,
   "gift_purchases": 4,
   "gifted_total": 32,
   "gift_redemptions": 15
@@ -60,21 +60,21 @@
    "tier": "きたみんシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 107,
+   "confirmed_members": 112,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 881.0,
-   "estimated_members": 988.0,
-   "monthly_net_confirmed": 33365,
-   "monthly_net_estimated": 308076
+   "allocated_unknown": 897.0,
+   "estimated_members": 1009.0,
+   "monthly_net_confirmed": 34924,
+   "monthly_net_estimated": 314625
   }
  ],
  "revenue": {
-  "monthly_low": 308076,
-  "monthly_est": 308076,
+  "monthly_low": 314625,
+  "monthly_est": 314625,
   "gift_once": 9978,
-  "total_low": 318055,
-  "total_est": 318055,
-  "paying_members": 988,
+  "total_low": 324603,
+  "total_est": 324603,
+  "paying_members": 1009,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "YcmCp1DZPZY",
-   "start": "2026-12-01 21:01",
-   "title": "[A Too-Casual RPG] I Feel Like Defeating the Demon King [Yusei Kitami/NIJISANJI]",
-   "kind": "配信",
-   "chatters": 402,
-   "member_chatters": 316,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "DAE1qjeChbI",
    "start": "2026-12-03 23:00",
@@ -252,10 +242,44 @@
    "member_chatters": 208,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "DSJa5ysq7c0",
+   "start": "2026-12-31 18:00",
+   "title": "【年末】午年にアリーヴェデルチ【北見遊征/にじさんじ】",
+   "kind": "配信",
+   "chatters": 482,
+   "member_chatters": 391,
+   "new_members": 3,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
- "members_only_content": [],
+ "missed_streams": [
+  {
+   "video_id": "k__MYMoEtmc",
+   "start": "2026-12-31 14:30",
+   "title": "【メン限】今年もメンバーシップありがとう！！【北見遊征/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "きたみんシップ",
+   "like_count": 372,
+   "view_count": null
+  }
+ ],
+ "members_only_content": [
+  {
+   "video_id": "k__MYMoEtmc",
+   "start": "2026-12-31 14:30",
+   "title": "【メン限】今年もメンバーシップありがとう！！【北見遊征/にじさんじ】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "きたみんシップ",
+   "like_count": 372,
+   "view_count": null
+  }
+ ],
  "history": [
   {
    "month": "2026-09",
@@ -449,59 +473,59 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 17,
-   "streams_missed": 0,
-   "unique_chatters": 1786,
-   "members_confirmed": 1003,
+   "streams_analyzed": 18,
+   "streams_missed": 1,
+   "unique_chatters": 1853,
+   "members_confirmed": 1039,
    "member_classes": {
-    "unknown": 881,
-    "known": 107,
+    "unknown": 909,
+    "known": 115,
     "gift": 15
    },
-   "long_term_members": 641,
+   "long_term_members": 664,
    "badges": [
     {
      "months": 0,
-     "members": 51
+     "members": 54
     },
     {
      "months": 1,
-     "members": 146
+     "members": 149
     },
     {
      "months": 6,
-     "members": 165
+     "members": 172
     },
     {
      "months": 12,
-     "members": 281
+     "members": 295
     },
     {
      "months": 24,
-     "members": 360
+     "members": 369
     }
    ],
    "events": {
-    "new_members": 8,
-    "rejoins": 6,
-    "milestones": 32,
+    "new_members": 11,
+    "rejoins": 7,
+    "milestones": 39,
     "gifted_total": 32
    },
    "tiers": [
     {
      "tier": "きたみんシップ",
      "price": 490,
-     "confirmed_members": 107,
-     "estimated_members": 988.0
+     "confirmed_members": 115,
+     "estimated_members": 1024.0
     }
    ],
    "revenue": {
-    "monthly_low": 308076,
-    "monthly_est": 308076,
+    "monthly_low": 319302,
+    "monthly_est": 319302,
     "gift_once": 9978
    },
-   "avg_member_chatters": 314,
-   "partial": true,
+   "avg_member_chatters": 318.3,
+   "partial": false,
    "finalized": false
   }
  ],

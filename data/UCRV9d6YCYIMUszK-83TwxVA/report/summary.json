@@ -3,19 +3,19 @@
  "channel_id": "UCRV9d6YCYIMUszK-83TwxVA",
  "handle": "@TodorokiKyoko",
  "subscribers": 148000,
- "fetched_at": "2026-12-31 05:20",
- "generated_at": "2026-12-31 05:20",
+ "fetched_at": "2027-01-01 05:21",
+ "generated_at": "2027-01-01 05:21",
  "period": {
-  "from": "2026-12-01 05:20",
-  "to": "2026-12-31 05:20",
+  "from": "2026-12-02 05:21",
+  "to": "2027-01-01 05:21",
   "days": 30
  },
- "streams_analyzed": 5,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 185,
- "members_confirmed": 35,
+ "unique_chatters": 226,
+ "members_confirmed": 38,
  "member_classes": {
-  "unknown": 32,
+  "unknown": 35,
   "known": 3
  },
  "badges": [
@@ -32,7 +32,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 33
+   "members": 36
   }
  ],
  "events": {
@@ -51,19 +51,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 3,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 32.0,
-   "estimated_members": 35.0,
+   "allocated_unknown": 35.0,
+   "estimated_members": 38.0,
    "monthly_net_confirmed": 935,
-   "monthly_net_estimated": 10914
+   "monthly_net_estimated": 11849
   }
  ],
  "revenue": {
-  "monthly_low": 10914,
-  "monthly_est": 10914,
+  "monthly_low": 11849,
+  "monthly_est": 11849,
   "gift_once": 0,
-  "total_low": 10914,
-  "total_est": 10914,
-  "paying_members": 35,
+  "total_low": 11849,
+  "total_est": 11849,
+  "paying_members": 38,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -119,6 +119,16 @@
    "kind": "配信",
    "chatters": 46,
    "member_chatters": 16,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "zz0OiVmTexk",
+   "start": "2026-12-31 23:04",
+   "title": "【 🖌️お絵かき雑談】年賀状イラストを！！！終わらせる！！【にじさんじ/轟京子】",
+   "kind": "配信",
+   "chatters": 82,
+   "member_chatters": 21,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -298,15 +308,15 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 5,
+   "streams_analyzed": 6,
    "streams_missed": 0,
-   "unique_chatters": 185,
-   "members_confirmed": 35,
+   "unique_chatters": 226,
+   "members_confirmed": 38,
    "member_classes": {
-    "unknown": 32,
+    "unknown": 35,
     "known": 3
    },
-   "long_term_members": 33,
+   "long_term_members": 36,
    "badges": [
     {
      "months": 2,
@@ -318,7 +328,7 @@
     },
     {
      "months": 12,
-     "members": 33
+     "members": 36
     }
    ],
    "events": {
@@ -332,16 +342,16 @@
      "tier": "ろきぺ",
      "price": 490,
      "confirmed_members": 3,
-     "estimated_members": 35.0
+     "estimated_members": 38.0
     }
    ],
    "revenue": {
-    "monthly_low": 10914,
-    "monthly_est": 10914,
+    "monthly_low": 11849,
+    "monthly_est": 11849,
     "gift_once": 0
    },
-   "avg_member_chatters": 18.8,
-   "partial": true,
+   "avg_member_chatters": 19.2,
+   "partial": false,
    "finalized": false
   }
  ],

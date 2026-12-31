@@ -3,20 +3,20 @@
  "channel_id": "UCzsCWYuvPUky3-DKzphYbEw",
  "handle": "@ShigaRiko",
  "subscribers": 262000,
- "fetched_at": "2026-12-31 05:38",
- "generated_at": "2026-12-31 05:38",
+ "fetched_at": "2027-01-01 05:34",
+ "generated_at": "2027-01-01 05:35",
  "period": {
-  "from": "2026-12-01 05:38",
-  "to": "2026-12-31 05:38",
+  "from": "2026-12-02 05:34",
+  "to": "2027-01-01 05:34",
   "days": 30
  },
- "streams_analyzed": 11,
- "streams_missed": 0,
- "unique_chatters": 1493,
- "members_confirmed": 311,
+ "streams_analyzed": 12,
+ "streams_missed": 1,
+ "unique_chatters": 1515,
+ "members_confirmed": 322,
  "member_classes": {
   "known": 45,
-  "unknown": 266
+  "unknown": 277
  },
  "badges": [
   {
@@ -32,22 +32,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 39
+   "members": 38
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 68
+   "members": 72
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 97
+   "members": 102
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 74
+   "members": 77
   }
  ],
  "events": {
@@ -66,19 +66,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 45,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 266.0,
-   "estimated_members": 311.0,
+   "allocated_unknown": 277.0,
+   "estimated_members": 322.0,
    "monthly_net_confirmed": 14032,
-   "monthly_net_estimated": 96975
+   "monthly_net_estimated": 100405
   }
  ],
  "revenue": {
-  "monthly_low": 96975,
-  "monthly_est": 96975,
+  "monthly_low": 100405,
+  "monthly_est": 100405,
   "gift_once": 0,
-  "total_low": 96975,
-  "total_est": 96975,
-  "paying_members": 311,
+  "total_low": 100405,
+  "total_est": 100405,
+  "paying_members": 322,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -196,9 +196,32 @@
    "member_chatters": 28,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "6WKj6OYmOzc",
+   "start": "2026-12-31 18:54",
+   "title": "今年のお礼を伝える人の配信",
+   "kind": "配信",
+   "chatters": 92,
+   "member_chatters": 73,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "hyqMO7QHLKk",
+   "start": "2026-12-31 00:00",
+   "title": "[Chomariko] Falsetto [RunRun x Riko Shiga / NIJISANJI]",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 3623,
+   "view_count": 19202
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -405,15 +428,15 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 11,
-   "streams_missed": 0,
-   "unique_chatters": 1493,
-   "members_confirmed": 311,
+   "streams_analyzed": 12,
+   "streams_missed": 1,
+   "unique_chatters": 1515,
+   "members_confirmed": 322,
    "member_classes": {
     "known": 45,
-    "unknown": 266
+    "unknown": 277
    },
-   "long_term_members": 171,
+   "long_term_members": 179,
    "badges": [
     {
      "months": 0,
@@ -425,19 +448,19 @@
     },
     {
      "months": 2,
-     "members": 39
+     "members": 38
     },
     {
      "months": 6,
-     "members": 68
+     "members": 72
     },
     {
      "months": 12,
-     "members": 97
+     "members": 102
     },
     {
      "months": 24,
-     "members": 74
+     "members": 77
     }
    ],
    "events": {
@@ -451,16 +474,16 @@
      "tier": "りこりすとさん",
      "price": 490,
      "confirmed_members": 45,
-     "estimated_members": 311.0
+     "estimated_members": 322.0
     }
    ],
    "revenue": {
-    "monthly_low": 96975,
-    "monthly_est": 96975,
+    "monthly_low": 100405,
+    "monthly_est": 100405,
     "gift_once": 0
    },
-   "avg_member_chatters": 84.6,
-   "partial": true,
+   "avg_member_chatters": 83.7,
+   "partial": false,
    "finalized": false
   }
  ],

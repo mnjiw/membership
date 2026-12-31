@@ -4,19 +4,20 @@
   "from": "2026-12-01",
   "to": "2026-12-31"
  },
- "streams_analyzed": 33,
+ "streams_analyzed": 35,
  "streams_missed": 4,
- "unique_chatters": 2357,
- "members_confirmed": 225,
+ "unique_chatters": 2719,
+ "members_confirmed": 256,
  "member_classes": {
-  "unknown": 171,
-  "known": 54
+  "unknown": 190,
+  "known": 61,
+  "gift": 5
  },
- "long_term_members": 175,
+ "long_term_members": 195,
  "badges": [
   {
    "months": 0,
-   "members": 5
+   "members": 12
   },
   {
    "months": 1,
@@ -24,59 +25,59 @@
   },
   {
    "months": 2,
-   "members": 18
-  },
-  {
-   "months": 6,
    "members": 19
   },
   {
+   "months": 6,
+   "members": 22
+  },
+  {
    "months": 12,
-   "members": 40
+   "members": 44
   },
   {
    "months": 24,
-   "members": 135
+   "members": 151
   }
  ],
  "events": {
-  "new_members": 4,
-  "rejoins": 4,
-  "milestones": 9,
-  "gifted_total": 0
+  "new_members": 5,
+  "rejoins": 5,
+  "milestones": 15,
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "ノンアルプラン",
    "price": 140,
-   "confirmed_members": 8,
-   "estimated_members": 33.3
+   "confirmed_members": 10,
+   "estimated_members": 41.1
   },
   {
    "tier": "常連さんプラン",
    "price": 490,
-   "confirmed_members": 24,
-   "estimated_members": 100.0
+   "confirmed_members": 25,
+   "estimated_members": 102.9
   },
   {
    "tier": "お得意さんプラン",
    "price": 990,
-   "confirmed_members": 21,
-   "estimated_members": 87.5
+   "confirmed_members": 25,
+   "estimated_members": 102.9
   },
   {
    "tier": "VIPプラン",
    "price": 3490,
    "confirmed_members": 1,
-   "estimated_members": 4.2
+   "estimated_members": 4.1
   }
  ],
  "revenue": {
-  "monthly_low": 38882,
-  "monthly_est": 98530,
-  "gift_once": 0
+  "monthly_low": 43585,
+  "monthly_est": 109688,
+  "gift_once": 445
  },
- "avg_member_chatters": 62.9,
- "partial": true,
+ "avg_member_chatters": 65.8,
+ "partial": false,
  "finalized": false
 }

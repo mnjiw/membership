@@ -4,87 +4,87 @@
   "from": "2026-12-01",
   "to": "2026-12-31"
  },
- "streams_analyzed": 2,
+ "streams_analyzed": 3,
  "streams_missed": 1,
- "unique_chatters": 604,
- "members_confirmed": 127,
+ "unique_chatters": 789,
+ "members_confirmed": 206,
  "member_classes": {
-  "known": 56,
-  "unknown": 71
+  "known": 105,
+  "unknown": 101
  },
- "long_term_members": 91,
+ "long_term_members": 143,
  "badges": [
   {
    "months": 0,
-   "members": 12
+   "members": 21
   },
   {
    "months": 1,
-   "members": 8
+   "members": 11
   },
   {
    "months": 2,
-   "members": 10
+   "members": 16
   },
   {
    "months": 6,
-   "members": 6
+   "members": 15
   },
   {
    "months": 12,
-   "members": 5
-  },
-  {
-   "months": 24,
    "members": 12
   },
   {
+   "months": 24,
+   "members": 18
+  },
+  {
    "months": 36,
-   "members": 11
+   "members": 21
   },
   {
    "months": 48,
-   "members": 11
+   "members": 15
   },
   {
    "months": 60,
-   "members": 11
+   "members": 20
   },
   {
    "months": 72,
-   "members": 19
+   "members": 26
   },
   {
    "months": 84,
-   "members": 22
+   "members": 31
   }
  ],
  "events": {
-  "new_members": 11,
-  "rejoins": 5,
-  "milestones": 5,
+  "new_members": 24,
+  "rejoins": 16,
+  "milestones": 35,
   "gifted_total": 0
  },
  "tiers": [
   {
    "tier": "鬼の居る間",
    "price": 490,
-   "confirmed_members": 6,
-   "estimated_members": 13.6
+   "confirmed_members": 26,
+   "estimated_members": 51.0
   },
   {
    "tier": "鬼に癒されたい者の集い",
    "price": 2790,
-   "confirmed_members": 50,
-   "estimated_members": 113.4
+   "confirmed_members": 79,
+   "estimated_members": 155.0
   }
  ],
  "revenue": {
-  "monthly_low": 112783,
-  "monthly_est": 205567,
+  "monthly_low": 179862,
+  "monthly_est": 291084,
   "gift_once": 0
  },
- "avg_member_chatters": 83.5,
- "partial": true,
+ "avg_member_chatters": 103.7,
+ "partial": false,
  "finalized": false
 }

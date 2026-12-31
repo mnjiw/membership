@@ -3,16 +3,16 @@
  "channel_id": "UCMzVa7B8UEdrvUGsPmSgyjA",
  "handle": "@DeremKado",
  "subscribers": 48600,
- "fetched_at": "2026-12-31 11:38",
- "generated_at": "2026-12-31 11:38",
+ "fetched_at": "2027-01-01 05:30",
+ "generated_at": "2027-01-01 05:30",
  "period": {
-  "from": "2026-12-01 11:38",
-  "to": "2026-12-31 11:38",
+  "from": "2026-12-02 05:30",
+  "to": "2027-01-01 05:30",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 3,
- "unique_chatters": 144,
+ "streams_analyzed": 15,
+ "streams_missed": 1,
+ "unique_chatters": 146,
  "members_confirmed": 204,
  "member_classes": {
   "known": 5,
@@ -227,58 +227,43 @@
    "member_chatters": 11,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "kcD2pYPaEZU",
+   "start": "2026-12-30 22:23",
+   "title": "【 Valheim 】 ADVENTURAAAAAAAA【 NIJISANJI | Derem Kado 】",
+   "kind": "配信",
+   "chatters": 10,
+   "member_chatters": 3,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "zRtwTXaAlIE",
+   "start": "2026-12-31 00:37",
+   "title": "【 Valheim 】 ADVENTUREEEEEE【 NIJISANJI | Derem Kado 】",
+   "kind": "配信",
+   "chatters": 9,
+   "member_chatters": 1,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
   {
-   "video_id": "Heqaec2q_Uk",
-   "start": "2026-12-01 22:01",
-   "title": "【 Members-only 】Hi【 NIJISANJI | Derem Kado 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 16,
-   "view_count": null
-  },
-  {
-   "video_id": "zRtwTXaAlIE",
-   "start": "2026-12-30 00:00",
-   "title": "【 Valheim 】 ADVENTUREEEEEE【 NIJISANJI | Derem Kado 】",
+   "video_id": "A9CWSrZLCoA",
+   "start": "2026-12-31 00:00",
+   "title": "【 Freetalk 】Waiting for the New Year!!!【 NIJISANJI | Derem Kado 】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 68,
-   "view_count": 537
-  },
-  {
-   "video_id": "kcD2pYPaEZU",
-   "start": "2026-12-30 00:00",
-   "title": "【 Valheim 】 ADVENTURAAAAAAAA【 NIJISANJI | Derem Kado 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 84,
-   "view_count": 540
+   "like_count": 182,
+   "view_count": 367
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "Heqaec2q_Uk",
-   "start": "2026-12-01 22:01",
-   "title": "【 Members-only 】Hi【 NIJISANJI | Derem Kado 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 16,
-   "view_count": null
-  }
- ],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -504,9 +489,9 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 13,
-   "streams_missed": 3,
-   "unique_chatters": 144,
+   "streams_analyzed": 15,
+   "streams_missed": 2,
+   "unique_chatters": 146,
    "members_confirmed": 204,
    "member_classes": {
     "known": 5,
@@ -567,8 +552,8 @@
     "monthly_est": 6236,
     "gift_once": 59245
    },
-   "avg_member_chatters": 20.8,
-   "partial": true,
+   "avg_member_chatters": 18.3,
+   "partial": false,
    "finalized": false
   }
  ],

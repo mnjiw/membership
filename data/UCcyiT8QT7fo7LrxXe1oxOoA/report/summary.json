@@ -3,27 +3,27 @@
  "channel_id": "UCcyiT8QT7fo7LrxXe1oxOoA",
  "handle": "@HitotsubashiAyato",
  "subscribers": 219000,
- "fetched_at": "2026-12-31 05:39",
- "generated_at": "2026-12-31 05:39",
+ "fetched_at": "2027-01-01 05:36",
+ "generated_at": "2027-01-01 05:37",
  "period": {
-  "from": "2026-12-01 05:39",
-  "to": "2026-12-31 05:39",
+  "from": "2026-12-02 05:36",
+  "to": "2027-01-01 05:36",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 10244,
- "members_confirmed": 648,
+ "unique_chatters": 10362,
+ "members_confirmed": 658,
  "member_classes": {
-  "unknown": 615,
-  "known": 17,
+  "unknown": 622,
+  "known": 20,
   "gift": 16
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 83
+   "members": 85
   },
   {
    "months": 1,
@@ -33,16 +33,16 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 26
+   "members": 28
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 525
+   "members": 531
   }
  ],
  "events": {
-  "new_members": 7,
+  "new_members": 10,
   "rejoins": 7,
   "milestones": 0,
   "gift_purchases": 6,
@@ -55,21 +55,21 @@
    "tier": "麺バー",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 17,
+   "confirmed_members": 20,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 615.0,
-   "estimated_members": 632.0,
-   "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 197069
+   "allocated_unknown": 622.0,
+   "estimated_members": 642.0,
+   "monthly_net_confirmed": 6236,
+   "monthly_net_estimated": 200187
   }
  ],
  "revenue": {
-  "monthly_low": 197069,
-  "monthly_est": 197069,
+  "monthly_low": 200187,
+  "monthly_est": 200187,
   "gift_once": 12785,
-  "total_low": 209854,
-  "total_est": 209854,
-  "paying_members": 632,
+  "total_low": 212972,
+  "total_est": 212972,
+  "paying_members": 642,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -196,6 +196,16 @@
    "chatters": 147,
    "member_chatters": 73,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "YY0305JiyAU",
+   "start": "2026-12-31 19:59",
+   "title": "【同時視聴】【製麵雑談】【拉麺実食】年末特番を見ながら年越しG系ラーメンを作る、そんな年越し #麵工房EliBridge【一橋綾人/にじさんじ】",
+   "kind": "配信",
+   "chatters": 595,
+   "member_chatters": 233,
+   "new_members": 3,
    "gifted_total": 0
   }
  ],
@@ -402,20 +412,20 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 1,
-   "unique_chatters": 10244,
-   "members_confirmed": 648,
+   "unique_chatters": 10362,
+   "members_confirmed": 658,
    "member_classes": {
-    "unknown": 615,
-    "known": 17,
+    "unknown": 622,
+    "known": 20,
     "gift": 16
    },
    "long_term_members": 0,
    "badges": [
     {
      "months": 0,
-     "members": 83
+     "members": 85
     },
     {
      "months": 1,
@@ -423,15 +433,15 @@
     },
     {
      "months": 2,
-     "members": 26
+     "members": 28
     },
     {
      "months": 6,
-     "members": 525
+     "members": 531
     }
    ],
    "events": {
-    "new_members": 7,
+    "new_members": 10,
     "rejoins": 7,
     "milestones": 0,
     "gifted_total": 41
@@ -440,17 +450,17 @@
     {
      "tier": "麺バー",
      "price": 490,
-     "confirmed_members": 17,
-     "estimated_members": 632.0
+     "confirmed_members": 20,
+     "estimated_members": 642.0
     }
    ],
    "revenue": {
-    "monthly_low": 197069,
-    "monthly_est": 197069,
+    "monthly_low": 200187,
+    "monthly_est": 200187,
     "gift_once": 12785
    },
-   "avg_member_chatters": 189.6,
-   "partial": true,
+   "avg_member_chatters": 192.9,
+   "partial": false,
    "finalized": false
   }
  ],

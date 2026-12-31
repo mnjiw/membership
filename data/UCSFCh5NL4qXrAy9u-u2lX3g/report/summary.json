@@ -3,66 +3,66 @@
  "channel_id": "UCSFCh5NL4qXrAy9u-u2lX3g",
  "handle": "@Kuzuha",
  "subscribers": 2260000,
- "fetched_at": "2026-12-31 11:36",
- "generated_at": "2026-12-31 11:36",
+ "fetched_at": "2027-01-01 05:20",
+ "generated_at": "2027-01-01 05:22",
  "period": {
-  "from": "2026-12-01 11:36",
-  "to": "2026-12-31 11:36",
+  "from": "2026-12-02 05:20",
+  "to": "2027-01-01 05:20",
   "days": 30
  },
- "streams_analyzed": 29,
+ "streams_analyzed": 30,
  "streams_missed": 3,
- "unique_chatters": 28442,
- "members_confirmed": 6114,
+ "unique_chatters": 31034,
+ "members_confirmed": 6730,
  "member_classes": {
-  "unknown": 5820,
-  "known": 294
+  "unknown": 6410,
+  "known": 320
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 179
+   "members": 208
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 146
+   "members": 149
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 508
+   "members": 557
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 627
+   "members": 672
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 891
+   "members": 975
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 810
+   "members": 878
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 660
+   "members": 734
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 2293
+   "members": 2557
   }
  ],
  "events": {
-  "new_members": 97,
-  "rejoins": 80,
+  "new_members": 119,
+  "rejoins": 85,
   "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
@@ -74,21 +74,21 @@
    "tier": "チャンネル メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 294,
+   "confirmed_members": 320,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 5820.0,
-   "estimated_members": 6114.0,
-   "monthly_net_confirmed": 91675,
-   "monthly_net_estimated": 1906456
+   "allocated_unknown": 6410.0,
+   "estimated_members": 6730.0,
+   "monthly_net_confirmed": 99782,
+   "monthly_net_estimated": 2098536
   }
  ],
  "revenue": {
-  "monthly_low": 1906456,
-  "monthly_est": 1906456,
+  "monthly_low": 2098536,
+  "monthly_est": 2098536,
   "gift_once": 0,
-  "total_low": 1906456,
-  "total_est": 1906456,
-  "paying_members": 6114,
+  "total_low": 2098536,
+  "total_est": 2098536,
+  "paying_members": 6730,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -386,21 +386,19 @@
    "member_chatters": 2068,
    "new_members": 4,
    "gifted_total": 0
+  },
+  {
+   "video_id": "4GLugIeJInY",
+   "start": "2026-12-31 23:59",
+   "title": "【雑】こしとし",
+   "kind": "配信",
+   "chatters": 7471,
+   "member_chatters": 3186,
+   "new_members": 22,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "DcrmQXUN-I8",
-   "start": "2026-12-28 00:00",
-   "title": "【VCR STORY】Day11｜ひょんなことから始まった赤ギャングvsピンクギャング、その結末やいかに【葛葉/にじさんじ/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 748,
-   "view_count": 51541
-  },
   {
    "video_id": "kUHjh11hQag",
    "start": "2026-12-29 00:00",
@@ -410,8 +408,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 815,
-   "view_count": 70267
+   "like_count": 868,
+   "view_count": 77555
   },
   {
    "video_id": "2NDilw-K7XA",
@@ -422,8 +420,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 727,
-   "view_count": 42238
+   "like_count": 916,
+   "view_count": 58229
+  },
+  {
+   "video_id": "jiWSW80T4uU",
+   "start": "2026-12-31 00:00",
+   "title": "【VCR STORY】Day14｜神をも喰らう13人の閉会式 【葛葉/にじさんじ/切り抜き】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1130,
+   "view_count": 57549
   }
  ],
  "members_only_content": [],
@@ -653,52 +663,52 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 29,
+   "streams_analyzed": 30,
    "streams_missed": 3,
-   "unique_chatters": 28442,
-   "members_confirmed": 6114,
+   "unique_chatters": 31034,
+   "members_confirmed": 6730,
    "member_classes": {
-    "unknown": 5820,
-    "known": 294
+    "unknown": 6410,
+    "known": 320
    },
-   "long_term_members": 4654,
+   "long_term_members": 5144,
    "badges": [
     {
      "months": 0,
-     "members": 179
+     "members": 208
     },
     {
      "months": 1,
-     "members": 146
+     "members": 149
     },
     {
      "months": 2,
-     "members": 508
+     "members": 557
     },
     {
      "months": 6,
-     "members": 627
+     "members": 672
     },
     {
      "months": 12,
-     "members": 891
+     "members": 975
     },
     {
      "months": 24,
-     "members": 810
+     "members": 878
     },
     {
      "months": 36,
-     "members": 660
+     "members": 734
     },
     {
      "months": 48,
-     "members": 2293
+     "members": 2557
     }
    ],
    "events": {
-    "new_members": 97,
-    "rejoins": 80,
+    "new_members": 119,
+    "rejoins": 85,
     "milestones": 0,
     "gifted_total": 0
    },
@@ -706,17 +716,17 @@
     {
      "tier": "チャンネル メンバーシップ",
      "price": 490,
-     "confirmed_members": 294,
-     "estimated_members": 6114.0
+     "confirmed_members": 320,
+     "estimated_members": 6730.0
     }
    ],
    "revenue": {
-    "monthly_low": 1906456,
-    "monthly_est": 1906456,
+    "monthly_low": 2098536,
+    "monthly_est": 2098536,
     "gift_once": 0
    },
-   "avg_member_chatters": 1612.4,
-   "partial": true,
+   "avg_member_chatters": 1664.9,
+   "partial": false,
    "finalized": false
   }
  ],

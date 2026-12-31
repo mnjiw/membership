@@ -4,65 +4,66 @@
   "from": "2026-12-01",
   "to": "2026-12-31"
  },
- "streams_analyzed": 28,
+ "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 3963,
- "members_confirmed": 2434,
+ "unique_chatters": 4334,
+ "members_confirmed": 2676,
  "member_classes": {
-  "known": 356,
-  "unknown": 2078
+  "known": 437,
+  "unknown": 2234,
+  "gift": 5
  },
- "long_term_members": 1802,
+ "long_term_members": 1977,
  "badges": [
   {
    "months": 0,
-   "members": 64
+   "members": 73
   },
   {
    "months": 1,
-   "members": 65
+   "members": 67
   },
   {
    "months": 2,
-   "members": 226
+   "members": 251
   },
   {
    "months": 6,
-   "members": 277
+   "members": 308
   },
   {
    "months": 12,
-   "members": 684
+   "members": 749
   },
   {
    "months": 24,
-   "members": 793
+   "members": 872
   },
   {
    "months": 36,
-   "members": 325
+   "members": 356
   }
  ],
  "events": {
-  "new_members": 26,
-  "rejoins": 58,
-  "milestones": 62,
-  "gifted_total": 0
+  "new_members": 28,
+  "rejoins": 59,
+  "milestones": 175,
+  "gifted_total": 5
  },
  "tiers": [
   {
    "tier": "叢雲観察所",
    "price": 490,
-   "confirmed_members": 356,
-   "estimated_members": 2434.0
+   "confirmed_members": 437,
+   "estimated_members": 2671.0
   }
  ],
  "revenue": {
-  "monthly_low": 758965,
-  "monthly_est": 758965,
-  "gift_once": 0
+  "monthly_low": 832866,
+  "monthly_est": 832866,
+  "gift_once": 1559
  },
- "avg_member_chatters": 659.9,
- "partial": true,
+ "avg_member_chatters": 678.5,
+ "partial": false,
  "finalized": false
 }

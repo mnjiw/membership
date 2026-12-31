@@ -3,27 +3,27 @@
  "channel_id": "UCwaS8_S7kMiKA3izlTWHbQg",
  "handle": "@MariaMarionette",
  "subscribers": 482000,
- "fetched_at": "2026-12-31 05:43",
- "generated_at": "2026-12-31 05:43",
+ "fetched_at": "2027-01-01 05:39",
+ "generated_at": "2027-01-01 05:39",
  "period": {
-  "from": "2026-12-01 05:43",
-  "to": "2026-12-31 05:43",
+  "from": "2026-12-02 05:39",
+  "to": "2027-01-01 05:39",
   "days": 30
  },
  "streams_analyzed": 29,
  "streams_missed": 2,
- "unique_chatters": 3080,
- "members_confirmed": 516,
+ "unique_chatters": 3042,
+ "members_confirmed": 515,
  "member_classes": {
   "known": 89,
   "unknown": 112,
-  "gift": 315
+  "gift": 314
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 319
+   "members": 317
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 17
   },
   {
    "months": 6,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 101
+   "members": 103
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 9,
   "rejoins": 6,
-  "milestones": 62,
-  "gift_purchases": 47,
-  "gifted_total": 325,
-  "gift_redemptions": 316
+  "milestones": 61,
+  "gift_purchases": 46,
+  "gifted_total": 324,
+  "gift_redemptions": 315
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 62675,
   "monthly_est": 62675,
-  "gift_once": 101341,
-  "total_low": 164016,
-  "total_est": 164016,
+  "gift_once": 101029,
+  "total_low": 163705,
+  "total_est": 163705,
   "paying_members": 201,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ha9GSdDUteU",
-   "start": "2026-12-01 16:02",
-   "title": "MY FIRST ZELDA GAME! Finale? The Legend of Zelda: Ocarina of Time【Maria Marionette | NIJISANJI EN】",
-   "kind": "配信",
-   "chatters": 160,
-   "member_chatters": 36,
-   "new_members": 1,
-   "gifted_total": 1
-  },
   {
    "video_id": "oHXN8Kl5nfw",
    "start": "2026-12-03 16:00",
@@ -377,6 +367,16 @@
    "member_chatters": 30,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "8Gj00lyGJ0E",
+   "start": "2026-12-31 16:01",
+   "title": "My Last Strim for 2026!【Maria Marionette | NIJISANJI EN】",
+   "kind": "配信",
+   "chatters": 91,
+   "member_chatters": 39,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -632,16 +632,16 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 29,
+   "streams_analyzed": 30,
    "streams_missed": 2,
-   "unique_chatters": 3080,
-   "members_confirmed": 516,
+   "unique_chatters": 3095,
+   "members_confirmed": 518,
    "member_classes": {
     "known": 89,
-    "unknown": 112,
+    "unknown": 114,
     "gift": 315
    },
-   "long_term_members": 145,
+   "long_term_members": 147,
    "badges": [
     {
      "months": 0,
@@ -665,13 +665,13 @@
     },
     {
      "months": 24,
-     "members": 101
+     "members": 103
     }
    ],
    "events": {
     "new_members": 10,
     "rejoins": 6,
-    "milestones": 62,
+    "milestones": 63,
     "gifted_total": 325
    },
    "tiers": [
@@ -679,16 +679,16 @@
      "tier": "The Dollhouse",
      "price": 490,
      "confirmed_members": 89,
-     "estimated_members": 201.0
+     "estimated_members": 203.0
     }
    ],
    "revenue": {
-    "monthly_low": 62675,
-    "monthly_est": 62675,
+    "monthly_low": 63299,
+    "monthly_est": 63299,
     "gift_once": 101341
    },
-   "avg_member_chatters": 48.0,
-   "partial": true,
+   "avg_member_chatters": 47.7,
+   "partial": false,
    "finalized": false
   }
  ],

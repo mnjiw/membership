@@ -3,61 +3,61 @@
  "channel_id": "UCy8P3o5XlMpJGQY4WugzdNA",
  "handle": "@SaikiIttetsu",
  "subscribers": 418000,
- "fetched_at": "2026-12-31 05:34",
- "generated_at": "2026-12-31 05:35",
+ "fetched_at": "2027-01-01 05:31",
+ "generated_at": "2027-01-01 05:33",
  "period": {
-  "from": "2026-12-01 05:34",
-  "to": "2026-12-31 05:34",
+  "from": "2026-12-02 05:31",
+  "to": "2027-01-01 05:31",
   "days": 30
  },
  "streams_analyzed": 23,
  "streams_missed": 1,
- "unique_chatters": 7107,
- "members_confirmed": 2856,
+ "unique_chatters": 5335,
+ "members_confirmed": 2264,
  "member_classes": {
-  "unknown": 2692,
-  "known": 129,
-  "gift": 35
+  "unknown": 2139,
+  "known": 100,
+  "gift": 25
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 182
+   "members": 139
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 93
+   "members": 62
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 291
+   "members": 245
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 402
+   "members": 329
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 983
+   "members": 794
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 905
+   "members": 695
   }
  ],
  "events": {
-  "new_members": 47,
-  "rejoins": 12,
+  "new_members": 22,
+  "rejoins": 8,
   "milestones": 0,
-  "gift_purchases": 17,
-  "gifted_total": 41,
-  "gift_redemptions": 35
+  "gift_purchases": 10,
+  "gifted_total": 26,
+  "gift_redemptions": 25
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "仲磨強化プログラム🤝",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 129,
+   "confirmed_members": 100,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2692.0,
-   "estimated_members": 2821.0,
-   "monthly_net_confirmed": 40225,
-   "monthly_net_estimated": 879639
+   "allocated_unknown": 2139.0,
+   "estimated_members": 2239.0,
+   "monthly_net_confirmed": 31182,
+   "monthly_net_estimated": 698161
   }
  ],
  "revenue": {
-  "monthly_low": 879639,
-  "monthly_est": 879639,
-  "gift_once": 12785,
-  "total_low": 892424,
-  "total_est": 892424,
-  "paying_members": 2821,
+  "monthly_low": 698161,
+  "monthly_est": 698161,
+  "gift_once": 8107,
+  "total_low": 706268,
+  "total_est": 706268,
+  "paying_members": 2239,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "lLggTjnRo8c",
-   "start": "2026-12-01 19:59",
-   "title": "[Birthday Stream] Ittetsu Saiki has been born! [NIJISANJI / Ittetsu Saiki]",
-   "kind": "配信",
-   "chatters": 4028,
-   "member_chatters": 2097,
-   "new_members": 26,
-   "gifted_total": 20
-  },
   {
    "video_id": "ARHZRyXeLf8",
    "start": "2026-12-03 14:29",
@@ -317,6 +307,16 @@
    "member_chatters": 448,
    "new_members": 2,
    "gifted_total": 1
+  },
+  {
+   "video_id": "TsazfdHHrCo",
+   "start": "2026-12-31 17:29",
+   "title": "[Retrospective] See You Around / Looking Forward to More [NIJISANJI / Saiki Ittetsu]",
+   "kind": "配信",
+   "chatters": 1289,
+   "member_chatters": 955,
+   "new_members": 1,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -329,7 +329,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "仲磨強化プログラム🤝",
-   "like_count": 484,
+   "like_count": 485,
    "view_count": null
   }
  ],
@@ -341,7 +341,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "仲磨強化プログラム🤝",
-   "like_count": 484,
+   "like_count": 485,
    "view_count": null
   }
  ],
@@ -550,63 +550,63 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 23,
+   "streams_analyzed": 24,
    "streams_missed": 1,
-   "unique_chatters": 7107,
-   "members_confirmed": 2856,
+   "unique_chatters": 7234,
+   "members_confirmed": 2908,
    "member_classes": {
-    "unknown": 2692,
-    "known": 129,
-    "gift": 35
+    "unknown": 2736,
+    "known": 132,
+    "gift": 40
    },
-   "long_term_members": 1888,
+   "long_term_members": 1917,
    "badges": [
     {
      "months": 0,
-     "members": 182
+     "members": 186
     },
     {
      "months": 1,
-     "members": 93
+     "members": 94
     },
     {
      "months": 2,
-     "members": 291
+     "members": 299
     },
     {
      "months": 6,
-     "members": 402
+     "members": 412
     },
     {
      "months": 12,
-     "members": 983
+     "members": 993
     },
     {
      "months": 24,
-     "members": 905
+     "members": 924
     }
    ],
    "events": {
-    "new_members": 47,
+    "new_members": 48,
     "rejoins": 12,
     "milestones": 0,
-    "gifted_total": 41
+    "gifted_total": 46
    },
    "tiers": [
     {
      "tier": "仲磨強化プログラム🤝",
      "price": 490,
-     "confirmed_members": 129,
-     "estimated_members": 2821.0
+     "confirmed_members": 132,
+     "estimated_members": 2868.0
     }
    ],
    "revenue": {
-    "monthly_low": 879639,
-    "monthly_est": 879639,
-    "gift_once": 12785
+    "monthly_low": 894295,
+    "monthly_est": 894295,
+    "gift_once": 14344
    },
-   "avg_member_chatters": 637.5,
-   "partial": true,
+   "avg_member_chatters": 650.8,
+   "partial": false,
    "finalized": false
   }
  ],

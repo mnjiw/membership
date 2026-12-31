@@ -3,15 +3,15 @@
  "channel_id": "UCG0rzBZV_QMP4MtWg6IjhEA",
  "handle": "@ShuYamino",
  "subscribers": 985000,
- "fetched_at": "2026-12-31 05:42",
- "generated_at": "2026-12-31 05:43",
+ "fetched_at": "2027-01-01 05:39",
+ "generated_at": "2027-01-01 05:39",
  "period": {
-  "from": "2026-12-01 05:42",
-  "to": "2026-12-31 05:42",
+  "from": "2026-12-02 05:39",
+  "to": "2027-01-01 05:39",
   "days": 30
  },
  "streams_analyzed": 13,
- "streams_missed": 1,
+ "streams_missed": 0,
  "unique_chatters": 3058,
  "members_confirmed": 1344,
  "member_classes": {
@@ -229,32 +229,8 @@
    "gifted_total": 6
   }
  ],
- "missed_streams": [
-  {
-   "video_id": "3CVNZNFo6Pw",
-   "start": "2026-12-01 19:12",
-   "title": "Mouse Switches Testing!! (membies!)",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 371,
-   "view_count": null
-  }
- ],
- "members_only_content": [
-  {
-   "video_id": "3CVNZNFo6Pw",
-   "start": "2026-12-01 19:12",
-   "title": "Mouse Switches Testing!! (membies!)",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 371,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -548,7 +524,7 @@
     "gift_once": 166199
    },
    "avg_member_chatters": 242.3,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,19 +3,19 @@
  "channel_id": "UCWz0CSYCxf4MhRKPDm220AQ",
  "handle": "@KandaShoichi",
  "subscribers": 269000,
- "fetched_at": "2026-12-31 05:21",
- "generated_at": "2026-12-31 05:22",
+ "fetched_at": "2027-01-01 05:22",
+ "generated_at": "2027-01-01 05:22",
  "period": {
-  "from": "2026-12-01 05:21",
-  "to": "2026-12-31 05:21",
+  "from": "2026-12-02 05:22",
+  "to": "2027-01-01 05:22",
   "days": 30
  },
- "streams_analyzed": 26,
+ "streams_analyzed": 25,
  "streams_missed": 0,
- "unique_chatters": 1552,
- "members_confirmed": 103,
+ "unique_chatters": 1544,
+ "members_confirmed": 102,
  "member_classes": {
-  "unknown": 86,
+  "unknown": 85,
   "known": 7,
   "gift": 10
  },
@@ -38,11 +38,11 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 82
+   "members": 81
   }
  ],
  "events": {
-  "new_members": 2,
+  "new_members": 1,
   "rejoins": 0,
   "milestones": 0,
   "gift_purchases": 1,
@@ -57,19 +57,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 86.0,
-   "estimated_members": 93.0,
+   "allocated_unknown": 85.0,
+   "estimated_members": 92.0,
    "monthly_net_confirmed": 2183,
-   "monthly_net_estimated": 28999
+   "monthly_net_estimated": 28687
   }
  ],
  "revenue": {
-  "monthly_low": 28999,
-  "monthly_est": 28999,
+  "monthly_low": 28687,
+  "monthly_est": 28687,
   "gift_once": 3118,
-  "total_low": 32117,
-  "total_est": 32117,
-  "paying_members": 93,
+  "total_low": 31805,
+  "total_est": 31805,
+  "paying_members": 92,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -78,16 +78,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "XOpnqfjBdvw",
-   "start": "2026-12-01 22:03",
-   "title": "【 FF14 】 モグコレで憧れのオシャレアイテムを手に入れよう！ 【 ファイナルファンタジー14 / にじさんじ / 神田笑一 】",
-   "kind": "配信",
-   "chatters": 50,
-   "member_chatters": 18,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "hFW-NozLq3o",
    "start": "2026-12-02 21:01",
@@ -564,7 +554,7 @@
     "gift_once": 3118
    },
    "avg_member_chatters": 17.7,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

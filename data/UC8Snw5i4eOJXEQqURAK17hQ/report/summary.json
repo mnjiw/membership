@@ -3,16 +3,16 @@
  "channel_id": "UC8Snw5i4eOJXEQqURAK17hQ",
  "handle": "@RaiGalilei",
  "subscribers": 57900,
- "fetched_at": "2026-12-31 11:38",
- "generated_at": "2026-12-31 11:38",
+ "fetched_at": "2027-01-01 05:29",
+ "generated_at": "2027-01-01 05:30",
  "period": {
-  "from": "2026-12-01 11:38",
-  "to": "2026-12-31 11:38",
+  "from": "2026-12-02 05:29",
+  "to": "2027-01-01 05:29",
   "days": 30
  },
- "streams_analyzed": 10,
- "streams_missed": 2,
- "unique_chatters": 136,
+ "streams_analyzed": 12,
+ "streams_missed": 3,
+ "unique_chatters": 140,
  "members_confirmed": 118,
  "member_classes": {
   "known": 6,
@@ -182,32 +182,64 @@
    "member_chatters": 13,
    "new_members": 0,
    "gifted_total": 11
+  },
+  {
+   "video_id": "SdkWhpeqLAo",
+   "start": "2026-12-30 22:25",
+   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7【NIJISANJI】",
+   "kind": "配信",
+   "chatters": 12,
+   "member_chatters": 2,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "LTWRrwsqLX0",
+   "start": "2026-12-31 00:39",
+   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7 (2)【NIJISANJI】",
+   "kind": "配信",
+   "chatters": 9,
+   "member_chatters": 2,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
   {
-   "video_id": "LTWRrwsqLX0",
-   "start": "2026-12-30 00:00",
-   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7 (2)【NIJISANJI】",
+   "video_id": "I3LVLu9i5J0",
+   "start": "2026-12-31 00:00",
+   "title": "【World of Horrors】 Rai Galilei's: \"Until i pull out my weapon\"【NIJISANJI】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 48,
-   "view_count": 511
+   "like_count": 74,
+   "view_count": 660
   },
   {
-   "video_id": "SdkWhpeqLAo",
-   "start": "2026-12-30 00:00",
-   "title": "【Valheim】 Collabo Stream: \"Countless eons ago..\" #7【NIJISANJI】",
+   "video_id": "DTAZjaxRhnI",
+   "start": "2026-12-31 00:00",
+   "title": "【gogh: FWYA】 Rai Galilei's: \"I draw thumbnel, n maybe somthin else\"【NIJISANJI】",
    "kind": "video",
    "status": "error",
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 66,
-   "view_count": 562
+   "like_count": 91,
+   "view_count": 1120
+  },
+  {
+   "video_id": "FaQ7ZjWNc3I",
+   "start": "2026-12-31 00:00",
+   "title": "【Voidling Bound】 Rai Galilei's: \"It mi, im the creatura\" #1【NIJISANJI】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 93,
+   "view_count": 831
   }
  ],
  "members_only_content": [],
@@ -412,9 +444,9 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 10,
-   "streams_missed": 2,
-   "unique_chatters": 136,
+   "streams_analyzed": 12,
+   "streams_missed": 3,
+   "unique_chatters": 140,
    "members_confirmed": 118,
    "member_classes": {
     "known": 6,
@@ -463,8 +495,8 @@
     "monthly_est": 3430,
     "gift_once": 37418
    },
-   "avg_member_chatters": 14.6,
-   "partial": true,
+   "avg_member_chatters": 12.5,
+   "partial": false,
    "finalized": false
   }
  ],

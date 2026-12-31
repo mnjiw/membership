@@ -3,19 +3,19 @@
  "channel_id": "UCw-kTlPnZYSHhlGMFJ17Znw",
  "handle": "@KiraraTamako",
  "subscribers": 227000,
- "fetched_at": "2026-12-31 05:39",
- "generated_at": "2026-12-31 05:39",
+ "fetched_at": "2027-01-01 05:36",
+ "generated_at": "2027-01-01 05:36",
  "period": {
-  "from": "2026-12-01 05:39",
-  "to": "2026-12-31 05:39",
+  "from": "2026-12-02 05:36",
+  "to": "2027-01-01 05:36",
   "days": 30
  },
  "streams_analyzed": 16,
  "streams_missed": 1,
- "unique_chatters": 2220,
- "members_confirmed": 269,
+ "unique_chatters": 2249,
+ "members_confirmed": 268,
  "member_classes": {
-  "unknown": 207,
+  "unknown": 206,
   "known": 27,
   "gift": 35
  },
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 70
+   "members": 69
   },
   {
    "months": 24,
@@ -53,7 +53,7 @@
  ],
  "events": {
   "new_members": 6,
-  "rejoins": 4,
+  "rejoins": 3,
   "milestones": 6,
   "gift_purchases": 6,
   "gifted_total": 35,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 27,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 207.0,
-   "estimated_members": 234.0,
+   "allocated_unknown": 206.0,
+   "estimated_members": 233.0,
    "monthly_net_confirmed": 8419,
-   "monthly_net_estimated": 72965
+   "monthly_net_estimated": 72654
   }
  ],
  "revenue": {
-  "monthly_low": 72965,
-  "monthly_est": 72965,
+  "monthly_low": 72654,
+  "monthly_est": 72654,
   "gift_once": 10914,
-  "total_low": 83879,
-  "total_est": 83879,
-  "paying_members": 234,
+  "total_low": 83567,
+  "total_est": 83567,
+  "paying_members": 233,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "5fE9EFR9E_Q",
-   "start": "2026-12-01 21:01",
-   "title": "𓊆 スプラトゥーン3 𓊇 新シーズンがきたんだって！！ 𓊆 雲母たまこ ┊ にじさんじ 𓊇",
-   "kind": "配信",
-   "chatters": 124,
-   "member_chatters": 60,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "6-PRjyADnOw",
    "start": "2026-12-02 20:01",
@@ -245,6 +235,16 @@
    "kind": "配信",
    "chatters": 333,
    "member_chatters": 66,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "UN9jXWJsaKQ",
+   "start": "2026-12-31 12:00",
+   "title": "𓊆 ゼルダの伝説 時のオカリナ リメイク 𓊇 # 5 完全初見✨ガノンドロフ倒しに行くぞ！！ 𓊆 雲母たまこ ┊ にじさんじ 𓊇",
+   "kind": "配信",
+   "chatters": 276,
+   "member_chatters": 64,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -479,9 +479,9 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 16,
+   "streams_analyzed": 17,
    "streams_missed": 1,
-   "unique_chatters": 2220,
+   "unique_chatters": 2271,
    "members_confirmed": 269,
    "member_classes": {
     "unknown": 207,
@@ -534,8 +534,8 @@
     "monthly_est": 72965,
     "gift_once": 10914
    },
-   "avg_member_chatters": 81.7,
-   "partial": true,
+   "avg_member_chatters": 80.6,
+   "partial": false,
    "finalized": false
   }
  ],

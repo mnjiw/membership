@@ -3,15 +3,15 @@
  "channel_id": "UCClwIqTUn5LDpFucHyaAhHg",
  "handle": "@LeeRoha",
  "subscribers": 123000,
- "fetched_at": "2026-12-31 05:33",
- "generated_at": "2026-12-31 05:33",
+ "fetched_at": "2027-01-01 05:30",
+ "generated_at": "2027-01-01 05:30",
  "period": {
-  "from": "2026-12-01 05:33",
-  "to": "2026-12-31 05:33",
+  "from": "2026-12-02 05:30",
+  "to": "2027-01-01 05:30",
   "days": 30
  },
  "streams_analyzed": 15,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 436,
  "members_confirmed": 72,
  "member_classes": {
@@ -262,6 +262,18 @@
    "members_level": "宇宙アイドル応援パック",
    "like_count": 20,
    "view_count": null
+  },
+  {
+   "video_id": "R3LXdRKF3g0",
+   "start": "2026-12-31 00:00",
+   "title": "⧛ BYEBYE 2026  ⧚ 今年のロハはどうだった？〖 にじさんじ / イロハ 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 304,
+   "view_count": 4891
   }
  ],
  "members_only_content": [
@@ -500,7 +512,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 15,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 436,
    "members_confirmed": 72,
    "member_classes": {
@@ -561,7 +573,7 @@
     "gift_once": 4677
    },
    "avg_member_chatters": 15.6,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

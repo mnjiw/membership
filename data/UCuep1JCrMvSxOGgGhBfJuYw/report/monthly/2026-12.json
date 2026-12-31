@@ -4,69 +4,70 @@
   "from": "2026-12-01",
   "to": "2026-12-31"
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 14,
  "streams_missed": 2,
- "unique_chatters": 7787,
- "members_confirmed": 1115,
+ "unique_chatters": 8997,
+ "members_confirmed": 1220,
  "member_classes": {
-  "unknown": 1079,
-  "known": 36
+  "unknown": 1170,
+  "known": 40,
+  "gift": 10
  },
- "long_term_members": 863,
+ "long_term_members": 934,
  "badges": [
   {
    "months": 0,
-   "members": 22
+   "members": 37
   },
   {
    "months": 1,
-   "members": 15
+   "members": 10
   },
   {
    "months": 2,
-   "members": 98
+   "members": 109
   },
   {
    "months": 6,
-   "members": 117
+   "members": 130
   },
   {
    "months": 12,
-   "members": 148
+   "members": 158
   },
   {
    "months": 24,
-   "members": 171
+   "members": 182
   },
   {
    "months": 36,
-   "members": 134
+   "members": 147
   },
   {
    "months": 48,
-   "members": 410
+   "members": 447
   }
  ],
  "events": {
-  "new_members": 8,
-  "rejoins": 7,
+  "new_members": 10,
+  "rejoins": 8,
   "milestones": 0,
-  "gifted_total": 0
+  "gifted_total": 10
  },
  "tiers": [
   {
    "tier": "フレン親衛隊",
    "price": 490,
-   "confirmed_members": 36,
-   "estimated_members": 1115.0
+   "confirmed_members": 40,
+   "estimated_members": 1210.0
   }
  ],
  "revenue": {
-  "monthly_low": 347677,
-  "monthly_est": 347677,
-  "gift_once": 0
+  "monthly_low": 377300,
+  "monthly_est": 377300,
+  "gift_once": 3118
  },
- "avg_member_chatters": 409.3,
- "partial": true,
+ "avg_member_chatters": 428.1,
+ "partial": false,
  "finalized": false
 }
