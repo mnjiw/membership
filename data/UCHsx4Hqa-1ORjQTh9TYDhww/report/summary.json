@@ -3,15 +3,15 @@
  "channel_id": "UCHsx4Hqa-1ORjQTh9TYDhww",
  "handle": "@TakanashiKiara",
  "subscribers": 1660000,
- "fetched_at": "2026-12-31 06:29",
- "generated_at": "2026-12-31 06:29",
+ "fetched_at": "2027-01-01 06:40",
+ "generated_at": "2027-01-01 06:40",
  "period": {
-  "from": "2026-12-01 06:29",
-  "to": "2026-12-31 06:29",
+  "from": "2026-12-02 06:40",
+  "to": "2027-01-01 06:40",
   "days": 30
  },
  "streams_analyzed": 17,
- "streams_missed": 4,
+ "streams_missed": 3,
  "unique_chatters": 9737,
  "members_confirmed": 1644,
  "member_classes": {
@@ -281,18 +281,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "JUjwz7yy_ns",
-   "start": "2026-12-02 04:03",
-   "title": "【probably stolen】i want to play more #kfp #キアライブ",
-   "kind": "live",
-   "status": "no_chat",
-   "reason": "チャットリプレイなし（アーカイブ編集・チャット無効の可能性）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 477,
-   "view_count": null
-  },
-  {
    "video_id": "Avc-66xRmMY",
    "start": "2026-12-07 05:02",
    "title": "【MEMBERS ONLY】THUNDERBOLTS WATCHALONG",
@@ -301,7 +289,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 376,
+   "like_count": 377,
    "view_count": null
   },
   {
@@ -325,7 +313,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 468,
+   "like_count": 469,
    "view_count": null
   }
  ],
@@ -337,7 +325,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 376,
+   "like_count": 377,
    "view_count": null
   },
   {
@@ -357,7 +345,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 468,
+   "like_count": 469,
    "view_count": null
   }
  ],
@@ -675,7 +663,7 @@
     "gift_once": 75963
    },
    "avg_member_chatters": 417.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

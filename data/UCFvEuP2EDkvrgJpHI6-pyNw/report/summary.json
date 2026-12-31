@@ -3,11 +3,11 @@
  "channel_id": "UCFvEuP2EDkvrgJpHI6-pyNw",
  "handle": "@rieru0830",
  "subscribers": 229000,
- "fetched_at": "2026-12-31 06:36",
- "generated_at": "2026-12-31 06:36",
+ "fetched_at": "2027-01-01 06:46",
+ "generated_at": "2027-01-01 06:46",
  "period": {
-  "from": "2026-12-01 06:36",
-  "to": "2026-12-31 06:36",
+  "from": "2026-12-02 06:46",
+  "to": "2027-01-01 06:46",
   "days": 30
  },
  "streams_analyzed": 3,
@@ -131,18 +131,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "SNQEurIk-tE",
-   "start": "2026-12-01 22:16",
-   "title": "【メン限】もう今年もあと一か月？？？？え？？？？",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 117,
-   "view_count": null
-  },
-  {
    "video_id": "z20RtDF71h8",
    "start": "2026-12-08 20:04",
    "title": "【メン限】さいきん ホットな うらばなし など！【我部りえる/あおぎり高校】",
@@ -151,7 +139,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 146,
+   "like_count": 147,
    "view_count": null
   },
   {
@@ -163,29 +151,31 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "♡Rieru's Servant♡",
-   "like_count": 122,
+   "like_count": 124,
    "view_count": null
+  },
+  {
+   "video_id": "uytAabv2kRk",
+   "start": "2026-12-31 00:00",
+   "title": "A Girl in Pajamas Talks About Her 2027 Goals While Eating Ice Cream [Happy New Year]",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1047,
+   "view_count": 15735
   }
  ],
  "members_only_content": [
   {
-   "video_id": "SNQEurIk-tE",
-   "start": "2026-12-01 22:16",
-   "title": "【メン限】もう今年もあと一か月？？？？え？？？？",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 117,
-   "view_count": null
-  },
-  {
    "video_id": "z20RtDF71h8",
    "start": "2026-12-08 20:04",
    "title": "【メン限】さいきん ホットな うらばなし など！【我部りえる/あおぎり高校】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 146,
+   "like_count": 147,
    "view_count": null
   },
   {
@@ -195,7 +185,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "♡Rieru's Servant♡",
-   "like_count": 122,
+   "like_count": 124,
    "view_count": null
   }
  ],
@@ -418,7 +408,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 3,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 341,
    "members_confirmed": 183,
    "member_classes": {
@@ -481,7 +471,7 @@
     "gift_once": 3430
    },
    "avg_member_chatters": 112,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,32 +3,32 @@
  "channel_id": "UCFTLzh12_nrtzqBPsTCqenA",
  "handle": "@AkiRosenthal",
  "subscribers": 1040000,
- "fetched_at": "2026-12-31 06:18",
- "generated_at": "2026-12-31 06:18",
+ "fetched_at": "2027-01-01 06:18",
+ "generated_at": "2027-01-01 06:18",
  "period": {
-  "from": "2026-12-01 06:18",
-  "to": "2026-12-31 06:18",
+  "from": "2026-12-02 06:18",
+  "to": "2027-01-01 06:18",
   "days": 30
  },
- "streams_analyzed": 13,
+ "streams_analyzed": 12,
  "streams_missed": 0,
- "unique_chatters": 5804,
- "members_confirmed": 1266,
+ "unique_chatters": 5713,
+ "members_confirmed": 1227,
  "member_classes": {
-  "unknown": 815,
-  "known": 85,
-  "gift": 366
+  "unknown": 804,
+  "known": 84,
+  "gift": 339
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 359
+   "members": 333
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 16
+   "members": 15
   },
   {
    "months": 2,
@@ -38,31 +38,31 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 69
+   "members": 67
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 152
+   "members": 149
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 220
+   "members": 216
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 408
+   "members": 405
   }
  ],
  "events": {
   "new_members": 7,
-  "rejoins": 7,
+  "rejoins": 6,
   "milestones": 33,
-  "gift_purchases": 85,
-  "gifted_total": 414,
-  "gift_redemptions": 366
+  "gift_purchases": 78,
+  "gifted_total": 387,
+  "gift_redemptions": 339
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "ロゼ隊の宿付き酒場",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 85,
+   "confirmed_members": 84,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 815.0,
-   "estimated_members": 900.0,
-   "monthly_net_confirmed": 26505,
-   "monthly_net_estimated": 280636
+   "allocated_unknown": 804.0,
+   "estimated_members": 888.0,
+   "monthly_net_confirmed": 26193,
+   "monthly_net_estimated": 276895
   }
  ],
  "revenue": {
-  "monthly_low": 280636,
-  "monthly_est": 280636,
-  "gift_once": 129093,
-  "total_low": 409729,
-  "total_est": 409729,
-  "paying_members": 900,
+  "monthly_low": 276895,
+  "monthly_est": 276895,
+  "gift_once": 120674,
+  "total_low": 397568,
+  "total_est": 397568,
+  "paying_members": 888,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "qEApjIBRSr0",
-   "start": "2026-12-01 19:07",
-   "title": "【Japanese Ramen Simulator 】らぁ麺がんぎまり！地獄級を超えられるのか！？ ホロライブ/アキロゼ】",
-   "kind": "配信",
-   "chatters": 462,
-   "member_chatters": 276,
-   "new_members": 0,
-   "gifted_total": 27
-  },
   {
    "video_id": "p5QP6zxhkB4",
    "start": "2026-12-05 09:01",
@@ -503,7 +493,7 @@
     "gift_once": 129093
    },
    "avg_member_chatters": 303.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

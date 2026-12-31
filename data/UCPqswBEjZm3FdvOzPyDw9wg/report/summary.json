@@ -3,16 +3,16 @@
  "channel_id": "UCPqswBEjZm3FdvOzPyDw9wg",
  "handle": "@AnonRemu",
  "subscribers": 49200,
- "fetched_at": "2026-12-31 06:41",
- "generated_at": "2026-12-31 06:41",
+ "fetched_at": "2027-01-01 06:51",
+ "generated_at": "2027-01-01 06:51",
  "period": {
-  "from": "2026-12-01 06:41",
-  "to": "2026-12-31 06:41",
+  "from": "2026-12-02 06:51",
+  "to": "2027-01-01 06:51",
   "days": 30
  },
- "streams_analyzed": 21,
- "streams_missed": 2,
- "unique_chatters": 1078,
+ "streams_analyzed": 20,
+ "streams_missed": 3,
+ "unique_chatters": 1074,
  "members_confirmed": 386,
  "member_classes": {
   "unknown": 189,
@@ -116,16 +116,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "mLybLJ5CePk",
-   "start": "2026-12-01 20:00",
-   "title": "『  Midnight Yakiniku | 深夜焼肉 』今日の魔王様は焼肉屋さん。『綺音れむ / Varium』",
-   "kind": "配信",
-   "chatters": 119,
-   "member_chatters": 66,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "OHSTEB6bU-c",
    "start": "2026-12-03 19:00",
@@ -351,6 +341,18 @@
    "members_level": "",
    "like_count": 111,
    "view_count": null
+  },
+  {
+   "video_id": "HoYUN3IzlzA",
+   "start": "2026-12-31 00:00",
+   "title": "『年越カウントダウン 』来年に向けて、チャ〇ピーに考えてもらったビンゴ～.ᐟ.ᐟ『綺音れむ / Varium』",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 481,
+   "view_count": 5558
   }
  ],
  "members_only_content": [
@@ -584,7 +586,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 21,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 1078,
    "members_confirmed": 386,
    "member_classes": {
@@ -653,7 +655,7 @@
     "gift_once": 60493
    },
    "avg_member_chatters": 87.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

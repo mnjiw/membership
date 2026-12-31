@@ -3,19 +3,19 @@
  "channel_id": "UCL9hJsdk9eQa0IlWbFB2oRg",
  "handle": "@HanabiChoya",
  "subscribers": 313000,
- "fetched_at": "2026-12-31 11:44",
- "generated_at": "2026-12-31 11:44",
+ "fetched_at": "2027-01-01 06:44",
+ "generated_at": "2027-01-01 06:44",
  "period": {
-  "from": "2026-12-01 11:44",
-  "to": "2026-12-31 11:44",
+  "from": "2026-12-02 06:44",
+  "to": "2027-01-01 06:44",
   "days": 30
  },
- "streams_analyzed": 24,
- "streams_missed": 3,
- "unique_chatters": 2141,
- "members_confirmed": 812,
+ "streams_analyzed": 23,
+ "streams_missed": 5,
+ "unique_chatters": 2088,
+ "members_confirmed": 805,
  "member_classes": {
-  "unknown": 492,
+  "unknown": 485,
   "known": 56,
   "gift": 264
  },
@@ -28,12 +28,12 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 26
+   "members": 25
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 44
+   "members": 43
   },
   {
    "months": 6,
@@ -43,12 +43,12 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 204
+   "members": 201
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 143
+   "members": 141
   }
  ],
  "events": {
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 56,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 492.0,
-   "estimated_members": 548.0,
+   "allocated_unknown": 485.0,
+   "estimated_members": 541.0,
    "monthly_net_confirmed": 17462,
-   "monthly_net_estimated": 170876
+   "monthly_net_estimated": 168694
   }
  ],
  "revenue": {
-  "monthly_low": 170876,
-  "monthly_est": 170876,
+  "monthly_low": 168694,
+  "monthly_est": 168694,
   "gift_once": 87933,
-  "total_low": 258809,
-  "total_est": 258809,
-  "paying_members": 548,
+  "total_low": 256626,
+  "total_est": 256626,
+  "paying_members": 541,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "4oM2fXCB_3Y",
-   "start": "2026-12-01 13:35",
-   "title": "【 APEX 】　ゴールド目指して！！！#12月歓迎しません寒いので 【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
-   "kind": "配信",
-   "chatters": 203,
-   "member_chatters": 77,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "e_AGtVBjrxI",
    "start": "2026-12-02 06:57",
@@ -363,7 +353,31 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 158,
+   "like_count": 161,
+   "view_count": null
+  },
+  {
+   "video_id": "fLvHgyQi11I",
+   "start": "2026-12-31 14:13",
+   "title": "【メン限】荷解き疲れたからちる！！！！！！！！！【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 130,
+   "view_count": null
+  },
+  {
+   "video_id": "GnW_YN4ZQc4",
+   "start": "2026-12-31 18:28",
+   "title": "【メン限】配信納納納ゴンチャとともに！！！！！！！！！【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "",
+   "like_count": 131,
    "view_count": null
   }
  ],
@@ -395,7 +409,27 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 158,
+   "like_count": 161,
+   "view_count": null
+  },
+  {
+   "video_id": "fLvHgyQi11I",
+   "start": "2026-12-31 14:13",
+   "title": "【メン限】荷解き疲れたからちる！！！！！！！！！【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 130,
+   "view_count": null
+  },
+  {
+   "video_id": "GnW_YN4ZQc4",
+   "start": "2026-12-31 18:28",
+   "title": "【メン限】配信納納納ゴンチャとともに！！！！！！！！！【 ぶいすぽっ！ ⁠/蝶屋はなび 】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "",
+   "like_count": 131,
    "view_count": null
   }
  ],
@@ -586,7 +620,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 24,
-   "streams_missed": 3,
+   "streams_missed": 5,
    "unique_chatters": 2141,
    "members_confirmed": 812,
    "member_classes": {
@@ -641,7 +675,7 @@
     "gift_once": 87933
    },
    "avg_member_chatters": 110.3,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

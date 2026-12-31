@@ -3,15 +3,15 @@
  "channel_id": "UC7Xglp1fske9zmRe7Oj8YyA",
  "handle": "@rikosolari",
  "subscribers": 73400,
- "fetched_at": "2026-12-31 06:35",
- "generated_at": "2026-12-31 06:35",
+ "fetched_at": "2027-01-01 06:45",
+ "generated_at": "2027-01-01 06:45",
  "period": {
-  "from": "2026-12-01 06:35",
-  "to": "2026-12-31 06:35",
+  "from": "2026-12-02 06:45",
+  "to": "2027-01-01 06:45",
   "days": 30
  },
  "streams_analyzed": 16,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 2044,
  "members_confirmed": 236,
  "member_classes": {
@@ -249,7 +249,20 @@
    "gifted_total": 10
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "sJBb0s_a3jk",
+   "start": "2026-12-31 00:00",
+   "title": "【ATTACK ON TITAN 3】I'm the armored titan and he's the colossal lol【#VSPOEN #RikoSolari】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 505,
+   "view_count": 20402
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -445,7 +458,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 16,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 2044,
    "members_confirmed": 236,
    "member_classes": {
@@ -500,7 +513,7 @@
     "gift_once": 34924
    },
    "avg_member_chatters": 47,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

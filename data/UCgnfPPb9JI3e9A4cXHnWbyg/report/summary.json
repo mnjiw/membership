@@ -3,15 +3,15 @@
  "channel_id": "UCgnfPPb9JI3e9A4cXHnWbyg",
  "handle": "@ShioriNovella",
  "subscribers": 761000,
- "fetched_at": "2026-12-31 11:42",
- "generated_at": "2026-12-31 11:42",
+ "fetched_at": "2027-01-01 06:40",
+ "generated_at": "2027-01-01 06:40",
  "period": {
-  "from": "2026-12-01 11:42",
-  "to": "2026-12-31 11:42",
+  "from": "2026-12-02 06:40",
+  "to": "2027-01-01 06:40",
   "days": 30
  },
  "streams_analyzed": 12,
- "streams_missed": 1,
+ "streams_missed": 2,
  "unique_chatters": 6100,
  "members_confirmed": 1905,
  "member_classes": {
@@ -243,6 +243,18 @@
    "members_level": "Bookwyrm",
    "like_count": 418,
    "view_count": null
+  },
+  {
+   "video_id": "-xyHWpfMbdE",
+   "start": "2026-12-31 09:01",
+   "title": "Idiocracy (2007) 1h 20mins 【Members Only Watchalong】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "Bookwyrm",
+   "like_count": 477,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -254,6 +266,16 @@
    "status": "members_only",
    "members_level": "Bookwyrm",
    "like_count": 418,
+   "view_count": null
+  },
+  {
+   "video_id": "-xyHWpfMbdE",
+   "start": "2026-12-31 09:01",
+   "title": "Idiocracy (2007) 1h 20mins 【Members Only Watchalong】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "Bookwyrm",
+   "like_count": 477,
    "view_count": null
   }
  ],
@@ -476,7 +498,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 12,
-   "streams_missed": 1,
+   "streams_missed": 2,
    "unique_chatters": 6100,
    "members_confirmed": 1905,
    "member_classes": {
@@ -543,7 +565,7 @@
     "gift_once": 181421
    },
    "avg_member_chatters": 481.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

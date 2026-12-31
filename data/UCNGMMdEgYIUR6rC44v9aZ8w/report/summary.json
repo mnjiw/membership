@@ -3,15 +3,15 @@
  "channel_id": "UCNGMMdEgYIUR6rC44v9aZ8w",
  "handle": "@Kazari_Ceo",
  "subscribers": 31600,
- "fetched_at": "2026-12-31 11:45",
- "generated_at": "2026-12-31 11:45",
+ "fetched_at": "2027-01-01 06:49",
+ "generated_at": "2027-01-01 06:49",
  "period": {
-  "from": "2026-12-01 11:45",
-  "to": "2026-12-31 11:45",
+  "from": "2026-12-02 06:49",
+  "to": "2027-01-01 06:49",
   "days": 30
  },
- "streams_analyzed": 18,
- "streams_missed": 2,
+ "streams_analyzed": 19,
+ "streams_missed": 1,
  "unique_chatters": 56,
  "members_confirmed": 33,
  "member_classes": {
@@ -261,6 +261,16 @@
    "member_chatters": 11,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "rY3KTdo-ezU",
+   "start": "2026-12-30 21:04",
+   "title": "【VCR STORY】＃１２　ドパ警察よ、永遠に―――。　【瀬尾カザリ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 12,
+   "member_chatters": 11,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -275,18 +285,6 @@
    "members_level": "せおかざメンバーシップ",
    "like_count": 26,
    "view_count": null
-  },
-  {
-   "video_id": "rY3KTdo-ezU",
-   "start": "2026-12-30 00:00",
-   "title": "【VCR STORY】＃１２　ドパ警察よ、永遠に―――。　【瀬尾カザリ / ネオポルテ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 68,
-   "view_count": 4021
   }
  ],
  "members_only_content": [
@@ -480,8 +478,8 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 18,
-   "streams_missed": 2,
+   "streams_analyzed": 19,
+   "streams_missed": 1,
    "unique_chatters": 56,
    "members_confirmed": 33,
    "member_classes": {
@@ -530,8 +528,8 @@
     "monthly_est": 10290,
     "gift_once": 0
    },
-   "avg_member_chatters": 12.6,
-   "partial": true,
+   "avg_member_chatters": 12.5,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,20 +3,20 @@
  "channel_id": "UCvUc0m317LWTTPZoBQV479A",
  "handle": "@hinanotachiba7",
  "subscribers": 1030000,
- "fetched_at": "2026-12-31 06:33",
- "generated_at": "2026-12-31 06:33",
+ "fetched_at": "2027-01-01 06:43",
+ "generated_at": "2027-01-01 06:43",
  "period": {
-  "from": "2026-12-01 06:33",
-  "to": "2026-12-31 06:33",
+  "from": "2026-12-02 06:43",
+  "to": "2027-01-01 06:43",
   "days": 30
  },
- "streams_analyzed": 39,
+ "streams_analyzed": 38,
  "streams_missed": 2,
- "unique_chatters": 7195,
- "members_confirmed": 1243,
+ "unique_chatters": 7100,
+ "members_confirmed": 1233,
  "member_classes": {
-  "known": 187,
-  "unknown": 1006,
+  "unknown": 997,
+  "known": 186,
   "gift": 50
  },
  "badges": [
@@ -33,22 +33,22 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 78
+   "members": 77
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 180
+   "members": 178
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 245
+   "members": 243
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 224
+   "members": 222
   },
   {
    "months": 36,
@@ -58,12 +58,12 @@
   {
    "months": 48,
    "label": "4年",
-   "members": 123
+   "members": 122
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 80
+   "members": 78
   },
   {
    "months": 72,
@@ -73,8 +73,8 @@
  ],
  "events": {
   "new_members": 25,
-  "rejoins": 34,
-  "milestones": 37,
+  "rejoins": 33,
+  "milestones": 36,
   "gift_purchases": 1,
   "gifted_total": 50,
   "gift_redemptions": 50
@@ -85,21 +85,21 @@
    "tier": "ひななー",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 187,
+   "confirmed_members": 186,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1006.0,
-   "estimated_members": 1193.0,
-   "monthly_net_confirmed": 58310,
-   "monthly_net_estimated": 371999
+   "allocated_unknown": 997.0,
+   "estimated_members": 1183.0,
+   "monthly_net_confirmed": 57998,
+   "monthly_net_estimated": 368881
   }
  ],
  "revenue": {
-  "monthly_low": 371999,
-  "monthly_est": 371999,
+  "monthly_low": 368881,
+  "monthly_est": 368881,
   "gift_once": 15591,
-  "total_low": 387590,
-  "total_est": 387590,
-  "paying_members": 1193,
+  "total_low": 384472,
+  "total_est": 384472,
+  "paying_members": 1183,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "wgNBJtnelp0",
-   "start": "2026-12-01 19:47",
-   "title": "【 Apex Legends 】やるおー w / かみと、ぼどか 【ぶいすぽっ！/橘ひなの】",
-   "kind": "配信",
-   "chatters": 496,
-   "member_chatters": 213,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "RCB9tsE7MsE",
    "start": "2026-12-02 20:33",
@@ -509,7 +499,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ひななー",
-   "like_count": 219,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -521,7 +511,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "ひななー",
-   "like_count": 595,
+   "like_count": 612,
    "view_count": null
   }
  ],
@@ -533,7 +523,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ひななー",
-   "like_count": 219,
+   "like_count": 230,
    "view_count": null
   },
   {
@@ -543,7 +533,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "ひななー",
-   "like_count": 595,
+   "like_count": 612,
    "view_count": null
   }
  ],
@@ -859,7 +849,7 @@
     "gift_once": 15591
    },
    "avg_member_chatters": 221.0,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,76 +3,76 @@
  "channel_id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
  "handle": "@HakosBaelz",
  "subscribers": 1240000,
- "fetched_at": "2026-12-31 06:30",
- "generated_at": "2026-12-31 06:30",
+ "fetched_at": "2027-01-01 06:40",
+ "generated_at": "2027-01-01 06:40",
  "period": {
-  "from": "2026-12-01 06:30",
-  "to": "2026-12-31 06:30",
+  "from": "2026-12-02 06:40",
+  "to": "2027-01-01 06:40",
   "days": 30
  },
- "streams_analyzed": 14,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 11294,
- "members_confirmed": 1799,
+ "unique_chatters": 9180,
+ "members_confirmed": 1701,
  "member_classes": {
-  "unknown": 1080,
-  "known": 553,
-  "gift": 166
+  "known": 527,
+  "unknown": 1028,
+  "gift": 146
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 287
+   "members": 257
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 45
+   "members": 43
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 109
+   "members": 105
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 137
+   "members": 127
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 275
+   "members": 264
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 328
+   "members": 313
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 246
+   "members": 237
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 208
+   "members": 197
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 164
+   "members": 158
   }
  ],
  "events": {
-  "new_members": 41,
-  "rejoins": 28,
-  "milestones": 343,
-  "gift_purchases": 27,
-  "gifted_total": 177,
-  "gift_redemptions": 166
+  "new_members": 34,
+  "rejoins": 25,
+  "milestones": 302,
+  "gift_purchases": 25,
+  "gifted_total": 157,
+  "gift_redemptions": 146
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,43 +80,43 @@
    "tier": "Rat Bro",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 515,
-   "share_of_confirmed_pct": 93.1,
-   "allocated_unknown": 1005.8,
-   "estimated_members": 1520.8,
-   "monthly_net_confirmed": 226132,
-   "monthly_net_estimated": 667764
+   "confirmed_members": 489,
+   "share_of_confirmed_pct": 92.8,
+   "allocated_unknown": 953.9,
+   "estimated_members": 1442.9,
+   "monthly_net_confirmed": 214715,
+   "monthly_net_estimated": 633553
   },
   {
    "tier": "Rat Boss!",
    "price": 1290,
    "net_per_member": 820.9,
    "confirmed_members": 14,
-   "share_of_confirmed_pct": 2.5,
+   "share_of_confirmed_pct": 2.7,
    "allocated_unknown": 27.3,
    "estimated_members": 41.3,
    "monthly_net_confirmed": 11493,
-   "monthly_net_estimated": 33938
+   "monthly_net_estimated": 33911
   },
   {
    "tier": "Rat GOD!!",
    "price": 2790,
    "net_per_member": 1775.5,
    "confirmed_members": 24,
-   "share_of_confirmed_pct": 4.3,
-   "allocated_unknown": 46.9,
-   "estimated_members": 70.9,
+   "share_of_confirmed_pct": 4.6,
+   "allocated_unknown": 46.8,
+   "estimated_members": 70.8,
    "monthly_net_confirmed": 42611,
-   "monthly_net_estimated": 125829
+   "monthly_net_estimated": 125730
   }
  ],
  "revenue": {
-  "monthly_low": 754454,
-  "monthly_est": 827531,
-  "gift_once": 77719,
-  "total_low": 832173,
-  "total_est": 905250,
-  "paying_members": 1633,
+  "monthly_low": 720205,
+  "monthly_est": 793195,
+  "gift_once": 68937,
+  "total_low": 789142,
+  "total_est": 862132,
+  "paying_members": 1555,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -125,16 +125,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "rLLo8WirwhM",
-   "start": "2026-12-01 18:00",
-   "title": "【Free Preview】 Hakos Baelz 1st Concert \"REGALIA\"【#Baelz1stConcert】",
-   "kind": "配信",
-   "chatters": 3247,
-   "member_chatters": 314,
-   "new_members": 7,
-   "gifted_total": 20
-  },
   {
    "video_id": "Pazcy60tpAI",
    "start": "2026-12-02 12:10",
@@ -276,7 +266,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 457,
+   "like_count": 458,
    "view_count": null
   }
  ],
@@ -288,7 +278,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 457,
+   "like_count": 458,
    "view_count": null
   }
  ],
@@ -622,7 +612,7 @@
     "gift_once": 77719
    },
    "avg_member_chatters": 407.1,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

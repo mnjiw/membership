@@ -3,15 +3,15 @@
  "channel_id": "UCxOTQ01cBN86_QX3jbNnW7g",
  "handle": "@KomaiUme",
  "subscribers": 91200,
- "fetched_at": "2026-12-31 06:41",
- "generated_at": "2026-12-31 06:41",
+ "fetched_at": "2027-01-01 06:50",
+ "generated_at": "2027-01-01 06:50",
  "period": {
-  "from": "2026-12-01 06:41",
-  "to": "2026-12-31 06:41",
+  "from": "2026-12-02 06:50",
+  "to": "2027-01-01 06:50",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 2,
+ "streams_missed": 3,
  "unique_chatters": 1116,
  "members_confirmed": 348,
  "member_classes": {
@@ -334,8 +334,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 158,
+   "like_count": 160,
    "view_count": null
+  },
+  {
+   "video_id": "4NYe0hSpZGc",
+   "start": "2026-12-31 00:00",
+   "title": "【カウントダウン】いっしょに年越し2026✨大晦日ですが、流しそうめん機を起動します。【狛犬うめ/Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 639,
+   "view_count": 11972
   }
  ],
  "members_only_content": [
@@ -356,7 +368,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "狛犬監獄（仔うめ)",
-   "like_count": 158,
+   "like_count": 160,
    "view_count": null
   }
  ],
@@ -536,7 +548,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 19,
-   "streams_missed": 2,
+   "streams_missed": 3,
    "unique_chatters": 1116,
    "members_confirmed": 348,
    "member_classes": {
@@ -609,7 +621,7 @@
     "gift_once": 20580
    },
    "avg_member_chatters": 98.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

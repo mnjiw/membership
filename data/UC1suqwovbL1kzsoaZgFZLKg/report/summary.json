@@ -3,15 +3,15 @@
  "channel_id": "UC1suqwovbL1kzsoaZgFZLKg",
  "handle": "@YuzukiChoco",
  "subscribers": 1130000,
- "fetched_at": "2026-12-31 06:18",
- "generated_at": "2026-12-31 06:18",
+ "fetched_at": "2027-01-01 06:18",
+ "generated_at": "2027-01-01 06:18",
  "period": {
-  "from": "2026-12-01 06:18",
-  "to": "2026-12-31 06:18",
+  "from": "2026-12-02 06:18",
+  "to": "2027-01-01 06:18",
   "days": 30
  },
  "streams_analyzed": 14,
- "streams_missed": 2,
+ "streams_missed": 1,
  "unique_chatters": 4830,
  "members_confirmed": 650,
  "member_classes": {
@@ -236,18 +236,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "e56kYsQFy4s",
-   "start": "2026-12-02 00:33",
-   "title": "【雑談】メンバーシップ限定深夜のひそひそ話【ホロライブ/癒月ちょこ】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 376,
-   "view_count": null
-  },
-  {
    "video_id": "s394Cdpil8s",
    "start": "2026-12-09 20:01",
    "title": "【メンバーシップ限定】新衣装撮影会！【ホロライブ/癒月ちょこ】",
@@ -256,29 +244,19 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 528,
+   "like_count": 530,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "e56kYsQFy4s",
-   "start": "2026-12-02 00:33",
-   "title": "【雑談】メンバーシップ限定深夜のひそひそ話【ホロライブ/癒月ちょこ】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 376,
-   "view_count": null
-  },
-  {
    "video_id": "s394Cdpil8s",
    "start": "2026-12-09 20:01",
    "title": "【メンバーシップ限定】新衣装撮影会！【ホロライブ/癒月ちょこ】",
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 528,
+   "like_count": 530,
    "view_count": null
   }
  ],
@@ -559,7 +537,7 @@
     "gift_once": 24010
    },
    "avg_member_chatters": 119,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

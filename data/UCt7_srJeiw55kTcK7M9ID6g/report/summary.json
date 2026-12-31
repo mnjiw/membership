@@ -3,11 +3,11 @@
  "channel_id": "UCt7_srJeiw55kTcK7M9ID6g",
  "handle": "@tamako0212",
  "subscribers": 537000,
- "fetched_at": "2026-12-31 06:35",
- "generated_at": "2026-12-31 06:36",
+ "fetched_at": "2027-01-01 06:45",
+ "generated_at": "2027-01-01 06:45",
  "period": {
-  "from": "2026-12-01 06:35",
-  "to": "2026-12-31 06:35",
+  "from": "2026-12-02 06:45",
+  "to": "2027-01-01 06:45",
   "days": 30
  },
  "streams_analyzed": 18,
@@ -291,18 +291,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "Zvu92PBY9Tk",
-   "start": "2026-12-01 22:01",
-   "title": "12月のスケジュールをつくったり！！",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 140,
-   "view_count": null
-  },
-  {
    "video_id": "q36c9m40yEw",
    "start": "2026-12-06 22:00",
    "title": "作業が思ったより終わらないくてぇぇぇえ",
@@ -347,22 +335,24 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 176,
+   "like_count": 178,
    "view_count": null
+  },
+  {
+   "video_id": "jKGWZT5hS98",
+   "start": "2026-12-31 00:00",
+   "title": "[Wocchan Ramen/Live Action] A Shimane Ramen Shop!! I Savored a Nostalgic Taste!! [Aogiri High Sch...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 1086,
+   "view_count": 35705
   }
  ],
  "members_only_content": [
   {
-   "video_id": "Zvu92PBY9Tk",
-   "start": "2026-12-01 22:01",
-   "title": "12月のスケジュールをつくったり！！",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 140,
-   "view_count": null
-  },
-  {
    "video_id": "q36c9m40yEw",
    "start": "2026-12-06 22:00",
    "title": "作業が思ったより終わらないくてぇぇぇえ",
@@ -399,7 +389,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 176,
+   "like_count": 178,
    "view_count": null
   }
  ],
@@ -646,7 +636,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 18,
-   "streams_missed": 5,
+   "streams_missed": 6,
    "unique_chatters": 2678,
    "members_confirmed": 1199,
    "member_classes": {
@@ -717,7 +707,7 @@
     "gift_once": 245089
    },
    "avg_member_chatters": 176,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

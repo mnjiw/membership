@@ -3,15 +3,15 @@
  "channel_id": "UCrS80YZ_-a_BaH_d8XL-3og",
  "handle": "@HimamoriPota",
  "subscribers": 45800,
- "fetched_at": "2026-12-31 11:46",
- "generated_at": "2026-12-31 11:46",
+ "fetched_at": "2027-01-01 06:52",
+ "generated_at": "2027-01-01 06:52",
  "period": {
-  "from": "2026-12-01 11:46",
-  "to": "2026-12-31 11:46",
+  "from": "2026-12-02 06:52",
+  "to": "2027-01-01 06:52",
   "days": 30
  },
  "streams_analyzed": 31,
- "streams_missed": 3,
+ "streams_missed": 2,
  "unique_chatters": 2049,
  "members_confirmed": 1221,
  "member_classes": {
@@ -424,18 +424,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "SFlMWg_ivvE",
-   "start": "2026-12-01 23:00",
-   "title": "【 メン限 】1からお絵描き屋さん.ᐟ【向日守ぽた/ Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 203,
-   "view_count": null
-  },
-  {
    "video_id": "0AOJE6_tHgw",
    "start": "2026-12-15 22:01",
    "title": "【 メン限 】めっちゃゆるい雑談.ᐟ【向日守ぽた/ Varium】",
@@ -456,22 +444,12 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 248,
+   "like_count": 249,
    "view_count": null
   }
  ],
  "members_only_content": [
   {
-   "video_id": "SFlMWg_ivvE",
-   "start": "2026-12-01 23:00",
-   "title": "【 メン限 】1からお絵描き屋さん.ᐟ【向日守ぽた/ Varium】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 203,
-   "view_count": null
-  },
-  {
    "video_id": "0AOJE6_tHgw",
    "start": "2026-12-15 22:01",
    "title": "【 メン限 】めっちゃゆるい雑談.ᐟ【向日守ぽた/ Varium】",
@@ -488,7 +466,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 248,
+   "like_count": 249,
    "view_count": null
   }
  ],
@@ -752,7 +730,7 @@
     "gift_once": 235423
    },
    "avg_member_chatters": 208.5,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

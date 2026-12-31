@@ -3,61 +3,61 @@
  "channel_id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
  "handle": "@MizumiyaSu",
  "subscribers": 768000,
- "fetched_at": "2026-12-31 06:25",
- "generated_at": "2026-12-31 06:26",
+ "fetched_at": "2027-01-01 06:36",
+ "generated_at": "2027-01-01 06:39",
  "period": {
-  "from": "2026-12-01 06:25",
-  "to": "2026-12-31 06:25",
+  "from": "2026-12-02 06:36",
+  "to": "2027-01-01 06:36",
   "days": 30
  },
  "streams_analyzed": 37,
  "streams_missed": 2,
- "unique_chatters": 14305,
- "members_confirmed": 3784,
+ "unique_chatters": 14555,
+ "members_confirmed": 3890,
  "member_classes": {
-  "known": 741,
-  "unknown": 1960,
-  "gift": 1083
+  "known": 785,
+  "unknown": 2008,
+  "gift": 1097
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 1413
+   "members": 1437
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 132
+   "members": 134
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 360
+   "members": 379
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 581
+   "members": 594
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 878
+   "members": 894
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 420
+   "members": 452
   }
  ],
  "events": {
-  "new_members": 151,
-  "rejoins": 71,
-  "milestones": 115,
-  "gift_purchases": 183,
-  "gifted_total": 1207,
-  "gift_redemptions": 1085
+  "new_members": 155,
+  "rejoins": 72,
+  "milestones": 180,
+  "gift_purchases": 185,
+  "gifted_total": 1222,
+  "gift_redemptions": 1099
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "しゅぴ通信",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 741,
+   "confirmed_members": 785,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1960.0,
-   "estimated_members": 2701.0,
-   "monthly_net_confirmed": 231057,
-   "monthly_net_estimated": 842221
+   "allocated_unknown": 2008.0,
+   "estimated_members": 2793.0,
+   "monthly_net_confirmed": 244777,
+   "monthly_net_estimated": 870908
   }
  ],
  "revenue": {
-  "monthly_low": 842221,
-  "monthly_est": 842221,
-  "gift_once": 376365,
-  "total_low": 1218585,
-  "total_est": 1218585,
-  "paying_members": 2701,
+  "monthly_low": 870908,
+  "monthly_est": 870908,
+  "gift_once": 381042,
+  "total_low": 1251950,
+  "total_est": 1251950,
+  "paying_members": 2793,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "0MKqdGgfRBM",
-   "start": "2026-12-01 18:20",
-   "title": "【同時視聴】ぶんしゅぴで\"REGALIA\" #Baelz1stConcert【水宮枢／ホロライブ】",
-   "kind": "配信",
-   "chatters": 632,
-   "member_chatters": 238,
-   "new_members": 5,
-   "gifted_total": 18
-  },
   {
    "video_id": "WKZW9eYkbso",
    "start": "2026-12-02 22:31",
@@ -457,6 +447,16 @@
    "member_chatters": 461,
    "new_members": 3,
    "gifted_total": 11
+  },
+  {
+   "video_id": "GU3JfKFs9JU",
+   "start": "2026-12-31 22:01",
+   "title": "【雑談＆同時視聴】COUNTDOWN LIVE 2026▷2027【水宮枢／ホロライブ】",
+   "kind": "配信",
+   "chatters": 1887,
+   "member_chatters": 999,
+   "new_members": 9,
+   "gifted_total": 33
   }
  ],
  "missed_streams": [
@@ -469,7 +469,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1251,
+   "like_count": 1254,
    "view_count": null
   },
   {
@@ -481,7 +481,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1374,
+   "like_count": 1384,
    "view_count": null
   }
  ],
@@ -493,7 +493,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1251,
+   "like_count": 1254,
    "view_count": null
   },
   {
@@ -503,7 +503,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1374,
+   "like_count": 1384,
    "view_count": null
   }
  ],
@@ -700,63 +700,63 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 37,
+   "streams_analyzed": 38,
    "streams_missed": 2,
-   "unique_chatters": 14305,
-   "members_confirmed": 3784,
+   "unique_chatters": 14747,
+   "members_confirmed": 3920,
    "member_classes": {
-    "known": 741,
-    "unknown": 1960,
-    "gift": 1083
+    "known": 792,
+    "unknown": 2013,
+    "gift": 1115
    },
-   "long_term_members": 1298,
+   "long_term_members": 1351,
    "badges": [
     {
      "months": 0,
-     "members": 1413
+     "members": 1455
     },
     {
      "months": 1,
-     "members": 132
+     "members": 135
     },
     {
      "months": 2,
-     "members": 360
+     "members": 384
     },
     {
      "months": 6,
-     "members": 581
+     "members": 595
     },
     {
      "months": 12,
-     "members": 878
+     "members": 899
     },
     {
      "months": 24,
-     "members": 420
+     "members": 452
     }
    ],
    "events": {
-    "new_members": 151,
-    "rejoins": 71,
-    "milestones": 115,
-    "gifted_total": 1207
+    "new_members": 160,
+    "rejoins": 75,
+    "milestones": 181,
+    "gifted_total": 1240
    },
    "tiers": [
     {
      "tier": "しゅぴ通信",
      "price": 490,
-     "confirmed_members": 741,
-     "estimated_members": 2701.0
+     "confirmed_members": 792,
+     "estimated_members": 2805.0
     }
    ],
    "revenue": {
-    "monthly_low": 842221,
-    "monthly_est": 842221,
-    "gift_once": 376365
+    "monthly_low": 874650,
+    "monthly_est": 874650,
+    "gift_once": 386655
    },
-   "avg_member_chatters": 507.8,
-   "partial": true,
+   "avg_member_chatters": 520.7,
+   "partial": false,
    "finalized": false
   }
  ],

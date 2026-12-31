@@ -3,76 +3,76 @@
  "channel_id": "UCFKOVgVbGmX65RxO3EtH3iw",
  "handle": "@YukihanaLamy",
  "subscribers": 1380000,
- "fetched_at": "2026-12-31 06:20",
- "generated_at": "2026-12-31 06:22",
+ "fetched_at": "2027-01-01 06:31",
+ "generated_at": "2027-01-01 06:34",
  "period": {
-  "from": "2026-12-01 06:20",
-  "to": "2026-12-31 06:20",
+  "from": "2026-12-02 06:31",
+  "to": "2027-01-01 06:31",
   "days": 30
  },
  "streams_analyzed": 15,
  "streams_missed": 2,
- "unique_chatters": 10259,
- "members_confirmed": 3333,
+ "unique_chatters": 11467,
+ "members_confirmed": 3843,
  "member_classes": {
-  "known": 1744,
-  "unknown": 1523,
-  "gift": 66
+  "unknown": 1705,
+  "known": 1971,
+  "gift": 167
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 184
+   "members": 300
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 161
+   "members": 172
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 267
+   "members": 304
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 327
+   "members": 344
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 592
+   "members": 670
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 397
+   "members": 452
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 310
+   "members": 350
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 413
+   "members": 471
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 682
+   "members": 780
   }
  ],
  "events": {
-  "new_members": 24,
-  "rejoins": 21,
-  "milestones": 115,
-  "gift_purchases": 11,
-  "gifted_total": 66,
-  "gift_redemptions": 66
+  "new_members": 33,
+  "rejoins": 30,
+  "milestones": 616,
+  "gift_purchases": 24,
+  "gifted_total": 167,
+  "gift_redemptions": 167
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "もちもちだいふく",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1744,
+   "confirmed_members": 1971,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1523.0,
-   "estimated_members": 3267.0,
-   "monthly_net_confirmed": 543811,
-   "monthly_net_estimated": 1018710
+   "allocated_unknown": 1705.0,
+   "estimated_members": 3676.0,
+   "monthly_net_confirmed": 614594,
+   "monthly_net_estimated": 1146244
   }
  ],
  "revenue": {
-  "monthly_low": 1018710,
-  "monthly_est": 1018710,
-  "gift_once": 20580,
-  "total_low": 1039290,
-  "total_est": 1039290,
-  "paying_members": 3267,
+  "monthly_low": 1146244,
+  "monthly_est": 1146244,
+  "gift_once": 52074,
+  "total_low": 1198317,
+  "total_est": 1198317,
+  "paying_members": 3676,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "pMzJuPGEEao",
-   "start": "2026-12-01 20:00",
-   "title": "【 ゼルダの伝説 時のオカリナ 】#03 完全初見！大妖精さまに会いに行く！！【​雪花ラミィ /ホロライブ】",
-   "kind": "配信",
-   "chatters": 1637,
-   "member_chatters": 936,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "_jgmzGevqkI",
    "start": "2026-12-06 21:00",
@@ -252,6 +242,16 @@
    "member_chatters": 920,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "vWvTw3A_yeU",
+   "start": "2026-12-31 23:30",
+   "title": "【2026→2027】カウントダウン！一緒に新年迎えよう～！！【​雪花ラミィ /ホロライブ】",
+   "kind": "配信",
+   "chatters": 3675,
+   "member_chatters": 2134,
+   "new_members": 10,
+   "gifted_total": 101
   }
  ],
  "missed_streams": [
@@ -264,7 +264,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2073,
+   "like_count": 2074,
    "view_count": null
   },
   {
@@ -276,7 +276,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2181,
+   "like_count": 2183,
    "view_count": null
   }
  ],
@@ -288,7 +288,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2073,
+   "like_count": 2074,
    "view_count": null
   },
   {
@@ -298,7 +298,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2181,
+   "like_count": 2183,
    "view_count": null
   }
  ],
@@ -543,75 +543,75 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 15,
+   "streams_analyzed": 16,
    "streams_missed": 2,
-   "unique_chatters": 10259,
-   "members_confirmed": 3333,
+   "unique_chatters": 11724,
+   "members_confirmed": 3869,
    "member_classes": {
-    "known": 1744,
-    "unknown": 1523,
-    "gift": 66
+    "known": 1982,
+    "unknown": 1720,
+    "gift": 167
    },
-   "long_term_members": 2394,
+   "long_term_members": 2740,
    "badges": [
     {
      "months": 0,
-     "members": 184
+     "members": 300
     },
     {
      "months": 1,
-     "members": 161
+     "members": 174
     },
     {
      "months": 2,
-     "members": 267
+     "members": 307
     },
     {
      "months": 6,
-     "members": 327
+     "members": 348
     },
     {
      "months": 12,
-     "members": 592
+     "members": 675
     },
     {
      "months": 24,
-     "members": 397
+     "members": 456
     },
     {
      "months": 36,
-     "members": 310
+     "members": 351
     },
     {
      "months": 48,
-     "members": 413
+     "members": 473
     },
     {
      "months": 60,
-     "members": 682
+     "members": 785
     }
    ],
    "events": {
-    "new_members": 24,
-    "rejoins": 21,
-    "milestones": 115,
-    "gifted_total": 66
+    "new_members": 34,
+    "rejoins": 31,
+    "milestones": 617,
+    "gifted_total": 167
    },
    "tiers": [
     {
      "tier": "もちもちだいふく",
      "price": 490,
-     "confirmed_members": 1744,
-     "estimated_members": 3267.0
+     "confirmed_members": 1982,
+     "estimated_members": 3702.0
     }
    ],
    "revenue": {
-    "monthly_low": 1018710,
-    "monthly_est": 1018710,
-    "gift_once": 20580
+    "monthly_low": 1154351,
+    "monthly_est": 1154351,
+    "gift_once": 52074
    },
-   "avg_member_chatters": 958.5,
-   "partial": true,
+   "avg_member_chatters": 1032,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,20 +3,20 @@
  "channel_id": "UCjLEmnpCNeisMxy134KPwWw",
  "handle": "@KoboKanaeru",
  "subscribers": 2800000,
- "fetched_at": "2026-12-31 06:29",
- "generated_at": "2026-12-31 06:29",
+ "fetched_at": "2027-01-01 06:39",
+ "generated_at": "2027-01-01 06:40",
  "period": {
-  "from": "2026-12-01 06:29",
-  "to": "2026-12-31 06:29",
+  "from": "2026-12-02 06:39",
+  "to": "2027-01-01 06:39",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 13,
  "streams_missed": 1,
- "unique_chatters": 8840,
- "members_confirmed": 559,
+ "unique_chatters": 8993,
+ "members_confirmed": 561,
  "member_classes": {
-  "unknown": 213,
-  "known": 187,
+  "unknown": 214,
+  "known": 188,
   "gift": 159
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 42
+   "members": 44
   },
   {
    "months": 6,
@@ -64,9 +64,9 @@
  "events": {
   "new_members": 15,
   "rejoins": 33,
-  "milestones": 133,
-  "gift_purchases": 19,
-  "gifted_total": 177,
+  "milestones": 134,
+  "gift_purchases": 20,
+  "gifted_total": 187,
   "gift_redemptions": 160
  },
  "tiers_configured": true,
@@ -75,32 +75,32 @@
    "tier": "Kobolonimbus",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 129,
-   "share_of_confirmed_pct": 69.0,
-   "allocated_unknown": 146.9,
-   "estimated_members": 275.9,
-   "monthly_net_confirmed": 40225,
-   "monthly_net_estimated": 86042
+   "confirmed_members": 130,
+   "share_of_confirmed_pct": 69.1,
+   "allocated_unknown": 148.0,
+   "estimated_members": 278.0,
+   "monthly_net_confirmed": 40536,
+   "monthly_net_estimated": 86679
   },
   {
    "tier": "Kobosphere",
    "price": 1090,
    "net_per_member": 693.6,
    "confirmed_members": 58,
-   "share_of_confirmed_pct": 31.0,
-   "allocated_unknown": 66.1,
-   "estimated_members": 124.1,
+   "share_of_confirmed_pct": 30.9,
+   "allocated_unknown": 66.0,
+   "estimated_members": 124.0,
    "monthly_net_confirmed": 40231,
-   "monthly_net_estimated": 86055
+   "monthly_net_estimated": 86026
   }
  ],
  "revenue": {
-  "monthly_low": 146873,
-  "monthly_est": 172097,
-  "gift_once": 55192,
-  "total_low": 202065,
-  "total_est": 227289,
-  "paying_members": 400,
+  "monthly_low": 147496,
+  "monthly_est": 172704,
+  "gift_once": 58310,
+  "total_low": 205806,
+  "total_est": 231014,
+  "paying_members": 402,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -226,6 +226,16 @@
    "kind": "配信",
    "chatters": 587,
    "member_chatters": 85,
+   "new_members": 0,
+   "gifted_total": 10
+  },
+  {
+   "video_id": "wc7oMKF8Yr4",
+   "start": "2026-12-31 21:04",
+   "title": "【hololive Dreams】daily holodori is back #holodori #ホロドリ",
+   "kind": "配信",
+   "chatters": 603,
+   "member_chatters": 98,
    "new_members": 0,
    "gifted_total": 10
   }
@@ -486,13 +496,13 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 12,
+   "streams_analyzed": 13,
    "streams_missed": 1,
-   "unique_chatters": 8840,
-   "members_confirmed": 559,
+   "unique_chatters": 8993,
+   "members_confirmed": 561,
    "member_classes": {
-    "unknown": 213,
-    "known": 187,
+    "unknown": 214,
+    "known": 188,
     "gift": 159
    },
    "long_term_members": 247,
@@ -507,7 +517,7 @@
     },
     {
      "months": 2,
-     "members": 42
+     "members": 44
     },
     {
      "months": 6,
@@ -533,30 +543,30 @@
    "events": {
     "new_members": 15,
     "rejoins": 33,
-    "milestones": 133,
-    "gifted_total": 177
+    "milestones": 134,
+    "gifted_total": 187
    },
    "tiers": [
     {
      "tier": "Kobolonimbus",
      "price": 490,
-     "confirmed_members": 129,
-     "estimated_members": 275.9
+     "confirmed_members": 130,
+     "estimated_members": 278.0
     },
     {
      "tier": "Kobosphere",
      "price": 1090,
      "confirmed_members": 58,
-     "estimated_members": 124.1
+     "estimated_members": 124.0
     }
    ],
    "revenue": {
-    "monthly_low": 146873,
-    "monthly_est": 172097,
-    "gift_once": 55192
+    "monthly_low": 147496,
+    "monthly_est": 172704,
+    "gift_once": 58310
    },
-   "avg_member_chatters": 142.4,
-   "partial": true,
+   "avg_member_chatters": 139,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,15 +3,15 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27800,
- "fetched_at": "2026-12-31 06:37",
- "generated_at": "2026-12-31 06:37",
+ "fetched_at": "2027-01-01 06:47",
+ "generated_at": "2027-01-01 06:47",
  "period": {
-  "from": "2026-12-01 06:37",
-  "to": "2026-12-31 06:37",
+  "from": "2026-12-02 06:47",
+  "to": "2027-01-01 06:47",
   "days": 30
  },
  "streams_analyzed": 23,
- "streams_missed": 2,
+ "streams_missed": 3,
  "unique_chatters": 252,
  "members_confirmed": 177,
  "member_classes": {
@@ -343,6 +343,18 @@
    "members_level": "",
    "like_count": 16,
    "view_count": null
+  },
+  {
+   "video_id": "yJ-EWg1CVro",
+   "start": "2026-12-31 00:00",
+   "title": "*❅ 雑談┊2026振り返り✨️歌ってだべろう！〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 145,
+   "view_count": 2095
   }
  ],
  "members_only_content": [
@@ -364,6 +376,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 16,
+   "view_count": null
+  },
+  {
+   "video_id": "9Yr5Ev_e9js",
+   "start": "2026-12-31 03:37",
+   "title": "2026年 12月 メンバーシップ限定ボイス🩵クリスマスパーティーの後",
+   "kind": "video",
+   "status": "members_only_video",
+   "members_level": "",
+   "like_count": 19,
    "view_count": null
   }
  ],
@@ -562,7 +584,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 24,
-   "streams_missed": 3,
+   "streams_missed": 4,
    "unique_chatters": 265,
    "members_confirmed": 179,
    "member_classes": {
@@ -617,7 +639,7 @@
     "gift_once": 45214
    },
    "avg_member_chatters": 16.8,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

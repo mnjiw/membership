@@ -3,27 +3,27 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 426000,
- "fetched_at": "2026-12-31 11:45",
- "generated_at": "2026-12-31 11:45",
+ "fetched_at": "2027-01-01 06:48",
+ "generated_at": "2027-01-01 06:48",
  "period": {
-  "from": "2026-12-01 11:45",
-  "to": "2026-12-31 11:45",
+  "from": "2026-12-02 06:48",
+  "to": "2027-01-01 06:48",
   "days": 30
  },
  "streams_analyzed": 27,
- "streams_missed": 4,
- "unique_chatters": 2853,
- "members_confirmed": 401,
+ "streams_missed": 3,
+ "unique_chatters": 3134,
+ "members_confirmed": 488,
  "member_classes": {
-  "unknown": 366,
-  "known": 10,
-  "gift": 25
+  "unknown": 410,
+  "known": 12,
+  "gift": 66
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 27
+   "members": 67
   },
   {
    "months": 1,
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 18
+   "members": 22
   },
   {
    "months": 6,
@@ -43,26 +43,26 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 38
+   "members": 46
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 53
+   "members": 57
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 244
+   "members": 275
   }
  ],
  "events": {
   "new_members": 4,
-  "rejoins": 5,
+  "rejoins": 6,
   "milestones": 0,
-  "gift_purchases": 4,
-  "gifted_total": 25,
-  "gift_redemptions": 25
+  "gift_purchases": 10,
+  "gifted_total": 66,
+  "gift_redemptions": 66
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "ホワ民",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 10,
+   "confirmed_members": 12,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 366.0,
-   "estimated_members": 376.0,
-   "monthly_net_confirmed": 3118,
-   "monthly_net_estimated": 117244
+   "allocated_unknown": 410.0,
+   "estimated_members": 422.0,
+   "monthly_net_confirmed": 3742,
+   "monthly_net_estimated": 131587
   }
  ],
  "revenue": {
-  "monthly_low": 117244,
-  "monthly_est": 117244,
-  "gift_once": 7795,
-  "total_low": 125039,
-  "total_est": 125039,
-  "paying_members": 376,
+  "monthly_low": 131587,
+  "monthly_est": 131587,
+  "gift_once": 20580,
+  "total_low": 152167,
+  "total_est": 152167,
+  "paying_members": 422,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,26 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "C5gNFRwoo64",
-   "start": "2026-12-01 19:03",
-   "title": "【#麻雀一番街】高打点縛りで最強を決めようか【白雪レイド 千羽黒乃 鴨神にゅう】",
-   "kind": "配信",
-   "chatters": 120,
-   "member_chatters": 46,
-   "new_members": 0,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "kxQMZkpd8-k",
-   "start": "2026-12-01 21:39",
-   "title": "【APEX】やります【白雪レイド 一ノ瀬うるは 八雲べに】",
-   "kind": "配信",
-   "chatters": 131,
-   "member_chatters": 45,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "MhlIuOkK9tM",
    "start": "2026-12-02 16:45",
@@ -362,6 +342,26 @@
    "member_chatters": 99,
    "new_members": 1,
    "gifted_total": 5
+  },
+  {
+   "video_id": "E2AHx_bb9DU",
+   "start": "2026-12-31 10:11",
+   "title": "【Escape From Tarkov】二度寝失敗～気絶するまで lv20~【白雪レイド ありさか 獅子堂あかり】",
+   "kind": "配信",
+   "chatters": 305,
+   "member_chatters": 106,
+   "new_members": 0,
+   "gifted_total": 15
+  },
+  {
+   "video_id": "DEW6ULyEvRI",
+   "start": "2026-12-31 23:10",
+   "title": "【Escape From Tarkov】年越しはするだろ！！！ lv24~【白雪レイド】",
+   "kind": "配信",
+   "chatters": 544,
+   "member_chatters": 196,
+   "new_members": 1,
+   "gifted_total": 26
   }
  ],
  "missed_streams": [
@@ -390,18 +390,6 @@
    "view_count": null
   },
   {
-   "video_id": "bMXRxUy5c1k",
-   "start": "2026-12-28 00:00",
-   "title": "【雀魂】クリスマスの悲劇中に現れたクソコメ職人に点火させられるレイード【白雪レイド/切り抜き】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 471,
-   "view_count": 79675
-  },
-  {
    "video_id": "6U2qe8ik8Vo",
    "start": "2026-12-29 00:00",
    "title": "[Escape from Tarkov] Taking on the New Wipe with a PMC Who's 10x More Talkative Than I Imagined [...",
@@ -410,8 +398,8 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 398,
-   "view_count": 57592
+   "like_count": 407,
+   "view_count": 60237
   }
  ],
  "members_only_content": [
@@ -640,20 +628,20 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 27,
-   "streams_missed": 4,
-   "unique_chatters": 2853,
-   "members_confirmed": 401,
+   "streams_analyzed": 29,
+   "streams_missed": 3,
+   "unique_chatters": 3175,
+   "members_confirmed": 490,
    "member_classes": {
-    "unknown": 366,
-    "known": 10,
-    "gift": 25
+    "unknown": 411,
+    "known": 13,
+    "gift": 66
    },
-   "long_term_members": 335,
+   "long_term_members": 379,
    "badges": [
     {
      "months": 0,
-     "members": 27
+     "members": 68
     },
     {
      "months": 1,
@@ -661,7 +649,7 @@
     },
     {
      "months": 2,
-     "members": 18
+     "members": 22
     },
     {
      "months": 6,
@@ -669,38 +657,38 @@
     },
     {
      "months": 12,
-     "members": 38
+     "members": 46
     },
     {
      "months": 24,
-     "members": 53
+     "members": 57
     },
     {
      "months": 36,
-     "members": 244
+     "members": 276
     }
    ],
    "events": {
-    "new_members": 4,
-    "rejoins": 5,
+    "new_members": 5,
+    "rejoins": 6,
     "milestones": 0,
-    "gifted_total": 25
+    "gifted_total": 66
    },
    "tiers": [
     {
      "tier": "ホワ民",
      "price": 490,
-     "confirmed_members": 10,
-     "estimated_members": 376.0
+     "confirmed_members": 13,
+     "estimated_members": 424.0
     }
    ],
    "revenue": {
-    "monthly_low": 117244,
-    "monthly_est": 117244,
-    "gift_once": 7795
+    "monthly_low": 132211,
+    "monthly_est": 132211,
+    "gift_once": 20580
    },
-   "avg_member_chatters": 68.6,
-   "partial": true,
+   "avg_member_chatters": 74.3,
+   "partial": false,
    "finalized": false
   }
  ],

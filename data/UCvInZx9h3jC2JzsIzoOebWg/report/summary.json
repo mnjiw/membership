@@ -3,72 +3,72 @@
  "channel_id": "UCvInZx9h3jC2JzsIzoOebWg",
  "handle": "@ShiranuiFlare",
  "subscribers": 1160000,
- "fetched_at": "2026-12-31 06:19",
- "generated_at": "2026-12-31 06:19",
+ "fetched_at": "2027-01-01 06:28",
+ "generated_at": "2027-01-01 06:28",
  "period": {
-  "from": "2026-12-01 06:19",
-  "to": "2026-12-31 06:19",
+  "from": "2026-12-02 06:28",
+  "to": "2027-01-01 06:28",
   "days": 30
  },
- "streams_analyzed": 10,
+ "streams_analyzed": 9,
  "streams_missed": 0,
- "unique_chatters": 5217,
- "members_confirmed": 1739,
+ "unique_chatters": 5069,
+ "members_confirmed": 1704,
  "member_classes": {
-  "unknown": 1177,
-  "known": 247,
-  "gift": 315
+  "unknown": 1150,
+  "known": 244,
+  "gift": 310
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 359
+   "members": 353
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 31
+   "members": 28
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 58
+   "members": 56
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 122
+   "members": 120
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 125
+   "members": 122
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 155
+   "members": 152
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 203
+   "members": 201
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 222
+   "members": 214
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 258
+   "members": 253
   },
   {
    "months": 72,
    "label": "6年",
-   "members": 177
+   "members": 176
   },
   {
    "months": 84,
@@ -78,11 +78,11 @@
  ],
  "events": {
   "new_members": 16,
-  "rejoins": 8,
+  "rejoins": 7,
   "milestones": 71,
-  "gift_purchases": 45,
-  "gifted_total": 327,
-  "gift_redemptions": 315
+  "gift_purchases": 44,
+  "gifted_total": 322,
+  "gift_redemptions": 310
  },
  "tiers_configured": true,
  "tiers": [
@@ -90,21 +90,21 @@
    "tier": "止まり木",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 247,
+   "confirmed_members": 244,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1177.0,
-   "estimated_members": 1424.0,
-   "monthly_net_confirmed": 77019,
-   "monthly_net_estimated": 444029
+   "allocated_unknown": 1150.0,
+   "estimated_members": 1394.0,
+   "monthly_net_confirmed": 76084,
+   "monthly_net_estimated": 434675
   }
  ],
  "revenue": {
-  "monthly_low": 444029,
-  "monthly_est": 444029,
-  "gift_once": 101965,
-  "total_low": 545994,
-  "total_est": 545994,
-  "paying_members": 1424,
+  "monthly_low": 434675,
+  "monthly_est": 434675,
+  "gift_once": 100405,
+  "total_low": 535080,
+  "total_est": 535080,
+  "paying_members": 1394,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -113,16 +113,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "slbvbIMFfd0",
-   "start": "2026-12-01 19:07",
-   "title": "【 Japanese Ramen Simulator 】ガンギマリ姉妹のラーメン屋に新人入ります！！！押忍！【不知火フレア/ホロライブ】",
-   "kind": "配信",
-   "chatters": 646,
-   "member_chatters": 350,
-   "new_members": 0,
-   "gifted_total": 5
-  },
   {
    "video_id": "msonvbkjf0g",
    "start": "2026-12-03 22:04",
@@ -553,7 +543,7 @@
     "gift_once": 101965
    },
    "avg_member_chatters": 525.7,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

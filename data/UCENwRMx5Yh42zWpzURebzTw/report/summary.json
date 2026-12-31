@@ -3,61 +3,61 @@
  "channel_id": "UCENwRMx5Yh42zWpzURebzTw",
  "handle": "@LaplusDarknesss",
  "subscribers": 1580000,
- "fetched_at": "2026-12-31 06:22",
- "generated_at": "2026-12-31 06:22",
+ "fetched_at": "2027-01-01 06:31",
+ "generated_at": "2027-01-01 06:31",
  "period": {
-  "from": "2026-12-01 06:22",
-  "to": "2026-12-31 06:22",
+  "from": "2026-12-02 06:31",
+  "to": "2027-01-01 06:31",
   "days": 30
  },
- "streams_analyzed": 8,
+ "streams_analyzed": 6,
  "streams_missed": 0,
- "unique_chatters": 5923,
- "members_confirmed": 854,
+ "unique_chatters": 4214,
+ "members_confirmed": 664,
  "member_classes": {
-  "unknown": 515,
-  "known": 261,
-  "gift": 78
+  "known": 209,
+  "unknown": 407,
+  "gift": 48
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 97
+   "members": 62
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 18
+   "members": 13
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 26
+   "members": 22
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 70
+   "members": 49
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 118
+   "members": 93
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 525
+   "members": 425
   }
  ],
  "events": {
   "new_members": 2,
   "rejoins": 4,
-  "milestones": 52,
-  "gift_purchases": 10,
-  "gifted_total": 75,
-  "gift_redemptions": 78
+  "milestones": 31,
+  "gift_purchases": 6,
+  "gifted_total": 45,
+  "gift_redemptions": 48
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "貴様ら",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 261,
+   "confirmed_members": 209,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 515.0,
-   "estimated_members": 776.0,
-   "monthly_net_confirmed": 81385,
-   "monthly_net_estimated": 241971
+   "allocated_unknown": 407.0,
+   "estimated_members": 616.0,
+   "monthly_net_confirmed": 65170,
+   "monthly_net_estimated": 192080
   }
  ],
  "revenue": {
-  "monthly_low": 241971,
-  "monthly_est": 241971,
-  "gift_once": 23386,
-  "total_low": 265357,
-  "total_est": 265357,
-  "paying_members": 776,
+  "monthly_low": 192080,
+  "monthly_est": 192080,
+  "gift_once": 14032,
+  "total_low": 206112,
+  "total_est": 206112,
+  "paying_members": 616,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,26 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "dXiIcu8V9GQ",
-   "start": "2026-12-01 20:01",
-   "title": "【3D】holoXみんなで初めてのカラオケ配信！#SSholoX 【ラプラス・ダークネス/ホロライブ】",
-   "kind": "配信",
-   "chatters": 2521,
-   "member_chatters": 476,
-   "new_members": 0,
-   "gifted_total": 20
-  },
-  {
-   "video_id": "Ha4ArnawPqw",
-   "start": "2026-12-01 21:17",
-   "title": "新世界 / 秘密結社holoX - cover",
-   "kind": "プレミア",
-   "chatters": 782,
-   "member_chatters": 219,
-   "new_members": 0,
-   "gifted_total": 10
-  },
   {
    "video_id": "NjHYw87YZJ8",
    "start": "2026-12-10 22:01",
@@ -432,7 +412,7 @@
     "gift_once": 23386
    },
    "avg_member_chatters": 261,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],

@@ -3,72 +3,23 @@
  "channel_id": "UCWCc8tO-uUl_7SJXIKJACMw",
  "handle": "@KaguraMea",
  "subscribers": 434000,
- "fetched_at": "2026-12-31 06:43",
- "generated_at": "2026-12-31 06:43",
+ "fetched_at": "2027-01-01 06:53",
+ "generated_at": "2027-01-01 06:53",
  "period": {
-  "from": "2026-12-01 06:43",
-  "to": "2026-12-31 06:43",
+  "from": "2026-12-02 06:53",
+  "to": "2027-01-01 06:53",
   "days": 30
  },
- "streams_analyzed": 1,
+ "streams_analyzed": 0,
  "streams_missed": 0,
- "unique_chatters": 140,
- "members_confirmed": 76,
- "member_classes": {
-  "unknown": 75,
-  "known": 1
- },
- "badges": [
-  {
-   "months": 0,
-   "label": "新規(1ヶ月未満)",
-   "members": 1
-  },
-  {
-   "months": 1,
-   "label": "1ヶ月",
-   "members": 1
-  },
-  {
-   "months": 2,
-   "label": "2ヶ月",
-   "members": 8
-  },
-  {
-   "months": 6,
-   "label": "6ヶ月",
-   "members": 10
-  },
-  {
-   "months": 12,
-   "label": "1年",
-   "members": 14
-  },
-  {
-   "months": 24,
-   "label": "2年",
-   "members": 10
-  },
-  {
-   "months": 36,
-   "label": "3年",
-   "members": 8
-  },
-  {
-   "months": 48,
-   "label": "4年",
-   "members": 5
-  },
-  {
-   "months": 60,
-   "label": "5年",
-   "members": 19
-  }
- ],
+ "unique_chatters": 0,
+ "members_confirmed": 0,
+ "member_classes": {},
+ "badges": [],
  "events": {
   "new_members": 0,
   "rejoins": 0,
-  "milestones": 1,
+  "milestones": 0,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -79,19 +30,19 @@
    "tier": "お財布",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1,
-   "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 75.0,
-   "estimated_members": 76.0,
-   "monthly_net_confirmed": 312,
-   "monthly_net_estimated": 23698
+   "confirmed_members": 0,
+   "share_of_confirmed_pct": "",
+   "allocated_unknown": 0.0,
+   "estimated_members": 0.0,
+   "monthly_net_confirmed": 0,
+   "monthly_net_estimated": 0
   },
   {
    "tier": "お前ちょっと良い奴",
    "price": 1190,
    "net_per_member": 757.3,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": 0.0,
+   "share_of_confirmed_pct": "",
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -102,7 +53,7 @@
    "price": 3490,
    "net_per_member": 2220.9,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": 0.0,
+   "share_of_confirmed_pct": "",
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -113,7 +64,7 @@
    "price": 6300,
    "net_per_member": 4009.1,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": 0.0,
+   "share_of_confirmed_pct": "",
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -124,7 +75,7 @@
    "price": 14000,
    "net_per_member": 8909.1,
    "confirmed_members": 0,
-   "share_of_confirmed_pct": 0.0,
+   "share_of_confirmed_pct": "",
    "allocated_unknown": 0.0,
    "estimated_members": 0.0,
    "monthly_net_confirmed": 0,
@@ -132,12 +83,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 23698,
-  "monthly_est": 23698,
+  "monthly_low": 0,
+  "monthly_est": 0,
   "gift_once": 0,
-  "total_low": 23698,
-  "total_est": 23698,
-  "paying_members": 76,
+  "total_low": 0,
+  "total_est": 0,
+  "paying_members": 0,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -145,18 +96,7 @@
   "currency": "JPY",
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
- "streams": [
-  {
-   "video_id": "ZbXZpo1T9Pg",
-   "start": "2026-12-01 23:17",
-   "title": "【歌枠/アーカイブなし】ようこそ12月　#新人vtuber 【神楽めあ】",
-   "kind": "配信",
-   "chatters": 140,
-   "member_chatters": 76,
-   "new_members": 0,
-   "gifted_total": 0
-  }
- ],
+ "streams": [],
  "missed_streams": [],
  "members_only_content": [],
  "history": [
@@ -318,11 +258,11 @@
     "gift_once": 0
    },
    "avg_member_chatters": 76,
-   "partial": true,
+   "partial": false,
    "finalized": false
   }
  ],
- "no_streams": false,
+ "no_streams": true,
  "membership": true,
  "price_history": [
   {

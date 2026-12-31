@@ -3,20 +3,20 @@
  "channel_id": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
  "handle": "@AryaKuroha",
  "subscribers": 103000,
- "fetched_at": "2026-12-31 11:44",
- "generated_at": "2026-12-31 11:44",
+ "fetched_at": "2027-01-01 06:45",
+ "generated_at": "2027-01-01 06:45",
  "period": {
-  "from": "2026-12-01 11:44",
-  "to": "2026-12-31 11:44",
+  "from": "2026-12-02 06:45",
+  "to": "2027-01-01 06:45",
   "days": 30
  },
- "streams_analyzed": 19,
+ "streams_analyzed": 20,
  "streams_missed": 1,
- "unique_chatters": 992,
- "members_confirmed": 386,
+ "unique_chatters": 1026,
+ "members_confirmed": 390,
  "member_classes": {
-  "known": 84,
-  "unknown": 69,
+  "known": 86,
+  "unknown": 71,
   "gift": 233
  },
  "badges": [
@@ -38,23 +38,23 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 16
+   "members": 15
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 31
+   "members": 35
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 79
+   "members": 80
   }
  ],
  "events": {
   "new_members": 5,
-  "rejoins": 6,
-  "milestones": 52,
+  "rejoins": 7,
+  "milestones": 54,
   "gift_purchases": 10,
   "gifted_total": 235,
   "gift_redemptions": 235
@@ -65,21 +65,21 @@
    "tier": "✦ Wingmen",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 84,
+   "confirmed_members": 86,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 69.0,
-   "estimated_members": 153.0,
-   "monthly_net_confirmed": 26193,
-   "monthly_net_estimated": 47708
+   "allocated_unknown": 71.0,
+   "estimated_members": 157.0,
+   "monthly_net_confirmed": 26816,
+   "monthly_net_estimated": 48955
   }
  ],
  "revenue": {
-  "monthly_low": 47708,
-  "monthly_est": 47708,
+  "monthly_low": 48955,
+  "monthly_est": 48955,
   "gift_once": 73277,
-  "total_low": 120985,
-  "total_est": 120985,
-  "paying_members": 153,
+  "total_low": 122233,
+  "total_est": 122233,
+  "paying_members": 157,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -277,6 +277,16 @@
    "member_chatters": 82,
    "new_members": 0,
    "gifted_total": 25
+  },
+  {
+   "video_id": "r5o2rBhjWkM",
+   "start": "2026-12-31 08:01",
+   "title": "【APEX LEGENDS】solo ranked for fun【#VSPOEN #AryaKuroha】",
+   "kind": "配信",
+   "chatters": 175,
+   "member_chatters": 58,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -289,7 +299,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 35,
+   "like_count": 36,
    "view_count": null
   }
  ],
@@ -301,7 +311,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 35,
+   "like_count": 36,
    "view_count": null
   }
  ],
@@ -498,16 +508,16 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 19,
+   "streams_analyzed": 20,
    "streams_missed": 1,
-   "unique_chatters": 992,
-   "members_confirmed": 386,
+   "unique_chatters": 1026,
+   "members_confirmed": 390,
    "member_classes": {
-    "known": 84,
-    "unknown": 69,
+    "known": 86,
+    "unknown": 71,
     "gift": 233
    },
-   "long_term_members": 110,
+   "long_term_members": 115,
    "badges": [
     {
      "months": 0,
@@ -523,38 +533,38 @@
     },
     {
      "months": 6,
-     "members": 16
+     "members": 15
     },
     {
      "months": 12,
-     "members": 31
+     "members": 35
     },
     {
      "months": 24,
-     "members": 79
+     "members": 80
     }
    ],
    "events": {
     "new_members": 5,
-    "rejoins": 6,
-    "milestones": 52,
+    "rejoins": 7,
+    "milestones": 54,
     "gifted_total": 235
    },
    "tiers": [
     {
      "tier": "✦ Wingmen",
      "price": 490,
-     "confirmed_members": 84,
-     "estimated_members": 153.0
+     "confirmed_members": 86,
+     "estimated_members": 157.0
     }
    ],
    "revenue": {
-    "monthly_low": 47708,
-    "monthly_est": 47708,
+    "monthly_low": 48955,
+    "monthly_est": 48955,
     "gift_once": 73277
    },
-   "avg_member_chatters": 59.1,
-   "partial": true,
+   "avg_member_chatters": 59,
+   "partial": false,
    "finalized": false
   }
  ],
