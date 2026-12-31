@@ -3,27 +3,27 @@
  "channel_id": "UCu-J8uIXuLZh16gG-cT1naw",
  "handle": "@FinanaRyugu",
  "subscribers": 474000,
- "fetched_at": "2026-12-31 05:42",
- "generated_at": "2026-12-31 05:42",
+ "fetched_at": "2026-12-31 11:40",
+ "generated_at": "2026-12-31 11:40",
  "period": {
-  "from": "2026-12-01 05:42",
-  "to": "2026-12-31 05:42",
+  "from": "2026-12-01 11:40",
+  "to": "2026-12-31 11:40",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 5,
- "unique_chatters": 655,
- "members_confirmed": 145,
+ "streams_analyzed": 19,
+ "streams_missed": 6,
+ "unique_chatters": 634,
+ "members_confirmed": 143,
  "member_classes": {
-  "unknown": 64,
+  "unknown": 63,
   "known": 25,
-  "gift": 56
+  "gift": 55
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 65
+   "members": 63
   },
   {
    "months": 1,
@@ -55,9 +55,9 @@
   "new_members": 4,
   "rejoins": 0,
   "milestones": 13,
-  "gift_purchases": 32,
-  "gifted_total": 56,
-  "gift_redemptions": 56
+  "gift_purchases": 31,
+  "gifted_total": 55,
+  "gift_redemptions": 55
  },
  "tiers_configured": true,
  "tiers": [
@@ -67,19 +67,19 @@
    "net_per_member": 439.1,
    "confirmed_members": 25,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 64.0,
-   "estimated_members": 89.0,
+   "allocated_unknown": 63.0,
+   "estimated_members": 88.0,
    "monthly_net_confirmed": 10977,
-   "monthly_net_estimated": 39079
+   "monthly_net_estimated": 38640
   }
  ],
  "revenue": {
-  "monthly_low": 39079,
-  "monthly_est": 39079,
-  "gift_once": 24589,
-  "total_low": 63668,
-  "total_est": 63668,
-  "paying_members": 89,
+  "monthly_low": 38640,
+  "monthly_est": 38640,
+  "gift_once": 24150,
+  "total_low": 62790,
+  "total_est": 62790,
+  "paying_members": 88,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "0HfEOL_0lH0",
-   "start": "2026-12-01 08:11",
-   "title": "【#DistrictV2 Post Zatsu】 OOC RECAP + VOD Rewatch",
-   "kind": "配信",
-   "chatters": 91,
-   "member_chatters": 32,
-   "new_members": 0,
-   "gifted_total": 1
-  },
   {
    "video_id": "GD_2_v_oVj4",
    "start": "2026-12-02 09:02",
@@ -349,6 +339,18 @@
    "members_level": "",
    "like_count": 17,
    "view_count": null
+  },
+  {
+   "video_id": "RRZrHozQ3R4",
+   "start": "2026-12-31 00:00",
+   "title": "【Yu-Gi-Oh! Master Duel】Practice ! :3",
+   "kind": "live",
+   "status": "processing",
+   "reason": "アーカイブ処理中（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 228,
+   "view_count": 2805
   }
  ],
  "members_only_content": [
@@ -599,7 +601,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 20,
-   "streams_missed": 5,
+   "streams_missed": 6,
    "unique_chatters": 655,
    "members_confirmed": 145,
    "member_classes": {

@@ -3,15 +3,15 @@
  "channel_id": "UCDqI2jOz0weumE8s7paEk6g",
  "handle": "@Robocosan",
  "subscribers": 1200000,
- "fetched_at": "2026-12-31 06:18",
- "generated_at": "2026-12-31 06:18",
+ "fetched_at": "2026-12-31 11:41",
+ "generated_at": "2026-12-31 11:41",
  "period": {
-  "from": "2026-12-01 06:18",
-  "to": "2026-12-31 06:18",
+  "from": "2026-12-01 11:41",
+  "to": "2026-12-31 11:41",
   "days": 30
  },
  "streams_analyzed": 19,
- "streams_missed": 0,
+ "streams_missed": 1,
  "unique_chatters": 6995,
  "members_confirmed": 1387,
  "member_classes": {
@@ -135,16 +135,6 @@
    "gifted_total": 31
   },
   {
-   "video_id": "mU4PQPGLifU",
-   "start": "2026-12-05 00:00",
-   "title": "JANE DOE  covered by  Robocosan , Astelleda",
-   "kind": "プレミア",
-   "chatters": 372,
-   "member_chatters": 144,
-   "new_members": 1,
-   "gifted_total": 0
-  },
-  {
    "video_id": "tHgRlHFD5eo",
    "start": "2026-12-05 00:00",
    "title": "【 歌枠】NO39 １２月はどうですか？今日はいつもより長めに同時視聴もしながらうたってこ～～！ 【ホロライブ/ ロボ子さん #ろぼめろでぃ】",
@@ -153,6 +143,16 @@
    "member_chatters": 320,
    "new_members": 2,
    "gifted_total": 38
+  },
+  {
+   "video_id": "mU4PQPGLifU",
+   "start": "2026-12-05 00:00",
+   "title": "JANE DOE  covered by  Robocosan , Astelleda",
+   "kind": "プレミア",
+   "chatters": 372,
+   "member_chatters": 144,
+   "new_members": 1,
+   "gifted_total": 0
   },
   {
    "video_id": "s3XccPEUS6U",
@@ -305,7 +305,20 @@
    "gifted_total": 4
   }
  ],
- "missed_streams": [],
+ "missed_streams": [
+  {
+   "video_id": "LUf0GmJV8iI",
+   "start": "2026-12-31 00:00",
+   "title": "【#ホロドリ】ぷかふぁいクリア耐久！！年内に終わらせる！ぞ🔥毎日１０連運勢チャレンジ！【ホロライブ/ ロボ子さん #ロボ子生放送】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 2507,
+   "view_count": 11193
+  }
+ ],
  "members_only_content": [],
  "history": [
   {
@@ -567,7 +580,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 19,
-   "streams_missed": 0,
+   "streams_missed": 1,
    "unique_chatters": 6995,
    "members_confirmed": 1387,
    "member_classes": {

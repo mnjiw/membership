@@ -3,27 +3,27 @@
  "channel_id": "UCrhhJPNsOqzNIkUfTABoSpg",
  "handle": "@HaYun",
  "subscribers": 138000,
- "fetched_at": "2026-12-31 05:33",
- "generated_at": "2026-12-31 05:33",
+ "fetched_at": "2026-12-31 11:39",
+ "generated_at": "2026-12-31 11:39",
  "period": {
-  "from": "2026-12-01 05:33",
-  "to": "2026-12-31 05:33",
+  "from": "2026-12-01 11:39",
+  "to": "2026-12-31 11:39",
   "days": 30
  },
- "streams_analyzed": 29,
- "streams_missed": 1,
- "unique_chatters": 275,
- "members_confirmed": 127,
+ "streams_analyzed": 30,
+ "streams_missed": 0,
+ "unique_chatters": 276,
+ "members_confirmed": 132,
  "member_classes": {
   "known": 31,
   "unknown": 56,
-  "gift": 40
+  "gift": 45
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 43
+   "members": 48
   },
   {
    "months": 1,
@@ -33,12 +33,12 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 8
+   "members": 7
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 12
+   "members": 13
   },
   {
    "months": 12,
@@ -55,9 +55,9 @@
   "new_members": 0,
   "rejoins": 4,
   "milestones": 7,
-  "gift_purchases": 7,
-  "gifted_total": 40,
-  "gift_redemptions": 40
+  "gift_purchases": 8,
+  "gifted_total": 45,
+  "gift_redemptions": 45
  },
  "tiers_configured": true,
  "tiers": [
@@ -76,9 +76,9 @@
  "revenue": {
   "monthly_low": 27128,
   "monthly_est": 27128,
-  "gift_once": 12473,
-  "total_low": 39601,
-  "total_est": 39601,
+  "gift_once": 14032,
+  "total_low": 41160,
+  "total_est": 41160,
   "paying_members": 87,
   "single_tier": true,
   "tax_rate": 0.1,
@@ -377,22 +377,19 @@
    "member_chatters": 26,
    "new_members": 0,
    "gifted_total": 0
-  }
- ],
- "missed_streams": [
+  },
   {
    "video_id": "mkL5k2oBAwc",
-   "start": "2026-12-30 00:00",
+   "start": "2026-12-30 18:16",
    "title": "【VCR STORY - Day14】最終日みんなと最後まで 【ハユン/にじさんじ】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 248,
-   "view_count": 11951
+   "kind": "配信",
+   "chatters": 43,
+   "member_chatters": 37,
+   "new_members": 0,
+   "gifted_total": 5
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -595,20 +592,20 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 29,
-   "streams_missed": 1,
-   "unique_chatters": 275,
-   "members_confirmed": 127,
+   "streams_analyzed": 30,
+   "streams_missed": 0,
+   "unique_chatters": 276,
+   "members_confirmed": 132,
    "member_classes": {
     "known": 31,
     "unknown": 56,
-    "gift": 40
+    "gift": 45
    },
    "long_term_members": 60,
    "badges": [
     {
      "months": 0,
-     "members": 43
+     "members": 48
     },
     {
      "months": 1,
@@ -616,11 +613,11 @@
     },
     {
      "months": 2,
-     "members": 8
+     "members": 7
     },
     {
      "months": 6,
-     "members": 12
+     "members": 13
     },
     {
      "months": 12,
@@ -635,7 +632,7 @@
     "new_members": 0,
     "rejoins": 4,
     "milestones": 7,
-    "gifted_total": 40
+    "gifted_total": 45
    },
    "tiers": [
     {
@@ -648,9 +645,9 @@
    "revenue": {
     "monthly_low": 27128,
     "monthly_est": 27128,
-    "gift_once": 12473
+    "gift_once": 14032
    },
-   "avg_member_chatters": 26.7,
+   "avg_member_chatters": 27.1,
    "partial": true,
    "finalized": false
   }
