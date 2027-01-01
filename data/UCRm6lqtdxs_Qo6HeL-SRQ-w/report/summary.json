@@ -3,19 +3,19 @@
  "channel_id": "UCRm6lqtdxs_Qo6HeL-SRQ-w",
  "handle": "@LainPaterson",
  "subscribers": 472000,
- "fetched_at": "2027-01-01 05:28",
- "generated_at": "2027-01-01 05:28",
+ "fetched_at": "2027-01-01 11:44",
+ "generated_at": "2027-01-01 11:45",
  "period": {
-  "from": "2026-12-02 05:28",
-  "to": "2027-01-01 05:28",
+  "from": "2026-12-02 11:44",
+  "to": "2027-01-01 11:44",
   "days": 30
  },
- "streams_analyzed": 25,
+ "streams_analyzed": 27,
  "streams_missed": 2,
- "unique_chatters": 2072,
- "members_confirmed": 127,
+ "unique_chatters": 2152,
+ "members_confirmed": 133,
  "member_classes": {
-  "unknown": 84,
+  "unknown": 90,
   "known": 28,
   "gift": 15
  },
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 14
+   "members": 16
   },
   {
    "months": 24,
@@ -53,17 +53,17 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 9
+   "members": 10
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 21
+   "members": 22
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 40
+   "members": 42
   }
  ],
  "events": {
@@ -82,10 +82,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 12,
    "share_of_confirmed_pct": 42.9,
-   "allocated_unknown": 36.0,
-   "estimated_members": 48.0,
+   "allocated_unknown": 38.6,
+   "estimated_members": 50.6,
    "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 14967
+   "monthly_net_estimated": 15769
   },
   {
    "tier": "level2",
@@ -93,10 +93,10 @@
    "net_per_member": 757.3,
    "confirmed_members": 7,
    "share_of_confirmed_pct": 25.0,
-   "allocated_unknown": 21.0,
-   "estimated_members": 28.0,
+   "allocated_unknown": 22.5,
+   "estimated_members": 29.5,
    "monthly_net_confirmed": 5301,
-   "monthly_net_estimated": 21204
+   "monthly_net_estimated": 22340
   },
   {
    "tier": "level4",
@@ -104,19 +104,19 @@
    "net_per_member": 4009.1,
    "confirmed_members": 9,
    "share_of_confirmed_pct": 32.1,
-   "allocated_unknown": 27.0,
-   "estimated_members": 36.0,
+   "allocated_unknown": 28.9,
+   "estimated_members": 37.9,
    "monthly_net_confirmed": 36082,
-   "monthly_net_estimated": 144327
+   "monthly_net_estimated": 152059
   }
  ],
  "revenue": {
-  "monthly_low": 71317,
-  "monthly_est": 180498,
+  "monthly_low": 73188,
+  "monthly_est": 190168,
   "gift_once": 4677,
-  "total_low": 75995,
-  "total_est": 185175,
-  "paying_members": 112,
+  "total_low": 77865,
+  "total_est": 194845,
+  "paying_members": 118,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -372,6 +372,26 @@
    "kind": "配信",
    "chatters": 161,
    "member_chatters": 45,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "sRiT-LyqJgs",
+   "start": "2027-01-01 08:59",
+   "title": "【雀魂】4位になったら即終了！今年の運試し！｜視聴者参加型【レイン・パターソン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 96,
+   "member_chatters": 21,
+   "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "N_bFK7Zxx_w",
+   "start": "2027-01-01 09:28",
+   "title": "【雀魂】3位になったら即終了！今年の運試し！3人麻雀編｜視聴者参加型【レイン・パターソン/にじさんじ】",
+   "kind": "配信",
+   "chatters": 123,
+   "member_chatters": 30,
    "new_members": 0,
    "gifted_total": 0
   }
@@ -782,6 +802,82 @@
    },
    "avg_member_chatters": 21.2,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-01"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 176,
+   "members_confirmed": 33,
+   "member_classes": {
+    "known": 8,
+    "unknown": 25
+   },
+   "long_term_members": 32,
+   "badges": [
+    {
+     "months": 0,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 5
+    },
+    {
+     "months": 24,
+     "members": 3
+    },
+    {
+     "months": 36,
+     "members": 3
+    },
+    {
+     "months": 48,
+     "members": 4
+    },
+    {
+     "months": 60,
+     "members": 17
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "level1",
+     "price": 490,
+     "confirmed_members": 2,
+     "estimated_members": 8.2
+    },
+    {
+     "tier": "level2",
+     "price": 1190,
+     "confirmed_members": 2,
+     "estimated_members": 8.2
+    },
+    {
+     "tier": "level4",
+     "price": 6300,
+     "confirmed_members": 4,
+     "estimated_members": 16.5
+    }
+   ],
+   "revenue": {
+    "monthly_low": 25970,
+    "monthly_est": 74970,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 25.5,
+   "partial": true,
    "finalized": false
   }
  ],

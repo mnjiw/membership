@@ -3,36 +3,36 @@
  "channel_id": "UCOlST3jJKEG3RIf_MYha58Q",
  "handle": "@FAC2RS",
  "subscribers": 188000,
- "fetched_at": "2027-01-01 05:41",
- "generated_at": "2027-01-01 05:43",
+ "fetched_at": "2027-01-01 11:54",
+ "generated_at": "2027-01-01 11:55",
  "period": {
-  "from": "2026-12-02 05:41",
-  "to": "2027-01-01 05:41",
+  "from": "2026-12-02 11:54",
+  "to": "2027-01-01 11:54",
   "days": 30
  },
- "streams_analyzed": 29,
+ "streams_analyzed": 30,
  "streams_missed": 2,
- "unique_chatters": 7627,
- "members_confirmed": 2248,
+ "unique_chatters": 7691,
+ "members_confirmed": 2282,
  "member_classes": {
-  "known": 1859,
-  "unknown": 308,
-  "gift": 81
+  "known": 1861,
+  "unknown": 320,
+  "gift": 101
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 2248
+   "members": 2282
   }
  ],
  "events": {
-  "new_members": 1872,
+  "new_members": 1874,
   "rejoins": 0,
   "milestones": 0,
-  "gift_purchases": 11,
-  "gifted_total": 131,
-  "gift_redemptions": 81
+  "gift_purchases": 12,
+  "gifted_total": 151,
+  "gift_redemptions": 101
  },
  "tiers_configured": true,
  "tiers": [
@@ -40,21 +40,21 @@
    "tier": "ファクファミ団欒",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1859,
+   "confirmed_members": 1861,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 308.0,
-   "estimated_members": 2167.0,
-   "monthly_net_confirmed": 579670,
-   "monthly_net_estimated": 675710
+   "allocated_unknown": 320.0,
+   "estimated_members": 2181.0,
+   "monthly_net_confirmed": 580294,
+   "monthly_net_estimated": 680075
   }
  ],
  "revenue": {
-  "monthly_low": 675710,
-  "monthly_est": 675710,
-  "gift_once": 40848,
-  "total_low": 716558,
-  "total_est": 716558,
-  "paying_members": 2167,
+  "monthly_low": 680075,
+  "monthly_est": 680075,
+  "gift_once": 47085,
+  "total_low": 727160,
+  "total_est": 727160,
+  "paying_members": 2181,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -352,6 +352,16 @@
    "member_chatters": 513,
    "new_members": 7,
    "gifted_total": 0
+  },
+  {
+   "video_id": "-QoX8azUbTc",
+   "start": "2027-01-01 07:00",
+   "title": "【あけおめ】2027年一発目は朝活に限る【リュール・ファクトゥール / ロビュスト・ファクトゥール / にじさんじ】",
+   "kind": "配信",
+   "chatters": 575,
+   "member_chatters": 452,
+   "new_members": 2,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -472,6 +482,51 @@
    },
    "avg_member_chatters": 294.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 575,
+   "members_confirmed": 452,
+   "member_classes": {
+    "known": 355,
+    "unknown": 77,
+    "gift": 20
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 452
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 20
+   },
+   "tiers": [
+    {
+     "tier": "ファクファミ団欒",
+     "price": 490,
+     "confirmed_members": 355,
+     "estimated_members": 432.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 134705,
+    "monthly_est": 134705,
+    "gift_once": 6236
+   },
+   "avg_member_chatters": 452,
+   "partial": true,
    "finalized": false
   }
  ],

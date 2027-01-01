@@ -3,57 +3,57 @@
  "channel_id": "UCmovZ2th3Sqpd00F5RdeigQ",
  "handle": "@KagamiHayato",
  "subscribers": 971000,
- "fetched_at": "2027-01-01 05:24",
- "generated_at": "2027-01-01 05:24",
+ "fetched_at": "2027-01-01 11:43",
+ "generated_at": "2027-01-01 11:45",
  "period": {
-  "from": "2026-12-02 05:24",
-  "to": "2027-01-01 05:24",
+  "from": "2026-12-02 11:43",
+  "to": "2027-01-01 11:43",
   "days": 30
  },
- "streams_analyzed": 21,
+ "streams_analyzed": 22,
  "streams_missed": 0,
- "unique_chatters": 8884,
- "members_confirmed": 2733,
+ "unique_chatters": 9801,
+ "members_confirmed": 3099,
  "member_classes": {
-  "unknown": 2627,
-  "known": 77,
+  "unknown": 2984,
+  "known": 86,
   "gift": 29
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 119
+   "members": 144
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 31
+   "members": 43
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 164
+   "members": 184
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 410
+   "members": 445
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 588
+   "members": 659
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 1421
+   "members": 1624
   }
  ],
  "events": {
-  "new_members": 19,
-  "rejoins": 17,
+  "new_members": 20,
+  "rejoins": 19,
   "milestones": 0,
   "gift_purchases": 4,
   "gifted_total": 31,
@@ -65,21 +65,21 @@
    "tier": "加賀美ハヤトのメンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 77,
+   "confirmed_members": 86,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2627.0,
-   "estimated_members": 2704.0,
-   "monthly_net_confirmed": 24010,
-   "monthly_net_estimated": 843156
+   "allocated_unknown": 2984.0,
+   "estimated_members": 3070.0,
+   "monthly_net_confirmed": 26816,
+   "monthly_net_estimated": 957282
   }
  ],
  "revenue": {
-  "monthly_low": 843156,
-  "monthly_est": 843156,
+  "monthly_low": 957282,
+  "monthly_est": 957282,
   "gift_once": 9666,
-  "total_low": 852823,
-  "total_est": 852823,
-  "paying_members": 2704,
+  "total_low": 966948,
+  "total_est": 966948,
+  "paying_members": 3070,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -295,6 +295,16 @@
    "kind": "配信",
    "chatters": 1431,
    "member_chatters": 737,
+   "new_members": 1,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "z9R8vxmXLYQ",
+   "start": "2027-01-01 08:30",
+   "title": "【新年朝活】　あ　け　か　が　み　２　０　２　７　【にじさんじ/加賀美ハヤト】",
+   "kind": "配信",
+   "chatters": 2590,
+   "member_chatters": 1576,
    "new_members": 1,
    "gifted_total": 0
   }
@@ -563,6 +573,70 @@
    },
    "avg_member_chatters": 874.0,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 2590,
+   "members_confirmed": 1576,
+   "member_classes": {
+    "unknown": 1542,
+    "known": 34
+   },
+   "long_term_members": 1179,
+   "badges": [
+    {
+     "months": 0,
+     "members": 50
+    },
+    {
+     "months": 1,
+     "members": 28
+    },
+    {
+     "months": 2,
+     "members": 84
+    },
+    {
+     "months": 6,
+     "members": 235
+    },
+    {
+     "months": 12,
+     "members": 360
+    },
+    {
+     "months": 24,
+     "members": 819
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 2,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "加賀美ハヤトのメンバーシップ",
+     "price": 490,
+     "confirmed_members": 34,
+     "estimated_members": 1576.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 491425,
+    "monthly_est": 491425,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 1576,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UCrt4cTM_sWH0iySLMkwwYLQ",
  "handle": "@Tier_Hebiyoi",
  "subscribers": 96500,
- "fetched_at": "2027-01-01 06:42",
- "generated_at": "2027-01-01 06:42",
+ "fetched_at": "2027-01-01 11:51",
+ "generated_at": "2027-01-01 11:51",
  "period": {
-  "from": "2026-12-02 06:42",
-  "to": "2027-01-01 06:42",
+  "from": "2026-12-02 11:51",
+  "to": "2027-01-01 11:51",
   "days": 30
  },
- "streams_analyzed": 37,
+ "streams_analyzed": 38,
  "streams_missed": 0,
- "unique_chatters": 1162,
- "members_confirmed": 167,
+ "unique_chatters": 1196,
+ "members_confirmed": 171,
  "member_classes": {
   "unknown": 78,
-  "known": 39,
-  "gift": 50
+  "known": 40,
+  "gift": 53
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 49
+   "members": 51
   },
   {
    "months": 1,
@@ -38,7 +38,7 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 12,
@@ -48,16 +48,16 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 86
+   "members": 87
   }
  ],
  "events": {
   "new_members": 3,
   "rejoins": 4,
-  "milestones": 14,
-  "gift_purchases": 11,
-  "gifted_total": 50,
-  "gift_redemptions": 50
+  "milestones": 15,
+  "gift_purchases": 14,
+  "gifted_total": 53,
+  "gift_redemptions": 53
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "蛇宵幸福教団",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 39,
+   "confirmed_members": 40,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 78.0,
-   "estimated_members": 117.0,
-   "monthly_net_confirmed": 12161,
-   "monthly_net_estimated": 36483
+   "estimated_members": 118.0,
+   "monthly_net_confirmed": 12473,
+   "monthly_net_estimated": 36795
   }
  ],
  "revenue": {
-  "monthly_low": 36483,
-  "monthly_est": 36483,
-  "gift_once": 15591,
-  "total_low": 52074,
-  "total_est": 52074,
-  "paying_members": 117,
+  "monthly_low": 36795,
+  "monthly_est": 36795,
+  "gift_once": 16526,
+  "total_low": 53321,
+  "total_est": 53321,
+  "paying_members": 118,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -457,6 +457,16 @@
    "member_chatters": 52,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "J11Pr55LZc8",
+   "start": "2027-01-01 07:00",
+   "title": "【 おは宵31時 】おはよう、初日の出だよ【 蛇宵ティア / ななしいんく 】",
+   "kind": "配信",
+   "chatters": 177,
+   "member_chatters": 62,
+   "new_members": 0,
+   "gifted_total": 3
   }
  ],
  "missed_streams": [],
@@ -712,6 +722,71 @@
    },
    "avg_member_chatters": 34.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-01"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 177,
+   "members_confirmed": 62,
+   "member_classes": {
+    "known": 18,
+    "unknown": 41,
+    "gift": 3
+   },
+   "long_term_members": 54,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 2
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 45
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 3
+   },
+   "tiers": [
+    {
+     "tier": "蛇宵幸福教団",
+     "price": 490,
+     "confirmed_members": 18,
+     "estimated_members": 59.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 18397,
+    "monthly_est": 18397,
+    "gift_once": 935
+   },
+   "avg_member_chatters": 62,
+   "partial": true,
    "finalized": false
   }
  ],

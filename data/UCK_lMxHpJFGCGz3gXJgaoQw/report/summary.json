@@ -3,20 +3,20 @@
  "channel_id": "UCK_lMxHpJFGCGz3gXJgaoQw",
  "handle": "@lumi_yukime",
  "subscribers": 27800,
- "fetched_at": "2027-01-01 06:47",
- "generated_at": "2027-01-01 06:47",
+ "fetched_at": "2027-01-01 11:52",
+ "generated_at": "2027-01-01 11:52",
  "period": {
-  "from": "2026-12-02 06:47",
-  "to": "2027-01-01 06:47",
+  "from": "2026-12-02 11:52",
+  "to": "2027-01-01 11:52",
   "days": 30
  },
- "streams_analyzed": 23,
- "streams_missed": 3,
- "unique_chatters": 252,
- "members_confirmed": 177,
+ "streams_analyzed": 24,
+ "streams_missed": 2,
+ "unique_chatters": 258,
+ "members_confirmed": 178,
  "member_classes": {
   "unknown": 23,
-  "known": 9,
+  "known": 10,
   "gift": 145
  },
  "badges": [
@@ -48,12 +48,12 @@
   {
    "months": 24,
    "label": "2年",
-   "members": 9
+   "members": 10
   }
  ],
  "events": {
   "new_members": 0,
-  "rejoins": 0,
+  "rejoins": 1,
   "milestones": 2,
   "gift_purchases": 9,
   "gifted_total": 145,
@@ -65,21 +65,21 @@
    "tier": "ゆきめにめろめろ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 9,
+   "confirmed_members": 10,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 23.0,
-   "estimated_members": 32.0,
-   "monthly_net_confirmed": 2806,
-   "monthly_net_estimated": 9978
+   "estimated_members": 33.0,
+   "monthly_net_confirmed": 3118,
+   "monthly_net_estimated": 10290
   }
  ],
  "revenue": {
-  "monthly_low": 9978,
-  "monthly_est": 9978,
+  "monthly_low": 10290,
+  "monthly_est": 10290,
   "gift_once": 45214,
-  "total_low": 55192,
-  "total_est": 55192,
-  "paying_members": 32,
+  "total_low": 55504,
+  "total_est": 55504,
+  "paying_members": 33,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -317,6 +317,16 @@
    "member_chatters": 9,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "yJ-EWg1CVro",
+   "start": "2026-12-31 17:47",
+   "title": "*❅ 雑談┊2026振り返り✨️歌ってだべろう！〖 雪芽るみ┊すぺしゃりて 〗",
+   "kind": "配信",
+   "chatters": 31,
+   "member_chatters": 14,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -343,18 +353,6 @@
    "members_level": "",
    "like_count": 16,
    "view_count": null
-  },
-  {
-   "video_id": "yJ-EWg1CVro",
-   "start": "2026-12-31 00:00",
-   "title": "*❅ 雑談┊2026振り返り✨️歌ってだべろう！〖 雪芽るみ┊すぺしゃりて 〗",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 145,
-   "view_count": 2095
   }
  ],
  "members_only_content": [
@@ -583,16 +581,16 @@
     "from": "2026-12-01",
     "to": "2026-12-31"
    },
-   "streams_analyzed": 24,
-   "streams_missed": 4,
-   "unique_chatters": 265,
-   "members_confirmed": 179,
+   "streams_analyzed": 25,
+   "streams_missed": 3,
+   "unique_chatters": 271,
+   "members_confirmed": 180,
    "member_classes": {
     "unknown": 25,
-    "known": 9,
+    "known": 10,
     "gift": 145
    },
-   "long_term_members": 16,
+   "long_term_members": 17,
    "badges": [
     {
      "months": 0,
@@ -616,12 +614,12 @@
     },
     {
      "months": 24,
-     "members": 9
+     "members": 10
     }
    ],
    "events": {
     "new_members": 0,
-    "rejoins": 0,
+    "rejoins": 1,
     "milestones": 2,
     "gifted_total": 145
    },
@@ -629,16 +627,16 @@
     {
      "tier": "ゆきめにめろめろ",
      "price": 490,
-     "confirmed_members": 9,
-     "estimated_members": 34.0
+     "confirmed_members": 10,
+     "estimated_members": 35.0
     }
    ],
    "revenue": {
-    "monthly_low": 10602,
-    "monthly_est": 10602,
+    "monthly_low": 10914,
+    "monthly_est": 10914,
     "gift_once": 45214
    },
-   "avg_member_chatters": 16.8,
+   "avg_member_chatters": 16.6,
    "partial": false,
    "finalized": false
   }
