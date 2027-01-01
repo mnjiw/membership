@@ -3,20 +3,20 @@
  "channel_id": "UCFtyinR2ZdvKK_Xgy07qXUg",
  "handle": "@MilanKestrel",
  "subscribers": 316000,
- "fetched_at": "2027-01-01 05:33",
- "generated_at": "2027-01-01 05:34",
+ "fetched_at": "2027-01-02 05:33",
+ "generated_at": "2027-01-02 05:33",
  "period": {
-  "from": "2026-12-02 05:33",
-  "to": "2027-01-01 05:33",
+  "from": "2026-12-03 05:33",
+  "to": "2027-01-02 05:33",
   "days": 30
  },
  "streams_analyzed": 33,
  "streams_missed": 0,
- "unique_chatters": 2494,
- "members_confirmed": 969,
+ "unique_chatters": 2472,
+ "members_confirmed": 960,
  "member_classes": {
-  "unknown": 887,
-  "known": 75,
+  "unknown": 877,
+  "known": 76,
   "gift": 7
  },
  "badges": [
@@ -28,26 +28,26 @@
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 38
+   "members": 37
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 111
+   "members": 110
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 242
+   "members": 238
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 514
+   "members": 511
   }
  ],
  "events": {
-  "new_members": 31,
+  "new_members": 30,
   "rejoins": 13,
   "milestones": 0,
   "gift_purchases": 2,
@@ -60,21 +60,21 @@
    "tier": "魔道の入門書",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 75,
+   "confirmed_members": 76,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 887.0,
-   "estimated_members": 962.0,
-   "monthly_net_confirmed": 23386,
-   "monthly_net_estimated": 299969
+   "allocated_unknown": 877.0,
+   "estimated_members": 953.0,
+   "monthly_net_confirmed": 23698,
+   "monthly_net_estimated": 297163
   }
  ],
  "revenue": {
-  "monthly_low": 299969,
-  "monthly_est": 299969,
+  "monthly_low": 297163,
+  "monthly_est": 297163,
   "gift_once": 3118,
-  "total_low": 303087,
-  "total_est": 303087,
-  "paying_members": 962,
+  "total_low": 300281,
+  "total_est": 300281,
+  "paying_members": 953,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "ea-R-vcpxBg",
-   "start": "2026-12-02 22:03",
-   "title": "【雑談】変わらぬ日常に、一輪の花を。私というね♪【にじさんじ/ミラン・ケストレル】",
-   "kind": "配信",
-   "chatters": 511,
-   "member_chatters": 354,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "s5GNItjDf4w",
    "start": "2026-12-03 23:04",
@@ -412,6 +402,16 @@
    "member_chatters": 501,
    "new_members": 1,
    "gifted_total": 0
+  },
+  {
+   "video_id": "X5K8rBlpmTQ",
+   "start": "2027-01-02 02:21",
+   "title": "【マロ雑談】みんなの抱負を教えて♪【にじさんじ/ミラン・ケストレル】",
+   "kind": "配信",
+   "chatters": 253,
+   "member_chatters": 168,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -662,6 +662,66 @@
    },
    "avg_member_chatters": 256.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 253,
+   "members_confirmed": 168,
+   "member_classes": {
+    "unknown": 159,
+    "known": 9
+   },
+   "long_term_members": 95,
+   "badges": [
+    {
+     "months": 0,
+     "members": 8
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 18
+    },
+    {
+     "months": 6,
+     "members": 39
+    },
+    {
+     "months": 12,
+     "members": 95
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "魔道の入門書",
+     "price": 490,
+     "confirmed_members": 9,
+     "estimated_members": 168.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 52385,
+    "monthly_est": 52385,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 168,
+   "partial": true,
    "finalized": false
   }
  ],

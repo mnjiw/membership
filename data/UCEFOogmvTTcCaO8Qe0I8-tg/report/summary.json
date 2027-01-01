@@ -3,36 +3,36 @@
  "channel_id": "UCEFOogmvTTcCaO8Qe0I8-tg",
  "handle": "@KaelixDebonair",
  "subscribers": 247000,
- "fetched_at": "2027-01-01 05:41",
- "generated_at": "2027-01-01 05:41",
+ "fetched_at": "2027-01-02 05:39",
+ "generated_at": "2027-01-02 05:39",
  "period": {
-  "from": "2026-12-02 05:41",
-  "to": "2027-01-01 05:41",
+  "from": "2026-12-03 05:39",
+  "to": "2027-01-02 05:39",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 3,
- "unique_chatters": 4256,
- "members_confirmed": 1139,
+ "unique_chatters": 4390,
+ "members_confirmed": 1161,
  "member_classes": {
-  "unknown": 938,
-  "known": 68,
+  "unknown": 959,
+  "known": 69,
   "gift": 133
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 499
+   "members": 509
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 640
+   "members": 652
   }
  ],
  "events": {
-  "new_members": 20,
+  "new_members": 21,
   "rejoins": 4,
   "milestones": 0,
   "gift_purchases": 59,
@@ -45,21 +45,21 @@
    "tier": "Debonheir Royale",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 68,
+   "confirmed_members": 69,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 938.0,
-   "estimated_members": 1006.0,
-   "monthly_net_confirmed": 29858,
-   "monthly_net_estimated": 441725
+   "allocated_unknown": 959.0,
+   "estimated_members": 1028.0,
+   "monthly_net_confirmed": 30297,
+   "monthly_net_estimated": 451385
   }
  ],
  "revenue": {
-  "monthly_low": 441725,
-  "monthly_est": 441725,
+  "monthly_low": 451385,
+  "monthly_est": 451385,
   "gift_once": 58399,
-  "total_low": 500125,
-  "total_est": 500125,
-  "paying_members": 1006,
+  "total_low": 509785,
+  "total_est": 509785,
+  "paying_members": 1028,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -237,6 +237,16 @@
    "member_chatters": 289,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "Y45ow1TJIcM",
+   "start": "2027-01-01 13:14",
+   "title": "resolutions, reflections!! 😎🎇 【NIJISANJI EN | Kaelix Debonair】",
+   "kind": "配信",
+   "chatters": 642,
+   "member_chatters": 292,
+   "new_members": 1,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -273,7 +283,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 320,
+   "like_count": 327,
    "view_count": null
   }
  ],
@@ -305,7 +315,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 320,
+   "like_count": 327,
    "view_count": null
   }
  ],
@@ -507,6 +517,54 @@
    },
    "avg_member_chatters": 278.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 642,
+   "members_confirmed": 292,
+   "member_classes": {
+    "unknown": 271,
+    "known": 21
+   },
+   "long_term_members": 184,
+   "badges": [
+    {
+     "months": 0,
+     "members": 108
+    },
+    {
+     "months": 12,
+     "members": 184
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "Debonheir Royale",
+     "price": 690,
+     "confirmed_members": 21,
+     "estimated_members": 292.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 128215,
+    "monthly_est": 128215,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 292,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UCQ1zGxHrfEmmW4CPpBx9-qw",
  "handle": "@AlbanKnox",
  "subscribers": 749000,
- "fetched_at": "2027-01-01 05:39",
- "generated_at": "2027-01-01 05:39",
+ "fetched_at": "2027-01-02 05:36",
+ "generated_at": "2027-01-02 05:37",
  "period": {
-  "from": "2026-12-02 05:39",
-  "to": "2027-01-01 05:39",
+  "from": "2026-12-03 05:36",
+  "to": "2027-01-02 05:36",
   "days": 30
  },
- "streams_analyzed": 15,
- "streams_missed": 1,
- "unique_chatters": 1686,
- "members_confirmed": 570,
+ "streams_analyzed": 16,
+ "streams_missed": 0,
+ "unique_chatters": 1790,
+ "members_confirmed": 599,
  "member_classes": {
-  "unknown": 249,
-  "known": 138,
-  "gift": 183
+  "unknown": 261,
+  "known": 140,
+  "gift": 198
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 217
+   "members": 233
   },
   {
    "months": 1,
@@ -38,12 +38,12 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 32
+   "members": 33
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 74
+   "members": 76
   },
   {
    "months": 24,
@@ -53,21 +53,21 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 61
+   "members": 65
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 94
+   "members": 100
   }
  ],
  "events": {
   "new_members": 19,
   "rejoins": 3,
-  "milestones": 61,
-  "gift_purchases": 31,
-  "gifted_total": 184,
-  "gift_redemptions": 183
+  "milestones": 63,
+  "gift_purchases": 33,
+  "gifted_total": 199,
+  "gift_redemptions": 198
  },
  "tiers_configured": true,
  "tiers": [
@@ -75,32 +75,32 @@
    "tier": "Konbini Crew",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 35,
-   "share_of_confirmed_pct": 25.4,
-   "allocated_unknown": 63.2,
-   "estimated_members": 98.2,
-   "monthly_net_confirmed": 10914,
-   "monthly_net_estimated": 30606
+   "confirmed_members": 36,
+   "share_of_confirmed_pct": 25.7,
+   "allocated_unknown": 67.1,
+   "estimated_members": 103.1,
+   "monthly_net_confirmed": 11225,
+   "monthly_net_estimated": 32153
   },
   {
    "tier": "MEGA Konbini Crew",
    "price": 790,
    "net_per_member": 502.7,
-   "confirmed_members": 103,
-   "share_of_confirmed_pct": 74.6,
-   "allocated_unknown": 185.8,
-   "estimated_members": 288.8,
-   "monthly_net_confirmed": 51781,
-   "monthly_net_estimated": 145212
+   "confirmed_members": 104,
+   "share_of_confirmed_pct": 74.3,
+   "allocated_unknown": 193.9,
+   "estimated_members": 297.9,
+   "monthly_net_confirmed": 52284,
+   "monthly_net_estimated": 149755
   }
  ],
  "revenue": {
-  "monthly_low": 140337,
-  "monthly_est": 175817,
-  "gift_once": 57375,
-  "total_low": 197712,
-  "total_est": 233192,
-  "paying_members": 387,
+  "monthly_low": 144894,
+  "monthly_est": 181908,
+  "gift_once": 62052,
+  "total_low": 206945,
+  "total_est": 243960,
+  "paying_members": 401,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -258,34 +258,20 @@
    "member_chatters": 237,
    "new_members": 3,
    "gifted_total": 20
-  }
- ],
- "missed_streams": [
+  },
   {
-   "video_id": "301p6ZdSsgo",
-   "start": "2026-12-02 21:01",
-   "title": "【 MEMBERSHIP STREAM 】 now that it's december, new news?? 【 NIJISANJI EN | Alban Knox 】",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "MEGA Konbini Crew",
-   "like_count": 149,
-   "view_count": null
+   "video_id": "QXqxuK8CE-4",
+   "start": "2027-01-01 13:01",
+   "title": "【 NEW YEAR COUNTDOWN EST 】 LOOKING BACK ON THE YEAR!! 【 NIJISANJI EN | Alban Knox 】",
+   "kind": "配信",
+   "chatters": 313,
+   "member_chatters": 152,
+   "new_members": 0,
+   "gifted_total": 15
   }
  ],
- "members_only_content": [
-  {
-   "video_id": "301p6ZdSsgo",
-   "start": "2026-12-02 21:01",
-   "title": "【 MEMBERSHIP STREAM 】 now that it's december, new news?? 【 NIJISANJI EN | Alban Knox 】",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "MEGA Konbini Crew",
-   "like_count": 149,
-   "view_count": null
-  }
- ],
+ "missed_streams": [],
+ "members_only_content": [],
  "history": [
   {
    "month": "2026-09",
@@ -604,6 +590,85 @@
    },
    "avg_member_chatters": 143.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 313,
+   "members_confirmed": 152,
+   "member_classes": {
+    "known": 57,
+    "unknown": 80,
+    "gift": 15
+   },
+   "long_term_members": 109,
+   "badges": [
+    {
+     "months": 0,
+     "members": 24
+    },
+    {
+     "months": 1,
+     "members": 5
+    },
+    {
+     "months": 2,
+     "members": 6
+    },
+    {
+     "months": 6,
+     "members": 8
+    },
+    {
+     "months": 12,
+     "members": 24
+    },
+    {
+     "months": 24,
+     "members": 19
+    },
+    {
+     "months": 36,
+     "members": 22
+    },
+    {
+     "months": 48,
+     "members": 44
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 2,
+    "gifted_total": 15
+   },
+   "tiers": [
+    {
+     "tier": "Konbini Crew",
+     "price": 490,
+     "confirmed_members": 6,
+     "estimated_members": 14.4
+    },
+    {
+     "tier": "MEGA Konbini Crew",
+     "price": 790,
+     "confirmed_members": 51,
+     "estimated_members": 122.6
+    }
+   ],
+   "revenue": {
+    "monthly_low": 52455,
+    "monthly_est": 66121,
+    "gift_once": 4677
+   },
+   "avg_member_chatters": 152,
+   "partial": true,
    "finalized": false
   }
  ],

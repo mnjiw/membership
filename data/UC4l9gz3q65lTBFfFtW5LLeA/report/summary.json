@@ -3,58 +3,58 @@
  "channel_id": "UC4l9gz3q65lTBFfFtW5LLeA",
  "handle": "@WataraiHibari",
  "subscribers": 670000,
- "fetched_at": "2027-01-01 05:29",
- "generated_at": "2027-01-01 05:30",
+ "fetched_at": "2027-01-02 05:27",
+ "generated_at": "2027-01-02 05:29",
  "period": {
-  "from": "2026-12-02 05:29",
-  "to": "2027-01-01 05:29",
+  "from": "2026-12-03 05:27",
+  "to": "2027-01-02 05:27",
   "days": 30
  },
- "streams_analyzed": 18,
+ "streams_analyzed": 19,
  "streams_missed": 0,
- "unique_chatters": 4023,
- "members_confirmed": 2163,
+ "unique_chatters": 4249,
+ "members_confirmed": 2233,
  "member_classes": {
-  "unknown": 1610,
-  "known": 508,
+  "unknown": 1657,
+  "known": 531,
   "gift": 45
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 137
+   "members": 145
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 46
+   "members": 47
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 218
+   "members": 225
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 256
+   "members": 262
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 534
+   "members": 553
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 972
+   "members": 1001
   }
  ],
  "events": {
-  "new_members": 31,
-  "rejoins": 23,
-  "milestones": 155,
+  "new_members": 36,
+  "rejoins": 26,
+  "milestones": 166,
   "gift_purchases": 8,
   "gifted_total": 46,
   "gift_redemptions": 45
@@ -65,21 +65,21 @@
    "tier": "ひばりすた",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 508,
+   "confirmed_members": 531,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1610.0,
-   "estimated_members": 2118.0,
-   "monthly_net_confirmed": 158404,
-   "monthly_net_estimated": 660431
+   "allocated_unknown": 1657.0,
+   "estimated_members": 2188.0,
+   "monthly_net_confirmed": 165575,
+   "monthly_net_estimated": 682258
   }
  ],
  "revenue": {
-  "monthly_low": 660431,
-  "monthly_est": 660431,
+  "monthly_low": 682258,
+  "monthly_est": 682258,
   "gift_once": 14344,
-  "total_low": 674775,
-  "total_est": 674775,
-  "paying_members": 2118,
+  "total_low": 696602,
+  "total_est": 696602,
+  "paying_members": 2188,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -266,6 +266,16 @@
    "chatters": 970,
    "member_chatters": 729,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "DFcE6bHZNwg",
+   "start": "2027-01-01 13:03",
+   "title": "【マイクラ】元旦からハードコアエンドラリベンジしていいスタート切るぞ！！【渡会雲雀/にじさんじ】",
+   "kind": "配信",
+   "chatters": 1053,
+   "member_chatters": 737,
+   "new_members": 5,
    "gifted_total": 0
   }
  ],
@@ -533,6 +543,70 @@
    },
    "avg_member_chatters": 571.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1053,
+   "members_confirmed": 737,
+   "member_classes": {
+    "known": 218,
+    "unknown": 519
+   },
+   "long_term_members": 561,
+   "badges": [
+    {
+     "months": 0,
+     "members": 26
+    },
+    {
+     "months": 1,
+     "members": 10
+    },
+    {
+     "months": 2,
+     "members": 64
+    },
+    {
+     "months": 6,
+     "members": 76
+    },
+    {
+     "months": 12,
+     "members": 194
+    },
+    {
+     "months": 24,
+     "members": 367
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 3,
+    "milestones": 11,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ひばりすた",
+     "price": 490,
+     "confirmed_members": 218,
+     "estimated_members": 737.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 229810,
+    "monthly_est": 229810,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 737,
+   "partial": true,
    "finalized": false
   }
  ],

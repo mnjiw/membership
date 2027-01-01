@@ -3,19 +3,19 @@
  "channel_id": "UCkIimWZ9gBJRamKF0rmPU8w",
  "handle": "@AmamiyaKokoro",
  "subscribers": 813000,
- "fetched_at": "2027-01-01 05:24",
- "generated_at": "2027-01-01 05:24",
+ "fetched_at": "2027-01-02 05:23",
+ "generated_at": "2027-01-02 05:23",
  "period": {
-  "from": "2026-12-02 05:24",
-  "to": "2027-01-01 05:24",
+  "from": "2026-12-03 05:23",
+  "to": "2027-01-02 05:23",
   "days": 30
  },
  "streams_analyzed": 17,
  "streams_missed": 0,
- "unique_chatters": 1811,
- "members_confirmed": 356,
+ "unique_chatters": 1699,
+ "members_confirmed": 358,
  "member_classes": {
-  "unknown": 317,
+  "unknown": 319,
   "known": 19,
   "gift": 20
  },
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 13
+   "members": 14
   },
   {
    "months": 6,
@@ -43,22 +43,22 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 56
+   "members": 58
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 50
+   "members": 48
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 23
+   "members": 25
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 149
+   "members": 148
   }
  ],
  "events": {
@@ -77,10 +77,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 11,
    "share_of_confirmed_pct": 57.9,
-   "allocated_unknown": 183.5,
-   "estimated_members": 194.5,
+   "allocated_unknown": 184.7,
+   "estimated_members": 195.7,
    "monthly_net_confirmed": 3430,
-   "monthly_net_estimated": 60657
+   "monthly_net_estimated": 61018
   },
   {
    "tier": "みゃんばーしっぷ★",
@@ -88,19 +88,19 @@
    "net_per_member": 757.3,
    "confirmed_members": 8,
    "share_of_confirmed_pct": 42.1,
-   "allocated_unknown": 133.5,
-   "estimated_members": 141.5,
+   "allocated_unknown": 134.3,
+   "estimated_members": 142.3,
    "monthly_net_confirmed": 6058,
-   "monthly_net_estimated": 107134
+   "monthly_net_estimated": 107772
   }
  ],
  "revenue": {
-  "monthly_low": 108335,
-  "monthly_est": 167791,
+  "monthly_low": 108958,
+  "monthly_est": 168790,
   "gift_once": 6236,
-  "total_low": 114571,
-  "total_est": 174027,
-  "paying_members": 336,
+  "total_low": 115195,
+  "total_est": 175026,
+  "paying_members": 338,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -109,16 +109,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "tueHcOvPAfI",
-   "start": "2026-12-02 19:09",
-   "title": "✯┊#にじクアドラ┊サイオンかムンドか - TEAM KUZUHA〖 天宮こころ / 男虎/椎名唯華/アルス・アルマル/葛葉/Recap 〗",
-   "kind": "配信",
-   "chatters": 287,
-   "member_chatters": 72,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "y6uGzvnELA0",
    "start": "2026-12-03 23:59",
@@ -278,6 +268,16 @@
    "member_chatters": 179,
    "new_members": 2,
    "gifted_total": 10
+  },
+  {
+   "video_id": "3BlthPapXd4",
+   "start": "2027-01-01 19:02",
+   "title": "✦.* \"Song of Departure\" / Karasuya Sabou ┊ PokeMiku covered by Kokoro Amamiya 〖 Cover 〗",
+   "kind": "プレミア",
+   "chatters": 90,
+   "member_chatters": 66,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [],
@@ -598,6 +598,80 @@
    },
    "avg_member_chatters": 89,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 90,
+   "members_confirmed": 66,
+   "member_classes": {
+    "unknown": 64,
+    "known": 2
+   },
+   "long_term_members": 56,
+   "badges": [
+    {
+     "months": 0,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 5
+    },
+    {
+     "months": 12,
+     "members": 13
+    },
+    {
+     "months": 24,
+     "members": 6
+    },
+    {
+     "months": 36,
+     "members": 8
+    },
+    {
+     "months": 48,
+     "members": 29
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "天宮こころ/みゃんばーしっぷ",
+     "price": 490,
+     "confirmed_members": 2,
+     "estimated_members": 66.0
+    },
+    {
+     "tier": "みゃんばーしっぷ★",
+     "price": 1190,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 20580,
+    "monthly_est": 20580,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 66,
+   "partial": true,
    "finalized": false
   }
  ],

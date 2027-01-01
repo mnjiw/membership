@@ -3,52 +3,57 @@
  "channel_id": "UCb6ObE-XGCctO3WrjRZC-cw",
  "handle": "@LuisCammy",
  "subscribers": 258000,
- "fetched_at": "2027-01-01 11:44",
- "generated_at": "2027-01-01 11:44",
+ "fetched_at": "2027-01-02 05:25",
+ "generated_at": "2027-01-02 05:25",
  "period": {
-  "from": "2026-12-02 11:44",
-  "to": "2027-01-01 11:44",
+  "from": "2026-12-03 05:25",
+  "to": "2027-01-02 05:25",
   "days": 30
  },
- "streams_analyzed": 11,
+ "streams_analyzed": 12,
  "streams_missed": 2,
- "unique_chatters": 1028,
- "members_confirmed": 96,
+ "unique_chatters": 2108,
+ "members_confirmed": 144,
  "member_classes": {
-  "known": 7,
-  "unknown": 89
+  "known": 16,
+  "unknown": 128
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 3
+   "members": 4
+  },
+  {
+   "months": 1,
+   "label": "1ヶ月",
+   "members": 1
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 3
+   "members": 4
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 5
+   "members": 6
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 8
+   "members": 10
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 77
+   "members": 119
   }
  ],
  "events": {
-  "new_members": 0,
+  "new_members": 2,
   "rejoins": 0,
-  "milestones": 2,
+  "milestones": 9,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -59,32 +64,32 @@
    "tier": "怪盗団",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 4,
-   "share_of_confirmed_pct": 57.1,
-   "allocated_unknown": 50.9,
-   "estimated_members": 54.9,
-   "monthly_net_confirmed": 1756,
-   "monthly_net_estimated": 24087
+   "confirmed_members": 7,
+   "share_of_confirmed_pct": 43.8,
+   "allocated_unknown": 56.0,
+   "estimated_members": 63.0,
+   "monthly_net_confirmed": 3074,
+   "monthly_net_estimated": 27663
   },
   {
    "tier": "ルイスの相棒",
    "price": 1990,
    "net_per_member": 1266.4,
-   "confirmed_members": 3,
-   "share_of_confirmed_pct": 42.9,
-   "allocated_unknown": 38.1,
-   "estimated_members": 41.1,
-   "monthly_net_confirmed": 3799,
-   "monthly_net_estimated": 52102
+   "confirmed_members": 9,
+   "share_of_confirmed_pct": 56.2,
+   "allocated_unknown": 72.0,
+   "estimated_members": 81.0,
+   "monthly_net_confirmed": 11397,
+   "monthly_net_estimated": 102575
   }
  ],
  "revenue": {
-  "monthly_low": 44635,
-  "monthly_est": 76189,
+  "monthly_low": 70675,
+  "monthly_est": 130238,
   "gift_once": 0,
-  "total_low": 44635,
-  "total_est": 76189,
-  "paying_members": 96,
+  "total_low": 70675,
+  "total_est": 130238,
+  "paying_members": 144,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -201,6 +206,16 @@
    "chatters": 77,
    "member_chatters": 34,
    "new_members": 0,
+   "gifted_total": 0
+  },
+  {
+   "video_id": "yy-hl0erKbo",
+   "start": "2027-01-01 11:01",
+   "title": "リスナー参加型初詣！おみくじもできるよ！【ルイス・キャミー/にじさんじ】",
+   "kind": "配信",
+   "chatters": 1259,
+   "member_chatters": 118,
+   "new_members": 2,
    "gifted_total": 0
   }
  ],
@@ -531,6 +546,76 @@
    },
    "avg_member_chatters": 31.2,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1259,
+   "members_confirmed": 118,
+   "member_classes": {
+    "unknown": 102,
+    "known": 16
+   },
+   "long_term_members": 109,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 1
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 100
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 0,
+    "milestones": 7,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "怪盗団",
+     "price": 690,
+     "confirmed_members": 7,
+     "estimated_members": 51.6
+    },
+    {
+     "tier": "ルイスの相棒",
+     "price": 1990,
+     "confirmed_members": 9,
+     "estimated_members": 66.4
+    }
+   ],
+   "revenue": {
+    "monthly_low": 59258,
+    "monthly_est": 106723,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 118,
+   "partial": true,
    "finalized": false
   }
  ],

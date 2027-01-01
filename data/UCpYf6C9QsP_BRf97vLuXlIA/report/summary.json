@@ -3,27 +3,27 @@
  "channel_id": "UCpYf6C9QsP_BRf97vLuXlIA",
  "handle": "@VantacrowBringer",
  "subscribers": 315000,
- "fetched_at": "2027-01-01 11:47",
- "generated_at": "2027-01-01 11:47",
+ "fetched_at": "2027-01-02 05:38",
+ "generated_at": "2027-01-02 05:38",
  "period": {
-  "from": "2026-12-02 11:47",
-  "to": "2027-01-01 11:47",
+  "from": "2026-12-03 05:38",
+  "to": "2027-01-02 05:38",
   "days": 30
  },
- "streams_analyzed": 12,
+ "streams_analyzed": 14,
  "streams_missed": 2,
- "unique_chatters": 1959,
- "members_confirmed": 695,
+ "unique_chatters": 2166,
+ "members_confirmed": 923,
  "member_classes": {
-  "unknown": 171,
-  "known": 266,
-  "gift": 258
+  "unknown": 182,
+  "known": 297,
+  "gift": 444
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 290
+   "members": 476
   },
   {
    "months": 1,
@@ -33,17 +33,17 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 75
+   "members": 82
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 64
+   "members": 73
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 88
+   "members": 104
   },
   {
    "months": 24,
@@ -53,16 +53,16 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 88
+   "members": 98
   }
  ],
  "events": {
-  "new_members": 22,
-  "rejoins": 21,
-  "milestones": 154,
-  "gift_purchases": 75,
-  "gifted_total": 263,
-  "gift_redemptions": 259
+  "new_members": 23,
+  "rejoins": 26,
+  "milestones": 194,
+  "gift_purchases": 94,
+  "gifted_total": 449,
+  "gift_redemptions": 445
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,32 +70,32 @@
    "tier": "Vantacrew",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 162,
-   "share_of_confirmed_pct": 60.9,
-   "allocated_unknown": 104.1,
-   "estimated_members": 266.1,
-   "monthly_net_confirmed": 71133,
-   "monthly_net_estimated": 116861
+   "confirmed_members": 185,
+   "share_of_confirmed_pct": 62.3,
+   "allocated_unknown": 113.4,
+   "estimated_members": 298.4,
+   "monthly_net_confirmed": 81232,
+   "monthly_net_estimated": 131010
   },
   {
    "tier": "Vantacrew Archives",
    "price": 1090,
    "net_per_member": 693.6,
-   "confirmed_members": 104,
-   "share_of_confirmed_pct": 39.1,
-   "allocated_unknown": 66.9,
-   "estimated_members": 170.9,
-   "monthly_net_confirmed": 72138,
-   "monthly_net_estimated": 118513
+   "confirmed_members": 112,
+   "share_of_confirmed_pct": 37.7,
+   "allocated_unknown": 68.6,
+   "estimated_members": 180.6,
+   "monthly_net_confirmed": 77687,
+   "monthly_net_estimated": 125294
   }
  ],
  "revenue": {
-  "monthly_low": 218355,
-  "monthly_est": 235374,
-  "gift_once": 115481,
-  "total_low": 333836,
-  "total_est": 350855,
-  "paying_members": 437,
+  "monthly_low": 238834,
+  "monthly_est": 256304,
+  "gift_once": 197152,
+  "total_low": 435985,
+  "total_est": 453456,
+  "paying_members": 479,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -223,6 +223,26 @@
    "member_chatters": 126,
    "new_members": 1,
    "gifted_total": 31
+  },
+  {
+   "video_id": "0WILE3-iaXA",
+   "start": "2027-01-01 11:41",
+   "title": "【GENSHIN IMPACT】The World She Loves",
+   "kind": "配信",
+   "chatters": 288,
+   "member_chatters": 110,
+   "new_members": 1,
+   "gifted_total": 17
+  },
+  {
+   "video_id": "HaVkI9G8dBE",
+   "start": "2027-01-01 16:10",
+   "title": "What a Year【ZATSU TIME】",
+   "kind": "配信",
+   "chatters": 380,
+   "member_chatters": 332,
+   "new_members": 0,
+   "gifted_total": 169
   }
  ],
  "missed_streams": [
@@ -247,7 +267,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "Vantacrew Archives",
-   "like_count": 41,
+   "like_count": 48,
    "view_count": null
   }
  ],
@@ -269,7 +289,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "Vantacrew Archives",
-   "like_count": 41,
+   "like_count": 48,
    "view_count": null
   }
  ],
@@ -575,6 +595,81 @@
    },
    "avg_member_chatters": 122.4,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 1,
+   "unique_chatters": 569,
+   "members_confirmed": 389,
+   "member_classes": {
+    "unknown": 67,
+    "known": 136,
+    "gift": 186
+   },
+   "long_term_members": 111,
+   "badges": [
+    {
+     "months": 0,
+     "members": 204
+    },
+    {
+     "months": 1,
+     "members": 8
+    },
+    {
+     "months": 2,
+     "members": 36
+    },
+    {
+     "months": 6,
+     "members": 30
+    },
+    {
+     "months": 12,
+     "members": 41
+    },
+    {
+     "months": 24,
+     "members": 29
+    },
+    {
+     "months": 36,
+     "members": 41
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 5,
+    "milestones": 40,
+    "gifted_total": 186
+   },
+   "tiers": [
+    {
+     "tier": "Vantacrew",
+     "price": 690,
+     "confirmed_members": 74,
+     "estimated_members": 110.5
+    },
+    {
+     "tier": "Vantacrew Archives",
+     "price": 1090,
+     "confirmed_members": 62,
+     "estimated_members": 92.5
+    }
+   ],
+   "revenue": {
+    "monthly_low": 104917,
+    "monthly_est": 112692,
+    "gift_once": 81671
+   },
+   "avg_member_chatters": 221,
+   "partial": true,
    "finalized": false
   }
  ],
