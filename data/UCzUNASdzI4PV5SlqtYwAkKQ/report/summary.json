@@ -3,57 +3,57 @@
  "channel_id": "UCzUNASdzI4PV5SlqtYwAkKQ",
  "handle": "@Met_Komori",
  "subscribers": 850000,
- "fetched_at": "2027-01-01 06:44",
- "generated_at": "2027-01-01 06:44",
+ "fetched_at": "2027-01-02 06:39",
+ "generated_at": "2027-01-02 06:40",
  "period": {
-  "from": "2026-12-02 06:44",
-  "to": "2027-01-01 06:44",
+  "from": "2026-12-03 06:39",
+  "to": "2027-01-02 06:39",
   "days": 30
  },
- "streams_analyzed": 22,
+ "streams_analyzed": 21,
  "streams_missed": 1,
- "unique_chatters": 6607,
- "members_confirmed": 1521,
+ "unique_chatters": 6085,
+ "members_confirmed": 1503,
  "member_classes": {
-  "unknown": 967,
-  "known": 348,
-  "gift": 206
+  "unknown": 952,
+  "gift": 204,
+  "known": 347
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 354
+   "members": 353
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 72
+   "members": 71
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 139
+   "members": 136
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 68
+   "members": 67
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 229
+   "members": 226
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 208
+   "members": 203
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 241
+   "members": 238
   },
   {
    "months": 48,
@@ -68,16 +68,16 @@
   {
    "months": 72,
    "label": "6年",
-   "members": 26
+   "members": 25
   }
  ],
  "events": {
   "new_members": 183,
-  "rejoins": 132,
+  "rejoins": 130,
   "milestones": 0,
-  "gift_purchases": 40,
-  "gifted_total": 206,
-  "gift_redemptions": 206
+  "gift_purchases": 38,
+  "gifted_total": 204,
+  "gift_redemptions": 204
  },
  "tiers_configured": true,
  "tiers": [
@@ -85,21 +85,21 @@
    "tier": "ドロメイト",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 348,
+   "confirmed_members": 347,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 967.0,
-   "estimated_members": 1315.0,
-   "monthly_net_confirmed": 108513,
-   "monthly_net_estimated": 410041
+   "allocated_unknown": 952.0,
+   "estimated_members": 1299.0,
+   "monthly_net_confirmed": 108201,
+   "monthly_net_estimated": 405052
   }
  ],
  "revenue": {
-  "monthly_low": 410041,
-  "monthly_est": 410041,
-  "gift_once": 64235,
-  "total_low": 474275,
-  "total_est": 474275,
-  "paying_members": 1315,
+  "monthly_low": 405052,
+  "monthly_est": 405052,
+  "gift_once": 63611,
+  "total_low": 468663,
+  "total_est": 468663,
+  "paying_members": 1299,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -108,16 +108,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "PD584UZ4CJo",
-   "start": "2026-12-02 15:12",
-   "title": "【potato please】昼チル【 ぶいすぽっ！ / 小森めと 】",
-   "kind": "配信",
-   "chatters": 1092,
-   "member_chatters": 200,
-   "new_members": 0,
-   "gifted_total": 2
-  },
   {
    "video_id": "atMM45WXyio",
    "start": "2026-12-06 08:00",
@@ -339,7 +329,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 265,
+   "like_count": 266,
    "view_count": null
   }
  ],
@@ -351,7 +341,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 265,
+   "like_count": 266,
    "view_count": null
   }
  ],

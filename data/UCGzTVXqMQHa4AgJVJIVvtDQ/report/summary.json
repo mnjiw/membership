@@ -3,61 +3,61 @@
  "channel_id": "UCGzTVXqMQHa4AgJVJIVvtDQ",
  "handle": "@KikiraraVivi",
  "subscribers": 775000,
- "fetched_at": "2027-01-01 06:36",
- "generated_at": "2027-01-01 06:38",
+ "fetched_at": "2027-01-02 06:31",
+ "generated_at": "2027-01-02 06:33",
  "period": {
-  "from": "2026-12-02 06:36",
-  "to": "2027-01-01 06:36",
+  "from": "2026-12-03 06:31",
+  "to": "2027-01-02 06:31",
   "days": 30
  },
  "streams_analyzed": 32,
  "streams_missed": 5,
- "unique_chatters": 18882,
- "members_confirmed": 3373,
+ "unique_chatters": 19398,
+ "members_confirmed": 3425,
  "member_classes": {
-  "unknown": 2028,
-  "known": 626,
-  "gift": 719
+  "unknown": 2061,
+  "known": 640,
+  "gift": 724
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 858
+   "members": 867
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 92
+   "members": 100
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 415
+   "members": 421
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 564
+   "members": 565
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 1246
+   "members": 1253
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 198
+   "members": 219
   }
  ],
  "events": {
-  "new_members": 76,
-  "rejoins": 43,
-  "milestones": 202,
-  "gift_purchases": 47,
-  "gifted_total": 724,
-  "gift_redemptions": 722
+  "new_members": 82,
+  "rejoins": 44,
+  "milestones": 227,
+  "gift_purchases": 48,
+  "gifted_total": 729,
+  "gift_redemptions": 727
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "ヴィヴィ喜劇",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 626,
+   "confirmed_members": 640,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2028.0,
-   "estimated_members": 2654.0,
-   "monthly_net_confirmed": 195198,
-   "monthly_net_estimated": 827565
+   "allocated_unknown": 2061.0,
+   "estimated_members": 2701.0,
+   "monthly_net_confirmed": 199564,
+   "monthly_net_estimated": 842221
   }
  ],
  "revenue": {
-  "monthly_low": 827565,
-  "monthly_est": 827565,
-  "gift_once": 225756,
-  "total_low": 1053322,
-  "total_est": 1053322,
-  "paying_members": 2654,
+  "monthly_low": 842221,
+  "monthly_est": 842221,
+  "gift_once": 227315,
+  "total_low": 1069536,
+  "total_est": 1069536,
+  "paying_members": 2701,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "V33Bz-28p3I",
-   "start": "2026-12-02 21:00",
-   "title": "【 ＃ホロ7DTD 】襲撃！？初めての7 Days to Die！＃3 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-   "kind": "配信",
-   "chatters": 828,
-   "member_chatters": 438,
-   "new_members": 3,
-   "gifted_total": 0
-  },
   {
    "video_id": "fS4FJ3rt30c",
    "start": "2026-12-03 17:57",
@@ -407,6 +397,16 @@
    "member_chatters": 784,
    "new_members": 2,
    "gifted_total": 0
+  },
+  {
+   "video_id": "7pQV8213SLY",
+   "start": "2027-01-01 12:14",
+   "title": "【カメラ有】料理する！！オムライスリベンジ！！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+   "kind": "配信",
+   "chatters": 2293,
+   "member_chatters": 829,
+   "new_members": 9,
+   "gifted_total": 5
   }
  ],
  "missed_streams": [
@@ -431,7 +431,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 2350,
+   "like_count": 2351,
    "view_count": null
   },
   {
@@ -467,7 +467,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 975,
+   "like_count": 979,
    "view_count": null
   }
  ],
@@ -489,7 +489,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 2350,
+   "like_count": 2351,
    "view_count": null
   },
   {
@@ -499,7 +499,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 975,
+   "like_count": 979,
    "view_count": null
   }
  ],
@@ -753,6 +753,71 @@
    },
    "avg_member_chatters": 604,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 2293,
+   "members_confirmed": 829,
+   "member_classes": {
+    "unknown": 576,
+    "known": 248,
+    "gift": 5
+   },
+   "long_term_members": 471,
+   "badges": [
+    {
+     "months": 0,
+     "members": 56
+    },
+    {
+     "months": 1,
+     "members": 32
+    },
+    {
+     "months": 2,
+     "members": 101
+    },
+    {
+     "months": 6,
+     "members": 169
+    },
+    {
+     "months": 12,
+     "members": 373
+    },
+    {
+     "months": 24,
+     "members": 98
+    }
+   ],
+   "events": {
+    "new_members": 9,
+    "rejoins": 1,
+    "milestones": 26,
+    "gifted_total": 5
+   },
+   "tiers": [
+    {
+     "tier": "ヴィヴィ喜劇",
+     "price": 490,
+     "confirmed_members": 248,
+     "estimated_members": 824.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 256938,
+    "monthly_est": 256938,
+    "gift_once": 1559
+   },
+   "avg_member_chatters": 829,
+   "partial": true,
    "finalized": false
   }
  ],

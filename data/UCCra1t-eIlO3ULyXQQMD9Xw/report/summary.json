@@ -3,27 +3,27 @@
  "channel_id": "UCCra1t-eIlO3ULyXQQMD9Xw",
  "handle": "@RemiaAotsuki",
  "subscribers": 81800,
- "fetched_at": "2027-01-01 11:51",
- "generated_at": "2027-01-01 11:51",
+ "fetched_at": "2027-01-02 06:41",
+ "generated_at": "2027-01-02 06:41",
  "period": {
-  "from": "2026-12-02 11:51",
-  "to": "2027-01-01 11:51",
+  "from": "2026-12-03 06:41",
+  "to": "2027-01-02 06:41",
   "days": 30
  },
- "streams_analyzed": 13,
- "streams_missed": 2,
- "unique_chatters": 515,
- "members_confirmed": 429,
+ "streams_analyzed": 12,
+ "streams_missed": 3,
+ "unique_chatters": 499,
+ "members_confirmed": 427,
  "member_classes": {
   "known": 50,
-  "unknown": 60,
+  "unknown": 58,
   "gift": 319
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 314
+   "members": 313
   },
   {
    "months": 1,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 27
+   "members": 26
   },
   {
    "months": 24,
@@ -67,19 +67,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 50,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 60.0,
-   "estimated_members": 110.0,
+   "allocated_unknown": 58.0,
+   "estimated_members": 108.0,
    "monthly_net_confirmed": 15591,
-   "monthly_net_estimated": 34300
+   "monthly_net_estimated": 33676
   }
  ],
  "revenue": {
-  "monthly_low": 34300,
-  "monthly_est": 34300,
+  "monthly_low": 33676,
+  "monthly_est": 33676,
   "gift_once": 99470,
-  "total_low": 133770,
-  "total_est": 133770,
-  "paying_members": 110,
+  "total_low": 133146,
+  "total_est": 133146,
+  "paying_members": 108,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "y23mA8JygLo",
-   "start": "2026-12-03 02:02",
-   "title": "【Counter-Strike 2】 Valorant player trying CS2 for the first time?! 【#VSPOEN #RemiaAotsuki】",
-   "kind": "配信",
-   "chatters": 76,
-   "member_chatters": 35,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "JV-Tz3TNn2g",
    "start": "2026-12-04 07:08",
@@ -241,8 +231,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 67,
-   "view_count": 1001
+   "like_count": 75,
+   "view_count": 1459
+  },
+  {
+   "video_id": "XjPNBmrqqzg",
+   "start": "2027-01-01 00:00",
+   "title": "【The Scourge | Tai Ương】 Start the year with horror to ward of evil spirits! 【#VSPOEN #RemiaAotsuki】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 469,
+   "view_count": 7036
   }
  ],
  "members_only_content": [

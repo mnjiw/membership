@@ -3,19 +3,19 @@
  "channel_id": "UCTxoJgb4DzMd7tiM8cvf4PA",
  "handle": "@Shino_Asakura",
  "subscribers": 82100,
- "fetched_at": "2027-01-01 06:49",
- "generated_at": "2027-01-01 06:49",
+ "fetched_at": "2027-01-02 06:45",
+ "generated_at": "2027-01-02 06:45",
  "period": {
-  "from": "2026-12-02 06:49",
-  "to": "2027-01-01 06:49",
+  "from": "2026-12-03 06:45",
+  "to": "2027-01-02 06:45",
   "days": 30
  },
  "streams_analyzed": 36,
  "streams_missed": 1,
- "unique_chatters": 1823,
- "members_confirmed": 333,
+ "unique_chatters": 1833,
+ "members_confirmed": 335,
  "member_classes": {
-  "known": 64,
+  "known": 66,
   "unknown": 123,
   "gift": 146
  },
@@ -23,7 +23,7 @@
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 173
+   "members": 175
   },
   {
    "months": 1,
@@ -52,9 +52,9 @@
   }
  ],
  "events": {
-  "new_members": 21,
+  "new_members": 23,
   "rejoins": 5,
-  "milestones": 22,
+  "milestones": 23,
   "gift_purchases": 6,
   "gifted_total": 146,
   "gift_redemptions": 146
@@ -65,21 +65,21 @@
    "tier": "シノノ愛",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 64,
+   "confirmed_members": 66,
    "share_of_confirmed_pct": 100.0,
    "allocated_unknown": 123.0,
-   "estimated_members": 187.0,
-   "monthly_net_confirmed": 19956,
-   "monthly_net_estimated": 58310
+   "estimated_members": 189.0,
+   "monthly_net_confirmed": 20580,
+   "monthly_net_estimated": 58934
   }
  ],
  "revenue": {
-  "monthly_low": 58310,
-  "monthly_est": 58310,
+  "monthly_low": 58934,
+  "monthly_est": 58934,
   "gift_once": 45525,
-  "total_low": 103835,
-  "total_est": 103835,
-  "paying_members": 187,
+  "total_low": 104459,
+  "total_est": 104459,
+  "paying_members": 189,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "3X5B2BCwKW0",
-   "start": "2026-12-02 20:33",
-   "title": "【APEX LEGENDS】フルパAPEXであります w/ ノリアキさん、エニ【麻倉シノ / ネオポルテ】",
-   "kind": "配信",
-   "chatters": 54,
-   "member_chatters": 29,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "9BDbU4-PSw8",
    "start": "2026-12-03 19:46",
@@ -447,6 +437,16 @@
    "member_chatters": 71,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "RlEzzWAAuMU",
+   "start": "2027-01-01 21:33",
+   "title": "【APEX LEGENDS】ガチ就活APEX w/ ノリアキさん、xnfriさん【麻倉シノ / ネオポルテ】",
+   "kind": "配信",
+   "chatters": 67,
+   "member_chatters": 33,
+   "new_members": 2,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -725,6 +725,66 @@
    },
    "avg_member_chatters": 45.0,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 67,
+   "members_confirmed": 33,
+   "member_classes": {
+    "unknown": 16,
+    "known": 17
+   },
+   "long_term_members": 12,
+   "badges": [
+    {
+     "months": 0,
+     "members": 9
+    },
+    {
+     "months": 2,
+     "members": 5
+    },
+    {
+     "months": 6,
+     "members": 7
+    },
+    {
+     "months": 12,
+     "members": 6
+    },
+    {
+     "months": 24,
+     "members": 6
+    }
+   ],
+   "events": {
+    "new_members": 2,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "シノノ愛",
+     "price": 490,
+     "confirmed_members": 17,
+     "estimated_members": 33.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 10290,
+    "monthly_est": 10290,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 33,
+   "partial": true,
    "finalized": false
   }
  ],

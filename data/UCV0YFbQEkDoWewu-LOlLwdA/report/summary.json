@@ -3,37 +3,37 @@
  "channel_id": "UCV0YFbQEkDoWewu-LOlLwdA",
  "handle": "@MonicaMelodia",
  "subscribers": 29500,
- "fetched_at": "2027-01-01 11:54",
- "generated_at": "2027-01-01 11:54",
+ "fetched_at": "2027-01-02 06:47",
+ "generated_at": "2027-01-02 06:47",
  "period": {
-  "from": "2026-12-02 11:54",
-  "to": "2027-01-01 11:54",
+  "from": "2026-12-03 06:47",
+  "to": "2027-01-02 06:47",
   "days": 30
  },
- "streams_analyzed": 30,
- "streams_missed": 2,
- "unique_chatters": 2141,
- "members_confirmed": 1275,
+ "streams_analyzed": 29,
+ "streams_missed": 3,
+ "unique_chatters": 2129,
+ "members_confirmed": 1271,
  "member_classes": {
-  "unknown": 325,
-  "gift": 907,
-  "known": 43
+  "unknown": 321,
+  "known": 43,
+  "gift": 907
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 830
+   "members": 829
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 154
+   "members": 152
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 151
+   "members": 150
   },
   {
    "months": 6,
@@ -42,7 +42,7 @@
   }
  ],
  "events": {
-  "new_members": 10,
+  "new_members": 9,
   "rejoins": 10,
   "milestones": 0,
   "gift_purchases": 58,
@@ -57,10 +57,10 @@
    "net_per_member": 311.8,
    "confirmed_members": 42,
    "share_of_confirmed_pct": 97.7,
-   "allocated_unknown": 317.4,
-   "estimated_members": 359.4,
+   "allocated_unknown": 313.5,
+   "estimated_members": 355.5,
    "monthly_net_confirmed": 13096,
-   "monthly_net_estimated": 112081
+   "monthly_net_estimated": 110862
   },
   {
    "tier": "メロディア探偵事務所　探偵 Lv50",
@@ -79,10 +79,10 @@
    "net_per_member": 1775.5,
    "confirmed_members": 1,
    "share_of_confirmed_pct": 2.3,
-   "allocated_unknown": 7.6,
-   "estimated_members": 8.6,
+   "allocated_unknown": 7.5,
+   "estimated_members": 8.5,
    "monthly_net_confirmed": 1775,
-   "monthly_net_estimated": 15195
+   "monthly_net_estimated": 15029
   },
   {
    "tier": "メロディア探偵事務所　探偵 Lv999",
@@ -97,12 +97,12 @@
   }
  ],
  "revenue": {
-  "monthly_low": 116213,
-  "monthly_est": 127275,
+  "monthly_low": 114965,
+  "monthly_est": 125892,
   "gift_once": 287185,
-  "total_low": 403397,
-  "total_est": 414460,
-  "paying_members": 368,
+  "total_low": 402150,
+  "total_est": 413076,
+  "paying_members": 364,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -111,16 +111,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "37p_Tr00u6I",
-   "start": "2026-12-02 17:59",
-   "title": "【雑談】12月最初の激レア雑談会.ᐟ.ᐟ おはなししよっ.ᐟ.ᐟ⛄【モニカ・メロディア/Varium】",
-   "kind": "配信",
-   "chatters": 332,
-   "member_chatters": 163,
-   "new_members": 1,
-   "gifted_total": 0
-  },
   {
    "video_id": "SW6Du76hxcI",
    "start": "2026-12-04 17:59",
@@ -422,7 +412,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 298,
+   "like_count": 304,
    "view_count": null
   },
   {
@@ -434,8 +424,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 270,
+   "like_count": 271,
    "view_count": null
+  },
+  {
+   "video_id": "e1I8J2k9sDo",
+   "start": "2027-01-01 00:00",
+   "title": "【あけおめ雑談2027】今年もよろしくおねがいしますっ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ.ᐟ🎍✨【モニカ・メロディア / Varium】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 962,
+   "view_count": 14637
   }
  ],
  "members_only_content": [
@@ -446,7 +448,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 298,
+   "like_count": 304,
    "view_count": null
   },
   {
@@ -456,7 +458,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 270,
+   "like_count": 271,
    "view_count": null
   }
  ],

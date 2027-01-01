@@ -3,66 +3,66 @@
  "channel_id": "UCdXAk5MpyLD8594lm_OvtGQ",
  "handle": "@JuufuuteiRaden",
  "subscribers": 1280000,
- "fetched_at": "2027-01-01 06:35",
- "generated_at": "2027-01-01 06:36",
+ "fetched_at": "2027-01-02 06:28",
+ "generated_at": "2027-01-02 06:29",
  "period": {
-  "from": "2026-12-02 06:35",
-  "to": "2027-01-01 06:35",
+  "from": "2026-12-03 06:28",
+  "to": "2027-01-02 06:28",
   "days": 30
  },
  "streams_analyzed": 14,
  "streams_missed": 3,
- "unique_chatters": 10222,
- "members_confirmed": 3107,
+ "unique_chatters": 10093,
+ "members_confirmed": 3129,
  "member_classes": {
-  "unknown": 2376,
-  "known": 417,
-  "gift": 314
+  "unknown": 2365,
+  "known": 443,
+  "gift": 321
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 370
+   "members": 385
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 59
+   "members": 54
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 149
+   "members": 156
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 286
+   "members": 277
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 596
+   "members": 612
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 739
+   "members": 735
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 908
+   "members": 910
   }
  ],
  "events": {
-  "new_members": 18,
-  "rejoins": 14,
-  "milestones": 106,
-  "gift_purchases": 52,
-  "gifted_total": 334,
-  "gift_redemptions": 314
+  "new_members": 20,
+  "rejoins": 12,
+  "milestones": 137,
+  "gift_purchases": 54,
+  "gifted_total": 341,
+  "gift_redemptions": 321
  },
  "tiers_configured": true,
  "tiers": [
@@ -70,21 +70,21 @@
    "tier": "超でん同士",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 417,
+   "confirmed_members": 443,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 2376.0,
-   "estimated_members": 2793.0,
-   "monthly_net_confirmed": 130028,
-   "monthly_net_estimated": 870908
+   "allocated_unknown": 2365.0,
+   "estimated_members": 2808.0,
+   "monthly_net_confirmed": 138135,
+   "monthly_net_estimated": 875585
   }
  ],
  "revenue": {
-  "monthly_low": 870908,
-  "monthly_est": 870908,
-  "gift_once": 104147,
-  "total_low": 975055,
-  "total_est": 975055,
-  "paying_members": 2793,
+  "monthly_low": 875585,
+  "monthly_est": 875585,
+  "gift_once": 106330,
+  "total_low": 981915,
+  "total_est": 981915,
+  "paying_members": 2808,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "r1i3xj5Owkg",
-   "start": "2026-12-02 21:02",
-   "title": "【3D晩酌】喫茶BARにこらでん特別営業！新メニュー候補『イーガンズ』のウイスキーをハイボールで徹底テイスティング！【儒烏風亭らでん / 虎金妃笑虎】",
-   "kind": "配信",
-   "chatters": 1524,
-   "member_chatters": 865,
-   "new_members": 3,
-   "gifted_total": 55
-  },
   {
    "video_id": "fSFfOLix0N8",
    "start": "2026-12-03 22:00",
@@ -232,6 +222,16 @@
    "member_chatters": 800,
    "new_members": 1,
    "gifted_total": 31
+  },
+  {
+   "video_id": "KJdR4gAHXgw",
+   "start": "2027-01-01 21:59",
+   "title": "【あけおめ雑談】今年も楽しむぞー！！！！！【儒烏風亭らでん #ReGLOSS 】",
+   "kind": "配信",
+   "chatters": 1349,
+   "member_chatters": 977,
+   "new_members": 5,
+   "gifted_total": 62
   }
  ],
  "missed_streams": [
@@ -256,7 +256,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 667,
+   "like_count": 669,
    "view_count": null
   },
   {
@@ -268,7 +268,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 1255,
+   "like_count": 1257,
    "view_count": null
   }
  ],
@@ -290,7 +290,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 667,
+   "like_count": 669,
    "view_count": null
   },
   {
@@ -300,7 +300,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 1255,
+   "like_count": 1257,
    "view_count": null
   }
  ],
@@ -578,6 +578,75 @@
    },
    "avg_member_chatters": 712.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 1349,
+   "members_confirmed": 977,
+   "member_classes": {
+    "unknown": 700,
+    "known": 215,
+    "gift": 62
+   },
+   "long_term_members": 751,
+   "badges": [
+    {
+     "months": 0,
+     "members": 79
+    },
+    {
+     "months": 1,
+     "members": 12
+    },
+    {
+     "months": 2,
+     "members": 53
+    },
+    {
+     "months": 6,
+     "members": 82
+    },
+    {
+     "months": 12,
+     "members": 185
+    },
+    {
+     "months": 24,
+     "members": 250
+    },
+    {
+     "months": 36,
+     "members": 316
+    }
+   ],
+   "events": {
+    "new_members": 5,
+    "rejoins": 0,
+    "milestones": 33,
+    "gifted_total": 62
+   },
+   "tiers": [
+    {
+     "tier": "超でん同士",
+     "price": 490,
+     "confirmed_members": 215,
+     "estimated_members": 915.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 285314,
+    "monthly_est": 285314,
+    "gift_once": 19333
+   },
+   "avg_member_chatters": 977,
+   "partial": true,
    "finalized": false
   }
  ],

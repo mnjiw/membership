@@ -3,61 +3,61 @@
  "channel_id": "UC9LSiN9hXI55svYEBrrK-tw",
  "handle": "@IsakiRiona",
  "subscribers": 551000,
- "fetched_at": "2027-01-01 06:36",
- "generated_at": "2027-01-01 06:37",
+ "fetched_at": "2027-01-02 06:29",
+ "generated_at": "2027-01-02 06:32",
  "period": {
-  "from": "2026-12-02 06:36",
-  "to": "2027-01-01 06:36",
+  "from": "2026-12-03 06:29",
+  "to": "2027-01-02 06:29",
   "days": 30
  },
- "streams_analyzed": 27,
+ "streams_analyzed": 28,
  "streams_missed": 3,
- "unique_chatters": 9903,
- "members_confirmed": 2547,
+ "unique_chatters": 10286,
+ "members_confirmed": 2695,
  "member_classes": {
-  "unknown": 1769,
-  "known": 475,
-  "gift": 303
+  "unknown": 1835,
+  "known": 516,
+  "gift": 344
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 485
+   "members": 544
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 127
+   "members": 134
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 231
+   "members": 245
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 587
+   "members": 603
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 874
+   "members": 903
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 243
+   "members": 266
   }
  ],
  "events": {
-  "new_members": 50,
-  "rejoins": 22,
-  "milestones": 121,
-  "gift_purchases": 61,
-  "gifted_total": 565,
-  "gift_redemptions": 304
+  "new_members": 64,
+  "rejoins": 25,
+  "milestones": 157,
+  "gift_purchases": 67,
+  "gifted_total": 606,
+  "gift_redemptions": 345
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "響咲連合の溜まり場",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 475,
+   "confirmed_members": 516,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1769.0,
-   "estimated_members": 2244.0,
-   "monthly_net_confirmed": 148114,
-   "monthly_net_estimated": 699720
+   "allocated_unknown": 1835.0,
+   "estimated_members": 2351.0,
+   "monthly_net_confirmed": 160898,
+   "monthly_net_estimated": 733085
   }
  ],
  "revenue": {
-  "monthly_low": 699720,
-  "monthly_est": 699720,
-  "gift_once": 176177,
-  "total_low": 875897,
-  "total_est": 875897,
-  "paying_members": 2244,
+  "monthly_low": 733085,
+  "monthly_est": 733085,
+  "gift_once": 188962,
+  "total_low": 922046,
+  "total_est": 922046,
+  "paying_members": 2351,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "SXYPHSjDLpg",
-   "start": "2026-12-02 19:00",
-   "title": "【#REBOO】新感覚の刺激！？５種類のフレーバーを楽しむ！♪【響咲リオナ/ホロライブ】",
-   "kind": "配信",
-   "chatters": 879,
-   "member_chatters": 531,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "GsKFNyhBWVw",
    "start": "2026-12-03 12:00",
@@ -357,6 +347,26 @@
    "member_chatters": 598,
    "new_members": 0,
    "gifted_total": 20
+  },
+  {
+   "video_id": "hUkP_Yb0vIk",
+   "start": "2027-01-01 17:00",
+   "title": "[Chat] Happy New Year✨ My Goals for This Year and More!! [Hololive - Hibiki Riona]",
+   "kind": "配信",
+   "chatters": 1455,
+   "member_chatters": 790,
+   "new_members": 6,
+   "gifted_total": 10
+  },
+  {
+   "video_id": "jaogYM2KlEI",
+   "start": "2027-01-01 19:01",
+   "title": "【新春歌枠】一発目から歌っていくぞおおお！【響咲リオナ/ホロライブ】",
+   "kind": "配信",
+   "chatters": 1106,
+   "member_chatters": 749,
+   "new_members": 8,
+   "gifted_total": 31
   }
  ],
  "missed_streams": [
@@ -381,7 +391,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 746,
+   "like_count": 751,
    "view_count": null
   },
   {
@@ -405,7 +415,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 746,
+   "like_count": 751,
    "view_count": null
   }
  ],
@@ -659,6 +669,71 @@
    },
    "avg_member_chatters": 558.8,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 0,
+   "unique_chatters": 2006,
+   "members_confirmed": 1089,
+   "member_classes": {
+    "unknown": 769,
+    "known": 279,
+    "gift": 41
+   },
+   "long_term_members": 562,
+   "badges": [
+    {
+     "months": 0,
+     "members": 112
+    },
+    {
+     "months": 1,
+     "members": 51
+    },
+    {
+     "months": 2,
+     "members": 99
+    },
+    {
+     "months": 6,
+     "members": 265
+    },
+    {
+     "months": 12,
+     "members": 415
+    },
+    {
+     "months": 24,
+     "members": 147
+    }
+   ],
+   "events": {
+    "new_members": 14,
+    "rejoins": 4,
+    "milestones": 39,
+    "gifted_total": 41
+   },
+   "tiers": [
+    {
+     "tier": "響咲連合の溜まり場",
+     "price": 490,
+     "confirmed_members": 279,
+     "estimated_members": 1048.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 326785,
+    "monthly_est": 326785,
+    "gift_once": 12785
+   },
+   "avg_member_chatters": 769.5,
+   "partial": true,
    "finalized": false
   }
  ],

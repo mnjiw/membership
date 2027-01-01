@@ -3,32 +3,32 @@
  "channel_id": "UC2f11iZvrPBtA_S1LE2soeA",
  "handle": "@SidenLime",
  "subscribers": 71400,
- "fetched_at": "2027-01-01 11:53",
- "generated_at": "2027-01-01 11:54",
+ "fetched_at": "2027-01-02 06:46",
+ "generated_at": "2027-01-02 06:47",
  "period": {
-  "from": "2026-12-02 11:53",
-  "to": "2027-01-01 11:53",
+  "from": "2026-12-03 06:46",
+  "to": "2027-01-02 06:46",
   "days": 30
  },
- "streams_analyzed": 17,
+ "streams_analyzed": 18,
  "streams_missed": 2,
- "unique_chatters": 903,
- "members_confirmed": 258,
+ "unique_chatters": 909,
+ "members_confirmed": 278,
  "member_classes": {
   "unknown": 94,
   "known": 6,
-  "gift": 158
+  "gift": 178
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 108
+   "members": 127
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 23
+   "members": 24
   },
   {
    "months": 2,
@@ -55,9 +55,9 @@
   "new_members": 1,
   "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 15,
-  "gifted_total": 158,
-  "gift_redemptions": 158
+  "gift_purchases": 16,
+  "gifted_total": 178,
+  "gift_redemptions": 178
  },
  "tiers_configured": true,
  "tiers": [
@@ -109,9 +109,9 @@
  "revenue": {
   "monthly_low": 31182,
   "monthly_est": 31182,
-  "gift_once": 49267,
-  "total_low": 80449,
-  "total_est": 80449,
+  "gift_once": 55504,
+  "total_low": 86685,
+  "total_est": 86685,
   "paying_members": 100,
   "single_tier": false,
   "tax_rate": 0.1,
@@ -290,6 +290,16 @@
    "member_chatters": 54,
    "new_members": 1,
    "gifted_total": 10
+  },
+  {
+   "video_id": "nXk7NLtrsVU",
+   "start": "2027-01-01 21:03",
+   "title": "〘 謹☆賀☆新☆年 〙制限時間２時間…ブチアゲ🔥お正月BGMを作る！！！！〘 紫電ライム /Varium 〙",
+   "kind": "配信",
+   "chatters": 77,
+   "member_chatters": 59,
+   "new_members": 0,
+   "gifted_total": 20
   }
  ],
  "missed_streams": [
@@ -590,6 +600,88 @@
    },
    "avg_member_chatters": 47.2,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 77,
+   "members_confirmed": 59,
+   "member_classes": {
+    "unknown": 39,
+    "gift": 20
+   },
+   "long_term_members": 27,
+   "badges": [
+    {
+     "months": 0,
+     "members": 23
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 3
+    },
+    {
+     "months": 12,
+     "members": 10
+    },
+    {
+     "months": 24,
+     "members": 17
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 20
+   },
+   "tiers": [
+    {
+     "tier": "みかんミン🍊",
+     "price": 490,
+     "confirmed_members": 0,
+     "estimated_members": 39.0
+    },
+    {
+     "tier": "かぼすミン🍋‍🟩",
+     "price": 1190,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "れもんミン🍋",
+     "price": 3490,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    },
+    {
+     "tier": "MEはビタミン!！⚡",
+     "price": 14000,
+     "confirmed_members": 0,
+     "estimated_members": 0.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 12161,
+    "monthly_est": 12161,
+    "gift_once": 6236
+   },
+   "avg_member_chatters": 59,
+   "partial": true,
    "finalized": false
   }
  ],

@@ -3,27 +3,27 @@
  "channel_id": "UC1DCedRgGHBdm81E1llLhOQ",
  "handle": "@usadapekora",
  "subscribers": 2800000,
- "fetched_at": "2027-01-01 06:24",
- "generated_at": "2027-01-01 06:36",
+ "fetched_at": "2027-01-02 06:20",
+ "generated_at": "2027-01-02 06:20",
  "period": {
-  "from": "2026-12-02 06:24",
-  "to": "2027-01-01 06:24",
+  "from": "2026-12-03 06:20",
+  "to": "2027-01-02 06:20",
   "days": 30
  },
- "streams_analyzed": 36,
- "streams_missed": 1,
- "unique_chatters": 42088,
- "members_confirmed": 10393,
+ "streams_analyzed": 35,
+ "streams_missed": 2,
+ "unique_chatters": 41988,
+ "members_confirmed": 10369,
  "member_classes": {
-  "unknown": 6901,
-  "known": 314,
-  "gift": 3178
+  "unknown": 6886,
+  "known": 310,
+  "gift": 3173
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 3269
+   "members": 3261
   },
   {
    "months": 1,
@@ -38,21 +38,21 @@
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 610
+   "members": 607
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 6033
+   "members": 6020
   }
  ],
  "events": {
-  "new_members": 84,
-  "rejoins": 95,
+  "new_members": 82,
+  "rejoins": 94,
   "milestones": 0,
-  "gift_purchases": 256,
-  "gifted_total": 3305,
-  "gift_redemptions": 3178
+  "gift_purchases": 255,
+  "gifted_total": 3300,
+  "gift_redemptions": 3173
  },
  "tiers_configured": true,
  "tiers": [
@@ -60,21 +60,21 @@
    "tier": "兎田ふぁみりあ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 314,
+   "confirmed_members": 310,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 6901.0,
-   "estimated_members": 7215.0,
-   "monthly_net_confirmed": 97911,
-   "monthly_net_estimated": 2249768
+   "allocated_unknown": 6886.0,
+   "estimated_members": 7196.0,
+   "monthly_net_confirmed": 96664,
+   "monthly_net_estimated": 2243844
   }
  ],
  "revenue": {
-  "monthly_low": 2249768,
-  "monthly_est": 2249768,
-  "gift_once": 1030559,
-  "total_low": 3280327,
-  "total_est": 3280327,
-  "paying_members": 7215,
+  "monthly_low": 2243844,
+  "monthly_est": 2243844,
+  "gift_once": 1029000,
+  "total_low": 3272844,
+  "total_est": 3272844,
+  "paying_members": 7196,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -83,16 +83,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "FSORw-1uHLc",
-   "start": "2026-12-02 21:00",
-   "title": "【#ホロ7DTD】みんなで7 Days to Dieやる🧟DAY3 ぺこ！【ホロライブ/兎田ぺこら】",
-   "kind": "配信",
-   "chatters": 2305,
-   "member_chatters": 1202,
-   "new_members": 2,
-   "gifted_total": 5
-  },
   {
    "video_id": "lZxkWmkIE3s",
    "start": "2026-12-03 21:00",
@@ -454,8 +444,20 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "",
-   "like_count": 4242,
+   "like_count": 4248,
    "view_count": null
+  },
+  {
+   "video_id": "Ea2ukpVWvXY",
+   "start": "2027-01-01 00:00",
+   "title": "[New Year 2027] New Year's Greetings from the Usada Family! Peko! [Hololive/Usada Pekora/Pekora M...",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 27243,
+   "view_count": 912212
   }
  ],
  "members_only_content": [
@@ -466,7 +468,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "",
-   "like_count": 4242,
+   "like_count": 4248,
    "view_count": null
   }
  ],

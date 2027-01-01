@@ -3,61 +3,61 @@
  "channel_id": "UCuDY3ibSP2MFRgf7eo3cojg",
  "handle": "@SendoYuuhi",
  "subscribers": 394000,
- "fetched_at": "2027-01-01 06:44",
- "generated_at": "2027-01-01 06:45",
+ "fetched_at": "2027-01-02 06:40",
+ "generated_at": "2027-01-02 06:41",
  "period": {
-  "from": "2026-12-02 06:44",
-  "to": "2027-01-01 06:44",
+  "from": "2026-12-03 06:40",
+  "to": "2027-01-02 06:40",
   "days": 30
  },
- "streams_analyzed": 30,
+ "streams_analyzed": 29,
  "streams_missed": 1,
- "unique_chatters": 5794,
- "members_confirmed": 1696,
+ "unique_chatters": 5724,
+ "members_confirmed": 1428,
  "member_classes": {
-  "known": 640,
-  "unknown": 869,
-  "gift": 187
+  "unknown": 874,
+  "known": 371,
+  "gift": 183
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 470
+   "members": 319
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 96
+   "members": 46
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 210
+   "members": 161
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 125
+   "members": 110
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 361
+   "members": 363
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 434
+   "members": 429
   }
  ],
  "events": {
-  "new_members": 302,
-  "rejoins": 136,
-  "milestones": 169,
+  "new_members": 85,
+  "rejoins": 48,
+  "milestones": 154,
   "gift_purchases": 28,
-  "gifted_total": 188,
-  "gift_redemptions": 187
+  "gifted_total": 184,
+  "gift_redemptions": 183
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "てんとうむし🐞",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 640,
+   "confirmed_members": 371,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 869.0,
-   "estimated_members": 1509.0,
-   "monthly_net_confirmed": 199564,
-   "monthly_net_estimated": 470534
+   "allocated_unknown": 874.0,
+   "estimated_members": 1245.0,
+   "monthly_net_confirmed": 115685,
+   "monthly_net_estimated": 388214
   }
  ],
  "revenue": {
-  "monthly_low": 470534,
-  "monthly_est": 470534,
-  "gift_once": 58622,
-  "total_low": 529155,
-  "total_est": 529155,
-  "paying_members": 1509,
+  "monthly_low": 388214,
+  "monthly_est": 388214,
+  "gift_once": 57375,
+  "total_low": 445588,
+  "total_est": 445588,
+  "paying_members": 1245,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,26 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "2SIoM8C1sRQ",
-   "start": "2026-12-02 14:38",
-   "title": "【ドラゴンクエストVII Reimagined】パ　ネ　ル　ウ　ー　マ　ン　千　燈 #14 【 ぶいすぽっ！ / 千燈ゆうひ 】",
-   "kind": "配信",
-   "chatters": 329,
-   "member_chatters": 173,
-   "new_members": 21,
-   "gifted_total": 0
-  },
-  {
-   "video_id": "fGwLpgWioSo",
-   "start": "2026-12-02 21:01",
-   "title": "【いろいろ】LRガールズでフレックスわよ～ん💚 w/にゅん子,なぎにゃん,神,てぃん子【 ぶいすぽっ！ / 千燈ゆうひ 】",
-   "kind": "配信",
-   "chatters": 625,
-   "member_chatters": 521,
-   "new_members": 197,
-   "gifted_total": 5
-  },
   {
    "video_id": "Lj5XzgzoiRs",
    "start": "2026-12-03 17:28",
@@ -387,6 +367,16 @@
    "member_chatters": 606,
    "new_members": 6,
    "gifted_total": 32
+  },
+  {
+   "video_id": "0_7j-bwHNNQ",
+   "start": "2027-01-01 22:07",
+   "title": "【魔法少女ノ魔女裁判】ガチ初見まのさば行くぞ‼️青髪の子かわいいな～【 ぶいすぽっ！ / 千燈ゆうひ 】",
+   "kind": "配信",
+   "chatters": 692,
+   "member_chatters": 260,
+   "new_members": 1,
+   "gifted_total": 1
   }
  ],
  "missed_streams": [
@@ -666,6 +656,71 @@
    },
    "avg_member_chatters": 256.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 692,
+   "members_confirmed": 260,
+   "member_classes": {
+    "known": 84,
+    "unknown": 175,
+    "gift": 1
+   },
+   "long_term_members": 207,
+   "badges": [
+    {
+     "months": 0,
+     "members": 11
+    },
+    {
+     "months": 1,
+     "members": 5
+    },
+    {
+     "months": 2,
+     "members": 18
+    },
+    {
+     "months": 6,
+     "members": 19
+    },
+    {
+     "months": 12,
+     "members": 91
+    },
+    {
+     "months": 24,
+     "members": 116
+    }
+   ],
+   "events": {
+    "new_members": 1,
+    "rejoins": 2,
+    "milestones": 5,
+    "gifted_total": 1
+   },
+   "tiers": [
+    {
+     "tier": "てんとうむし🐞",
+     "price": 490,
+     "confirmed_members": 84,
+     "estimated_members": 259.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 80761,
+    "monthly_est": 80761,
+    "gift_once": 312
+   },
+   "avg_member_chatters": 260,
+   "partial": true,
    "finalized": false
   }
  ],

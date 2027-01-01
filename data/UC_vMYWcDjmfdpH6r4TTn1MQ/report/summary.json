@@ -3,62 +3,62 @@
  "channel_id": "UC_vMYWcDjmfdpH6r4TTn1MQ",
  "handle": "@kazamairoha",
  "subscribers": 1150000,
- "fetched_at": "2027-01-01 06:34",
- "generated_at": "2027-01-01 06:34",
+ "fetched_at": "2027-01-02 06:27",
+ "generated_at": "2027-01-02 06:29",
  "period": {
-  "from": "2026-12-02 06:34",
-  "to": "2027-01-01 06:34",
+  "from": "2026-12-03 06:27",
+  "to": "2027-01-02 06:27",
   "days": 30
  },
- "streams_analyzed": 28,
+ "streams_analyzed": 29,
  "streams_missed": 4,
- "unique_chatters": 9375,
- "members_confirmed": 2746,
+ "unique_chatters": 10190,
+ "members_confirmed": 2909,
  "member_classes": {
-  "unknown": 1785,
-  "known": 961
+  "unknown": 1868,
+  "known": 1041
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 70
+   "members": 82
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 60
+   "members": 66
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 141
+   "members": 144
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 278
+   "members": 289
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 608
+   "members": 631
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 370
+   "members": 398
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 1219
+   "members": 1299
   }
  ],
  "events": {
-  "new_members": 15,
-  "rejoins": 11,
-  "milestones": 167,
+  "new_members": 26,
+  "rejoins": 16,
+  "milestones": 313,
   "gift_purchases": 0,
   "gifted_total": 0,
   "gift_redemptions": 0
@@ -69,21 +69,21 @@
    "tier": "かざま隊",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 961,
+   "confirmed_members": 1041,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1785.0,
-   "estimated_members": 2746.0,
-   "monthly_net_confirmed": 299657,
-   "monthly_net_estimated": 856253
+   "allocated_unknown": 1868.0,
+   "estimated_members": 2909.0,
+   "monthly_net_confirmed": 324603,
+   "monthly_net_estimated": 907079
   }
  ],
  "revenue": {
-  "monthly_low": 856253,
-  "monthly_est": 856253,
+  "monthly_low": 907079,
+  "monthly_est": 907079,
   "gift_once": 0,
-  "total_low": 856253,
-  "total_est": 856253,
-  "paying_members": 2746,
+  "total_low": 907079,
+  "total_est": 907079,
+  "paying_members": 2909,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -371,6 +371,16 @@
    "member_chatters": 681,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "_Fj4DFcAHV8",
+   "start": "2027-01-01 23:01",
+   "title": "【PUKEY GODDESS SHOT TRICK】実際に呑む🍶かわいい女の子と新年早々お酒を吞みましょう✌【風真いろは/ホロライブ】※本配信はゲームのネタバレを含みます",
+   "kind": "配信",
+   "chatters": 2361,
+   "member_chatters": 1162,
+   "new_members": 11,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -419,7 +429,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "かざま隊",
-   "like_count": 968,
+   "like_count": 971,
    "view_count": null
   }
  ],
@@ -461,7 +471,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "かざま隊",
-   "like_count": 968,
+   "like_count": 971,
    "view_count": null
   }
  ],
@@ -739,6 +749,74 @@
    },
    "avg_member_chatters": 528.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 2361,
+   "members_confirmed": 1162,
+   "member_classes": {
+    "known": 582,
+    "unknown": 580
+   },
+   "long_term_members": 956,
+   "badges": [
+    {
+     "months": 0,
+     "members": 26
+    },
+    {
+     "months": 1,
+     "members": 24
+    },
+    {
+     "months": 2,
+     "members": 47
+    },
+    {
+     "months": 6,
+     "members": 109
+    },
+    {
+     "months": 12,
+     "members": 246
+    },
+    {
+     "months": 24,
+     "members": 170
+    },
+    {
+     "months": 36,
+     "members": 540
+    }
+   ],
+   "events": {
+    "new_members": 11,
+    "rejoins": 5,
+    "milestones": 146,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "かざま隊",
+     "price": 490,
+     "confirmed_members": 582,
+     "estimated_members": 1162.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 362333,
+    "monthly_est": 362333,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 1162,
+   "partial": true,
    "finalized": false
   }
  ],

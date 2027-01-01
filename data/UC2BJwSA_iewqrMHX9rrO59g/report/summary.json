@@ -3,11 +3,11 @@
  "channel_id": "UC2BJwSA_iewqrMHX9rrO59g",
  "handle": "@meru_onino",
  "subscribers": 12800,
- "fetched_at": "2027-01-01 06:47",
- "generated_at": "2027-01-01 06:47",
+ "fetched_at": "2027-01-02 06:43",
+ "generated_at": "2027-01-02 06:43",
  "period": {
-  "from": "2026-12-02 06:47",
-  "to": "2027-01-01 06:47",
+  "from": "2026-12-03 06:43",
+  "to": "2027-01-02 06:43",
   "days": 30
  },
  "streams_analyzed": 20,
@@ -286,18 +286,6 @@
  ],
  "missed_streams": [
   {
-   "video_id": "pchxn3gsim8",
-   "start": "2026-12-02 22:58",
-   "title": "ねるまえに話そうの会",
-   "kind": "live",
-   "status": "members_only",
-   "reason": "メンバー限定配信",
-   "members_only": true,
-   "members_level": "",
-   "like_count": 41,
-   "view_count": null
-  },
-  {
    "video_id": "0THShM3BCFM",
    "start": "2026-12-20 01:03",
    "title": "ねるまえに作業雑談付き合ってくれませんか？",
@@ -320,19 +308,21 @@
    "members_level": "",
    "like_count": 45,
    "view_count": null
+  },
+  {
+   "video_id": "p02igUKkdyc",
+   "start": "2027-01-01 00:00",
+   "title": "【 2027年初雑談 】あけましておめでとうございます☆ミ 今年の抱負などはなす。【 鬼ノめる / すぺしゃりて 】",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 288,
+   "view_count": 4335
   }
  ],
  "members_only_content": [
-  {
-   "video_id": "pchxn3gsim8",
-   "start": "2026-12-02 22:58",
-   "title": "ねるまえに話そうの会",
-   "kind": "live",
-   "status": "members_only",
-   "members_level": "",
-   "like_count": 41,
-   "view_count": null
-  },
   {
    "video_id": "0THShM3BCFM",
    "start": "2026-12-20 01:03",

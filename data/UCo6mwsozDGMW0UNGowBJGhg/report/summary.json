@@ -3,61 +3,61 @@
  "channel_id": "UCo6mwsozDGMW0UNGowBJGhg",
  "handle": "@KonkonAria",
  "subscribers": 163000,
- "fetched_at": "2027-01-01 06:49",
- "generated_at": "2027-01-01 06:49",
+ "fetched_at": "2027-01-02 06:45",
+ "generated_at": "2027-01-02 06:45",
  "period": {
-  "from": "2026-12-02 06:49",
-  "to": "2027-01-01 06:49",
+  "from": "2026-12-03 06:45",
+  "to": "2027-01-02 06:45",
   "days": 30
  },
  "streams_analyzed": 26,
  "streams_missed": 2,
- "unique_chatters": 2686,
- "members_confirmed": 1223,
+ "unique_chatters": 2712,
+ "members_confirmed": 1336,
  "member_classes": {
-  "unknown": 363,
-  "known": 196,
-  "gift": 664
+  "unknown": 362,
+  "known": 208,
+  "gift": 766
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 723
+   "members": 821
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 39
+   "members": 40
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 70
+   "members": 72
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 83
+   "members": 87
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 157
+   "members": 161
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 151
+   "members": 155
   }
  ],
  "events": {
-  "new_members": 23,
-  "rejoins": 10,
-  "milestones": 70,
-  "gift_purchases": 96,
-  "gifted_total": 667,
-  "gift_redemptions": 665
+  "new_members": 24,
+  "rejoins": 12,
+  "milestones": 89,
+  "gift_purchases": 107,
+  "gifted_total": 769,
+  "gift_redemptions": 767
  },
  "tiers_configured": true,
  "tiers": [
@@ -65,21 +65,21 @@
    "tier": "メンバーシップ",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 196,
+   "confirmed_members": 208,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 363.0,
-   "estimated_members": 559.0,
-   "monthly_net_confirmed": 61116,
-   "monthly_net_estimated": 174306
+   "allocated_unknown": 362.0,
+   "estimated_members": 570.0,
+   "monthly_net_confirmed": 64858,
+   "monthly_net_estimated": 177736
   }
  ],
  "revenue": {
-  "monthly_low": 174306,
-  "monthly_est": 174306,
-  "gift_once": 207983,
-  "total_low": 382289,
-  "total_est": 382289,
-  "paying_members": 559,
+  "monthly_low": 177736,
+  "monthly_est": 177736,
+  "gift_once": 239788,
+  "total_low": 417525,
+  "total_est": 417525,
+  "paying_members": 570,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -88,16 +88,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "tuaxvFLo_P0",
-   "start": "2026-12-02 12:01",
-   "title": "【 APEX 】ゆる雑しながらえぺ！【昏昏アリア/ネオポルテ】",
-   "kind": "配信",
-   "chatters": 446,
-   "member_chatters": 168,
-   "new_members": 3,
-   "gifted_total": 8
-  },
   {
    "video_id": "mJBAjZ9-iF4",
    "start": "2026-12-03 14:08",
@@ -347,6 +337,16 @@
    "member_chatters": 375,
    "new_members": 1,
    "gifted_total": 176
+  },
+  {
+   "video_id": "Uu4kMIvAEeA",
+   "start": "2027-01-01 12:01",
+   "title": "【 2027初配信🎍】新年のご挨拶【昏昏アリア/ネオポルテ】",
+   "kind": "配信",
+   "chatters": 560,
+   "member_chatters": 361,
+   "new_members": 4,
+   "gifted_total": 110
   }
  ],
  "missed_streams": [
@@ -648,6 +648,71 @@
    },
    "avg_member_chatters": 174.1,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 560,
+   "members_confirmed": 361,
+   "member_classes": {
+    "known": 107,
+    "unknown": 144,
+    "gift": 110
+   },
+   "long_term_members": 161,
+   "badges": [
+    {
+     "months": 0,
+     "members": 119
+    },
+    {
+     "months": 1,
+     "members": 18
+    },
+    {
+     "months": 2,
+     "members": 26
+    },
+    {
+     "months": 6,
+     "members": 37
+    },
+    {
+     "months": 12,
+     "members": 76
+    },
+    {
+     "months": 24,
+     "members": 85
+    }
+   ],
+   "events": {
+    "new_members": 4,
+    "rejoins": 2,
+    "milestones": 22,
+    "gifted_total": 110
+   },
+   "tiers": [
+    {
+     "tier": "メンバーシップ",
+     "price": 490,
+     "confirmed_members": 107,
+     "estimated_members": 251.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 78266,
+    "monthly_est": 78266,
+    "gift_once": 34300
+   },
+   "avg_member_chatters": 361,
+   "partial": true,
    "finalized": false
   }
  ],

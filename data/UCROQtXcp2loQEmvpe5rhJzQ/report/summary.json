@@ -3,46 +3,46 @@
  "channel_id": "UCROQtXcp2loQEmvpe5rhJzQ",
  "handle": "@SorashinaSopia",
  "subscribers": 353000,
- "fetched_at": "2027-01-01 06:37",
- "generated_at": "2027-01-01 06:38",
+ "fetched_at": "2027-01-02 06:32",
+ "generated_at": "2027-01-02 06:32",
  "period": {
-  "from": "2026-12-02 06:37",
-  "to": "2027-01-01 06:37",
+  "from": "2026-12-03 06:32",
+  "to": "2027-01-02 06:32",
   "days": 30
  },
- "streams_analyzed": 16,
- "streams_missed": 1,
- "unique_chatters": 12138,
- "members_confirmed": 2697,
+ "streams_analyzed": 17,
+ "streams_missed": 2,
+ "unique_chatters": 12377,
+ "members_confirmed": 2767,
  "member_classes": {
-  "unknown": 1331,
-  "known": 1103,
-  "gift": 263
+  "unknown": 1365,
+  "known": 1127,
+  "gift": 275
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 587
+   "members": 603
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 1083
+   "members": 1021
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 1027
+   "members": 1143
   }
  ],
  "events": {
-  "new_members": 66,
-  "rejoins": 0,
+  "new_members": 74,
+  "rejoins": 1,
   "milestones": 0,
-  "gift_purchases": 36,
-  "gifted_total": 270,
-  "gift_redemptions": 263
+  "gift_purchases": 40,
+  "gifted_total": 292,
+  "gift_redemptions": 275
  },
  "tiers_configured": true,
  "tiers": [
@@ -50,21 +50,21 @@
    "tier": "そぴあの秘密基地",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 1103,
+   "confirmed_members": 1127,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1331.0,
-   "estimated_members": 2434.0,
-   "monthly_net_confirmed": 343935,
-   "monthly_net_estimated": 758965
+   "allocated_unknown": 1365.0,
+   "estimated_members": 2492.0,
+   "monthly_net_confirmed": 351419,
+   "monthly_net_estimated": 777051
   }
  ],
  "revenue": {
-  "monthly_low": 758965,
-  "monthly_est": 758965,
-  "gift_once": 84191,
-  "total_low": 843156,
-  "total_est": 843156,
-  "paying_members": 2434,
+  "monthly_low": 777051,
+  "monthly_est": 777051,
+  "gift_once": 91051,
+  "total_low": 868102,
+  "total_est": 868102,
+  "paying_members": 2492,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -232,6 +232,16 @@
    "member_chatters": 403,
    "new_members": 5,
    "gifted_total": 15
+  },
+  {
+   "video_id": "jecx-EoQOcc",
+   "start": "2027-01-01 15:03",
+   "title": "2027年 書き初め配信【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "配信",
+   "chatters": 1135,
+   "member_chatters": 614,
+   "new_members": 8,
+   "gifted_total": 22
   }
  ],
  "missed_streams": [
@@ -246,6 +256,18 @@
    "members_level": "",
    "like_count": 945,
    "view_count": null
+  },
+  {
+   "video_id": "fvUgO4ZlgIw",
+   "start": "2027-01-01 15:36",
+   "title": "2027年 書き初め配信【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "reason": "メンバー限定配信",
+   "members_only": true,
+   "members_level": "そぴあの秘密基地",
+   "like_count": 1104,
+   "view_count": null
   }
  ],
  "members_only_content": [
@@ -257,6 +279,16 @@
    "status": "members_only",
    "members_level": "",
    "like_count": 945,
+   "view_count": null
+  },
+  {
+   "video_id": "fvUgO4ZlgIw",
+   "start": "2027-01-01 15:36",
+   "title": "2027年 書き初め配信【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+   "kind": "live",
+   "status": "members_only",
+   "members_level": "そぴあの秘密基地",
+   "like_count": 1104,
    "view_count": null
   }
  ],
@@ -434,6 +466,59 @@
    },
    "avg_member_chatters": 691.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 1,
+   "unique_chatters": 1135,
+   "members_confirmed": 614,
+   "member_classes": {
+    "unknown": 321,
+    "known": 281,
+    "gift": 12
+   },
+   "long_term_members": 0,
+   "badges": [
+    {
+     "months": 0,
+     "members": 58
+    },
+    {
+     "months": 1,
+     "members": 57
+    },
+    {
+     "months": 2,
+     "members": 499
+    }
+   ],
+   "events": {
+    "new_members": 8,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 22
+   },
+   "tiers": [
+    {
+     "tier": "そぴあの秘密基地",
+     "price": 490,
+     "confirmed_members": 281,
+     "estimated_members": 602.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 187715,
+    "monthly_est": 187715,
+    "gift_once": 6860
+   },
+   "avg_member_chatters": 614,
+   "partial": true,
    "finalized": false
   }
  ],

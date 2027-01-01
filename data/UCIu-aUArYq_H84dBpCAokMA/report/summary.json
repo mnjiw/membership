@@ -3,20 +3,20 @@
  "channel_id": "UCIu-aUArYq_H84dBpCAokMA",
  "handle": "@Shirayuki_Reid",
  "subscribers": 426000,
- "fetched_at": "2027-01-01 11:52",
- "generated_at": "2027-01-01 11:52",
+ "fetched_at": "2027-01-02 06:44",
+ "generated_at": "2027-01-02 06:44",
  "period": {
-  "from": "2026-12-02 11:52",
-  "to": "2027-01-01 11:52",
+  "from": "2026-12-03 06:44",
+  "to": "2027-01-02 06:44",
   "days": 30
  },
  "streams_analyzed": 27,
- "streams_missed": 3,
- "unique_chatters": 3134,
- "members_confirmed": 488,
+ "streams_missed": 2,
+ "unique_chatters": 2906,
+ "members_confirmed": 490,
  "member_classes": {
-  "unknown": 410,
-  "known": 12,
+  "unknown": 411,
+  "known": 13,
   "gift": 66
  },
  "badges": [
@@ -33,7 +33,7 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 22
+   "members": 23
   },
   {
    "months": 6,
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 46
+   "members": 45
   },
   {
    "months": 24,
@@ -53,7 +53,7 @@
   {
    "months": 36,
    "label": "3年",
-   "members": 275
+   "members": 277
   }
  ],
  "events": {
@@ -70,21 +70,21 @@
    "tier": "ホワ民",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 12,
+   "confirmed_members": 13,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 410.0,
-   "estimated_members": 422.0,
-   "monthly_net_confirmed": 3742,
-   "monthly_net_estimated": 131587
+   "allocated_unknown": 411.0,
+   "estimated_members": 424.0,
+   "monthly_net_confirmed": 4054,
+   "monthly_net_estimated": 132211
   }
  ],
  "revenue": {
-  "monthly_low": 131587,
-  "monthly_est": 131587,
+  "monthly_low": 132211,
+  "monthly_est": 132211,
   "gift_once": 20580,
-  "total_low": 152167,
-  "total_est": 152167,
-  "paying_members": 422,
+  "total_low": 152791,
+  "total_est": 152791,
+  "paying_members": 424,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -93,16 +93,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "MhlIuOkK9tM",
-   "start": "2026-12-02 16:45",
-   "title": "【#ホロじゃん】ランク、そろそろあげますか。【白雪レイド】",
-   "kind": "配信",
-   "chatters": 774,
-   "member_chatters": 86,
-   "new_members": 0,
-   "gifted_total": 0
-  },
   {
    "video_id": "CDR4WvgK404",
    "start": "2026-12-03 20:11",
@@ -362,6 +352,16 @@
    "member_chatters": 196,
    "new_members": 1,
    "gifted_total": 26
+  },
+  {
+   "video_id": "kjmraZthc4c",
+   "start": "2027-01-01 15:39",
+   "title": "【Escape From Tarkov】あけおめ！！！ lv25~【白雪レイド 光葉エニ】",
+   "kind": "配信",
+   "chatters": 369,
+   "member_chatters": 94,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -388,18 +388,6 @@
    "members_level": "",
    "like_count": 85,
    "view_count": null
-  },
-  {
-   "video_id": "6U2qe8ik8Vo",
-   "start": "2026-12-29 00:00",
-   "title": "[Escape from Tarkov] Taking on the New Wipe with a PMC Who's 10x More Talkative Than I Imagined [...",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 412,
-   "view_count": 61129
   }
  ],
  "members_only_content": [
@@ -629,7 +617,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 29,
-   "streams_missed": 3,
+   "streams_missed": 2,
    "unique_chatters": 3175,
    "members_confirmed": 490,
    "member_classes": {
@@ -689,6 +677,70 @@
    },
    "avg_member_chatters": 74.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 369,
+   "members_confirmed": 94,
+   "member_classes": {
+    "unknown": 92,
+    "known": 2
+   },
+   "long_term_members": 81,
+   "badges": [
+    {
+     "months": 0,
+     "members": 3
+    },
+    {
+     "months": 2,
+     "members": 4
+    },
+    {
+     "months": 6,
+     "members": 6
+    },
+    {
+     "months": 12,
+     "members": 12
+    },
+    {
+     "months": 24,
+     "members": 14
+    },
+    {
+     "months": 36,
+     "members": 55
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ホワ民",
+     "price": 490,
+     "confirmed_members": 2,
+     "estimated_members": 94.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 29311,
+    "monthly_est": 29311,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 94,
+   "partial": true,
    "finalized": false
   }
  ],

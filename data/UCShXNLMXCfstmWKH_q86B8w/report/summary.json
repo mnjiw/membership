@@ -3,27 +3,27 @@
  "channel_id": "UCShXNLMXCfstmWKH_q86B8w",
  "handle": "@Kano_",
  "subscribers": 546000,
- "fetched_at": "2027-01-01 06:50",
- "generated_at": "2027-01-01 06:50",
+ "fetched_at": "2027-01-02 06:46",
+ "generated_at": "2027-01-02 06:46",
  "period": {
-  "from": "2026-12-02 06:50",
-  "to": "2027-01-01 06:50",
+  "from": "2026-12-03 06:46",
+  "to": "2027-01-02 06:46",
   "days": 30
  },
- "streams_analyzed": 15,
+ "streams_analyzed": 16,
  "streams_missed": 1,
- "unique_chatters": 1326,
- "members_confirmed": 564,
+ "unique_chatters": 1406,
+ "members_confirmed": 595,
  "member_classes": {
-  "unknown": 238,
-  "known": 139,
-  "gift": 187
+  "unknown": 246,
+  "known": 147,
+  "gift": 202
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 234
+   "members": 255
   },
   {
    "months": 1,
@@ -33,26 +33,26 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 146
+   "members": 153
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 78
+   "members": 71
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 84
+   "members": 94
   }
  ],
  "events": {
-  "new_members": 38,
-  "rejoins": 7,
-  "milestones": 86,
-  "gift_purchases": 18,
-  "gifted_total": 187,
-  "gift_redemptions": 187
+  "new_members": 42,
+  "rejoins": 9,
+  "milestones": 92,
+  "gift_purchases": 20,
+  "gifted_total": 202,
+  "gift_redemptions": 202
  },
  "tiers_configured": true,
  "tiers": [
@@ -61,31 +61,31 @@
    "price": 290,
    "net_per_member": 184.5,
    "confirmed_members": 34,
-   "share_of_confirmed_pct": 24.5,
-   "allocated_unknown": 58.2,
-   "estimated_members": 92.2,
+   "share_of_confirmed_pct": 23.1,
+   "allocated_unknown": 56.9,
+   "estimated_members": 90.9,
    "monthly_net_confirmed": 6275,
-   "monthly_net_estimated": 17018
+   "monthly_net_estimated": 16775
   },
   {
    "tier": "鹿友",
    "price": 690,
    "net_per_member": 439.1,
-   "confirmed_members": 105,
-   "share_of_confirmed_pct": 75.5,
-   "allocated_unknown": 179.8,
-   "estimated_members": 284.8,
-   "monthly_net_confirmed": 46105,
-   "monthly_net_estimated": 125046
+   "confirmed_members": 113,
+   "share_of_confirmed_pct": 76.9,
+   "allocated_unknown": 189.1,
+   "estimated_members": 302.1,
+   "monthly_net_confirmed": 49617,
+   "monthly_net_estimated": 132650
   }
  ],
  "revenue": {
-  "monthly_low": 96301,
-  "monthly_est": 142064,
-  "gift_once": 34510,
-  "total_low": 130811,
-  "total_est": 176574,
-  "paying_members": 377,
+  "monthly_low": 101290,
+  "monthly_est": 149425,
+  "gift_once": 37278,
+  "total_low": 138568,
+  "total_est": 186703,
+  "paying_members": 393,
   "single_tier": false,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -243,6 +243,16 @@
    "member_chatters": 58,
    "new_members": 0,
    "gifted_total": 0
+  },
+  {
+   "video_id": "0f59VtMvtsc",
+   "start": "2027-01-01 22:03",
+   "title": "【雑談】明けましておめでとう！今年もよろしくね🐏✨【鹿乃まほろ/ミリプロ】",
+   "kind": "配信",
+   "chatters": 315,
+   "member_chatters": 173,
+   "new_members": 4,
+   "gifted_total": 15
   }
  ],
  "missed_streams": [
@@ -255,7 +265,7 @@
    "reason": "メンバー限定配信",
    "members_only": true,
    "members_level": "鹿友",
-   "like_count": 276,
+   "like_count": 277,
    "view_count": null
   }
  ],
@@ -267,7 +277,7 @@
    "kind": "live",
    "status": "members_only",
    "members_level": "鹿友",
-   "like_count": 276,
+   "like_count": 277,
    "view_count": null
   }
  ],
@@ -512,6 +522,73 @@
    },
    "avg_member_chatters": 111.5,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 315,
+   "members_confirmed": 173,
+   "member_classes": {
+    "unknown": 86,
+    "known": 72,
+    "gift": 15
+   },
+   "long_term_members": 59,
+   "badges": [
+    {
+     "months": 0,
+     "members": 28
+    },
+    {
+     "months": 1,
+     "members": 10
+    },
+    {
+     "months": 2,
+     "members": 62
+    },
+    {
+     "months": 6,
+     "members": 14
+    },
+    {
+     "months": 12,
+     "members": 59
+    }
+   ],
+   "events": {
+    "new_members": 4,
+    "rejoins": 2,
+    "milestones": 6,
+    "gifted_total": 15
+   },
+   "tiers": [
+    {
+     "tier": "ばんび～の",
+     "price": 290,
+     "confirmed_members": 11,
+     "estimated_members": 24.1
+    },
+    {
+     "tier": "鹿友",
+     "price": 690,
+     "confirmed_members": 61,
+     "estimated_members": 133.9
+    }
+   ],
+   "revenue": {
+    "monthly_low": 44685,
+    "monthly_est": 63232,
+    "gift_once": 2768
+   },
+   "avg_member_chatters": 173,
+   "partial": true,
    "finalized": false
   }
  ],

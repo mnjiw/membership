@@ -3,76 +3,76 @@
  "channel_id": "UCPkKpOHxEDcwmUAnRpIu-Ng",
  "handle": "@AizawaEma",
  "subscribers": 709000,
- "fetched_at": "2027-01-01 11:51",
- "generated_at": "2027-01-01 11:51",
+ "fetched_at": "2027-01-02 06:39",
+ "generated_at": "2027-01-02 06:40",
  "period": {
-  "from": "2026-12-02 11:51",
-  "to": "2027-01-01 11:51",
+  "from": "2026-12-03 06:39",
+  "to": "2027-01-02 06:39",
   "days": 30
  },
- "streams_analyzed": 37,
+ "streams_analyzed": 38,
  "streams_missed": 2,
- "unique_chatters": 5817,
- "members_confirmed": 1837,
+ "unique_chatters": 6094,
+ "members_confirmed": 1929,
  "member_classes": {
-  "unknown": 1195,
-  "known": 503,
-  "gift": 139
+  "unknown": 1257,
+  "known": 542,
+  "gift": 130
  },
  "badges": [
   {
    "months": 0,
    "label": "新規(1ヶ月未満)",
-   "members": 400
+   "members": 389
   },
   {
    "months": 1,
    "label": "1ヶ月",
-   "members": 184
+   "members": 192
   },
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 153
+   "members": 155
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 142
+   "members": 150
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 247
+   "members": 258
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 227
+   "members": 253
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 200
+   "members": 215
   },
   {
    "months": 48,
    "label": "4年",
-   "members": 190
+   "members": 215
   },
   {
    "months": 60,
    "label": "5年",
-   "members": 94
+   "members": 102
   }
  ],
  "events": {
-  "new_members": 230,
-  "rejoins": 58,
-  "milestones": 56,
-  "gift_purchases": 10,
-  "gifted_total": 141,
-  "gift_redemptions": 139
+  "new_members": 241,
+  "rejoins": 65,
+  "milestones": 62,
+  "gift_purchases": 12,
+  "gifted_total": 131,
+  "gift_redemptions": 130
  },
  "tiers_configured": true,
  "tiers": [
@@ -80,21 +80,21 @@
    "tier": "エマの藍方",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 503,
+   "confirmed_members": 542,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 1195.0,
-   "estimated_members": 1698.0,
-   "monthly_net_confirmed": 156845,
-   "monthly_net_estimated": 529467
+   "allocated_unknown": 1257.0,
+   "estimated_members": 1799.0,
+   "monthly_net_confirmed": 169005,
+   "monthly_net_estimated": 560961
   }
  ],
  "revenue": {
-  "monthly_low": 529467,
-  "monthly_est": 529467,
-  "gift_once": 43966,
-  "total_low": 573434,
-  "total_est": 573434,
-  "paying_members": 1698,
+  "monthly_low": 560961,
+  "monthly_est": 560961,
+  "gift_once": 40848,
+  "total_low": 601809,
+  "total_est": 601809,
+  "paying_members": 1799,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -103,16 +103,6 @@
   "price_source": "メンバー登録画面で確認（2026-12-03）"
  },
  "streams": [
-  {
-   "video_id": "8-fUsKcOTPc",
-   "start": "2026-12-02 22:46",
-   "title": "da~~~~",
-   "kind": "配信",
-   "chatters": 539,
-   "member_chatters": 397,
-   "new_members": 8,
-   "gifted_total": 40
-  },
   {
    "video_id": "080SJTw1X_U",
    "start": "2026-12-03 17:34",
@@ -472,21 +462,29 @@
    "member_chatters": 468,
    "new_members": 5,
    "gifted_total": 40
+  },
+  {
+   "video_id": "8--A5yzfAp8",
+   "start": "2027-01-01 14:34",
+   "title": "新年あけましておめでとうございます！【ぶいすぽっ！/ 藍沢エマ】",
+   "kind": "配信",
+   "chatters": 978,
+   "member_chatters": 617,
+   "new_members": 10,
+   "gifted_total": 30
+  },
+  {
+   "video_id": "7x14Rr72UUM",
+   "start": "2027-01-01 23:16",
+   "title": "【スト6】そして日常【ぶいすぽっ！/ 藍沢エマ】",
+   "kind": "配信",
+   "chatters": 489,
+   "member_chatters": 247,
+   "new_members": 9,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
-  {
-   "video_id": "v9Qx7fAfctE",
-   "start": "2026-12-28 00:00",
-   "title": "[VCR STORY Day 13] Emma listens to the play-by-play and commentary of the Purple Gang's cargo shi...",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 853,
-   "view_count": 99061
-  },
   {
    "video_id": "1ky-Ma215n0",
    "start": "2026-12-31 00:00",
@@ -496,8 +494,20 @@
    "reason": "取得エラー（次回再確認）",
    "members_only": false,
    "members_level": "",
-   "like_count": 811,
-   "view_count": 65579
+   "like_count": 891,
+   "view_count": 76330
+  },
+  {
+   "video_id": "dqYTp91Rrq0",
+   "start": "2027-01-01 00:00",
+   "title": "【VCR STORY15日目】轢かれてしまったコナンの周りで大合唱する怪盗キッドたち【ぶいすぽっ！/ 藍沢エマ】#VCRSTORY #SHENRIR",
+   "kind": "video",
+   "status": "error",
+   "reason": "取得エラー（次回再確認）",
+   "members_only": false,
+   "members_level": "",
+   "like_count": 670,
+   "view_count": 75456
   }
  ],
  "members_only_content": [],
@@ -724,7 +734,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 39,
-   "streams_missed": 2,
+   "streams_missed": 1,
    "unique_chatters": 6756,
    "members_confirmed": 1904,
    "member_classes": {
@@ -792,6 +802,83 @@
    },
    "avg_member_chatters": 200.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 2,
+   "streams_missed": 1,
+   "unique_chatters": 1281,
+   "members_confirmed": 714,
+   "member_classes": {
+    "unknown": 530,
+    "known": 154,
+    "gift": 30
+   },
+   "long_term_members": 470,
+   "badges": [
+    {
+     "months": 0,
+     "members": 61
+    },
+    {
+     "months": 1,
+     "members": 50
+    },
+    {
+     "months": 2,
+     "members": 67
+    },
+    {
+     "months": 6,
+     "members": 66
+    },
+    {
+     "months": 12,
+     "members": 105
+    },
+    {
+     "months": 24,
+     "members": 118
+    },
+    {
+     "months": 36,
+     "members": 102
+    },
+    {
+     "months": 48,
+     "members": 90
+    },
+    {
+     "months": 60,
+     "members": 55
+    }
+   ],
+   "events": {
+    "new_members": 19,
+    "rejoins": 12,
+    "milestones": 15,
+    "gifted_total": 30
+   },
+   "tiers": [
+    {
+     "tier": "エマの藍方",
+     "price": 490,
+     "confirmed_members": 154,
+     "estimated_members": 684.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 213284,
+    "monthly_est": 213284,
+    "gift_once": 9355
+   },
+   "avg_member_chatters": 432,
+   "partial": true,
    "finalized": false
   }
  ],
