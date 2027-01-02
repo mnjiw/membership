@@ -1808,17 +1808,15 @@
    "start_ts": 1798470000.0,
    "start_jst": "2026-12-29 00:00",
    "duration_sec": null,
-   "view_count": 45544,
-   "like_count": 954,
+   "view_count": 45810,
+   "like_count": 958,
    "live_status": null,
    "members_only": false,
    "has_chat": false,
-   "checked_at": "2027-01-02 05:30",
+   "checked_at": "2027-01-02 11:43",
    "info_limited": true,
-   "error": "YouTube から配信の情報を取得できませんでした (アクセスを制限されている可能性)",
-   "tab": "video",
-   "status": "error",
-   "failed_since_ts": 1798576494.1917064
+   "settled_while_limited": true,
+   "status": "skip_not_stream"
   },
   "cKp6PALvlfY": {
    "id": "cKp6PALvlfY",
@@ -1857,17 +1855,29 @@
   "hiO3avxy6mI": {
    "id": "hiO3avxy6mI",
    "title": "#10【 ポケモンZA 】あけおめ2027🎍🌙 色違いボルケニオン目指して今日も走る【小清水 透 / にじさんじ】",
-   "status": "live_now",
+   "kind": "live",
+   "start_ts": 1798812164.406799,
+   "start_jst": "2027-01-01 23:02",
+   "duration_sec": 31019,
+   "view_count": 199217,
+   "like_count": 2142,
+   "live_status": null,
+   "members_only": false,
+   "has_chat": true,
+   "checked_at": "2027-01-02 11:42",
+   "info_limited": true,
    "seen_live_at": "2027-01-02 05:30",
-   "was_public_when_live": true
+   "was_public_when_live": true,
+   "start_from_chat": true,
+   "status": "ok"
   }
  },
  "channel": "小清水 透 / Koshimizu Toru【にじさんじ】",
  "channel_id": "UCUP8TmlO7NNra88AMqGU_vQ",
  "handle": "@KoshimizuToru",
  "subscribers": 396000,
- "fetched_at": "2027-01-02 05:30",
- "fetched_at_ts": 1798835445.5504804,
- "checked_from": "2026-12-26 05:30",
+ "fetched_at": "2027-01-02 11:42",
+ "fetched_at_ts": 1798857758.0216696,
+ "checked_from": "2026-12-26 11:42",
  "initial_fetch_done": true
 }

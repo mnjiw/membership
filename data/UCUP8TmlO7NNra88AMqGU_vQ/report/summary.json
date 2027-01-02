@@ -3,20 +3,20 @@
  "channel_id": "UCUP8TmlO7NNra88AMqGU_vQ",
  "handle": "@KoshimizuToru",
  "subscribers": 396000,
- "fetched_at": "2027-01-02 05:30",
- "generated_at": "2027-01-02 05:30",
+ "fetched_at": "2027-01-02 11:42",
+ "generated_at": "2027-01-02 11:43",
  "period": {
-  "from": "2026-12-03 05:30",
-  "to": "2027-01-02 05:30",
+  "from": "2026-12-03 11:42",
+  "to": "2027-01-02 11:42",
   "days": 30
  },
- "streams_analyzed": 20,
- "streams_missed": 1,
- "unique_chatters": 3425,
- "members_confirmed": 702,
+ "streams_analyzed": 21,
+ "streams_missed": 0,
+ "unique_chatters": 3559,
+ "members_confirmed": 711,
  "member_classes": {
-  "unknown": 629,
-  "known": 62,
+  "unknown": 637,
+  "known": 63,
   "gift": 11
  },
  "badges": [
@@ -33,32 +33,32 @@
   {
    "months": 2,
    "label": "2ヶ月",
-   "members": 43
+   "members": 44
   },
   {
    "months": 6,
    "label": "6ヶ月",
-   "members": 82
+   "members": 80
   },
   {
    "months": 12,
    "label": "1年",
-   "members": 148
+   "members": 151
   },
   {
    "months": 24,
    "label": "2年",
-   "members": 106
+   "members": 107
   },
   {
    "months": 36,
    "label": "3年",
-   "members": 266
+   "members": 272
   }
  ],
  "events": {
   "new_members": 21,
-  "rejoins": 13,
+  "rejoins": 14,
   "milestones": 0,
   "gift_purchases": 3,
   "gifted_total": 11,
@@ -70,21 +70,21 @@
    "tier": "ばぶめいと",
    "price": 490,
    "net_per_member": 311.8,
-   "confirmed_members": 62,
+   "confirmed_members": 63,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 629.0,
-   "estimated_members": 691.0,
-   "monthly_net_confirmed": 19333,
-   "monthly_net_estimated": 215466
+   "allocated_unknown": 637.0,
+   "estimated_members": 700.0,
+   "monthly_net_confirmed": 19645,
+   "monthly_net_estimated": 218273
   }
  ],
  "revenue": {
-  "monthly_low": 215466,
-  "monthly_est": 215466,
+  "monthly_low": 218273,
+  "monthly_est": 218273,
   "gift_once": 3430,
-  "total_low": 218896,
-  "total_est": 218896,
-  "paying_members": 691,
+  "total_low": 221703,
+  "total_est": 221703,
+  "paying_members": 700,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -292,22 +292,19 @@
    "member_chatters": 331,
    "new_members": 4,
    "gifted_total": 5
-  }
- ],
- "missed_streams": [
+  },
   {
-   "video_id": "adM-k_e2vCo",
-   "start": "2026-12-29 00:00",
-   "title": "メロすぎて集団幻覚！？拡張性抜群の新衣装をお披露目【 #小清水透新衣装お披露目 / にじさんじ 】",
-   "kind": "video",
-   "status": "error",
-   "reason": "取得エラー（次回再確認）",
-   "members_only": false,
-   "members_level": "",
-   "like_count": 954,
-   "view_count": 45544
+   "video_id": "hiO3avxy6mI",
+   "start": "2027-01-01 23:02",
+   "title": "#10【 ポケモンZA 】あけおめ2027🎍🌙 色違いボルケニオン目指して今日も走る【小清水 透 / にじさんじ】",
+   "kind": "配信",
+   "chatters": 517,
+   "member_chatters": 188,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
+ "missed_streams": [],
  "members_only_content": [],
  "history": [
   {
@@ -525,7 +522,7 @@
     "to": "2026-12-31"
    },
    "streams_analyzed": 22,
-   "streams_missed": 1,
+   "streams_missed": 0,
    "unique_chatters": 3774,
    "members_confirmed": 717,
    "member_classes": {
@@ -585,6 +582,74 @@
    },
    "avg_member_chatters": 164.3,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 517,
+   "members_confirmed": 188,
+   "member_classes": {
+    "unknown": 174,
+    "known": 14
+   },
+   "long_term_members": 155,
+   "badges": [
+    {
+     "months": 0,
+     "members": 4
+    },
+    {
+     "months": 1,
+     "members": 2
+    },
+    {
+     "months": 2,
+     "members": 10
+    },
+    {
+     "months": 6,
+     "members": 17
+    },
+    {
+     "months": 12,
+     "members": 41
+    },
+    {
+     "months": 24,
+     "members": 29
+    },
+    {
+     "months": 36,
+     "members": 85
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 1,
+    "milestones": 0,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "ばぶめいと",
+     "price": 490,
+     "confirmed_members": 14,
+     "estimated_members": 188.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 58622,
+    "monthly_est": 58622,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 188,
+   "partial": true,
    "finalized": false
   }
  ],

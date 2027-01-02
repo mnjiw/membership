@@ -3,20 +3,20 @@
  "channel_id": "UC6oDys1BGgBsIC3WhG1BovQ",
  "handle": "@ShizukaRin",
  "subscribers": 398000,
- "fetched_at": "2027-01-02 05:18",
- "generated_at": "2027-01-02 05:18",
+ "fetched_at": "2027-01-02 11:40",
+ "generated_at": "2027-01-02 11:41",
  "period": {
-  "from": "2026-12-03 05:18",
-  "to": "2027-01-02 05:18",
+  "from": "2026-12-03 11:40",
+  "to": "2027-01-02 11:40",
   "days": 30
  },
- "streams_analyzed": 24,
+ "streams_analyzed": 25,
  "streams_missed": 6,
- "unique_chatters": 815,
- "members_confirmed": 272,
+ "unique_chatters": 848,
+ "members_confirmed": 273,
  "member_classes": {
   "known": 54,
-  "unknown": 189,
+  "unknown": 190,
   "gift": 29
  },
  "badges": [
@@ -43,7 +43,7 @@
   {
    "months": 12,
    "label": "1年",
-   "members": 25
+   "members": 26
   },
   {
    "months": 24,
@@ -64,7 +64,7 @@
  "events": {
   "new_members": 1,
   "rejoins": 4,
-  "milestones": 30,
+  "milestones": 31,
   "gift_purchases": 13,
   "gifted_total": 29,
   "gift_redemptions": 29
@@ -77,19 +77,19 @@
    "net_per_member": 311.8,
    "confirmed_members": 54,
    "share_of_confirmed_pct": 100.0,
-   "allocated_unknown": 189.0,
-   "estimated_members": 243.0,
+   "allocated_unknown": 190.0,
+   "estimated_members": 244.0,
    "monthly_net_confirmed": 16838,
-   "monthly_net_estimated": 75772
+   "monthly_net_estimated": 76084
   }
  ],
  "revenue": {
-  "monthly_low": 75772,
-  "monthly_est": 75772,
+  "monthly_low": 76084,
+  "monthly_est": 76084,
   "gift_once": 9043,
-  "total_low": 84815,
-  "total_est": 84815,
-  "paying_members": 243,
+  "total_low": 85126,
+  "total_est": 85126,
+  "paying_members": 244,
   "single_tier": true,
   "tax_rate": 0.1,
   "creator_share": 0.7,
@@ -337,6 +337,16 @@
    "member_chatters": 171,
    "new_members": 0,
    "gifted_total": 12
+  },
+  {
+   "video_id": "ttxpEap-n8E",
+   "start": "2027-01-01 21:07",
+   "title": "POE2 17 | ウィッチ | act走りましょうかね | #pathofexile2【静凛/にじさんじ】",
+   "kind": "配信",
+   "chatters": 161,
+   "member_chatters": 79,
+   "new_members": 0,
+   "gifted_total": 0
   }
  ],
  "missed_streams": [
@@ -769,6 +779,74 @@
    },
    "avg_member_chatters": 73.6,
    "partial": false,
+   "finalized": false
+  },
+  {
+   "month": "2027-01",
+   "coverage": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "streams_analyzed": 1,
+   "streams_missed": 0,
+   "unique_chatters": 161,
+   "members_confirmed": 79,
+   "member_classes": {
+    "unknown": 54,
+    "known": 25
+   },
+   "long_term_members": 70,
+   "badges": [
+    {
+     "months": 1,
+     "members": 1
+    },
+    {
+     "months": 2,
+     "members": 3
+    },
+    {
+     "months": 6,
+     "members": 5
+    },
+    {
+     "months": 12,
+     "members": 9
+    },
+    {
+     "months": 24,
+     "members": 9
+    },
+    {
+     "months": 36,
+     "members": 3
+    },
+    {
+     "months": 48,
+     "members": 49
+    }
+   ],
+   "events": {
+    "new_members": 0,
+    "rejoins": 0,
+    "milestones": 1,
+    "gifted_total": 0
+   },
+   "tiers": [
+    {
+     "tier": "しずりんのメンバーシップだよ！",
+     "price": 490,
+     "confirmed_members": 25,
+     "estimated_members": 79.0
+    }
+   ],
+   "revenue": {
+    "monthly_low": 24634,
+    "monthly_est": 24634,
+    "gift_once": 0
+   },
+   "avg_member_chatters": 79,
+   "partial": true,
    "finalized": false
   }
  ],
